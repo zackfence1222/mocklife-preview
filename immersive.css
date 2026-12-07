@@ -1,0 +1,118 @@
+/* v4: real source environments lead; body and controls remain in the thumb zone. */
+.immersive-play { background:#f5f6f3; }
+.immersive-play .play-top { min-height:52px; padding:6px 18px; }
+.play-top > div:first-child { display:flex; align-items:baseline; gap:10px; }
+.play-top strong {font-size:15px; font-weight:650;}
+.play-top small {color:var(--muted);font-size:12px;}
+.immersive-play .hud {padding:8px 18px 12px;gap:16px;background:var(--bg);}
+.immersive-play .metric {padding:0;min-height:46px;}
+.immersive-play .metric small {font-size:11px;}
+.immersive-play .metric strong {font-size:20px;line-height:1.35;}
+.immersive-play .scene-wrap { flex:1; min-height:255px; position:relative; background:#173646; }
+#photo-bridge {position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;}
+#photo-bridge.ready {opacity:1;}
+#photo-bridge > canvas {display:block;width:100%;height:100%;}
+.scene-topline {position:absolute;left:16px;right:16px;top:14px;display:flex;align-items:flex-start;justify-content:space-between;gap:12px;pointer-events:none;}
+.immersive-play .scene-badge {position:static;background:rgba(8,27,35,.5);color:#f2f6ef;backdrop-filter:blur(12px);font-size:11px;padding:5px 9px;border-radius:8px;max-width:calc(100% - 105px);}
+.scene-clock {display:flex;flex-direction:column;align-items:flex-end;gap:1px;background:rgba(8,27,35,.55);color:#fff;backdrop-filter:blur(12px);border-radius:12px;padding:7px 10px;min-width:88px;pointer-events:auto;}
+.scene-clock strong {font-size:22px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.1;}
+.scene-clock span {font-size:10px;color:#c8dbdf;}
+.scene-caption {position:absolute;left:18px;bottom:45px;right:18px;color:white;pointer-events:none;text-shadow:0 2px 10px #102b36;}
+.scene-caption h2 {font-size:25px;letter-spacing:0;font-weight:600;}
+.scene-caption p {font-size:12px;color:#dce7e8;margin-top:5px;}
+.scene-source {position:absolute;left:18px;bottom:93px;font-size:10px;min-height:32px;color:#e1e9e7;background:transparent;padding:5px 0;text-shadow:0 1px 6px #06202b;}
+.scene-progress {position:absolute;left:18px;right:18px;bottom:14px;display:flex;align-items:center;gap:10px;color:#fff;font-size:11px;font-variant-numeric:tabular-nums;}
+.scene-progress .bar {height:3px;flex:1;background:#ffffff45;}
+.scene-progress .bar span {background:#f3d091;height:100%;}
+.scene-progress >span:first-child:before {content:'游玩 ';color:#d7e4e4;}
+.immersive-play .weather {padding:0 18px;min-height:40px;background:#e9efeb;gap:13px;flex-shrink:0;}
+.immersive-play .weather >span {font-size:12px;}
+.immersive-play .weather .textbtn {min-height:40px;font-size:11px;}
+.immersive-play .play-bottom {padding:13px 18px calc(12px + env(safe-area-inset-bottom));flex:0 0 auto;border:0;background:var(--bg);}
+.immersive-play .instruction {margin-bottom:7px;}
+.immersive-play .instruction strong {font-size:15px;line-height:1.4;}
+.immersive-play .instruction >span {font-size:12px;line-height:1.45;margin-top:4px;}
+.immersive-play #control-pad {height:72px;min-height:72px;margin-top:8px;border-radius:18px;background:#e5ede7;border:1px solid #becfc3;overflow:visible;}
+.immersive-play #control-pad .pad-title {font-size:15px;}
+.immersive-play #control-pad .pad-sub {font-size:11px;}
+.immersive-play #control-pad .pad-left,.immersive-play #control-pad .pad-right {font-size:10px;opacity:.7;}
+.immersive-play #control-pad.climb .pad-left,.immersive-play #control-pad.climb .pad-right {display:none;}
+.immersive-play #control-pad.climb:before {content:'↑';position:absolute;left:20px;top:14px;font-size:28px;color:#618175;}
+.immersive-play #control-pad .thumb {width:30px;height:30px;opacity:.3;}
+.immersive-play #control-pad.at-contact {background:#d5eadb;border-color:#3d8263;box-shadow:0 0 0 3px #c0e3cc;}
+.immersive-play #control-pad.at-contact .pad-title {color:#1d6b49;}
+.immersive-play .actions {margin-top:8px;gap:8px;}
+.immersive-play .actions button {min-height:40px;height:40px;font-size:12px;border-radius:12px;}
+.immersive-play .gauge .row small {font-size:10px;}
+.immersive-play .action-meter {margin:7px 0;font-size:11px;}
+.immersive-play .path-choices {gap:10px;margin:8px 0 0;}
+.immersive-play .path-choices .choice {min-height:70px;padding:10px 12px;border-radius:14px;}
+.immersive-play .path-choices strong {font-size:14px;}
+.immersive-play .path-choices small {font-size:11px;}
+.immersive-play .outlook {margin:6px 0;padding:8px 10px;}
+.immersive-play .outlook small {font-size:10px;line-height:1.4;}
+.immersive-play .outlook .row {gap:8px;}
+.immersive-play .outlook strong,.immersive-play .outlook .row span {font-size:11px;}
+.immersive-play .walk-preview {margin:5px 0;min-height:74px;}
+.immersive-play .walk-preview strong {font-size:15px;}
+.immersive-play .walk-preview small {font-size:11px;}
+.immersive-play .toast {top:82px;bottom:auto;left:16px;right:16px;max-width:none;transform:none;width:auto;text-align:center;background:rgba(249,248,237,.94);color:#31584e;border-radius:12px;padding:10px 12px;font-size:12px;}
+.failure-note {font-size:11px;line-height:1.5;padding:8px 10px;background:#f6e6dc;color:#89563f;border-radius:10px;margin:6px 0;}
+.forecast-time-trend {font-size:12px;color:#3e625a;margin-top:12px;}
+.clock-footnote {font-size:11px;color:#768780;margin-top:5px;}
+@media(max-height:700px){
+ .immersive-play .scene-wrap {min-height:185px;}
+ .immersive-play .play-top {min-height:46px;padding-block:1px;}
+ .immersive-play .hud {padding-block:5px 7px;}
+ .immersive-play .play-bottom {padding-block:8px;}
+ .immersive-play .instruction >span {font-size:11px;}
+ .immersive-play .scene-caption h2 {font-size:22px;}
+ .immersive-play .scene-caption p {display:none;}
+ .immersive-play .scene-source {bottom:82px;}
+ .immersive-play .outlook small {display:none;}
+}
+@media(max-height:600px){
+ .immersive-play .scene-wrap {min-height:150px;}
+ .immersive-play .hud {gap:12px;}
+ .immersive-play .metric strong {font-size:18px;}
+ .immersive-play .metric {min-height:40px;}
+ .immersive-play .instruction >span {display:none;}
+ .immersive-play .weather {min-height:34px;}
+ .immersive-play .weather .textbtn {min-height:34px;}
+ .immersive-play #control-pad {height:64px;min-height:64px;}
+ .immersive-play .play-bottom {padding-inline:14px;}
+ .immersive-play .actions button {min-height:38px;height:38px;}
+ .immersive-play .scene-clock strong {font-size:18px;}
+ .immersive-play .scene-topline {top:10px;left:12px;right:12px;}
+ .immersive-play .scene-source {bottom:72px;font-size:9px;}
+ .immersive-play .scene-caption {bottom:34px;}
+ .immersive-play .scene-caption h2 {font-size:20px;}
+ .immersive-play .scene-progress {bottom:10px;}
+}
+@media(prefers-reduced-motion:reduce){#photo-bridge {transition:none;}}
+.route-tour {display:grid;grid-template-columns:repeat(3,1fr);gap:1px;padding:12px 16px;background:#e5ece7;border-bottom:1px solid #d1dfd5;}
+.route-tour button {min-height:44px;padding:8px 5px;background:transparent;font-size:12px;color:#536e65;border-radius:12px;}
+.route-tour button.active {background:#275d53;color:#fff;}
+.route-focus-note {padding:12px 24px;background:#e8f0e9;color:#355d50;font-size:12px;line-height:1.6;}
+.gesture-demo.wall .gesture-up {display:flex;align-items:center;justify-content:center;width:42px;height:64px;background:#dfece3;border-radius:20px;color:#275d53;}
+.gesture-demo.wall .gesture-up .icon {transform:rotate(180deg);width:26px;height:26px;flex-basis:26px;}
+#photo-fallback {width:100%;margin-top:2px;padding:4px 0;min-height:36px;text-align:center;}
+.immersive-play .play-top {display:flex;align-items:center;justify-content:space-between;flex-shrink:0;gap:12px;}
+.immersive-play .metric > small {display:block;color:var(--muted);}
+.immersive-play .metric > strong {display:block;white-space:nowrap;font-variant-numeric:tabular-nums;}
+.result-clock {margin:20px 0;padding:16px 0;border-block:1px solid var(--line);}
+.result-clock > strong {font-size:13px;color:var(--muted);}
+.result-clock > p {font-size:16px;margin-top:6px;}
+.result-clock > small {font-size:11px;color:var(--muted);}
+.immersive-play .scene-wrap {touch-action:none;}
+.summit-photo {width:100%;height:200px;max-height:27dvh;object-fit:cover;border-radius:18px;margin:12px 0 4px;}
+.immersive-play .scene-path-choices {position:absolute;top:31%;left:16px;right:16px;display:grid;grid-template-columns:1fr 1fr;gap:12px;z-index:3;pointer-events:auto;margin:0;}
+.immersive-play .scene-path-choices .choice {min-height:83px;padding:12px;border:1px solid #e4e8dbb0;background:rgba(247,249,241,.93);box-shadow:0 6px 24px #122e3826;}
+.immersive-play .scene-path-choices .choice:nth-child(2){transform:translateY(-25px);}
+.immersive-play #control-pad.selecting-path {display:none;}
+.immersive-play .metric > strong.warning {color:var(--red);}
+.forecast-meta {flex-wrap:wrap;gap:4px 12px;}
+
+/* PR #7 snowfield shares the same scene frame and HUD. */
+#snow-walk{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s}#snow-walk.ready{opacity:1}#snow-walk>canvas{display:block;width:100%;height:100%}
+@media(prefers-reduced-motion:reduce){#snow-walk{transition:none}}

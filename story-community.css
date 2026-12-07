@@ -1,0 +1,243 @@
+/* The same small illustrated signature follows a post through the cover,
+   reading page, library tiles and author's shelf. */
+.story-home .sh-author-mark {
+  display: inline-grid;
+  flex: none;
+  position: relative;
+  place-items: center;
+  width: var(--mark-size, 35px);
+  height: var(--mark-size, 35px);
+  border-radius: 50%;
+  overflow: hidden;
+  background: #426c69;
+  color: #fff2ce;
+  font: 650 .9rem/1 var(--ge-font);
+  text-shadow: none;
+}
+.sh-author-mark::after {
+  position: absolute;
+  inset: 0;
+  content: var(--stamp-content, none);
+  background: url('./assets/story-author-stamps.png') var(--stamp-position) / 800% 400%;
+}
+#app .story-home .sh-signature {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  max-inline-size: 100%;
+  min-height: 44px;
+  padding: 0 3px 0 0;
+  border: 0;
+  background: transparent;
+  color: #f5f3ec;
+  font: 600 15px/1.35 var(--ge-font);
+  letter-spacing: 0;
+  text-align: start;
+  text-shadow: none;
+}
+#app .sh-signature .sh-icon-next { width: 13px; height: 13px; flex: 0 0 13px; opacity: .72; }
+#app .sh-cover-copy .sh-signature { color: #fffef9; text-shadow: 0 1px 5px #08171e; }
+#app .sh-cover-copy .sh-author-mark { box-shadow: 0 0 0 1px #fff7dc56; }
+/* The pager owns its single animated offset. A hidden native scroller can
+   introduce a second offset when the browser brings controls into view. */
+#app .story-home .sh-viewport { overflow: clip; }
+#app .story-home .sh-track { z-index: 2; pointer-events: none; }
+/* The preview keeps its 44px target in free space, with the current post's
+   controls in front wherever their targets would otherwise overlap it. */
+#app .sh-track :is(.sh-button,.sh-frame-progress) { pointer-events: auto; }
+#app .story-home .sh-cover-title {
+  font: 650 clamp(23px, 6.7cqw, 38px)/1.23 var(--ge-font);
+  text-wrap: pretty;
+  letter-spacing: -.035em;
+  margin: 5px 0;
+}
+#app .story-home .sh-location {
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 5px;
+  font: 500 .815rem/1.5 var(--ge-font);
+  letter-spacing: 0;
+  color: #e1e8e4;
+}
+#app .sh-location .sh-icon-pin { flex: 0 0 13px; width: 13px; height: 13px; }
+#app .story-home .sh-cover-actions {
+  width: 100%;
+  max-inline-size: 28rem;
+  margin-top: 8px;
+  align-items: center;
+  gap: 8px;
+}
+#app .story-home .sh-cover-actions .sh-visit {
+  flex: 0 1 auto;
+  min-block-size: 45px;
+  padding: 9px 18px;
+  gap: 7px;
+  color: #20302e;
+  background: #f5ead0;
+  font-size: 15px;
+}
+#app .story-home .sh-cover-actions .sh-visit .sh-icon { flex-basis: 17px; height: 17px; width: 17px; }
+#app .story-home .sh-cover-actions .sh-save { margin-inline-start: auto; }
+#app .sh-stage:not([data-edition])::after {
+  background: linear-gradient(0deg,#081318ed 0%,#081318d9 10%,#0813189e 25%,transparent 53%);
+}
+/* Floating app navigation has its own tap area over the scene. */
+#app .sh-stage {--cover-controls-clearance:calc(var(--ge-tab-reserve) - var(--sh-peek));}
+#app .sh-stage[data-last] {--cover-controls-clearance:var(--ge-tab-reserve);}
+@container story (max-width:759px) {
+  /* Let the subject fill the note while keeping text on a dark exposure. */
+  #app .sh-stage[data-photo-note] {
+    display:block;
+  }
+  #app .sh-stage[data-photo-note]::after {
+    display:block;
+    background:linear-gradient(0deg,#111d21 0%,#111d21ed 13%,#0c181c8f 26%,transparent 58%);
+  }
+  #app .sh-stage[data-photo-note] .sh-frame { position:absolute;inset:0; }
+  #app .sh-stage[data-photo-note] .sh-cover-copy {
+    position:absolute;
+    inset:auto 0 0;
+    max-width: none;
+    margin: 0;
+    padding: 14px var(--sh-edge) 18px;
+    background:transparent;
+  }
+  #app .sh-stage[data-interest-edition] .sh-cover-copy {
+    padding: 62px var(--sh-edge) 17px;
+    background: linear-gradient(0deg,#081318f5 0%,#081318dc 29%,#0813189c 62%,transparent 100%);
+  }
+  #app .sh-stage[data-interest-edition] .sh-cover-actions { margin-top: 8px; }
+  #app .sh-stage:not([data-edition],[data-photo-note],[data-interest-edition]) .sh-cover-copy { bottom:calc(var(--cover-controls-clearance) + 6px); }
+}
+@container story (max-height:650px) {
+  #app .sh-stage[data-interest-edition] .sh-cover-copy { padding-block: 35px 11px; }
+  #app .story-home .sh-cover-title { margin-block: 3px; }
+}
+@container story (max-width:759px) {
+  #app .sh-stage:is([data-photo-note],[data-interest-edition]) .sh-cover-copy {padding-bottom:calc(var(--cover-controls-clearance) + 4px);}
+  #app .sh-stage[data-edition]:not([data-interest-edition],[data-photo-note]) {padding-bottom:var(--cover-controls-clearance);}
+}
+@container story (max-width:759px) and (min-height:471px) {
+  #app .sh-stage[data-edition][data-captioned][data-film-playing] .sh-cover-copy {
+    display: grid;
+    grid-template-columns: auto minmax(0,1fr);
+    gap: 0 8px;
+    align-items: center;
+    padding: 6px var(--sh-edge);
+  }
+  #app .sh-stage[data-edition][data-captioned][data-film-playing] .sh-signature {
+    grid-column: 1 / -1;
+  }
+  #app .sh-stage[data-edition][data-captioned][data-film-playing] .sh-cover-actions {
+    justify-self: end;
+    width: auto;
+    margin: 0;
+  }
+}
+
+#app .story-home :is(.sh-library-title,.sh-reader-title,.ip-title) {
+  font-family: var(--ge-font);
+  font-weight: 650;
+}
+#app .sh-article > .sh-signature { margin-block: 0 10px; }
+#app .sh-article[data-photo-note] { padding-top: 0; }
+#app .sh-article .sh-note-photo {
+  margin: 0 calc(-1 * var(--sh-edge)) 9px;
+  background: #152126;
+}
+#app .sh-note-photo .sh-photo {
+  display: block;
+  width: 100%;
+  max-height: min(42svh, 390px);
+  object-fit: contain;
+}
+#app .sh-article[data-photo-note] > .sh-signature { margin: 0; }
+#app .sh-article[data-photo-note] > .sh-reader-title { font-size: clamp(23px, 6.3cqw, 36px); margin: 4px 0 9px; }
+#app .sh-profile-identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-block: 2px 10px;
+  --mark-size: 48px;
+}
+#app .sh-profile-identity .sh-library-title { margin: 0; font-size: clamp(22px,6.2cqw,31px); }
+#app .sh-library .sh-author-bio { color: #e0e7e3; }
+#app .sh-library .sh-author-credit { margin: 5px 0 12px; font-size: .77rem; color: #b9c9c6; }
+#app .sh-list .sh-entry strong { font: 600 clamp(15px,4cqw,18px)/1.4 var(--ge-font); }
+#app .sh-list .sh-entry-author {
+  --mark-size: 22px;
+  width: fit-content;
+  min-width: 44px;
+  gap: 5px;
+  font-size: 12px;
+  color: #c3d2ce;
+}
+#app .sh-list .sh-entry-author .sh-icon-next { display: none; }
+#app .sh-related-note { margin: 24px 0 0; padding-top: 16px; border-top: 1px solid var(--sh-rule); }
+#app .sh-related-note h2 { font: 600 16px/1.4 var(--ge-font); margin: 0 0 8px; }
+#app .story-home .sh-related-link {
+  width: 100%;
+  justify-content: flex-start;
+  gap: 12px;
+  padding: 0;
+  text-align: start;
+}
+#app .sh-related-photo { width: 78px; height: 60px; border-radius: 5px; object-fit: cover; }
+#app .sh-related-label { display: grid; flex: 1; gap: 2px; font: 500 15px/1.4 var(--ge-font); }
+#app .sh-related-label small { color: var(--sh-soft); font-size: 13px; }
+
+/* Author artwork positions, generated with the matching atlas. */
+.sh-author-mark[data-author="replay"] { --stamp-content: ""; --stamp-position: 0% 0%; }
+.sh-author-mark[data-author="seats"] { --stamp-content: ""; --stamp-position: 14.28571% 0%; }
+.sh-author-mark[data-author="finder"] { --stamp-content: ""; --stamp-position: 28.57143% 0%; }
+.sh-author-mark[data-author="record"] { --stamp-content: ""; --stamp-position: 42.85714% 0%; }
+.sh-author-mark[data-author="bench"] { --stamp-content: ""; --stamp-position: 57.14286% 0%; }
+.sh-author-mark[data-author="kitchen"] { --stamp-content: ""; --stamp-position: 71.42857% 0%; }
+.sh-author-mark[data-author="cabinet"] { --stamp-content: ""; --stamp-position: 85.71429% 0%; }
+.sh-author-mark[data-author="night"] { --stamp-content: ""; --stamp-position: 100% 0%; }
+.sh-author-mark[data-author="tale"] { --stamp-content: ""; --stamp-position: 0% 33.33333%; }
+.sh-author-mark[data-author="island"] { --stamp-content: ""; --stamp-position: 14.28571% 33.33333%; }
+.sh-author-mark[data-author="desk"] { --stamp-content: ""; --stamp-position: 28.57143% 33.33333%; }
+.sh-author-mark[data-author="miao-seat"] { --stamp-content: ""; --stamp-position: 42.85714% 33.33333%; }
+.sh-author-mark[data-author="seven-frame"] { --stamp-content: ""; --stamp-position: 57.14286% 33.33333%; }
+.sh-author-mark[data-author="ju-palette"] { --stamp-content: ""; --stamp-position: 71.42857% 33.33333%; }
+.sh-author-mark[data-author="window-zhou"] { --stamp-content: ""; --stamp-position: 85.71429% 33.33333%; }
+.sh-author-mark[data-author="half-frame"] { --stamp-content: ""; --stamp-position: 100% 33.33333%; }
+.sh-author-mark[data-author="kettle-luo"] { --stamp-content: ""; --stamp-position: 0% 66.66667%; }
+.sh-author-mark[data-author="backhand-lin"] { --stamp-content: ""; --stamp-position: 14.28571% 66.66667%; }
+.sh-author-mark[data-author="graph-paper"] { --stamp-content: ""; --stamp-position: 28.57143% 66.66667%; }
+.sh-author-mark[data-author="tide-puddle"] { --stamp-content: ""; --stamp-position: 42.85714% 66.66667%; }
+.sh-author-mark[data-author="zhou-replays"] { --stamp-content: ""; --stamp-position: 57.14286% 66.66667%; }
+.sh-author-mark[data-author="li-storyboard"] { --stamp-content: ""; --stamp-position: 71.42857% 66.66667%; }
+.sh-author-mark[data-author="jiu-bside"] { --stamp-content: ""; --stamp-position: 85.71429% 66.66667%; }
+.sh-author-mark[data-author="xu-worktable"] { --stamp-content: ""; --stamp-position: 100% 66.66667%; }
+.sh-author-mark[data-author="dou-crust"] { --stamp-content: ""; --stamp-position: 0% 100%; }
+
+#app .sh-article[data-photo-note] { padding-top:16px; }
+#app .sh-article .sh-intro, #app .ip-body .ip-lead { font-size:clamp(15px,4cqw,17px); line-height:1.56; margin:9px 0 15px; }
+#app .ip-body > .ip-figure { margin:0; }
+#app .ip-body > .ip-figure .ip-photo { height:clamp(145px,31svh,340px); aspect-ratio:auto; }
+#app .sh-article > .sh-figure { margin:12px 0; }
+#app .sh-article > .sh-figure .sh-photo { max-height:36svh; object-fit:contain; }
+#app .sh-story-depth { margin:18px 0 0; border-block:1px solid var(--sh-rule,#64767450); padding-block:2px; }
+#app .sh-story-depth > summary { cursor:pointer; display:flex; align-items:center; justify-content:space-between; min-height:46px; font-size:15px; font-weight:560; color:#e4ebe6; list-style:none; }
+#app .sh-story-depth > summary::-webkit-details-marker { display:none; }
+#app .sh-story-depth > summary::after { content:''; width:8px; height:8px; border:solid currentColor; border-width:0 1.5px 1.5px 0; transform:rotate(45deg); margin:0 6px 4px; }
+#app .sh-story-depth[open] > summary::after { transform:rotate(225deg); margin-top:7px; }
+#app .sh-story-depth .sh-author-note { line-height:1.65; }
+
+#app .sh-note-photo { position:relative; }
+#app .sh-full-photo-button,#app .sh-photo-close { position:absolute;right:8px;bottom:8px;display:grid;place-items:center;width:44px;height:44px;min-height:44px;padding:0;border-radius:50%;background:#0c1a21a8;color:white; }
+#app .sh-photo-dialog { padding:0;border:0;position:fixed;inset:0;background:#0b1418;color:#fff;width:100%;height:100%;max-width:none;max-height:none;margin:0; }
+#app .sh-photo-dialog[open] { display:grid;place-items:center; }
+#app .sh-photo-dialog::backdrop { background:#0b1418; }
+#app .sh-photo-dialog .sh-full-photo { max-width:100%;max-height:100svh;object-fit:contain; }
+#app .sh-photo-close { top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));bottom:auto; }
+@container story (min-height:550px) and (max-width:759px) {
+  #app .sh-stage[data-focal-photo] .sh-shot:not([data-plate]) .sh-photo { width:100%; height:100%; max-width:none; max-height:none; object-fit:cover; object-position:50% 45% !important; }
+}
+#app .story-home .story-explore-dock[data-map-only] { display:flex;align-items:center;justify-content:center;gap:14px; }
+#app .story-explore-dock[data-map-only] > button { flex:1; }
+#app .story-explore-dock[data-map-only] > .story-explore-state { margin:0;color:#bbc8c3;font-size:.8125rem;white-space:nowrap; }
+#app .story-home .story-place-info .sh-icon-next { flex:0 0 12px;width:12px;height:12px; }

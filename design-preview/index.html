@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MockLife · 界面设计示意图对比（图文+3D 融合 &amp; 地球着色）</title>
+  <style>
+    :root {
+      --bg: #0b0e13;
+      --card: #131821;
+      --border: rgba(255, 255, 255, 0.10);
+      --ink: #f5f3ee;
+      --muted: rgba(245, 243, 238, 0.68);
+      --gold: #e5b776;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      padding: 20px 14px 56px;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; }
+    header {
+      display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+      gap: 14px; padding-bottom: 18px; border-bottom: 1px solid var(--border);
+    }
+    .eyebrow { font-size: 11px; letter-spacing: 0.1em; color: var(--gold); font-family: ui-monospace, SFMono-Regular, monospace; }
+    h1 { margin: 6px 0 4px; font-size: 22px; font-weight: 600; }
+    .sub { margin: 0; font-size: 13px; color: var(--muted); }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; border-radius: 999px;
+      font-size: 13px; font-weight: 600; text-decoration: none;
+    }
+    .btn-gold { background: var(--gold); color: #12100c; }
+    .btn-ghost { background: rgba(255,255,255,0.08); color: var(--ink); border: 1px solid var(--border); }
+    h2 {
+      margin: 28px 0 14px; font-size: 16px; font-weight: 600;
+      display: flex; align-items: center; gap: 8px;
+    }
+    h2 span { font-size: 12px; color: var(--muted); font-weight: 400; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px; overflow: hidden;
+      display: flex; flex-direction: column;
+    }
+    .media {
+      display: block; background: #07090d; text-align: center; padding: 10px;
+      text-decoration: none;
+    }
+    .media img {
+      max-width: 100%; max-height: 540px; width: auto; height: auto; border-radius: 10px; display: block; margin: 0 auto;
+    }
+    .meta { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; }
+    .tag { font-size: 11.5px; color: var(--gold); font-family: ui-monospace, SFMono-Regular, monospace; }
+    .meta strong { font-size: 15px; line-height: 1.35; }
+    .meta p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.55; }
+    .orig-link { margin-top: 4px; font-size: 12px; color: var(--gold); text-decoration: none; }
+    .orig-link:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="eyebrow">MOCKLIFE · VISUAL DESIGN MOCKUPS</div>
+        <h1>界面视觉示意图对比（共 7 张）</h1>
+        <p class="sub">点击任意图片可看原图大图，也可直接打开/下载 7 页合集 PDF。</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-gold" href="./MockLife_Visual_Mockups.pdf" target="_blank" rel="noopener">📄 打开 / 下载 7 页 PDF</a>
+        <a class="btn btn-ghost" href="../">← 返回 MockLife 主站</a>
+      </div>
+    </header>
+
+    <h2>一、图文 + 3D 融合架构（3 级 → 2 级 / 1.5 级 / 1 级）<span>4 张示意图</span></h2>
+    <div class="grid-2">
+      <article class="card">
+        <a class="media" href="./merge-1-mobile.jpg" target="_blank" rel="noopener">
+          <img src="./merge-1-mobile.jpg" alt="方案一手机竖屏">
+        </a>
+        <div class="meta">
+          <span class="tag">图 1 · 方案一（手机竖屏 · 2 级 · 推荐主力）</span>
+          <strong>上 52% 实时 3D 现场 + 下 48% 暖白图文抽屉</strong>
+          <p>点卡片直接进入 3D + 图文一体页；点正文金色机位标签镜头飞过去；下拉抽屉或点「全屏」秒变全屏漫游。</p>
+          <a class="orig-link" href="./merge-1-mobile.jpg" target="_blank" rel="noopener">查看高清原图 ↗</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="media" href="./merge-1-desktop.jpg" target="_blank" rel="noopener">
+          <img src="./merge-1-desktop.jpg" alt="方案一桌面横屏">
+        </a>
+        <div class="meta">
+          <span class="tag">图 2 · 方案一（桌面横屏 · 2 级 · 推荐主力）</span>
+          <strong>左 62% 实时 3D 水屋舞台 + 右 38% 图文手记</strong>
+          <p>桌面端天然左右分屏，点右侧机位标签或评论锚点联动左侧 3D 镜头，支持一键收起图文全屏漫游。</p>
+          <a class="orig-link" href="./merge-1-desktop.jpg" target="_blank" rel="noopener">查看高清原图 ↗</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="media" href="./merge-2-floating.jpg" target="_blank" rel="noopener">
+          <img src="./merge-2-floating.jpg" alt="方案二空间浮标">
+        </a>
+        <div class="meta">
+          <span class="tag">图 3 · 方案二（手机竖屏 · 1.5 级）</span>
+          <strong>3D 全屏即舞台 + 空间故事浮标 + 底部轻胶囊</strong>
+          <p>点 3D 卡片直接掉进 100% 实景，网友留影和故事以发光锚点长在真实坐标上，按需上拉底部胶囊读全文。</p>
+          <a class="orig-link" href="./merge-2-floating.jpg" target="_blank" rel="noopener">查看高清原图 ↗</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="media" href="./merge-3-stream.jpg" target="_blank" rel="noopener">
+          <img src="./merge-3-stream.jpg" alt="方案三1级沉浸空间流">
+        </a>
+        <div class="meta">
+          <span class="tag">图 4 · 方案三（手机竖屏 · 真 1 级）</span>
+          <strong>1 级沉浸空间流：上下划切世界，左右拖原地接管 3D</strong>
+          <p>打开即全屏实景流，无需跳转详情页；左右拖动当场接管 3D 漫游，点「展开图文 ↑」原地弹半屏手记。</p>
+          <a class="orig-link" href="./merge-3-stream.jpg" target="_blank" rel="noopener">查看高清原图 ↗</a>
+        </div>
+      </article>
+    </div>
+
+    <h2>二、3D 地球「探索区域着色」三套视觉方案 <span>3 张示意图</span></h2>
+    <div class="grid-3">
+      <article class="card">
+        <a class="media" href="./globe-a-warm-gold.jpg" target="_blank" rel="noopener">
+          <img src="./globe-a-warm-gold.jpg" alt="地球方案 A 暖金昼光">
+        </a>
+        <div class="meta">
+          <span class="tag">地球方案 A · 推荐</span>
+          <strong>极夜星云 → 暖金昼光 + 金色航线</strong>
+          <p>未探索呈深蓝极夜，达成区域退去夜幕绽放暖金昼光与航线，与影院暗黑系 100% 统一。</p>
+          <a class="orig-link" href="./globe-a-warm-gold.jpg" target="_blank" rel="noopener">查看高清原图 ↗</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="media" href="./globe-b-mineral-glaze.jpg" target="_blank" rel="noopener">
+          <img src="./globe-b-mineral-glaze.jpg" alt="地球方案 B 矿物釉彩">
+        </a>
+        <div class="meta">
+          <span class="tag">地球方案 B</span>
+          <strong>墨绘浮雕 → 矿物水彩釉色</strong>
+          <p>深石墨浮雕陆地，已达成区域按不同地貌/主题铺上半透明矿物釉彩，艺术馆藏天球仪质感。</p>
+          <a class="orig-link" href="./globe-b-mineral-glaze.jpg" target="_blank" rel="noopener">查看高清原图 ↗</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="media" href="./globe-c-amber-contours.jpg" target="_blank" rel="noopener">
+          <img src="./globe-c-amber-contours.jpg" alt="地球方案 C 琥珀等高线光域">
+        </a>
+        <div class="meta">
+          <span class="tag">地球方案 C</span>
+          <strong>暗夜云雾 → 琥珀等高线光域</strong>
+          <p>无国界限制，任意打卡点与社区共创坐标都能实时向外漾开琥珀等高线光环、驱散迷雾。</p>
+          <a class="orig-link" href="./globe-c-amber-contours.jpg" target="_blank" rel="noopener">查看高清原图 ↗</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</body>
+</html>

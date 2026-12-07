@@ -1,0 +1,131 @@
+{
+  "id": "petra-treasury",
+  "name": "佩特拉卡兹尼神殿",
+  "shortName": "佩特拉神殿",
+  "theme": "世界遗产漫游",
+  "group": "culture",
+  "activity": "culture",
+  "activityLabel": "世界遗产漫游",
+  "interests": ["世界遗产", "地质与峡谷", "历史与记忆"],
+  "region": "亚洲 · 约旦",
+  "country": "约旦",
+  "countryCode": "JO",
+  "lat": 30.3220,
+  "lon": 35.4516,
+  "hero": {
+    "url": "./scene-visits/covers/petra-treasury.webp",
+    "thumb": "./scene-visits/covers/petra-treasury.webp",
+    "kind": "photograph",
+    "alt": "佩特拉卡兹尼神殿前庭三维实景",
+    "caption": "西克峡谷出口豁然展开的玫瑰砂岩卡兹尼神殿（Al-Khazneh）立面",
+    "credit": "AXP Photography & Shachar Weis (CC BY 4.0) · MockLife 表面配准",
+    "sourceUrl": "./scene-visits/landmarks/credits.html",
+    "position": "50% 50%"
+  },
+  "playable": true,
+  "storyCount": 1,
+  "intro": "穿出幽暗曲折的西克（Siq）裂谷，眼前的砂岩绝壁忽然向两侧退开——近四十米高的卡兹尼神殿自整块玫瑰红色山体中向内雕凿而出，上下两层科林斯石柱与折断山花在峡谷天光下纤毫毕现。",
+  "anchors": [
+    {
+      "id": "siq-exit",
+      "name": "西克峡谷出口前庭",
+      "lon": 35.45192,
+      "lat": 30.32205,
+      "kind": "view",
+      "description": "三维漫游起点，两侧深色峡谷岩壁将视线收束于正前方的玫瑰色神殿门廊。",
+      "sourceUrl": "./scene-visits/landmarks/credits.html",
+      "basis": "三维漫游起点"
+    },
+    {
+      "id": "treasury-facade",
+      "name": "卡兹尼神殿双层立面",
+      "lon": 35.451524,
+      "lat": 30.322077,
+      "kind": "culture",
+      "description": "纳巴泰工匠自山体自上而下凿刻的古典门廊与二层圆形宝瓶亭（Tholos）。",
+      "sourceUrl": "./scene-visits/landmarks/credits.html",
+      "basis": "核心遗产立面"
+    },
+    {
+      "id": "outer-siq",
+      "name": "外西克峡谷转弯处",
+      "lon": 35.450284,
+      "lat": 30.323022,
+      "kind": "park",
+      "description": "从神殿前庭向西北通往古剧场与皇家墓群的砂岩谷道。",
+      "sourceUrl": "https://www.openstreetmap.org/copyright",
+      "basis": "峡谷延伸路线"
+    },
+    {
+      "id": "petra-theater",
+      "name": "纳巴泰岩石剧场",
+      "lon": 35.446889,
+      "lat": 30.324837,
+      "kind": "culture",
+      "description": "顺谷道继续深入约 500 米处的整石开凿半圆形剧场。",
+      "sourceUrl": "https://www.openstreetmap.org/copyright",
+      "basis": "周边遗产地标"
+    }
+  ],
+  "route": {
+    "label": "西克峡谷暗影出口 → 神殿砂岩前庭",
+    "kind": "footway",
+    "lengthM": 42,
+    "attribution": "MockLife 西克峡谷前庭实景漫游线",
+    "sourceUrl": "./scene-visits/landmarks/credits.html",
+    "coordinates": [
+      [35.45192, 30.32205],
+      [35.45175, 30.32206],
+      [35.45158, 30.32207]
+    ]
+  },
+  "guide": {
+    "title": "西克峡谷前庭 · 玫瑰砂岩仰视轴线",
+    "caption": "由峡谷阴影步入前庭开阔处，逐层仰视科林斯柱头、三角楣与顶部砂岩宝瓶。",
+    "nodes": [
+      {
+        "label": "西克峡谷出口前庭",
+        "elevation": 895,
+        "value": "两侧暗影峡谷岩壁框住首瞥神殿立面",
+        "lat": 30.32205,
+        "lon": 35.45192
+      },
+      {
+        "label": "前庭中段观景位",
+        "elevation": 894,
+        "value": "平视下层六柱门廊与两侧骑马雕像壁龛",
+        "lat": 30.32206,
+        "lon": 35.45175
+      },
+      {
+        "label": "卡兹尼神殿双层立面",
+        "elevation": 893,
+        "value": "仰看上层折断山花与中央圆形宝瓶亭",
+        "lat": 30.322077,
+        "lon": 35.451524
+      }
+    ]
+  },
+  "observations": [
+    {
+      "title": "自上而下凿入山体的建造次序",
+      "text": "与平地砌筑的古希腊神庙相反，纳巴泰石匠没有森林可供搭建四十米高的木脚手架，而是先在悬崖高处开出横向作业平台，自二层宝瓶亭与折断山花一路向下雕凿至地面柱础。"
+    },
+    {
+      "title": "峡谷遮蔽保存下来的玫瑰砂岩细部",
+      "text": "卡兹尼神殿深藏于狭窄的西克峡谷尽头，两侧高达百米的砂岩峭壁阻挡了大部分风沙侵蚀，使铁锰氧化物沉积形成的玫瑰红层理与柱头叶饰得以历经两千年依然清晰。"
+    }
+  ],
+  "facts": [
+    { "label": "开凿年代", "value": "约公元 1 世纪初（纳巴泰王国）" },
+    { "label": "岩壁立面尺寸", "value": "高约 39.1 m · 宽约 25.3 m" },
+    { "label": "谷底海拔", "value": "约 894 m（瓦迪穆萨峡谷）" },
+    { "label": "表面辐射度", "value": "实拍表面配准（Recorded Radiance）" },
+    { "label": "模型与图像署名", "value": "Shachar Weis (CC BY 4.0) & AXP" }
+  ],
+  "sources": [
+    { "label": "佩特拉神殿实拍配准与几何来源", "url": "./scene-visits/landmarks/credits.html" },
+    { "label": "UNESCO 世界遗产名录 · 佩特拉", "url": "https://whc.unesco.org/en/list/326/" }
+  ],
+  "reading": []
+}

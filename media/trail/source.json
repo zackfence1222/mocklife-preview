@@ -1,0 +1,29 @@
+{
+  "name": "Sentinel-2 L2A 2024-02-16",
+  "credit": "Contains modified Copernicus Sentinel data (2024), Sentinel-2 L2A, 2024-02-16. Historical observation.",
+  "source_sha256": "81a09ca3392968c6c21bff03b78a20ce75acca41f0cbfd434c008c4d0843cbb5",
+  "source_bounds": {
+    "west": 86.6,
+    "east": 87.2,
+    "south": 27.75,
+    "north": 28.25
+  },
+  "crop_bounds": {
+    "west": 86.81,
+    "east": 87.0,
+    "north": 28.065,
+    "south": 27.945
+  },
+  "crop_pixel_box": [
+    840.0000000000199,
+    887.9999999999939,
+    1600.0,
+    1463.9999999999986
+  ],
+  "pixels": [
+    768,
+    550
+  ],
+  "modifications": "geographic crop, resampling and desaturation for terrain relief; never a current safety map",
+  "local_origin": "work/repo_updates_20261103/everest/web/imagery-refined.jpg"
+}

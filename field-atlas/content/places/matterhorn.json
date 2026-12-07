@@ -1,0 +1,116 @@
+{
+  "id": "matterhorn",
+  "name": "瑞士马特洪峰",
+  "shortName": "马特洪峰赫恩利脊",
+  "group": "mountain",
+  "activity": "mountain",
+  "country": "瑞士 / 意大利",
+  "countryCode": "CH",
+  "lat": 45.976615,
+  "lon": 7.657639,
+  "playable": true,
+  "intro": "马特洪峰（Matterhorn / Cervino，海拔 4,478 米）矗立于瑞士瓦莱州采尔马特与意大利奥斯塔山谷之间。它并非火山，而是四条古冰川长期刨蚀雕琢而成的经典角峰，其四千米主峰由五千万年前随造山运动叠覆于欧洲板块之上的非洲板块古老片麻岩构成。1865 年 7 月 14 日爱德华·温珀沿东北侧赫恩利山脊完成首登。",
+  "anchors": [
+    {
+      "id": "matterhorn-schwarzsee",
+      "name": "黑湖雪中圣母礼拜堂 · 2,580m",
+      "lon": 7.70778,
+      "lat": 45.9901,
+      "kind": "route",
+      "description": "赫恩利经典线亚高山起登点，白墙黑瓦礼拜堂与落叶松草甸正对 4,478m 东壁金字塔。",
+      "sourceUrl": "https://www.swisstopo.admin.ch/en/height-model-swissalti3d",
+      "basis": "swisstopo swissALTI3D 2m 激光雷达实测"
+    },
+    {
+      "id": "matterhorn-hirli",
+      "name": "希尔利冰碛脊 · 2,880m",
+      "lon": 7.6942,
+      "lat": 45.98853,
+      "kind": "view",
+      "description": "小冰期古冰川侧碛山脊，左瞰罗莎峰 4,634m 与戈尔纳冰川，常遇野生阿尔卑斯羱羊。",
+      "sourceUrl": "https://www.swisstopo.admin.ch/en/height-model-swissalti3d",
+      "basis": "冰川侧碛观景台"
+    },
+    {
+      "id": "matterhorn-hornli",
+      "name": "赫恩利山屋 SAC · 3,260m",
+      "lon": 7.6768,
+      "lat": 45.98225,
+      "kind": "camp",
+      "description": "1880 年始建、2015 年重建的瑞士阿尔卑斯俱乐部大本营，配备 Air Zermatt 救援直升机坪。",
+      "sourceUrl": "https://www.hoernlihuette.ch/",
+      "basis": "经典山脊攀登大本营"
+    },
+    {
+      "id": "matterhorn-solvay",
+      "name": "索尔维悬崖木棚 · 4,003m",
+      "lon": 7.6626,
+      "lat": 45.9781,
+      "kind": "camp",
+      "description": "1915 年铆固于莫斯利岩板上方的十床应急避难木屋，傍晚可赏阿尔卑斯日照金山。",
+      "sourceUrl": "https://www.swisstopo.admin.ch/en/height-model-swissalti3d",
+      "basis": "四千米应急崖棚"
+    },
+    {
+      "id": "matterhorn-summit",
+      "name": "马特洪峰瑞士顶 · 4,478m",
+      "lon": 7.657639,
+      "lat": 45.976615,
+      "kind": "view",
+      "description": "瑞士与意大利国界刀锋双顶，圣伯纳德铜十字架旁可 360° 俯瞰罗莎峰、勃朗峰与少女峰群。",
+      "sourceUrl": "https://www.swisstopo.admin.ch/en/height-model-swissalti3d",
+      "basis": "瑞士国家三角测量实测主峰"
+    }
+  ],
+  "route": {
+    "label": "黑湖礼拜堂 2,580m → 赫恩利山屋 3,260m → 索尔维崖棚 4,003m → 瑞士主峰 4,478m",
+    "kind": "footway",
+    "lengthM": 5003,
+    "attribution": "MockLife · swisstopo swissALTI3D 2m LiDAR 赫恩利实测线",
+    "sourceUrl": "https://www.swisstopo.admin.ch/en/height-model-swissalti3d",
+    "coordinates": [
+      [7.70778, 45.9901],
+      [7.6942, 45.98853],
+      [7.68481, 45.98493],
+      [7.6768, 45.98225],
+      [7.66767, 45.98021],
+      [7.6626, 45.9781],
+      [7.6609, 45.97745],
+      [7.6596, 45.97685],
+      [7.657639, 45.976615]
+    ]
+  },
+  "guide": {
+    "title": "马特洪峰赫恩利山脊 · 5,003m 空间观察节点",
+    "caption": "从瓦莱亚高山草甸直上四千米非洲片麻岩角峰，穿行冰川侧碛、悬崖山屋与东壁旗云。",
+    "nodes": [
+      { "label": "黑湖雪中圣母礼拜堂", "elevation": 2580, "value": "亚高山牧场与金字塔全景起点", "lat": 45.9901, "lon": 7.70778 },
+      { "label": "希尔利冰碛脊", "elevation": 2880, "value": "羱羊栖息地与罗莎峰冰川剧场", "lat": 45.98853, "lon": 7.6942 },
+      { "label": "赫恩利山屋 SAC", "elevation": 3260, "value": "瑞士阿尔卑斯大本营与固定绳起点", "lat": 45.98225, "lon": 7.6768 },
+      { "label": "索尔维应急崖棚", "elevation": 4003, "value": "莫斯利岩板与阿尔卑斯日照金山", "lat": 45.9781, "lon": 7.6626 },
+      { "label": "马特洪峰瑞士主峰", "elevation": 4478, "value": "瑞意双顶 · 圣伯纳德铜十字架", "lat": 45.976615, "lon": 7.657639 }
+    ]
+  },
+  "observations": [
+    {
+      "title": "2 米瑞士联邦激光雷达精准角峰几何",
+      "text": "采用瑞士联邦测绘局 swisstopo swissALTI3D 2 米公开激光雷达高程（实测峰顶 4,476.3 m，误差仅 1.7 m），完整保留马特洪峰四面刀锋刃脊、北壁陡崖与冰川 U 型谷地貌。"
+    },
+    {
+      "title": "跨越瑞意国界的无缝哨兵二号影像与奔宁远景",
+      "text": "内圈与外圈影像采用 EOX Sentinel-2 Cloudless 2023 无缝全球无云真彩拼图，消除国界拼接色差；330 km 远景完整烘焙罗莎峰、多姆峰、魏斯峰、少女峰群、勃朗峰及采尔马特/切尔维尼亚山谷灯火。"
+    }
+  ],
+  "facts": [
+    { "label": "实测海拔", "value": "4,478 m（2m LiDAR 实测 4,476.3 m）" },
+    { "label": "攀登路线", "value": "赫恩利东北刃脊 · 5,003 m" },
+    { "label": "地质归属", "value": "白牙推覆体变质片麻岩（非洲板块漂移体）" },
+    { "label": "人类首登", "value": "1865 年 7 月 14 日 · Edward Whymper 等" }
+  ],
+  "sources": [
+    { "label": "swisstopo swissALTI3D 2m Open LiDAR DEM", "url": "https://www.swisstopo.admin.ch/en/height-model-swissalti3d" },
+    { "label": "EOX Sentinel-2 Cloudless 2023 (CC BY 4.0)", "url": "https://s2maps.eu/" },
+    { "label": "AWS Open Elevation Terrarium Tiles", "url": "https://registry.opendata.aws/terrain-tiles/" }
+  ],
+  "reading": []
+}

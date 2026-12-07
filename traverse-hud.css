@@ -1,0 +1,642 @@
+/* ============================================================================
+ * Everest Traverse & Expedition HUD Styles (traverse-hud.css)
+ * Build: everest-ascent-110 — MockLife V3 Optical Ink & Carbon Cinema
+ * Zero GPU blur over live WebGL · 0.0 px² overlap Desktop & Mobile (390×844)
+ * ============================================================================ */
+
+/* === V3 Token Alignment === */
+.sc-trail{
+ --v3-carbon:#0d1014;
+ --v3-carbon-elev:#14181e;
+ --v3-ivory:#faf9f6;
+ --v3-ivory-muted:rgba(250,249,246,.66);
+ --v3-ivory-faint:rgba(250,249,246,.46);
+ --v3-gold:#e5b776;
+ --v3-gold-bright:#f6dfb5;
+ --v3-rim:rgba(255,255,255,.10);
+ --v3-rim-gold:rgba(229,183,118,.38);
+ --v3-pill-bg:linear-gradient(180deg,#fcf9f2 0%,#ebe0cc 100%);
+ --v3-pill-ink:#14120f;
+}
+
+/* Top progressive readability veil over bright Himalayan snow (zero box!) */
+.sc-trail[data-state=walking]:not(.is-gaze-mode):not(.is-opening-cinema):not(.is-crest-cinema):not(.is-ascent-flyover):not(.is-shell-embedded)::before{
+ content:"";position:absolute;top:0;left:0;right:0;height:104px;z-index:2;pointer-events:none;
+ background:linear-gradient(180deg,rgba(10,12,15,.44) 0%,rgba(10,12,15,.16) 56%,transparent 100%);
+}
+
+/* === Smart Diegetic Gauges (hidden when healthy; single 2px hairline only when stressed) === */
+.sc-trends,
+.sc-gauges{display:flex;gap:5px 10px;align-items:center;margin-top:5px;line-height:1.15;animation:sc-gauge-in 240ms ease both}
+.sc-trends[hidden],
+.sc-gauges[hidden]{display:none!important}
+.sc-gauge{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;font-size:10.5px;letter-spacing:.04em;color:rgba(250,249,246,.90);font-variant-numeric:tabular-nums;text-shadow:0 1px 6px rgba(6,8,12,.92)}
+.sc-gauge i{position:static;flex:0 0 42px;display:block;width:42px;height:2px;border-radius:999px;background:linear-gradient(90deg,var(--v3-gold) var(--fill),rgba(250,249,246,.22) var(--fill));box-shadow:0 1px 4px rgba(6,8,12,.65)}
+.sc-gauge.is-o2 i{background:linear-gradient(90deg,#9bd4ec var(--fill),rgba(250,249,246,.22) var(--fill))}
+.sc-gauge.is-cold i{background:linear-gradient(90deg,#b4d6ec var(--fill),rgba(250,249,246,.22) var(--fill))}
+.sc-gauge.is-warn i{background:linear-gradient(90deg,#ee8b78 var(--fill),rgba(250,249,246,.22) var(--fill))}
+.sc-gauge.is-warn>span{color:#ffd8cf}
+.sc-gauge>span{display:inline-block;margin-left:0;white-space:nowrap}
+@keyframes sc-gauge-in{from{opacity:0;transform:translateY(-2px)}to{opacity:1;transform:translateY(0)}}
+
+/* Cues & Toasts: ALWAYS stacked cleanly above bottom dock & secure prompts via --asc-note-bottom */
+.sc-cue{position:absolute;z-index:4;left:50%;right:auto;bottom:var(--asc-note-bottom,max(76px,calc(env(safe-area-inset-bottom,0px) + 70px)));transform:translateX(-50%);width:max-content;max-width:min(86vw,540px);text-align:center;font-size:12.5px;line-height:1.35;color:var(--v3-gold-bright);pointer-events:none;text-shadow:0 1px 4px rgba(6,8,12,.94),0 0 10px rgba(6,8,12,.65);background:linear-gradient(90deg,transparent,rgba(13,16,20,.68) 14%,rgba(13,16,20,.68) 86%,transparent);border:none;border-radius:999px;padding:5px 18px;box-sizing:border-box;transition:bottom 160ms ease}
+.sc-task{color:var(--v3-gold-bright);border-color:rgba(229,183,118,.56)}
+.sc-elt{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 12px}
+.sc-elt button,.sc-actions button{min-height:42px;color:var(--v3-ivory-muted);white-space:nowrap;gap:8px;display:inline-flex;align-items:center}
+/* CRITICAL P0 FIX: Constrain ALL menu/action SVGs so atlas icon NEVER explodes to 160px! */
+.sc-elt svg,.sc-actions svg,.sc-aux svg,.cwm-menu svg,.sc-list-row svg{width:17px;height:17px;flex-shrink:0}
+.sc-actions{display:flex;flex-direction:column;gap:0;margin:8px 0 14px;border-top:1px solid rgba(255,255,255,.08)}
+.sc-aux{width:100%;padding:11px 2px;background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.08);text-align:left;color:var(--v3-ivory);font:500 13.5px/1.3 system-ui,-apple-system,"PingFang SC",sans-serif;cursor:pointer;display:flex;align-items:center;gap:10px;transition:color 140ms ease,background-color 140ms ease}
+.sc-aux:hover{color:var(--v3-gold-bright)}
+.sc-trail[data-journey-phase=summit] .sc-task,.sc-trail[data-journey-phase=done] .sc-task{bottom:32px}
+.sc-trail[data-journey-phase=done] .sc-cue{display:none}
+.sc-trail:not([data-state=walking]) .cwm-head,.sc-trail:not([data-state=walking]) .sc-cue{display:none}
+.sc-trail .cwm-foot:has(.cwm-teach[hidden]) .cwm-teach{display:none}
+.sc-trail .sc-trends{flex-wrap:wrap;max-width:calc(100vw - 96px);row-gap:3px}
+.sc-trail:has(.cwm-note:not([hidden])) .sc-cue{visibility:hidden}
+
+/* Ice-steps cue stays cleanly above the action dock — NEVER hidden behind .asc-dock! */
+.sc-trail[data-at-ice-steps] :is(.sc-cue,.cwm-note){left:50%;right:auto;transform:translateX(-50%);bottom:var(--asc-note-bottom,max(76px,calc(env(safe-area-inset-bottom,0px) + 70px)));max-width:min(86vw,540px);width:max-content;text-align:center;white-space:normal}
+
+/* ============================================================================
+ * Breathe-Away Auto-Fade Immersion (.is-immersed)
+ * Raised to 0.64 floor so typography stays effortlessly readable over bright snow
+ * ============================================================================ */
+.sc-trail .cwm-head>div,
+.sc-trail .cwm-pause,
+.sc-trail .sc-instrument,
+.sc-trail .cwm-teach{transition:opacity 420ms ease}
+.sc-trail.is-immersed .cwm-head>div{opacity:.64}
+.sc-trail.is-immersed .sc-instrument,
+.sc-trail.is-immersed .cwm-pause,
+.sc-trail.is-immersed .cwm-teach{opacity:.66}
+.sc-trail.is-immersed .cwm-head>div:hover,
+.sc-trail.is-immersed .sc-instrument:hover,
+.sc-trail.is-immersed .cwm-pause:hover,
+.sc-trail.is-immersed .cwm-pause:active,
+.sc-trail.is-immersed .cwm-pause:focus-visible{opacity:1!important;transition-duration:140ms}
+
+/* ============================================================================
+ * Minimalist Borderless Cinema Top Bar (Single Micro-Line Left + One 34px Circle Right)
+ * ============================================================================ */
+.sc-trail .cwm-head{align-items:flex-start;text-shadow:0 1px 7px rgba(6,8,12,.92),0 0 16px rgba(6,8,12,.56);background:none;border:none;box-shadow:none}
+.sc-trail .cwm-head>div{padding:0;margin:0;border-radius:0;background:none;border:none;box-shadow:none;pointer-events:auto}
+.sc-trail .cwm-head [data-read=place]{display:none}
+.sc-trail .cwm-head h1{font:500 14.5px/1.25 "Songti SC","STSong","PingFang SC",system-ui,sans-serif;letter-spacing:.06em;font-variant-numeric:tabular-nums;color:var(--v3-ivory);margin:0;text-shadow:0 1px 7px rgba(6,8,12,.94),0 0 16px rgba(6,8,12,.58)}
+.sc-trail .cwm-head small{display:block;margin-top:2px;font:400 11.5px/1.25 system-ui,-apple-system,"PingFang SC",sans-serif;letter-spacing:.05em;font-variant-numeric:tabular-nums;color:rgba(250,249,246,.82);text-shadow:0 1px 6px rgba(6,8,12,.94),0 0 12px rgba(6,8,12,.56)}
+
+/* Hide redundant top-left walking header while descending (replaced by borderless telemetry) */
+.sc-trail[data-descent-mode=ski] .cwm-head>div,
+.sc-trail[data-descent-mode=glide] .cwm-head>div{display:none}
+.sc-trail[data-descent-mode=ski] .cwm-head,
+.sc-trail[data-descent-mode=glide] .cwm-head{justify-content:flex-end}
+
+/* SOLE persistent top-right circular hairline menu icon (V3 Carbon Cinema pill) */
+.sc-trail .cwm-pause,
+.sc-trail .cwm-pause-btn{position:relative;width:36px;height:36px;min-width:36px;min-height:36px;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.18);background:rgba(13,16,20,.56);color:var(--v3-ivory);opacity:.86;box-shadow:0 4px 16px rgba(0,0,0,.28);display:grid;place-content:center;cursor:pointer;transition:opacity 420ms ease,background-color 160ms ease,border-color 160ms ease,color 160ms ease,transform 120ms ease}
+.sc-trail .cwm-pause::after,
+.sc-trail .cwm-pause-btn::after{content:"";position:absolute;inset:-6px;border-radius:50%}
+.sc-trail .cwm-pause svg,
+.sc-trail .cwm-pause-btn svg{width:16px;height:16px}
+.sc-trail .cwm-pause:hover,
+.sc-trail .cwm-pause:active,
+.sc-trail .cwm-pause:focus-visible,
+.sc-trail .cwm-pause-btn:hover,
+.sc-trail .cwm-pause-btn:active,
+.sc-trail .cwm-pause-btn:focus-visible{opacity:1;background:rgba(20,24,30,.86);border-color:rgba(229,183,118,.56);color:var(--v3-gold-bright);transition-duration:140ms}
+.sc-trail .cwm-pause:active,
+.sc-trail .cwm-pause-btn:active{transform:scale(.94)}
+
+.sc-instrument{position:absolute;z-index:3;top:calc(env(safe-area-inset-top,0px) + 56px);right:14px;display:flex;flex-flow:column;align-items:flex-end;gap:5px;pointer-events:none}
+.sc-trail:not([data-state=walking]) .sc-instrument,.sc-trail[data-journey-phase=done] .sc-instrument{display:none}
+
+/* Strip live 2D minimap circle across all live modes (Full Route Map lives cleanly in Pause) */
+.sc-trail .sc-mini,
+.sc-trail .sc-mini-distance{display:none!important}
+
+/* Hide duplicate compass capsule during Curated 5-Act Everest journey & Descent */
+.sc-trail[data-ascent-mode]:not([data-ascent-mode="realistic"]):not([data-ascent-mode=""]) .sc-instrument .cwm-course,
+.sc-trail[data-descent-mode=ski] .sc-instrument .cwm-course,
+.sc-trail[data-descent-mode=glide] .sc-instrument .cwm-course{display:none!important}
+
+.sc-trail .sc-instrument .cwm-course{position:static;min-height:30px;max-width:min(44vw,196px);padding:3px 10px 3px 8px;border:1px solid rgba(255,255,255,.16);border-radius:999px;background:rgba(13,16,20,.64);box-shadow:none;pointer-events:auto;color:var(--v3-ivory);text-shadow:0 1px 4px rgba(6,8,12,.94);font-size:11px;gap:5px}
+.sc-trail .sc-instrument .cwm-course:hover{background:rgba(20,24,30,.86);border-color:rgba(229,183,118,.52)}
+.sc-instrument .cwm-course i{width:14px;height:14px}
+.sc-instrument .cwm-course svg{width:13px;height:13px}
+
+.sc-overview-map{display:block;width:100%;height:clamp(160px,31svh,260px);border-radius:14px;background:#12171d;border:1px solid rgba(255,255,255,.08)}
+.sc-map-sheet p{margin-bottom:12px}
+.sc-map-key{display:flex;gap:20px;align-items:center;color:var(--v3-ivory-muted);font-size:12px;margin:10px 0 16px}
+.sc-map-key span{display:flex;align-items:center;gap:6px}
+.sc-map-key b{font-size:15px;color:var(--v3-ivory)}
+.sc-map-key i{width:20px;height:2px;background:var(--v3-gold)}
+
+@media(min-width:800px){
+ .sc-trail .cwm-head{left:28px;right:28px;top:20px}
+ .sc-trail .cwm-head h1{font-size:15px;line-height:1.25;margin:0}
+ .sc-instrument{right:28px;top:64px}
+ .sc-trail .cwm-foot{left:28px;bottom:20px}
+}
+
+/* Field Tools & Optical Action Marks */
+.sc-trail .sc-field-action,.sc-trail .sc-field-tools button.sc-field-action{box-sizing:border-box;align-items:center;justify-content:center;flex-direction:column;gap:2px;min-width:54px;min-height:54px;padding:1px 4px 2px;border:none;border-radius:25px;background:transparent;box-shadow:none;color:var(--v3-ivory);display:inline-flex;font:500 11.5px/1.25 system-ui;letter-spacing:.025em;text-shadow:0 1px 3px rgba(6,8,12,.94)}
+.sc-field-action .sc-action-lens{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.28);box-shadow:0 2px 10px rgba(0,0,0,.44);background:rgba(13,16,20,.72)}
+.sc-field-action[data-rank=action] .sc-action-lens{color:var(--v3-gold-bright);border-color:rgba(229,183,118,.68);background:rgba(18,20,24,.86)}
+.sc-field-action .sc-action-lens svg{width:20px;height:20px}
+.sc-field-action:active .sc-action-lens{background:var(--v3-gold);color:var(--v3-pill-ink)}
+.sc-field-action:focus-visible{outline:2px solid var(--v3-gold);outline-offset:2px}
+.sc-trail .sc-field-tools:not([data-mode=offer]):not([data-mode=sketch]) button.sc-field-action{position:static;width:auto;height:auto;min-width:108px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(229,183,118,.62);background:rgba(13,16,20,.92);color:var(--v3-gold-bright);box-shadow:0 8px 24px rgba(0,0,0,.48);flex-direction:row;gap:6px;clip-path:none;overflow:visible;pointer-events:auto;cursor:pointer}
+.sc-trail .sc-field-tools:not([data-mode=offer]):not([data-mode=sketch]) button.sc-field-action .sc-action-lens{width:24px;height:24px;border:none;background:transparent;box-shadow:none}
+.sc-trail .sc-field-tools:not([data-mode=offer]):not([data-mode=sketch]) button.sc-field-action .sc-action-verb{color:var(--v3-gold-bright);font-size:12.5px;font-weight:600;white-space:nowrap}
+.sc-trail .sc-field-caption:empty{display:none}
+.sc-trail .sc-field-tools{right:max(18px,env(safe-area-inset-right));bottom:max(24px,calc(env(safe-area-inset-bottom,0px) + 20px))}
+.sc-trail .sc-task,.sc-trail [data-cmd=look].sc-field-action{right:max(18px,env(safe-area-inset-right));bottom:max(24px,calc(env(safe-area-inset-bottom,0px) + 20px))}
+.sc-trail .sc-action-verb{display:block;max-width:94px;overflow-wrap:anywhere}
+.sc-trail .cwm-course:focus:not(:focus-visible){outline:none}
+
+@media(hover:none),(pointer:coarse),(max-width:680px){.sc-trail:has(.sc-cue:not([hidden]), .sc-task:not([hidden])) .cwm-teach{visibility:hidden}}
+@media(max-width:960px){.sc-trail:has(.sc-cue:not([hidden])) .cwm-teach{visibility:hidden}}
+
+.sc-return-window{margin:.8rem 0 1.1rem;max-width:100%}
+.sc-return-window>div{display:grid;grid-template-columns:5.2em minmax(22px,1fr) max-content;align-items:center;gap:10px;margin:.48rem 0;font-size:13.5px;color:var(--v3-ivory)}
+.sc-return-window i{height:2.5px;border-radius:2px;background:linear-gradient(90deg,var(--v3-gold) 0 var(--low),rgba(229,183,118,.42) var(--low) var(--extent),rgba(255,255,255,.12) var(--extent) 100%)}
+.sc-return-window b{font-weight:500;font-variant-numeric:tabular-nums;color:var(--v3-gold-bright)}
+.sc-return-window small{display:block;color:var(--v3-ivory-muted);margin-top:.65rem;line-height:1.5;font-size:12px}
+
+.sc-decision-menu{position:relative}
+.sc-decision-close,.sc-decision-alternative{color:var(--v3-ivory);background:transparent;border:0;min-height:44px;cursor:pointer}
+.sc-decision-close{position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center}
+.sc-decision-close:hover{background:rgba(255,255,255,.08)}
+.sc-decision-close:focus-visible,.sc-decision-alternative:focus-visible{outline:2px solid var(--v3-gold);outline-offset:-2px}
+.sc-decision-alternative{width:100%;display:flex;justify-content:space-between;align-items:center;margin-top:6px;border-bottom:1px solid rgba(255,255,255,.10);font:inherit;text-align:left}
+.sc-decision-alternative svg{width:18px;height:18px}
+
+/* ============================================================================
+ * Borderless Cinema Telemetry (.sc-descent-hud) — Top-Left, Zero Box
+ * ============================================================================ */
+.sc-descent-hud{position:absolute;z-index:3;left:14px;right:58px;top:calc(env(safe-area-inset-top,0px) + 12px);transform:none;pointer-events:none;text-align:left;color:var(--v3-ivory);font-variant-numeric:tabular-nums;padding:0;border:none;border-radius:0;background:none;box-shadow:none;text-shadow:0 1px 3px rgba(6,8,12,.95),0 2px 12px rgba(6,8,12,.74),0 0 22px rgba(6,8,12,.44);box-sizing:border-box}
+.cwm-walk.is-shell-embedded .sc-descent-hud{top:calc(env(safe-area-inset-top,0px) + 66px)}
+@media(min-width:800px){
+ .sc-descent-hud{left:28px;right:auto;top:20px;max-width:min(460px,calc(100vw - 120px))}
+}
+.sc-dh-row{display:flex;align-items:baseline;justify-content:flex-start;flex-wrap:wrap;gap:4px 10px;line-height:1}
+.sc-dh-speed{font:600 30px/1 system-ui,-apple-system,sans-serif;letter-spacing:-.02em;color:var(--v3-ivory)}
+.sc-dh-speed small{font:500 12px/1 system-ui,sans-serif;letter-spacing:.04em;color:rgba(250,249,246,.78);margin-left:4px}
+.sc-dh-tag{font-style:normal;font:500 12px/1.2 system-ui,-apple-system,"PingFang SC",sans-serif;letter-spacing:.08em;color:rgba(250,249,246,.84);background:none;border:none;padding:0}
+.sc-dh-tag.is-accent{color:var(--v3-gold-bright)}
+.sc-dh-tag.is-cloud{color:#d8edf8}
+.sc-dh-tag.is-warn{color:#ffd2bc}
+.sc-dh-tag.is-epic{color:#ffe29a;text-shadow:0 1px 4px rgba(6,8,12,.96),0 0 14px rgba(229,183,118,.56)}
+.sc-dh-sub{margin-top:4px;font:400 11.5px/1.3 system-ui,-apple-system,"PingFang SC",sans-serif;letter-spacing:.04em;color:rgba(250,249,246,.78)}
+
+/* Keep Desktop descent keyboard whisper completely borderless */
+.sc-trail[data-descent-mode=ski] .cwm-teach,
+.sc-trail[data-descent-mode=glide] .cwm-teach{background:none;border:none;box-shadow:none;padding:0;font-size:11px;color:rgba(250,249,246,.66);text-shadow:0 1px 6px rgba(6,8,12,.92)}
+
+/* ============================================================================
+ * Ceremonial Minimalist Summit Release Dock (.sc-descent-dock)
+ * ============================================================================ */
+.sc-descent-dock{position:absolute;z-index:4;left:50%;bottom:max(28px,calc(env(safe-area-inset-bottom,0px) + 22px));transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:9px;max-width:min(92vw,480px);pointer-events:none}
+.sc-dock-eyebrow{font:500 12px/1.3 "Songti SC","STSong",serif;letter-spacing:.18em;color:var(--v3-gold-bright);background:none;border:none;padding:0;border-radius:0;text-shadow:0 1px 10px rgba(6,8,12,.92),0 0 18px rgba(229,183,118,.44)}
+.sc-dock-row{display:flex;align-items:center;justify-content:center;flex-wrap:nowrap;gap:10px;pointer-events:auto}
+.sc-dock-btn{height:42px;min-height:42px;padding:0 22px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;gap:7px;font:600 13px/1 system-ui,-apple-system,"PingFang SC",sans-serif;letter-spacing:.05em;cursor:pointer;white-space:nowrap;box-sizing:border-box;transition:transform 130ms ease,background-color 160ms ease,border-color 160ms ease,box-shadow 160ms ease,color 160ms ease}
+.sc-dock-btn svg{width:15px;height:15px;flex-shrink:0}
+.sc-dock-btn.is-release{background:rgba(13,16,20,.76);color:var(--v3-ivory);border:1px solid rgba(255,255,255,.20);box-shadow:0 8px 24px rgba(0,0,0,.38);text-shadow:0 1px 4px rgba(6,8,12,.84)}
+.sc-dock-btn.is-release svg{color:var(--v3-gold)}
+.sc-dock-btn.is-release:hover{background:rgba(20,24,30,.92);border-color:rgba(229,183,118,.68);color:var(--v3-gold-bright)}
+.sc-dock-btn.is-primary{background:var(--v3-pill-bg);color:var(--v3-pill-ink);border:1px solid rgba(255,255,255,.42);box-shadow:0 8px 26px rgba(0,0,0,.42);text-shadow:none}
+.sc-dock-btn.is-primary svg{color:var(--v3-pill-ink)}
+.sc-dock-btn.is-primary:hover{filter:brightness(1.04)}
+.sc-dock-btn:active{transform:scale(.97)}
+.sc-dock-row.is-compact .sc-dock-btn{height:38px;min-height:38px;padding:0 16px;font-size:12.5px}
+.sc-dock-links{display:inline-flex;align-items:center;justify-content:center;gap:8px;pointer-events:auto;margin-top:-2px}
+.sc-dock-link{background:none;border:none;padding:8px 10px;min-height:38px;color:rgba(250,249,246,.88);font:450 12.5px/1.2 system-ui,-apple-system,"PingFang SC",sans-serif;letter-spacing:.08em;text-shadow:0 1px 6px rgba(6,8,12,.94);cursor:pointer;display:inline-flex;align-items:center;transition:color 140ms ease}
+.sc-dock-link:hover{color:var(--v3-gold-bright);text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(229,183,118,.68)}
+.sc-dock-dot{color:rgba(229,183,118,.56);font-size:12px;line-height:1;text-shadow:0 1px 4px rgba(6,8,12,.9);user-select:none}
+
+/* Floating Exit Panorama pill */
+.sc-pano-exit{position:absolute;z-index:6;left:50%;top:calc(env(safe-area-inset-top,0px) + 16px);transform:translateX(-50%);min-height:38px;padding:0 16px;border-radius:999px;border:1px solid rgba(229,183,118,.56);background:rgba(13,16,20,.84);color:var(--v3-gold-bright);font:550 12.5px/1 system-ui,-apple-system,"PingFang SC",sans-serif;letter-spacing:.04em;display:inline-flex;align-items:center;gap:7px;cursor:pointer;box-shadow:0 10px 28px rgba(0,0,0,.46);pointer-events:auto;transition:background-color 140ms ease,border-color 140ms ease,transform 110ms ease}
+.sc-pano-exit[hidden]{display:none!important}
+.sc-pano-exit small{font-size:10px;opacity:.74;padding:2px 5px;border-radius:4px;background:rgba(255,255,255,.10)}
+.sc-pano-exit:active{transform:translateX(-50%) scale(.96)}
+.cwm-walk.is-shell-embedded .sc-pano-exit{top:calc(env(safe-area-inset-top,0px) + 56px)}
+
+/* Guarantee 0.0 px² clearance between Summit Release Dock and .asc-track-card */
+.sc-trail:has(.sc-descent-dock[data-scope="summit"]:not([hidden])) .asc-track-card{bottom:max(136px,calc(env(safe-area-inset-bottom,0px) + 132px))}
+
+/* ============================================================================
+ * Descent Action Pads: ZERO on Desktop, 2 Whisper-Translucent Pads on Mobile
+ * ============================================================================ */
+@media(hover:hover) and (pointer:fine){
+ .sc-descent-actions{display:none!important}
+ .sc-pano-exit:hover{background:rgba(20,24,30,.94);border-color:rgba(246,223,181,.86)}
+}
+.sc-descent-actions{position:absolute;z-index:4;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(30px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;align-items:flex-end;gap:8px;pointer-events:none}
+.cwm-walk.is-shell-embedded .sc-descent-actions{right:max(14px,env(safe-area-inset-right,0px));bottom:max(90px,calc(env(safe-area-inset-bottom,0px) + 84px))}
+.sc-da-pads{display:flex;align-items:center;gap:8px;pointer-events:auto}
+.sc-da-btn{min-width:74px;height:46px;padding:0 15px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(13,16,20,.58);color:var(--v3-ivory);font:500 12px/1 system-ui,-apple-system,"PingFang SC",sans-serif;letter-spacing:.04em;text-shadow:0 1px 4px rgba(6,8,12,.88);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;white-space:nowrap;touch-action:manipulation;box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;transition:background-color 120ms ease,border-color 120ms ease,color 120ms ease,transform 100ms ease}
+.sc-da-btn.is-active{background:rgba(229,183,118,.28);border-color:rgba(246,223,181,.82);color:#fff8e6;transform:scale(.95)}
+.sc-da-air{pointer-events:auto;height:38px;padding:0 14px;border-radius:999px;border:1px solid rgba(229,183,118,.58);background:rgba(13,16,20,.72);color:var(--v3-gold-bright);font:500 11.5px/1 system-ui,-apple-system,"PingFang SC",sans-serif;letter-spacing:.05em;text-shadow:0 1px 4px rgba(6,8,12,.92);display:inline-flex;align-items:center;gap:6px;cursor:pointer;white-space:nowrap;touch-action:manipulation;animation:sc-callout-in 180ms cubic-bezier(.2,1,.3,1) both}
+.sc-da-air svg{width:14px;height:14px;color:var(--v3-gold);flex-shrink:0}
+.sc-da-air:active{transform:scale(.96);background:rgba(229,183,118,.22)}
+
+/* ============================================================================
+ * MockLife V3 Carbon Cinema Floating Sheets (Pause, Chapters, Tools, Route Map)
+ * 26px sheet radius · #0d1014 carbon surface · 0.5px rgba(255,255,255,0.10) rim
+ * Warm Cream Portal Pill Primary CTA · Apple/Linear Hairline Rows · NakedTabRail
+ * ============================================================================ */
+.sc-trail .cwm-panel{background:rgba(6,8,12,.64)!important;align-items:center!important;justify-content:center!important;padding:16px 14px!important;box-sizing:border-box!important}
+.sc-v3-sheet,
+.sc-chapter-sheet,
+.sc-pause-sheet{position:relative;margin:auto;width:min(450px,calc(100vw - 28px));max-height:calc(100dvh - 24px);overflow-y:auto;scrollbar-width:thin;padding:16px 20px max(14px,calc(env(safe-area-inset-bottom,0px) + 12px));border-radius:24px;background:rgba(13,16,20,.95);border:1px solid rgba(255,255,255,.10);box-shadow:0 28px 70px rgba(0,0,0,.72),inset 0 1px 0 rgba(255,255,255,.06);color:var(--v3-ivory);box-sizing:border-box;text-align:left}
+.sc-chapter-sheet{width:min(540px,calc(100vw - 28px))}
+.sc-v3-sheet>span,.sc-chapter-sheet>span,.sc-pause-sheet>span{display:block;padding-right:42px;font:500 10.5px/1.2 system-ui,-apple-system,"PingFang SC",sans-serif;letter-spacing:.10em;text-transform:uppercase;color:var(--v3-gold);margin-bottom:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sc-v3-sheet>h2,.sc-chapter-sheet>h2,.sc-pause-sheet>h2{margin:0;padding-right:42px;font:500 20px/1.2 "Songti SC","STSong","PingFang SC",serif;letter-spacing:.03em;color:var(--v3-ivory)}
+.sc-v3-sheet>p,.sc-chapter-sheet>p,.sc-pause-sheet>p{margin:3px 0 10px;font:400 12px/1.35 system-ui,-apple-system,"PingFang SC",sans-serif;color:var(--v3-ivory-muted);font-variant-numeric:tabular-nums}
+
+/* V3 Warm Cream Portal Pill Primary Button inside ALL sheets */
+.sc-trail .cwm-menu .cwm-main{width:100%;min-height:38px;margin:0;padding:9px 18px;border-radius:999px;border:none;background:var(--v3-pill-bg);color:var(--v3-pill-ink);font:600 13px/1 system-ui,-apple-system,"PingFang SC",sans-serif;letter-spacing:.04em;display:inline-flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.36);transition:transform 120ms ease,filter 140ms ease}
+.sc-trail .cwm-menu .cwm-main:hover{filter:brightness(1.04)}
+.sc-trail .cwm-menu .cwm-main:active{transform:scale(.98)}
+.sc-trail .cwm-menu .cwm-quiet{background:transparent;border:none;color:var(--v3-ivory-muted);font:500 12.5px/1.2 system-ui,-apple-system,"PingFang SC",sans-serif;padding:8px 2px;cursor:pointer;transition:color 140ms ease}
+.sc-trail .cwm-menu .cwm-quiet:hover{color:var(--v3-gold-bright)}
+
+.sc-sheet-close{position:absolute;top:12px;right:12px;width:34px;height:34px;min-height:34px;padding:0;border:1px solid rgba(255,255,255,.10);border-radius:50%;background:rgba(255,255,255,.05);color:var(--v3-ivory-muted);font:400 20px/1 system-ui,sans-serif;display:grid;place-items:center;cursor:pointer;z-index:2;transition:background 140ms ease,color 140ms ease,border-color 140ms ease}
+.sc-sheet-close:hover{background:rgba(255,255,255,.12);border-color:rgba(229,183,118,.44);color:var(--v3-ivory)}
+.sc-sheet-close:active{transform:scale(.94)}
+
+/* V3 NakedTabRail (Zero boxes — warm ivory active ink + 1.5px champagne gold underline) */
+.sc-v3-tabs{display:flex;align-items:center;gap:22px;border-bottom:1px solid rgba(255,255,255,.08);margin:0 0 14px;padding:0}
+.sc-v3-tab{position:relative;appearance:none;background:none;border:0;padding:8px 0 10px;font:500 13.5px/1.2 system-ui,-apple-system,"PingFang SC",sans-serif;letter-spacing:.04em;color:var(--v3-ivory-faint);cursor:pointer;transition:color 150ms ease}
+.sc-v3-tab:hover{color:rgba(250,249,246,.82)}
+.sc-v3-tab.is-active{color:var(--v3-ivory)}
+.sc-v3-tab.is-active::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;border-radius:2px;background:var(--v3-gold)}
+
+/* V3 Chapter Gallery Cards & Descent Gallery Cards */
+.sc-act-section,.sc-sandbox-section{display:flex;flex-direction:column;gap:8px;margin:0 0 14px}
+.sc-section-label{display:block;font:600 10px/1.15 system-ui,sans-serif;letter-spacing:.10em;text-transform:uppercase;color:var(--v3-ivory-faint);margin:0 0 2px}
+.sc-section-label.is-sandbox{color:var(--v3-gold)}
+.sc-act-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.sc-act-card{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:11px 12px;border-radius:14px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.035);color:var(--v3-ivory);text-align:left;cursor:pointer;transition:transform 130ms ease,border-color 140ms ease,background-color 140ms ease}
+.sc-act-card:hover{border-color:rgba(229,183,118,.48);background:rgba(255,255,255,.065);transform:translateY(-1px)}
+.sc-act-card.is-current{border-color:rgba(229,183,118,.58);background:rgba(229,183,118,.08)}
+.sc-act-card small{font:500 10.5px/1.2 system-ui,sans-serif;letter-spacing:.03em;color:var(--v3-gold);white-space:nowrap;font-variant-numeric:tabular-nums}
+.sc-act-card strong{font:500 14px/1.28 "Songti SC","STSong","PingFang SC",serif;color:var(--v3-ivory)}
+.sc-act-card span{font:400 11px/1.25 system-ui,sans-serif;color:var(--v3-ivory-muted);font-variant-numeric:tabular-nums}
+
+.sc-descent-hero{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:2px 0 4px}
+.sc-hero-card{min-height:54px;padding:10px 12px;border-radius:14px;border:1px solid rgba(229,183,118,.30);background:rgba(229,183,118,.07);color:var(--v3-ivory);display:flex;align-items:center;gap:10px;text-align:left;cursor:pointer;transition:border-color 140ms ease,background-color 140ms ease,transform 120ms ease}
+.sc-hero-card svg{width:19px;height:19px;color:var(--v3-gold);flex-shrink:0}
+.sc-hero-card strong{display:block;font:600 13px/1.25 system-ui,sans-serif;color:var(--v3-ivory)}
+.sc-hero-card span{display:block;font-size:11px;line-height:1.3;color:var(--v3-ivory-muted);margin-top:2px}
+.sc-hero-card:hover{border-color:rgba(229,183,118,.68);background:rgba(229,183,118,.13)}
+.sc-hero-card:active{transform:scale(.98)}
+.sc-stop-card{min-height:44px;padding:10px 13px;border-radius:14px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.035);color:var(--v3-ivory);text-align:left;cursor:pointer;transition:border-color 140ms ease,background-color 140ms ease}
+.sc-stop-card[data-stop="summit"]{display:flex;justify-content:space-between;align-items:center;width:100%;box-sizing:border-box}
+.sc-stop-card[data-stop="summit"] strong{color:var(--v3-ivory);font:500 13px/1.25 system-ui,sans-serif;display:block}
+.sc-sandbox-note{display:block;font-size:11px;color:var(--v3-ivory-faint);margin-top:2px}
+.sc-stop-card span{display:block;font-size:11.5px;color:var(--v3-gold);font-variant-numeric:tabular-nums;flex-shrink:0}
+.sc-stop-card:hover{border-color:rgba(229,183,118,.48);background:rgba(255,255,255,.065)}
+
+/* Apple/Linear Hairline List Rows inside V3 Pause Sheet */
+.sc-pause-section{margin:7px 0 0;padding-top:6px;border-top:1px solid rgba(255,255,255,.07)}
+.sc-list-group{display:flex;flex-direction:column;margin-top:1px}
+.sc-list-row{width:100%;min-height:30px;padding:4px 2px;background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.06);color:var(--v3-ivory);font:450 12.5px/1.2 system-ui,-apple-system,"PingFang SC",sans-serif;display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;text-align:left;transition:color 130ms ease,background-color 130ms ease}
+.sc-list-row:last-child{border-bottom:none}
+.sc-list-row:hover{color:var(--v3-gold-bright)}
+.sc-list-left{display:inline-flex;align-items:center;gap:9px;min-width:0}
+.sc-list-left svg{color:var(--v3-ivory-muted);transition:color 130ms ease}
+.sc-list-row:hover .sc-list-left svg{color:var(--v3-gold)}
+.sc-list-val{font:500 11.5px/1 system-ui,-apple-system,"PingFang SC",sans-serif;color:var(--v3-ivory-muted);white-space:nowrap;flex-shrink:0}
+.sc-list-row.is-on .sc-list-val,
+.sc-list-row.is-accent .sc-list-val{color:var(--v3-gold)}
+.sc-list-row.is-accent .sc-list-left svg{color:var(--v3-gold)}
+
+/* Harmonize Sound Toggle seamlessly as a V3 hairline row */
+.sc-pause-sheet .game-sound-switch{width:100%;margin:0;min-height:30px;padding:4px 2px;border:0;border-radius:0;background:transparent;color:var(--v3-ivory);font:450 12.5px/1.2 system-ui,-apple-system,"PingFang SC",sans-serif;display:flex;align-items:center;justify-content:space-between;gap:10px;box-sizing:border-box}
+.sc-pause-sheet .game-sound-switch .game-setting-label{display:inline-flex;align-items:center;gap:9px}
+.sc-pause-sheet .game-sound-switch .game-setting-label svg{width:16px;height:16px;color:var(--v3-ivory-muted)}
+.sc-pause-sheet .game-sound-switch[aria-checked="true"] .game-setting-label svg{color:var(--v3-gold)}
+.sc-pause-sheet .game-sound-switch .game-switch-value{font-size:11.5px;color:var(--v3-ivory-muted)}
+.sc-pause-sheet .game-sound-switch[aria-checked="true"] .game-switch-value{color:var(--v3-gold)}
+.sc-pause-sheet .game-sound-switch .game-switch-track{width:30px;height:17px;background:rgba(255,255,255,.14)}
+.sc-pause-sheet .game-sound-switch[aria-checked="true"] .game-switch-track{background:rgba(229,183,118,.48)}
+.sc-pause-sheet .game-sound-switch .game-switch-track i{top:2px;left:2px;width:13px;height:13px;background:var(--v3-ivory)}
+.sc-pause-sheet .game-sound-switch[aria-checked="true"] .game-switch-track i{transform:translateX(13px);background:var(--v3-gold-bright)}
+
+/* Clean 1-line Desktop Hotkey Legend at bottom of Pause Sheet */
+.sc-hotkey-strip{margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,.07);font:400 11px/1.3 system-ui,-apple-system,"PingFang SC",sans-serif;color:var(--v3-ivory-faint);letter-spacing:.03em;text-align:center}
+.sc-pause-sheet .cwm-small-tools{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 16px;margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,.07)}
+.sc-pause-sheet .cwm-small-tools button,.sc-pause-sheet .cwm-small-tools a{background:none;border:0;padding:3px 2px;font:450 12px/1.2 system-ui,sans-serif;color:var(--v3-ivory-muted);text-decoration:none;cursor:pointer}
+.sc-pause-sheet .cwm-small-tools button:hover,.sc-pause-sheet .cwm-small-tools a:hover{color:var(--v3-gold-bright)}
+
+.sc-trail button:focus:not(:focus-visible){outline:none}
+
+/* Hide ALL live 3D pins, telemetry & overlays whenever any modal is open */
+.sc-trail:not([data-state=walking]) .sc-sightlines,
+.sc-trail:not([data-state=walking]) .sc-speed-lines,
+.sc-trail:not([data-state=walking]) .sc-descent-hud,
+.sc-trail:not([data-state=walking]) .sc-flow-hud,
+.sc-trail:not([data-state=walking]) .sc-run-summary,
+.sc-trail:not([data-state=walking]) .sc-gaze-bar,
+.sc-trail:not([data-state=walking]) .sc-descent-dock,
+.sc-trail:not([data-state=walking]) .sc-descent-actions,
+.sc-trail:not([data-state=walking]) .sc-pano-exit{display:none!important}
+
+/* Mountain-Gazing / Photo Mode: hide ALL gameplay HUD, keep subtle alpine peaks & bottom bar */
+.sc-trail.is-gaze-mode .cwm-head,
+.sc-trail.is-gaze-mode .cwm-foot,
+.sc-trail.is-gaze-mode .sc-instrument,
+.sc-trail.is-gaze-mode .sc-descent-hud,
+.sc-trail.is-gaze-mode .sc-flow-hud,
+.sc-trail.is-gaze-mode .sc-run-summary,
+.sc-trail.is-gaze-mode .sc-descent-dock,
+.sc-trail.is-gaze-mode .sc-descent-actions,
+.sc-trail.is-gaze-mode .sc-pano-exit,
+.sc-trail.is-gaze-mode .sc-cue,
+.sc-trail.is-gaze-mode .sc-task,
+.sc-trail.is-gaze-mode .cwm-wall-gaze,
+.sc-trail.is-gaze-mode .cwm-course,
+.sc-trail.is-gaze-mode .sc-speed-lines{display:none!important}
+.sc-trail.is-gaze-clean .sc-gaze-bar,
+.sc-trail.is-gaze-clean .sc-sightlines,
+.sc-trail.is-gaze-clean .cwm-note{display:none!important}
+.ml-exp-shell:has(.sc-trail.is-gaze-mode) .v3-viewfinder-hud,
+.ml-exp-shell:has(.sc-trail.is-opening-cinema) .v3-viewfinder-hud,
+.ml-exp-shell:has(.sc-trail.is-crest-cinema) .v3-viewfinder-hud,
+.ml-exp-shell:has(.sc-trail.is-ascent-flyover) .v3-viewfinder-hud,
+.ml-exp-shell:has(.asc-modal-backdrop:not([hidden])) .v3-viewfinder-hud,
+.ml-exp-shell:has(.cwm-panel:not([hidden])) .v3-viewfinder-hud{opacity:0!important;visibility:hidden!important;pointer-events:none!important}
+.cwm-walk.is-shell-embedded .asc-act-bar{display:none!important}
+.ml-exp-shell:has(.cwm-walk.is-shell-embedded) .v3-viewfinder-hud{transition:none}
+.ml-exp-shell:has(.cwm-walk.is-shell-embedded) .v3-vf-meta{opacity:.92!important;color:rgba(250,249,246,.92);text-shadow:0 1px 8px rgba(6,8,12,.92)}
+.ml-exp-shell:has(.cwm-walk.is-shell-embedded) .v3-lens-strip{animation:none!important;background:rgba(13,16,20,.92);backdrop-filter:none;-webkit-backdrop-filter:none;border:1px solid rgba(255,255,255,.10)}
+.ml-exp-shell .ml-exp-stage .cwm-walk .sc-field-tools canvas[hidden]{display:none!important}
+.ml-exp-shell .ml-exp-stage .cwm-walk .sc-field-tools canvas:not([hidden]){width:118px!important;height:auto!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:8px!important}
+
+/* CRITICAL MOBILE P0-1 FIX: Keep virtual joystick permanently visible & generous on touch devices inside V3 Shell! */
+@media(pointer:coarse),(max-width:760px){
+ .ml-exp-shell .ml-exp-stage .cwm-walk.is-shell-embedded .cwm-stick{
+  opacity:.90!important;
+  width:92px!important;
+  height:92px!important;
+  background:rgba(13,16,20,.38)!important;
+  border:1.5px solid rgba(250,249,246,.56)!important;
+  box-shadow:0 6px 20px rgba(0,0,0,.32)!important;
+ }
+ .ml-exp-shell .ml-exp-stage .cwm-walk.is-shell-embedded .cwm-stick span{
+  width:34px!important;
+  height:34px!important;
+  background:rgba(250,249,246,.42)!important;
+  border:1.5px solid rgba(250,249,246,.88)!important;
+ }
+}
+
+.sc-trail:has(.sc-descent-dock[data-scope=summit]:not([hidden])) .sc-cue,
+.sc-trail[data-journey-phase=summit] .sc-cue{display:none}
+
+/* === 4 Curated Freeride Challenge Lines (V3 Editorial Cards) === */
+.sc-line-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sc-line-card{min-height:60px;padding:10px 12px;border-radius:14px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.035);color:var(--v3-ivory);display:flex;align-items:flex-start;gap:9px;text-align:left;cursor:pointer;transition:border-color 140ms ease,transform 120ms ease,background-color 140ms ease}
+.sc-line-card.is-glide{border-color:rgba(229,183,118,.22)}
+.sc-line-card svg{width:17px;height:17px;margin-top:2px;color:var(--v3-gold);flex-shrink:0}
+.sc-line-body{flex:1;min-width:0}
+.sc-line-meta{display:flex;align-items:center;justify-content:space-between;gap:5px;flex-wrap:wrap}
+.sc-line-card small{display:block;font:500 10px/1.2 system-ui,sans-serif;letter-spacing:.05em;color:var(--v3-gold);font-variant-numeric:tabular-nums}
+.sc-line-pb{font-style:normal;font:600 9.5px/1.15 system-ui,sans-serif;letter-spacing:.03em;padding:2px 6px;border-radius:999px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sc-line-pb.is-gold{background:linear-gradient(135deg,#fff0bc,#e5a93c);color:#1d1607}
+.sc-line-pb.is-silver{background:linear-gradient(135deg,#eef5fa,#9eb3c2);color:#111d26}
+.sc-line-pb.is-bronze{background:linear-gradient(135deg,#f0c29e,#b56d3b);color:#1f1108}
+.sc-line-pb.is-pb{background:rgba(229,183,118,.16);color:var(--v3-gold-bright);border:1px solid rgba(229,183,118,.38)}
+.sc-line-card strong{display:block;font:500 13px/1.28 "Songti SC","STSong","PingFang SC",serif;color:var(--v3-ivory);margin-top:2px}
+.sc-line-card span{display:block;font-size:10.5px;line-height:1.32;color:var(--v3-ivory-muted);margin-top:2px}
+.sc-line-card:hover{border-color:rgba(229,183,118,.52);background:rgba(255,255,255,.065)}
+.sc-line-card:active{transform:scale(.98)}
+
+/* === Flow Combo HUD Pill & Transient Adrenaline Popups === */
+.sc-flow-hud{position:absolute;z-index:3;left:50%;top:calc(env(safe-area-inset-top,0px) + 20px);transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:5px;pointer-events:none;font-variant-numeric:tabular-nums}
+.cwm-walk.is-shell-embedded .sc-flow-hud{top:calc(env(safe-area-inset-top,0px) + 56px)}
+.sc-flow-pill{position:relative;display:inline-flex;align-items:baseline;gap:9px;padding:5px 14px 8px;border-radius:999px;background:rgba(13,16,20,.78);border:1px solid rgba(229,183,118,.36);box-shadow:0 6px 20px rgba(0,0,0,.40);overflow:hidden;white-space:nowrap}
+.sc-flow-mult{font:700 11px/1 system-ui,sans-serif;letter-spacing:.08em;color:var(--v3-gold-bright);padding:2px 6px;border-radius:999px;background:rgba(229,183,118,.14)}
+.sc-flow-mult.is-hot{color:var(--v3-pill-ink);background:var(--v3-pill-bg);box-shadow:0 0 12px rgba(229,183,118,.48)}
+.sc-flow-score{font:700 16px/1 system-ui,sans-serif;color:var(--v3-ivory);letter-spacing:.02em;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+.sc-flow-gates{font:600 11px/1 system-ui,sans-serif;color:var(--v3-ivory-muted);padding-left:6px;border-left:1px solid rgba(255,255,255,.18)}
+.sc-flow-bar{position:absolute;left:10px;right:10px;bottom:2px;height:2px;border-radius:2px;background:rgba(255,255,255,.14);overflow:hidden}
+.sc-flow-bar b{display:block;width:100%;height:100%;transform-origin:left center;transform:scaleX(0);background:linear-gradient(90deg,var(--v3-gold),#f7e2b2);transition:transform 95ms linear}
+.sc-flow-popups{display:flex;flex-direction:column;align-items:center;gap:4px}
+.sc-flow-callout{padding:4px 12px;border-radius:999px;font:600 12px/1.25 system-ui,sans-serif;letter-spacing:.04em;color:var(--v3-gold-bright);background:rgba(13,16,20,.84);border:1px solid rgba(229,183,118,.44);box-shadow:0 4px 16px rgba(0,0,0,.45);white-space:nowrap;animation:sc-callout-in 210ms cubic-bezier(.2,1,.3,1) both;transition:opacity 240ms ease,transform 240ms ease}
+.sc-flow-callout.is-cyan{color:var(--v3-ivory);border-color:rgba(255,255,255,.28);background:rgba(13,16,20,.86)}
+.sc-flow-callout.is-epic{color:var(--v3-pill-ink);background:var(--v3-pill-bg);border-color:#fff5d6;text-shadow:none;box-shadow:0 4px 18px rgba(229,183,118,.42)}
+.sc-flow-callout.is-out{opacity:0;transform:translateY(-8px) scale(.96)}
+@keyframes sc-callout-in{from{opacity:0;transform:translateY(8px) scale(.92)}to{opacity:1;transform:translateY(0) scale(1)}}
+
+/* === Freeride Course Run Finish Summary Card (V3 Carbon Sheet) === */
+.sc-run-summary{position:absolute;z-index:5;left:50%;top:50%;transform:translate(-50%,-50%);width:min(396px,calc(100vw - 28px));padding:22px 20px 18px;border-radius:26px;background:rgba(13,16,20,.96);border:1px solid rgba(255,255,255,.10);box-shadow:0 24px 60px rgba(0,0,0,.74);color:var(--v3-ivory);box-sizing:border-box;animation:sc-callout-in 240ms cubic-bezier(.22,1,.36,1) both}
+.sc-rs-close{position:absolute;top:12px;right:12px;width:34px;height:34px;border:1px solid rgba(255,255,255,.10);border-radius:50%;background:rgba(255,255,255,.05);color:var(--v3-ivory-muted);font-size:20px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.sc-rs-close:hover{background:rgba(255,255,255,.12);color:#fff}
+.sc-rs-head{display:flex;align-items:center;gap:12px;margin-bottom:16px;padding-right:30px}
+.sc-rs-medal{display:grid;place-items:center;min-width:52px;height:52px;padding:0 8px;border-radius:14px;font:700 15px/1 system-ui,sans-serif;letter-spacing:.06em;flex-shrink:0}
+.sc-rs-medal.is-gold{background:linear-gradient(140deg,#fff0bc,#e5a93c);color:#1d1607;box-shadow:0 4px 16px rgba(235,176,68,.42)}
+.sc-rs-medal.is-silver{background:linear-gradient(140deg,#eef5fa,#9eb3c2);color:#111d26}
+.sc-rs-medal.is-bronze{background:linear-gradient(140deg,#f0c29e,#b56d3b);color:#1f1108}
+.sc-rs-medal.is-clear{background:rgba(229,183,118,.14);color:var(--v3-gold-bright);border:1px solid rgba(229,183,118,.34)}
+.sc-rs-head small{display:block;font-size:10.5px;letter-spacing:.09em;color:var(--v3-gold)}
+.sc-rs-head h3{margin:3px 0 0;font:500 20px/1.25 "Songti SC","STSong",serif;color:var(--v3-ivory)}
+.sc-rs-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px;font-variant-numeric:tabular-nums}
+.sc-rs-grid>div{padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07)}
+.sc-rs-grid small{display:block;font-size:10.5px;color:var(--v3-ivory-faint)}
+.sc-rs-grid strong{display:block;margin-top:3px;font:650 18px/1.15 system-ui,sans-serif;color:var(--v3-ivory)}
+.sc-rs-grid strong small{display:inline;font-size:11px;font-weight:400;color:var(--v3-ivory-muted)}
+.sc-rs-actions{display:flex;gap:8px}
+.sc-rs-btn{flex:1;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);color:var(--v3-ivory);font:550 13px/1 system-ui,sans-serif;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:5px}
+.sc-rs-btn.is-primary{background:var(--v3-pill-bg);color:var(--v3-pill-ink);border:none;font-weight:600}
+.sc-rs-btn small{font-size:10.5px;opacity:.72}
+.sc-rs-btn:active{transform:scale(.97)}
+
+/* === Mountain-Gazing / Photo Mode Bottom Floating Bar (V3 Leica Dock) === */
+.sc-gaze-bar{position:absolute;z-index:6;left:50%;bottom:max(20px,calc(env(safe-area-inset-bottom,0px) + 16px));transform:translateX(-50%);display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:10px 18px;padding:12px 18px;border-radius:22px;background:rgba(13,16,20,.90);border:1px solid rgba(255,255,255,.12);box-shadow:0 16px 42px rgba(0,0,0,.58);color:var(--v3-ivory);width:fit-content;max-width:min(1040px,calc(100vw - 24px));box-sizing:border-box;pointer-events:auto;overflow:visible}
+.sc-gaze-sliders{display:flex;align-items:center;gap:20px;flex-wrap:nowrap}
+.sc-gaze-ctrl{display:flex;flex-direction:column;gap:4px;min-width:122px;font-size:11px;color:var(--v3-ivory-muted);font-variant-numeric:tabular-nums}
+.sc-gaze-ctrl span{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sc-gaze-ctrl b{font-weight:600;color:var(--v3-gold-bright)}
+.sc-gaze-ctrl input[type="range"]{width:100%;height:3px;accent-color:var(--v3-gold);cursor:pointer;margin:2px 0}
+.sc-gaze-actions{display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:7px;max-width:100%}
+.sc-gaze-btn{min-height:36px;padding:0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);color:var(--v3-ivory);font:500 11.5px/1 system-ui,sans-serif;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:5px;transition:border-color 140ms ease,background-color 140ms ease,color 140ms ease}
+.sc-gaze-btn:hover{border-color:rgba(229,183,118,.56);color:var(--v3-gold-bright)}
+.sc-gaze-btn.is-on{border-color:rgba(229,183,118,.56);background:rgba(229,183,118,.14);color:var(--v3-gold-bright)}
+.sc-gaze-btn.is-primary{background:var(--v3-pill-bg);color:var(--v3-pill-ink);border:none;font-weight:600;padding:0 16px}
+.sc-gaze-btn.is-exit{background:rgba(255,255,255,.08);color:var(--v3-ivory-muted);border-color:rgba(255,255,255,.14)}
+.sc-gaze-btn.is-exit:hover{color:var(--v3-ivory);border-color:rgba(255,255,255,.30)}
+.sc-gaze-btn small{font-size:10px;opacity:.72}
+
+/* === Transient Announcements (.cwm-note) & Prominent Secure-Rope (.sc-task) === */
+.sc-trail .cwm-note{background:rgba(13,16,20,.88);border:1px solid rgba(255,255,255,.12);padding:7px 16px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.46);text-shadow:none;color:var(--v3-ivory);max-width:calc(100vw - 32px);box-sizing:border-box;transition:bottom 160ms ease}
+.sc-trail[data-state="walking"]:not([data-descent-mode="ski"]):not([data-descent-mode="glide"]) .cwm-note{bottom:var(--asc-note-bottom,max(76px,calc(env(safe-area-inset-bottom,0px) + 70px)))}
+.sc-trail:has(.sc-descent-dock:not([hidden])) .cwm-note{bottom:max(176px,calc(env(safe-area-inset-bottom,0px) + 170px))!important}
+.sc-trail:has(.asc-radio:not([hidden])) .cwm-note{bottom:max(218px,calc(env(safe-area-inset-bottom,0px) + 210px))!important}
+.sc-trail .cwm-head h1,.sc-trail .cwm-head small,.sc-field-action .sc-action-verb{text-shadow:0 1px 4px rgba(6,8,12,.96),0 2px 12px rgba(6,8,12,.76),0 0 2px rgba(6,8,12,.9)}
+.sc-field-action .sc-action-verb{color:#faf9f6}
+
+.sc-trail .sc-task[data-intent="secure"]{left:50%;right:auto;transform:translateX(-50%);bottom:var(--asc-task-bottom,max(74px,calc(env(safe-area-inset-bottom,0px) + 68px)));flex-direction:row;gap:8px;min-width:0;min-height:42px;padding:4px 16px 4px 8px;border-radius:999px;background:rgba(13,16,20,.90);border:1px solid rgba(229,183,118,.68);box-shadow:0 10px 28px rgba(0,0,0,.52);color:var(--v3-gold-bright);font:600 12.5px/1.2 system-ui,sans-serif;z-index:4}
+.sc-trail .sc-task[data-intent="secure"] .sc-action-lens{width:30px;height:30px;background:rgba(229,183,118,.16);border-color:rgba(229,183,118,.78);color:var(--v3-gold-bright)}
+.sc-trail .sc-task[data-intent="secure"] .sc-action-verb{max-width:none;white-space:nowrap}
+.sc-task-kbd{display:inline-flex;align-items:center;justify-content:center;height:19px;padding:0 6px;border-radius:5px;background:rgba(229,183,118,.18);border:1px solid rgba(229,183,118,.48);color:var(--v3-gold-bright);font:600 10px/1 system-ui,sans-serif;letter-spacing:.03em}
+
+/* === Steep-Style Diegetic 3D In-World Sightline Pins & Atmospheric Velocity Vignette === */
+.sc-sightlines{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+.sc-pin{position:absolute;top:0;left:0;will-change:transform,opacity;display:flex;align-items:center;gap:6px;margin-left:-7px;margin-top:-14px;transition:opacity 120ms linear}
+.sc-pin.is-flip{flex-direction:row-reverse;margin-left:7px}
+.sc-pin.is-docked{margin:0}
+.sc-pin.is-peak{margin:0;flex-direction:column;align-items:center;gap:3px;pointer-events:none}
+.sc-peak-text{font:500 10.5px/1.15 "Songti SC","PingFang SC",system-ui,sans-serif;letter-spacing:.08em;color:rgba(250,249,246,.92);white-space:nowrap;text-shadow:0 1px 4px rgba(6,8,12,.88),0 0 10px rgba(6,8,12,.52)}
+.sc-peak-stem{display:block;width:1px;height:13px;background:linear-gradient(180deg,rgba(250,249,246,.65),rgba(250,249,246,0))}
+.sc-pin-dot{width:10px;height:10px;border-radius:2px;transform:rotate(45deg);border:1.5px solid var(--v3-ivory);background:rgba(13,16,20,.82);box-shadow:0 0 0 2px rgba(0,0,0,.35),0 2px 8px rgba(0,0,0,.45);flex-shrink:0}
+.sc-pin.is-primary .sc-pin-dot{width:12px;height:12px;border-color:#fff5d6;background:#e59445;box-shadow:0 0 0 2.5px rgba(229,148,69,.38),0 0 14px rgba(229,148,69,.68)}
+.sc-pin.is-summit .sc-pin-dot{border-color:var(--v3-gold-bright);background:var(--v3-gold)}
+.sc-pin-arrow{display:none;width:0;height:0;border-top:5px solid transparent;border-bottom:5px solid transparent;border-left:9px solid var(--v3-gold);filter:drop-shadow(0 1px 3px rgba(0,0,0,.65));flex-shrink:0}
+.sc-pin.is-edge .sc-pin-dot{display:none}
+.sc-pin.is-edge .sc-pin-arrow{display:block}
+.sc-pin-card{display:flex;flex-direction:column;gap:1px;padding:4px 9px;border-radius:10px;background:rgba(13,16,20,.82);border:1px solid rgba(255,255,255,.12);box-shadow:0 4px 14px rgba(0,0,0,.40);white-space:nowrap}
+.sc-pin.is-primary .sc-pin-card{background:rgba(13,16,20,.88);border-color:rgba(229,183,118,.52)}
+.sc-pin-card strong{font:600 11px/1.15 system-ui,sans-serif;letter-spacing:.04em;color:var(--v3-ivory)}
+.sc-pin.is-primary .sc-pin-card strong{color:var(--v3-gold-bright)}
+.sc-pin-card small{font:500 10px/1.15 system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--v3-ivory-muted)}
+
+/* P1-6 FIX: Soft atmospheric edge compression + warm golden proximity glow (ZERO cartoon conic ruler spokes!) */
+.sc-speed-lines{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:0;transition:opacity 180ms ease;will-change:opacity;
+ background:radial-gradient(ellipse 74% 68% at 50% 50%,transparent 58%,rgba(228,238,248,.10) 84%,rgba(246,250,255,.26) 100%);
+ box-shadow:inset 0 0 64px rgba(10,16,26,.22)}
+.sc-speed-lines.is-proximity{
+ background:radial-gradient(ellipse 72% 66% at 50% 50%,transparent 56%,rgba(229,183,118,.16) 84%,rgba(242,174,88,.38) 100%);
+ box-shadow:inset 0 0 74px rgba(229,183,118,.26)}
+.sc-frost-vignette{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:0;transition:opacity 450ms ease;
+ background:radial-gradient(ellipse 74% 68% at 50% 50%,transparent 58%,rgba(195,224,246,.26) 86%,rgba(225,242,255,.56) 100%);
+ box-shadow:inset 0 0 85px rgba(175,212,240,.38)}
+.sc-speed-lines[hidden],.sc-frost-vignette[hidden]{display:none}
+.sc-trail[data-fpv="true"] .cwm-frame::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;
+ background:radial-gradient(ellipse 84% 78% at 50% 50%,transparent 66%,rgba(10,12,15,.22) 88%,rgba(6,8,12,.52) 100%)}
+
+/* === 5-Act Ascent Cinema Flyover Isolation === */
+.sc-trail.is-ascent-flyover .cwm-head,
+.sc-trail.is-ascent-flyover .cwm-foot,
+.sc-trail.is-ascent-flyover .cwm-course,
+.sc-trail.is-ascent-flyover .sc-instrument,
+.sc-trail.is-ascent-flyover .sc-cue,
+.sc-trail.is-ascent-flyover .sc-task,
+.sc-trail.is-ascent-flyover .sc-sightlines,
+.sc-trail.is-ascent-flyover .sc-descent-dock,
+.sc-trail.is-ascent-flyover .sc-flow-hud,
+.sc-trail.is-ascent-flyover .sc-pano-exit{opacity:0!important;pointer-events:none!important;visibility:hidden!important}
+.sc-trail.is-gaze-mode .asc-hud,
+.sc-trail:not([data-state="walking"]) .asc-hud{display:none!important}
+
+/* Keep Desktop Ski/Glide Pause Sheet cleanly within 720px height without clipped footer */
+@media(min-width:701px) and (max-height:760px){
+ .sc-pause-sheet{padding:11px 16px 10px;max-height:calc(100dvh - 16px)}
+ .sc-pause-sheet>h2,.sc-pause-sheet .sc-sheet-head h2{font-size:17px}
+ .sc-pause-sheet .sc-sheet-head{margin-bottom:6px}
+ .sc-pause-cta,.sc-pause-sheet .sc-pause-primary{height:34px;min-height:34px;margin:6px 0 4px}
+ .sc-pause-sheet .sc-row,.sc-pause-sheet .sc-aux{padding:5px 2px;min-height:24px;font-size:12px}
+ .sc-pause-sheet .sc-list-row{min-height:25px;padding:2px 2px;font-size:12px}
+ .sc-pause-sheet .sc-list-group,.sc-pause-sheet .sc-sheet-group{margin:4px 0}
+ .sc-pause-sheet .sc-hotkey-strip{margin:4px 0 0;padding:4px 10px;font-size:10.5px}
+ .sc-pause-sheet .sc-pause-footer,.sc-pause-sheet .sc-pause-foot{margin-top:4px;padding-top:5px}
+}
+
+/* ============================================================================
+ * Mobile Portrait Responsive Layout (<= 700px, Verified on 390x844 iPhone 15)
+ * ============================================================================ */
+@media(hover:none) and (pointer:coarse),(max-width:700px){
+ .sc-gaze-btn small,.sc-rs-btn small,.sc-task-kbd,.sc-hotkey-strip,.sc-pano-exit small{display:none}
+}
+@media(max-width:700px){
+ .sc-trail .cwm-pause-btn{width:40px;height:40px;min-width:40px;min-height:40px}
+ .sc-pause-sheet .sc-row,.sc-pause-sheet .sc-aux{min-height:42px;padding:10px 2px}
+ .sc-pause-sheet .sc-list-row,.sc-v3-sheet .sc-list-row{min-height:40px;padding:7px 2px}
+ .sc-sheet-close,.sc-rs-close{width:40px;height:40px;min-width:40px;min-height:40px}
+ .sc-trail .cwm-head{top:calc(env(safe-area-inset-top,0px) + 10px);left:14px;right:12px}
+ .sc-trail .cwm-head h1{font-size:14px;line-height:1.25;margin:0}
+ .sc-trail .cwm-head small{font-size:11px;margin-top:2px}
+ .sc-trail .cwm-head .sc-trends,
+ .sc-trail .cwm-head .sc-gauges{margin-top:4px;gap:3px 8px;max-width:calc(100vw - 72px)}
+ .sc-trail .sc-gauge{font-size:10px;gap:6px}
+ .sc-trail .sc-gauge i{flex:0 0 36px;width:36px;height:2px}
+
+ .sc-descent-hud{left:14px;right:56px;top:calc(env(safe-area-inset-top,0px) + 10px)}
+ .cwm-walk.is-shell-embedded .sc-descent-hud{left:14px;right:14px;top:calc(env(safe-area-inset-top,0px) + 66px)}
+ .sc-dh-speed{font-size:26px}
+ .sc-dh-speed small{font-size:11px}
+ .sc-dh-tag{font-size:11.5px}
+ .sc-dh-sub{font-size:11px;margin-top:3px}
+
+ .sc-trail .sc-instrument{top:calc(env(safe-area-inset-top,0px) + 52px);right:12px;gap:4px}
+ .ml-exp-shell .ml-exp-stage .sc-trail .sc-instrument{top:calc(52px + var(--v3-safe-top,env(safe-area-inset-top,0px)))!important;right:12px!important}
+ .sc-trail .sc-instrument .cwm-course{min-width:76px;max-width:118px;min-height:28px;border-radius:999px;overflow:hidden;white-space:nowrap;line-height:1.15;padding:3px 7px 3px 6px;font-size:10px;gap:4px;box-sizing:border-box}
+ .sc-trail .sc-instrument .cwm-course i{flex-shrink:0}
+ .sc-trail .sc-instrument .cwm-course [data-read="goal"]{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+
+ .sc-flow-hud{left:14px;top:calc(env(safe-area-inset-top,0px) + 68px);transform:none;align-items:flex-start;max-width:calc(100vw - 88px)}
+ .cwm-walk.is-shell-embedded .sc-flow-hud{top:calc(env(safe-area-inset-top,0px) + 122px)}
+ .sc-flow-popups{align-items:flex-start}
+ .sc-flow-pill{padding:4px 10px 7px;gap:6px}
+ .sc-flow-score{font-size:14px}
+
+ /* Mobile bottom-left thumbstick raised cleanly above iPhone 15 Home Bar */
+ .sc-trail .cwm-foot{left:16px;bottom:calc(30px + env(safe-area-inset-bottom,0px))}
+ .sc-trail .cwm-stick{width:82px;height:82px}
+ .sc-trail .cwm-stick span{width:30px;height:30px}
+ .sc-trail.is-shell-embedded .cwm-foot{bottom:calc(88px + env(safe-area-inset-bottom,0px))}
+ .sc-trail:has(.asc-dock:not([hidden]), .asc-cruise-btn:not([hidden])) .cwm-teach{display:none!important}
+
+ .sc-trail .sc-field-tools{right:10px;bottom:var(--asc-task-bottom,calc(118px + env(safe-area-inset-bottom,0px)))}
+ .sc-trail .sc-task[data-intent="secure"]{left:auto;right:10px;transform:none;bottom:var(--asc-task-bottom,calc(118px + env(safe-area-inset-bottom,0px)));padding:4px 12px 4px 7px;min-height:40px;font-size:12px}
+
+ .sc-trail .sc-cue{left:14px;right:126px;transform:none;width:auto;max-width:none;text-align:left;white-space:normal;font-size:11.5px;padding:5px 10px;background:rgba(13,16,20,.72);bottom:var(--asc-note-bottom,calc(126px + env(safe-area-inset-bottom,0px)))}
+ .sc-trail[data-at-ice-steps] :is(.sc-cue,.cwm-note){max-width:calc(100vw - 24px);white-space:normal;font-size:11.5px;padding:5px 12px;bottom:var(--asc-note-bottom,calc(142px + env(safe-area-inset-bottom,0px)))}
+ .sc-trail .cwm-note{white-space:normal;text-align:center;border-radius:14px;font-size:12px}
+ .sc-trail[data-state="walking"]:not([data-descent-mode="ski"]):not([data-descent-mode="glide"]) .cwm-note{bottom:var(--asc-note-bottom,calc(142px + env(safe-area-inset-bottom,0px)))}
+ .sc-trail:has(.sc-descent-dock:not([hidden])) .cwm-note{bottom:calc(204px + env(safe-area-inset-bottom,0px))!important}
+ .cwm-walk.is-shell-embedded:has(.sc-descent-dock:not([hidden])) .cwm-note{bottom:calc(246px + env(safe-area-inset-bottom,0px))!important}
+
+ .sc-descent-dock{bottom:calc(28px + env(safe-area-inset-bottom,0px));gap:7px}
+ .sc-descent-dock[data-scope="ridge"]{left:100px;right:12px;transform:none;max-width:none;align-items:flex-end}
+ .sc-descent-dock[data-scope="ridge"] .sc-dock-row{justify-content:flex-end;gap:8px}
+ .sc-descent-dock[data-scope="summit"]{left:14px;right:14px;transform:none;max-width:none;bottom:max(28px,calc(env(safe-area-inset-bottom,0px) + 24px))}
+ .sc-descent-dock[data-scope="summit"] .sc-dock-eyebrow{text-align:center}
+ .sc-descent-dock[data-scope="summit"] .sc-dock-row{display:flex;justify-content:center;gap:10px;width:100%}
+ .sc-descent-dock[data-scope="summit"] .sc-dock-btn{flex:0 1 auto;min-width:128px;height:40px;padding:0 16px}
+ .sc-trail:has(.sc-descent-dock[data-scope="summit"]:not([hidden])) .asc-track-card{bottom:calc(204px + env(safe-area-inset-bottom,0px))}
+ .cwm-walk.is-shell-embedded .sc-descent-dock,
+ .cwm-walk.is-shell-embedded .sc-descent-dock[data-scope="summit"]{bottom:max(88px,calc(env(safe-area-inset-bottom,0px) + 84px))}
+ .cwm-walk.is-shell-embedded:has(.sc-descent-dock[data-scope="summit"]:not([hidden])) .asc-track-card{bottom:calc(246px + env(safe-area-inset-bottom,0px))}
+
+ .sc-descent-actions{right:14px;bottom:calc(30px + env(safe-area-inset-bottom,0px))}
+ .sc-da-btn{min-width:72px;height:44px;padding:0 14px;font-size:12px}
+
+ .sc-trail[data-descent-mode=ski] .cwm-teach,
+ .sc-trail[data-descent-mode=glide] .cwm-teach{display:none}
+ .sc-trail[data-descent-mode=ski] .cwm-note,
+ .sc-trail[data-descent-mode=glide] .cwm-note{left:14px;right:14px;bottom:calc(120px + env(safe-area-inset-bottom,0px));transform:none;white-space:normal;text-align:center;font-size:12px;padding:6px 12px;border-radius:14px;background:rgba(13,16,20,.88);border:1px solid rgba(255,255,255,.12)}
+
+ .sc-descent-hero,.sc-line-grid{grid-template-columns:1fr}
+ .sc-act-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sc-gaze-bar{flex-direction:column;align-items:stretch;gap:9px;padding:12px 13px;width:calc(100vw - 24px);bottom:calc(24px + env(safe-area-inset-bottom,0px));border-radius:20px}
+ .sc-gaze-sliders{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+ .sc-gaze-ctrl{min-width:0}
+ .sc-gaze-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .sc-gaze-btn{width:100%;min-height:40px;justify-content:center;padding:0 6px;font-size:11.5px;box-sizing:border-box}
+ .sc-gaze-btn.is-primary{grid-column:1 / 3}
+ .sc-v3-sheet,.sc-chapter-sheet,.sc-pause-sheet{border-radius:22px;padding:18px 16px max(20px,calc(env(safe-area-inset-bottom,0px) + 16px))}
+ .sc-pin-card{padding:2px 6px 3px}
+ .sc-pin-card strong{font-size:10px}
+ .sc-pin-card small{font-size:9px}
+ .sc-peak-text{font-size:9.5px}
+}
+@media(max-width:355px){
+ .sc-descent-hud{right:52px}
+ .sc-dh-speed{font-size:23px}
+ .sc-dh-sub{font-size:10.5px}
+ .sc-descent-dock[data-scope="summit"] .sc-dock-btn{min-width:112px;padding:0 12px;font-size:12px}
+ .sc-da-btn{min-width:64px;padding:0 11px;font-size:11.5px}
+}

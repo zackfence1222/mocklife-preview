@@ -1,0 +1,132 @@
+{
+  "id": "berlin-brandenburg-gate",
+  "name": "柏林勃兰登堡门",
+  "shortName": "勃兰登堡门",
+  "theme": "世界遗产漫游",
+  "group": "culture",
+  "activity": "culture",
+  "activityLabel": "世界遗产漫游",
+  "interests": ["建筑与城市", "历史与记忆", "古典雕塑"],
+  "region": "欧洲 · 德国",
+  "country": "德国",
+  "countryCode": "DE",
+  "lat": 52.5163,
+  "lon": 13.3777,
+  "hero": {
+    "url": "./scene-visits/covers/berlin-brandenburg-gate.webp",
+    "thumb": "./scene-visits/covers/berlin-brandenburg-gate.webp",
+    "kind": "photograph",
+    "alt": "柏林勃兰登堡门三维实景",
+    "caption": "从巴黎广场望向勃兰登堡门砂岩多立克柱廊与胜利女神四马战车",
+    "credit": "CyArk / Open Heritage 3D & Pauline Ahrens · MockLife 测绘修复",
+    "sourceUrl": "./scene-visits/landmarks/scenes/berlin/credits.html",
+    "position": "50% 50%"
+  },
+  "playable": true,
+  "storyCount": 1,
+  "intro": "从菩提树下大街尽头的巴黎广场起步，穿过十二根高耸的砂岩多立克巨柱，在中央门洞内驻足仰看赫拉克勒斯浅浮雕与门顶氧化铜四马战车。",
+  "anchors": [
+    {
+      "id": "pariser-platz",
+      "name": "巴黎广场东侧中轴",
+      "lon": 13.3788,
+      "lat": 52.51635,
+      "kind": "culture",
+      "description": "三维漫游起点，两侧由对称的现代石材街廓、喷泉与草坪合围。",
+      "sourceUrl": "./scene-visits/landmarks/scenes/berlin/credits.html",
+      "basis": "三维漫游起点"
+    },
+    {
+      "id": "central-passage",
+      "name": "中央御道门洞",
+      "lon": 13.3777,
+      "lat": 52.51627,
+      "kind": "culture",
+      "description": "五条门洞中最宽的中央通道，内壁镶嵌赫拉克勒斯十二伟业砂岩浮雕。",
+      "sourceUrl": "./scene-visits/landmarks/scenes/berlin/credits.html",
+      "basis": "核心细部看点"
+    },
+    {
+      "id": "quadriga-crown",
+      "name": "胜利女神四马战车",
+      "lon": 13.377705,
+      "lat": 52.51627,
+      "kind": "view",
+      "description": "高居门顶 26 米处的约翰·戈特弗里德·沙多铜雕（Quadriga）。",
+      "sourceUrl": "./scene-visits/landmarks/scenes/berlin/credits.html",
+      "basis": "立面制高点"
+    },
+    {
+      "id": "akademie-kunste",
+      "name": "柏林艺术学院",
+      "lon": 13.37962,
+      "lat": 52.515411,
+      "kind": "culture",
+      "description": "位于巴黎广场南侧的玻璃立面文化机构。",
+      "sourceUrl": "https://www.openstreetmap.org/copyright",
+      "basis": "广场周边地标"
+    }
+  ],
+  "route": {
+    "label": "巴黎广场中轴 → 多立克柱廊 → 中央门洞浮雕下",
+    "kind": "footway",
+    "lengthM": 76,
+    "attribution": "MockLife 巴黎广场至门洞实测漫游线",
+    "sourceUrl": "./scene-visits/landmarks/scenes/berlin/credits.html",
+    "coordinates": [
+      [13.3788, 52.51635],
+      [13.3783, 52.51631],
+      [13.37795, 52.51629],
+      [13.3777, 52.51627]
+    ]
+  },
+  "guide": {
+    "title": "巴黎广场至中央门洞 · 漫步轴线",
+    "caption": "由广场全景逐步贴近砂岩柱础与内壁浮雕，可随时脱离预设路线自由环视。",
+    "nodes": [
+      {
+        "label": "巴黎广场东侧中轴",
+        "elevation": 38,
+        "value": "正看六柱门廊与屋顶四马战车全景",
+        "lat": 52.51635,
+        "lon": 13.3788
+      },
+      {
+        "label": "多立克巨柱前沿",
+        "elevation": 38,
+        "value": "观察埃尔比砂岩凹槽柱身与檐部三陇板",
+        "lat": 52.51629,
+        "lon": 13.37795
+      },
+      {
+        "label": "中央御道门洞",
+        "elevation": 38,
+        "value": "仰看赫拉克勒斯浮雕与蒂尔加滕林荫",
+        "lat": 52.51627,
+        "lon": 13.3777
+      }
+    ]
+  },
+  "observations": [
+    {
+      "title": "雅典卫城山门的新古典转译",
+      "text": "建筑师卡尔·戈特哈德·朗汉斯于 1788–1791 年参照雅典卫城入口山门设计了这座城门：前后各六根多立克巨柱将建筑划分为五条通道，中央通道略宽，昔日专供王室车马通行。"
+    },
+    {
+      "title": "激光测绘与浮雕实拍配准",
+      "text": "城门主体源自 CyArk 与斯图加特大学摄影测量研究所的三维测绘记录，中央门洞内的赫拉克勒斯浮雕与圆徽则配准了 Pauline Ahrens 2023 年的高清实拍色彩与起伏阴影。"
+    }
+  ],
+  "facts": [
+    { "label": "建成年代", "value": "1791 年（朗汉斯设计）" },
+    { "label": "建筑总高 / 面宽", "value": "26 m / 65.5 m" },
+    { "label": "地面海拔", "value": "约 38 m（巴黎广场）" },
+    { "label": "三维测绘来源", "value": "CyArk / Institute for Photogrammetry" },
+    { "label": "街廓与植被坐标", "value": "© OpenStreetMap contributors (ODbL)" }
+  ],
+  "sources": [
+    { "label": "勃兰登堡门扫描、浮雕实拍与改编说明", "url": "./scene-visits/landmarks/scenes/berlin/credits.html" },
+    { "label": "Open Heritage 3D · 原始测绘档案", "url": "https://doi.org/10.26301/d51v-fq77" }
+  ],
+  "reading": []
+}

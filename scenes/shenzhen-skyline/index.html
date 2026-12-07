@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>深圳 · 鹏城全城高空天际线 3D 航拍</title>
+    <link rel="stylesheet" href="../_shared/drone-hud.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "../../vendor/three/three.webgpu.min.js",
+          "three/webgpu": "../../vendor/three/three.webgpu.min.js",
+          "three/tsl": "../../vendor/three/three.tsl.min.js",
+          "three/addons/": "../../vendor/three/addons/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <canvas id="viewport" tabindex="0"></canvas>
+    <div id="hud-root"></div>
+    <script type="module" src="../../v2/scenes/shenzhen-skyline/main.mjs"></script>
+  </body>
+</html>

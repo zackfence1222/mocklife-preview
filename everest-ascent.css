@@ -1,0 +1,2274 @@
+/* ============================================================================
+ * Everest 5-Act Grandeur Ascent HUD Styles (everest-ascent.css)
+ * Build: everest-ascent-110 — MockLife V3 Optical Ink & Carbon Cinema
+ * ZERO blur filters over live WebGL (locked 60fps on M5 Mac & iPhone 15)
+ * Guaranteed 0.0 px² overlap on Desktop (1440×900) & Mobile Portrait (390×844)
+ * ============================================================================ */
+
+.asc-hud {
+  --asc-glass: rgba(13, 16, 20, 0.78);
+  --asc-glass-strong: rgba(13, 16, 20, 0.90);
+  --asc-glass-modal: rgba(13, 16, 20, 0.96);
+  --asc-gold: #e5b776;
+  --asc-gold-bright: #f6dfb5;
+  --asc-cyan: #e5b776;
+  --asc-amber: #ebae64;
+  --asc-danger: #ee8272;
+  --asc-safe: #88d8ad;
+  --asc-ink: #faf9f6;
+  --asc-muted: rgba(250, 249, 246, 0.68);
+  --asc-border: rgba(255, 255, 255, 0.10);
+  --asc-border-gold: rgba(229, 183, 118, 0.40);
+  --asc-serif: "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;
+  --asc-sans: system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", sans-serif;
+
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+  font-family: var(--asc-sans);
+  color: var(--asc-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+.asc-hud [hidden] {
+  display: none !important;
+}
+
+.asc-hud button {
+  font-family: inherit;
+  color: inherit;
+  touch-action: manipulation;
+}
+
+.asc-hud button:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.asc-hud button:focus-visible,
+.asc-hud input:focus-visible {
+  outline: 2px solid var(--asc-gold);
+  outline-offset: 2px;
+}
+
+/* Global visibility integration with cwm-walk & traverse-hud states */
+.cwm-walk.is-gaze-mode .asc-hud {
+  display: none !important;
+}
+
+.cwm-walk:not([data-state="walking"]) .asc-walk-only,
+.cwm-walk:not([data-state="walking"]) .asc-echo-toast,
+.cwm-walk:not([data-state="walking"]) .asc-opening-title,
+.cwm-walk:not([data-state="walking"]) .asc-track-card,
+.cwm-walk:not([data-state="walking"]) .asc-cinema-bar,
+.cwm-walk[data-descent-mode="ski"] .asc-walk-only,
+.cwm-walk[data-descent-mode="glide"] .asc-walk-only,
+.cwm-walk[data-descent-mode="ski"] .asc-track-card,
+.cwm-walk[data-descent-mode="glide"] .asc-track-card {
+  display: none !important;
+}
+
+/* ============================================================================
+ * 0. Breathe-Away Auto-Fade Immersion (0.64 floor for crisp readability on snow)
+ * ============================================================================ */
+.cwm-walk .cwm-head,
+.cwm-walk .cwm-foot,
+.asc-act-bar {
+  transition: opacity 420ms ease;
+}
+
+.cwm-walk.is-immersed .cwm-head,
+.cwm-walk.sc-trail.is-immersed .cwm-head,
+.cwm-walk.is-immersed .cwm-foot,
+.cwm-walk.sc-trail.is-immersed .cwm-foot {
+  opacity: 0.64;
+}
+
+.cwm-walk.sc-trail.is-immersed .cwm-head > div,
+.cwm-walk.sc-trail.is-immersed .cwm-head > .cwm-pause,
+.cwm-walk.sc-trail.is-immersed .cwm-foot .cwm-teach {
+  opacity: 1;
+}
+
+.cwm-walk.is-immersed .asc-act-bar {
+  opacity: 0.64;
+}
+
+.cwm-walk.is-immersed .cwm-head:hover,
+.cwm-walk.sc-trail.is-immersed .cwm-head:hover,
+.cwm-walk.is-immersed .cwm-foot:hover,
+.cwm-walk.sc-trail.is-immersed .cwm-foot:hover,
+.cwm-walk.is-immersed .asc-act-bar:hover {
+  opacity: 1 !important;
+  transition-duration: 140ms;
+}
+
+/* Opening Live-3D Title hides chrome cleanly; Crest Reveal keeps pause + joystick accessible at all times */
+.cwm-walk.is-opening-cinema .cwm-head,
+.cwm-walk.is-opening-cinema .sc-instrument,
+.cwm-walk.is-opening-cinema .cwm-foot,
+.cwm-walk.is-opening-cinema .cwm-course,
+.cwm-walk.is-opening-cinema .sc-cue,
+.cwm-walk.is-opening-cinema .sc-task,
+.cwm-walk.is-opening-cinema .sc-field-tools,
+.cwm-walk.is-opening-cinema .cwm-note,
+.cwm-walk.is-opening-cinema .cwm-wall-gaze,
+.cwm-walk.is-opening-cinema .asc-act-bar,
+.cwm-walk.is-opening-cinema .asc-whisper,
+.cwm-walk.is-opening-cinema .asc-radio,
+.cwm-walk.is-crest-cinema .sc-instrument,
+.cwm-walk.is-crest-cinema .cwm-course,
+.cwm-walk.is-crest-cinema .sc-cue,
+.cwm-walk.is-crest-cinema .sc-field-tools,
+.cwm-walk.is-crest-cinema .cwm-note,
+.cwm-walk.is-crest-cinema .cwm-wall-gaze,
+.cwm-walk.is-crest-cinema .asc-act-bar,
+.cwm-walk.is-crest-cinema .asc-whisper {
+  opacity: 0 !important;
+  pointer-events: none !important;
+  transition: opacity 320ms ease;
+}
+
+.cwm-walk.is-crest-cinema .cwm-head {
+  z-index: 40;
+}
+
+.cwm-walk.is-crest-cinema .cwm-head > :not(.cwm-pause) {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 280ms ease;
+}
+
+.cwm-walk.is-crest-cinema .cwm-pause {
+  opacity: 0.92 !important;
+  pointer-events: auto !important;
+  z-index: 42;
+}
+
+.cwm-walk.is-crest-cinema .cwm-foot {
+  z-index: 38;
+  opacity: 0.86 !important;
+  pointer-events: none;
+}
+
+.cwm-walk.is-crest-cinema .cwm-foot .cwm-stick,
+.cwm-walk.is-crest-cinema .cwm-foot button {
+  pointer-events: auto !important;
+}
+
+/* Pure Cinema mode during 3D Live Ridge Flyover */
+.cwm-walk.is-ascent-flyover .cwm-head,
+.cwm-walk.is-ascent-flyover .sc-instrument,
+.cwm-walk.is-ascent-flyover .cwm-foot,
+.cwm-walk.is-ascent-flyover .cwm-course,
+.cwm-walk.is-ascent-flyover .sc-cue,
+.cwm-walk.is-ascent-flyover .sc-task,
+.cwm-walk.is-ascent-flyover .sc-field-tools,
+.cwm-walk.is-ascent-flyover .cwm-wall-gaze,
+.cwm-walk.is-ascent-flyover .sc-descent-dock,
+.cwm-walk.is-ascent-flyover .sc-descent-hud,
+.cwm-walk.is-ascent-flyover .sc-flow-hud,
+.cwm-walk.is-ascent-flyover .cwm-note,
+.cwm-walk.is-ascent-flyover .sc-sightlines,
+.cwm-walk.is-ascent-flyover .asc-walk-only {
+  display: none !important;
+}
+
+/* ============================================================================
+ * 0b. Opening Live-3D Title Overlay (.asc-opening-title)
+ *     Zero dark backdrop · Zero click blocking · Floating borderless serif
+ * ============================================================================ */
+.asc-opening-title {
+  position: absolute;
+  z-index: 5;
+  top: 21%;
+  left: 50%;
+  transform: translate3d(-50%, 0, 0);
+  pointer-events: none;
+  text-align: center;
+  width: min(760px, calc(100vw - 28px));
+  opacity: 1;
+  transition: opacity 720ms ease, transform 720ms cubic-bezier(0.22, 1, 0.36, 1);
+  animation: asc-opening-in 480ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.asc-opening-title.is-leaving {
+  animation: none;
+  opacity: 0;
+  transform: translate3d(-50%, -10px, 0);
+}
+
+.asc-opening-rule {
+  display: block;
+  width: 56px;
+  height: 1px;
+  margin: 0 auto 14px;
+  background: linear-gradient(90deg, transparent, rgba(242, 207, 139, 0.9), transparent);
+}
+
+.asc-opening-main {
+  margin: 0;
+  white-space: nowrap;
+  font: 500 clamp(20px, 5.1vw, 44px)/1.2 var(--asc-serif);
+  letter-spacing: clamp(0.06em, 0.32vw, 0.18em);
+  color: #fffdf6;
+  text-shadow:
+    0 2px 22px rgba(4, 10, 18, 0.72),
+    0 1px 5px rgba(4, 10, 18, 0.88);
+}
+
+.asc-opening-sub {
+  margin: 10px 0 0;
+  font: 400 clamp(12px, 1.45vw, 15px)/1.4 var(--asc-sans);
+  letter-spacing: clamp(0.16em, 0.4vw, 0.28em);
+  color: rgba(248, 236, 206, 0.94);
+  text-shadow:
+    0 1px 12px rgba(4, 10, 18, 0.82),
+    0 1px 3px rgba(4, 10, 18, 0.92);
+}
+
+@keyframes asc-opening-in {
+  from {
+    opacity: 0.42;
+    transform: translate3d(-50%, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+/* ============================================================================
+ * 0c. 2.39:1 Crest Reveal Cinema Bars & Low-Roar Style Track Title Card
+ * ============================================================================ */
+.asc-cinema-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: 4;
+  height: 28px;
+  pointer-events: none;
+  background: linear-gradient(to bottom, rgba(4, 8, 14, 0.86), rgba(4, 8, 14, 0.72));
+  will-change: transform;
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1), opacity 280ms ease;
+}
+
+.asc-cinema-bar-top {
+  top: 0;
+  transform: translate3d(0, -100%, 0);
+}
+
+.asc-cinema-bar-bot {
+  bottom: 0;
+  background: linear-gradient(to top, rgba(4, 8, 14, 0.86), rgba(4, 8, 14, 0.72));
+  transform: translate3d(0, 100%, 0);
+}
+
+.cwm-walk.is-crest-cinema .asc-cinema-bar-top,
+.cwm-walk.is-crest-cinema .asc-cinema-bar-bot {
+  transform: translate3d(0, 0, 0);
+}
+
+/* Protect Summit Ceremony Dock, Action Chip & Mobile Joystick from bottom letterbox clipping */
+.asc-hud.has-descent-dock .asc-cinema-bar-bot,
+.cwm-walk:has(.sc-descent-dock:not([hidden])) .asc-cinema-bar-bot,
+.cwm-walk:has(.sc-task:not([hidden])) .asc-cinema-bar-bot {
+  display: none !important;
+  opacity: 0 !important;
+  transform: translateY(100%) !important;
+  pointer-events: none !important;
+}
+
+@media (max-width: 760px), (pointer: coarse) {
+  .asc-cinema-bar-bot {
+    display: none !important;
+  }
+  .asc-cinema-bar-top {
+    height: 22px;
+  }
+}
+
+.asc-hud.has-descent-dock .asc-track-card,
+.cwm-walk:has(.sc-descent-dock[data-scope="summit"]:not([hidden])) .asc-track-card {
+  bottom: 138px;
+}
+
+.asc-track-card {
+  position: absolute;
+  z-index: 6;
+  left: 36px;
+  bottom: 68px;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 6px 0 6px 14px;
+  border-left: 2px solid rgba(242, 207, 139, 0.78);
+  text-shadow: 0 1px 8px rgba(3, 9, 16, 0.92), 0 0 18px rgba(3, 9, 16, 0.65);
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  transition: opacity 600ms ease, transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+  animation: asc-track-in 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.asc-track-card.is-leaving {
+  opacity: 0;
+  transform: translate3d(-12px, 0, 0);
+}
+
+.asc-track-head {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.asc-eq-bars {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 11px;
+}
+
+.asc-eq-bars i {
+  display: block;
+  width: 2px;
+  height: 100%;
+  border-radius: 2px;
+  background: var(--asc-gold);
+  transform-origin: center bottom;
+  will-change: transform;
+  animation: asc-eq-pulse 860ms ease-in-out infinite;
+}
+
+.asc-eq-bars i:nth-child(1) {
+  animation-delay: 0ms;
+}
+
+.asc-eq-bars i:nth-child(2) {
+  animation-delay: 210ms;
+}
+
+.asc-eq-bars i:nth-child(3) {
+  animation-delay: 420ms;
+}
+
+@keyframes asc-eq-pulse {
+  0%, 100% {
+    transform: scaleY(0.26);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.asc-track-eyebrow {
+  font: 600 10px/1 var(--asc-sans);
+  letter-spacing: 0.18em;
+  color: var(--asc-gold);
+  text-transform: uppercase;
+}
+
+.asc-track-title {
+  font: 500 20px/1.28 var(--asc-serif);
+  letter-spacing: 0.06em;
+  color: #fffdf6;
+}
+
+.asc-track-place {
+  font: 400 12px/1.3 var(--asc-sans);
+  letter-spacing: 0.1em;
+  color: rgba(218, 232, 238, 0.88);
+}
+
+@keyframes asc-track-in {
+  from {
+    opacity: 0;
+    transform: translate3d(-16px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* ============================================================================
+ * 0d. Wonder / Relic Film-Frame Field-Journal Story Card (.asc-wonder-card)
+ *     Positioned strictly below .asc-act-bar via --asc-upper-clear (0.0 px² overlap)
+ * ============================================================================ */
+.asc-wonder-card {
+  position: absolute;
+  z-index: 5;
+  top: var(--asc-upper-clear, calc(env(safe-area-inset-top, 0px) + 128px));
+  left: var(--asc-head-left, 28px);
+  width: min(372px, calc(100vw - 56px));
+  pointer-events: auto;
+  cursor: pointer;
+  padding: 14px 16px 14px;
+  border-radius: 18px;
+  background: rgba(13, 16, 20, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.54), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  box-sizing: border-box;
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  transition: opacity 260ms ease, transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+  animation: asc-radio-in 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.asc-wonder-card.is-leaving {
+  opacity: 0;
+  transform: translate3d(-10px, 0, 0);
+  pointer-events: none;
+}
+
+.asc-wonder-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  margin-bottom: 6px;
+  padding-right: 28px;
+  position: relative;
+}
+
+.asc-wonder-eyebrow {
+  font: 600 10px/1.2 var(--asc-sans);
+  letter-spacing: 0.10em;
+  color: var(--asc-gold);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.asc-wonder-stamp,
+.asc-wonder-meta,
+.asc-wonder-sub {
+  font: 500 10.5px/1.15 var(--asc-sans);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  color: var(--asc-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.asc-wonder-close {
+  position: absolute;
+  top: -2px;
+  right: 0;
+  width: 24px;
+  height: 24px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--asc-muted);
+  font-size: 15px;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.asc-wonder-photo-wrap {
+  margin: 4px 0 9px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #0b111a;
+}
+.asc-wonder-photo-wrap[hidden] {
+  display: none;
+}
+.asc-wonder-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9.2;
+  object-fit: cover;
+}
+
+.asc-wonder-close:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+}
+
+.asc-wonder-title {
+  margin: 0 0 5px;
+  font: 500 16px/1.3 var(--asc-serif);
+  letter-spacing: 0.03em;
+  color: var(--asc-ink);
+}
+
+.asc-wonder-story {
+  margin: 0;
+  font: 400 12.5px/1.56 var(--asc-sans);
+  color: rgba(250, 249, 246, 0.84);
+}
+
+/* ============================================================================
+ * 1. Diegetic Peripheral Vignettes: Death Zone Hypoxia & Storm Gust Wind-Edge
+ * ============================================================================ */
+.asc-hypoxia-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0;
+  will-change: opacity;
+  transition: opacity 280ms ease;
+  background:
+    radial-gradient(
+      ellipse 68% 64% at 50% 50%,
+      transparent 44%,
+      rgba(8, 25, 54, 0.34) 76%,
+      rgba(3, 12, 32, 0.74) 100%
+    );
+  box-shadow: inset 0 0 92px rgba(24, 68, 128, 0.36);
+}
+
+.asc-hypoxia-vignette.is-active {
+  opacity: 0.92;
+  animation: asc-hypoxia-breathe 3.4s ease-in-out infinite;
+}
+
+@keyframes asc-hypoxia-breathe {
+  0%, 100% {
+    opacity: 0.56;
+  }
+  50% {
+    opacity: 0.96;
+  }
+}
+
+/* Storm Gust peripheral icy-wind frost storytelling (replaces heavy top banner) */
+.asc-gust-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0;
+  will-change: opacity;
+  transition: opacity 360ms ease;
+  background:
+    radial-gradient(
+      ellipse 72% 66% at 50% 48%,
+      transparent 52%,
+      rgba(186, 218, 240, 0.22) 82%,
+      rgba(222, 240, 252, 0.52) 100%
+    );
+  box-shadow: inset 0 0 76px rgba(176, 214, 242, 0.36);
+}
+
+.asc-gust-vignette.is-warning {
+  opacity: 0.62;
+  animation: asc-gust-pulse 2.2s ease-in-out infinite;
+}
+
+.asc-gust-vignette.is-active {
+  opacity: 0.94;
+  background:
+    radial-gradient(
+      ellipse 68% 62% at 50% 48%,
+      transparent 46%,
+      rgba(196, 224, 246, 0.3) 78%,
+      rgba(232, 246, 255, 0.64) 100%
+    );
+  box-shadow: inset 0 0 96px rgba(182, 220, 248, 0.48);
+  animation: asc-gust-pulse 1.3s ease-in-out infinite;
+}
+
+.asc-gust-vignette.is-sheltered {
+  opacity: 0.34;
+  box-shadow: inset 0 0 58px rgba(126, 227, 176, 0.22);
+}
+
+@keyframes asc-gust-pulse {
+  0%, 100% {
+    opacity: 0.54;
+  }
+  50% {
+    opacity: 0.92;
+  }
+}
+
+/* ============================================================================
+ * 2. Pure Borderless Top-Left Typographic Act Sub-Line (.asc-act-bar)
+ *    NO dark glass background, NO border, NO pill border-radius, NO icon chips!
+ *    Tucked seamlessly directly below .cwm-head's elevation line.
+ * ============================================================================ */
+.asc-act-bar {
+  position: absolute;
+  z-index: 4;
+  top: var(--asc-below-head, calc(env(safe-area-inset-top, 0px) + 60px));
+  left: var(--asc-head-left, 28px);
+  transform: none;
+  pointer-events: none;
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0;
+  margin: 0;
+  max-width: min(490px, calc(100vw - 180px));
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  font: 450 11.5px/1.35 var(--asc-sans);
+  letter-spacing: 0.05em;
+  color: rgba(246, 244, 236, 0.80);
+  text-shadow:
+    0 1px 6px rgba(4, 11, 18, 0.92),
+    0 0 12px rgba(4, 11, 18, 0.56);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.asc-act-line {
+  display: inline;
+  flex-shrink: 0;
+}
+
+.asc-journal-trigger {
+  pointer-events: auto;
+  background: rgba(13, 16, 20, 0.44);
+  border: 1px solid rgba(242, 207, 139, 0.36);
+  border-radius: 999px;
+  min-height: 28px;
+  padding: 3px 10px;
+  margin: 0;
+  font: 500 11.5px/1.25 var(--asc-sans);
+  letter-spacing: 0.04em;
+  color: rgba(248, 224, 168, 0.96);
+  text-shadow:
+    0 1px 6px rgba(4, 11, 18, 0.94),
+    0 0 12px rgba(4, 11, 18, 0.6);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color 160ms ease, border-color 160ms ease, background-color 160ms ease;
+}
+
+.asc-journal-trigger:hover,
+.asc-journal-trigger:focus-visible {
+  color: #fff6dc;
+  background: rgba(13, 16, 20, 0.72);
+  border-color: rgba(255, 235, 178, 0.88);
+}
+
+/* 2b. Act 4 Death Zone Survival Bar (O2 2L/4L + Wind Brace) */
+.asc-dz-bar {
+  position: absolute;
+  z-index: 4;
+  right: max(16px, env(safe-area-inset-right, 0px));
+  bottom: max(106px, calc(env(safe-area-inset-bottom, 0px) + 98px));
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 7px;
+  pointer-events: auto;
+}
+
+.asc-dz-bar[hidden] {
+  display: none !important;
+}
+
+.cwm-walk.is-shell-embedded .asc-dz-bar {
+  bottom: max(164px, calc(env(safe-area-inset-bottom, 0px) + 156px));
+}
+
+.asc-dz-btn {
+  min-height: 38px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(13, 16, 20, 0.78);
+  color: var(--asc-ink);
+  font: 550 12px/1 var(--asc-sans);
+  letter-spacing: 0.04em;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.42);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease, transform 100ms ease;
+}
+
+.asc-dz-btn.is-active {
+  background: rgba(229, 183, 118, 0.24);
+  border-color: rgba(246, 223, 181, 0.86);
+  color: #fff6dc;
+}
+
+.asc-dz-btn:active {
+  transform: scale(0.96);
+}
+
+/* ============================================================================
+ * 3. Pure Borderless Film-Subtitle Sherpa Radio (.asc-radio)
+ *    ZERO choice buttons · Suppressed cleanly during Opening Title & Wonder Card
+ * ============================================================================ */
+.asc-radio {
+  position: absolute;
+  z-index: 4;
+  top: auto;
+  bottom: var(--asc-radio-bottom, 38px);
+  left: 50%;
+  transform: translate3d(-50%, 0, 0);
+  width: min(560px, calc(100vw - 240px));
+  pointer-events: none;
+  padding: 8px 28px;
+  border: none;
+  border-radius: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(5, 13, 21, 0.42) 15%,
+    rgba(5, 13, 21, 0.42) 85%,
+    transparent 100%
+  );
+  box-shadow: none;
+  text-align: center;
+  box-sizing: border-box;
+  opacity: 1;
+  transition: opacity 260ms ease, transform 260ms cubic-bezier(0.22, 1, 0.36, 1), bottom 180ms ease;
+  animation: asc-subtitle-in 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.asc-radio.is-leaving {
+  opacity: 0;
+  transform: translate3d(-50%, 6px, 0);
+  pointer-events: none;
+}
+
+.asc-hud.has-wonder .asc-radio,
+.asc-hud:has(.asc-wonder-card:not([hidden])) .asc-radio {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+.asc-radio-head {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 3px;
+}
+
+.asc-vhf-bars {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 10px;
+  flex-shrink: 0;
+}
+
+.asc-vhf-bars i {
+  display: block;
+  width: 2.2px;
+  height: 100%;
+  border-radius: 2px;
+  background: var(--asc-cyan);
+  transform-origin: center bottom;
+  will-change: transform;
+  animation: asc-vhf 920ms ease-in-out infinite;
+}
+
+.asc-radio.is-warm .asc-vhf-bars i {
+  background: var(--asc-gold);
+}
+
+.asc-vhf-bars i:nth-child(1) {
+  animation-delay: 0ms;
+}
+
+.asc-vhf-bars i:nth-child(2) {
+  animation-delay: 180ms;
+}
+
+.asc-vhf-bars i:nth-child(3) {
+  animation-delay: 360ms;
+}
+
+@keyframes asc-vhf {
+  0%, 100% {
+    transform: scaleY(0.28);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.asc-radio-speaker {
+  font: 600 10.5px/1.2 var(--asc-sans);
+  letter-spacing: 0.12em;
+  color: var(--asc-cyan);
+  text-transform: uppercase;
+  text-shadow: 0 1px 4px rgba(3, 9, 16, 0.94);
+}
+
+.asc-radio.is-warm .asc-radio-speaker {
+  color: var(--asc-gold);
+}
+
+.asc-radio-line {
+  margin: 0;
+  font: 450 13.5px/1.52 var(--asc-sans);
+  letter-spacing: 0.02em;
+  color: #fdfcf7;
+  text-shadow:
+    0 1px 4px rgba(3, 9, 16, 0.96),
+    0 0 14px rgba(3, 9, 16, 0.72);
+}
+
+@keyframes asc-subtitle-in {
+  from {
+    opacity: 0;
+    transform: translate3d(-50%, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes asc-radio-in {
+  from {
+    opacity: 0;
+    transform: translate3d(-10px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* ============================================================================
+ * 4. Single Ultra-Elegant Borderless Contextual Whisper (.asc-whisper)
+ *    Ghost of Tsushima / Journey / Criterion Film aesthetic:
+ *    - 100% invisible (hidden / opacity: 0 / pointer-events: none) during 95% normal walking
+ *    - Ultra-soft radial feathered scrim behind crisp ivory typography
+ *    - Thin 1px golden bottom hairline (36px, widens softly on hover/active/bracing)
+ * ============================================================================ */
+.asc-whisper {
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  bottom: max(28px, calc(env(safe-area-inset-bottom, 0px) + 18px));
+  transform: translate3d(-50%, 6px, 0);
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  max-width: min(460px, calc(100vw - 48px));
+  padding: 10px 26px;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(6, 13, 22, 0.44) 0%,
+    rgba(6, 13, 22, 0.16) 58%,
+    transparent 100%
+  );
+  color: rgba(252, 248, 238, 0.96);
+  font: 450 13px/1.3 var(--asc-sans);
+  letter-spacing: 0.1em;
+  text-align: center;
+  text-shadow:
+    0 1px 10px rgba(4, 10, 18, 0.92),
+    0 1px 3px rgba(4, 10, 18, 0.96);
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  touch-action: none;
+  box-sizing: border-box;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 300ms ease, transform 320ms cubic-bezier(0.22, 1, 0.36, 1), color 200ms ease;
+}
+
+.asc-whisper.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate3d(-50%, 0, 0);
+}
+
+.asc-whisper.is-passive {
+  pointer-events: none !important;
+  cursor: default;
+  font-family: var(--asc-serif);
+  letter-spacing: 0.12em;
+  color: rgba(255, 244, 214, 0.96);
+}
+
+/* Lift cleanly above .sc-descent-dock if ever visible together */
+.asc-hud.has-descent-dock .asc-whisper,
+.cwm-walk:has(.sc-descent-dock:not([hidden])) .asc-whisper {
+  bottom: max(92px, calc(env(safe-area-inset-bottom, 0px) + 84px));
+}
+
+.asc-whisper-text {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.asc-whisper-line {
+  display: block;
+  width: 36px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(242, 207, 139, 0.88), transparent);
+  transition: width 260ms cubic-bezier(0.22, 1, 0.36, 1), opacity 220ms ease;
+}
+
+.asc-whisper:hover .asc-whisper-line,
+.asc-whisper:active .asc-whisper-line,
+.asc-whisper:focus-visible .asc-whisper-line {
+  width: 64px;
+}
+
+/* Priority 1: Storm Gust — soft amber-gold hairline + subtle wind shimmer */
+.asc-whisper.is-gust {
+  color: #ffefd6;
+}
+
+.asc-whisper.is-gust .asc-whisper-line {
+  width: 48px;
+  background: linear-gradient(90deg, transparent, rgba(255, 194, 110, 0.96), transparent);
+  animation: asc-wind-shimmer 1.7s ease-in-out infinite;
+}
+
+.asc-whisper.is-gust.is-bracing {
+  color: #e4fff2;
+}
+
+.asc-whisper.is-gust.is-bracing .asc-whisper-line {
+  width: 72px;
+  background: linear-gradient(90deg, transparent, rgba(142, 232, 188, 0.95), transparent);
+  animation: none;
+}
+
+@keyframes asc-wind-shimmer {
+  0%, 100% {
+    opacity: 0.45;
+    transform: translate3d(-4px, 0, 0) scaleX(0.88);
+  }
+  50% {
+    opacity: 1;
+    transform: translate3d(4px, 0, 0) scaleX(1.16);
+  }
+}
+
+/* Priority 2: Steep Blue-Ice Piton */
+.asc-whisper.is-piton {
+  color: #eef9ff;
+}
+
+.asc-whisper.is-piton .asc-whisper-line {
+  background: linear-gradient(90deg, transparent, rgba(154, 230, 255, 0.9), transparent);
+}
+
+/* Priority 3: Nearby Historic Wonder / Relic */
+.asc-whisper.is-wonder {
+  color: #fff8e8;
+}
+
+.asc-whisper.is-wonder .asc-whisper-line {
+  background: linear-gradient(90deg, transparent, rgba(242, 207, 139, 0.94), transparent);
+}
+
+/* Priority 4: Nearby Mountain Cairn */
+.asc-whisper.is-cairn {
+  color: #faf5ea;
+}
+
+/* Priority 5: Auto-Flyover Poetic Subtitle */
+.asc-whisper.is-autofly .asc-whisper-line {
+  width: 48px;
+  opacity: 0.72;
+}
+
+/* ============================================================================
+ * 5. Pure Cinema 3D Live Ridge Flyover Overlay (.asc-flyover-bar)
+ *    Borderless top poetic title + subtle bottom-right text skip whisper
+ * ============================================================================ */
+.asc-flyover-bar {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+}
+
+.asc-flyover-top-scrim {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 152px;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(4, 10, 18, 0.56) 0%, rgba(4, 10, 18, 0.18) 54%, transparent 100%);
+}
+
+.asc-flyover-head {
+  position: absolute;
+  top: max(30px, calc(env(safe-area-inset-top, 0px) + 22px));
+  left: 50%;
+  transform: translate3d(-50%, 0, 0);
+  width: min(640px, calc(100vw - 36px));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  pointer-events: none;
+  animation: asc-fade-in 420ms ease both;
+}
+
+.asc-flyover-title {
+  margin: 0;
+  font: 500 clamp(17px, 2.5vw, 24px)/1.35 var(--asc-serif);
+  letter-spacing: 0.1em;
+  color: #fffaf0;
+  text-shadow:
+    0 2px 16px rgba(4, 10, 18, 0.84),
+    0 1px 4px rgba(4, 10, 18, 0.94);
+  font-variant-numeric: tabular-nums;
+}
+
+.asc-flyover-progress {
+  width: min(210px, 52vw);
+  height: 1.5px;
+  margin-top: 10px;
+  background: rgba(246, 244, 236, 0.18);
+  overflow: hidden;
+}
+
+.asc-flyover-progress i {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, rgba(124, 232, 255, 0.88), rgba(242, 207, 139, 0.96), #fff6dc);
+  transform-origin: left center;
+  transform: scaleX(0);
+  transition: transform 105ms linear;
+  will-change: transform;
+}
+
+.asc-flyover-sub {
+  margin: 7px 0 0;
+  font: 400 11.5px/1.3 var(--asc-sans);
+  letter-spacing: 0.08em;
+  color: rgba(246, 244, 236, 0.72);
+  text-shadow: 0 1px 6px rgba(4, 10, 18, 0.9);
+  font-variant-numeric: tabular-nums;
+}
+
+.asc-flyover-skip {
+  position: absolute;
+  right: max(26px, env(safe-area-inset-right, 0px));
+  bottom: max(24px, calc(env(safe-area-inset-bottom, 0px) + 18px));
+  pointer-events: auto;
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 10px 4px;
+  color: rgba(246, 244, 236, 0.94);
+  opacity: 0.45;
+  font: 400 12px/1.2 var(--asc-sans);
+  letter-spacing: 0.08em;
+  text-shadow: 0 1px 6px rgba(4, 10, 18, 0.92);
+  cursor: pointer;
+  transition: opacity 200ms ease;
+}
+
+.asc-flyover-skip:hover,
+.asc-flyover-skip:focus-visible {
+  opacity: 0.9;
+}
+
+@keyframes asc-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ============================================================================
+ * 6. Descent Spatial Echo Toast (.asc-echo-toast) — Visible during Ski / Glide
+ * ============================================================================ */
+.asc-echo-toast {
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  bottom: max(88px, calc(env(safe-area-inset-bottom, 0px) + 82px));
+  transform: translate3d(-50%, 0, 0);
+  pointer-events: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  max-width: min(560px, calc(100vw - 48px));
+  padding: 8px 15px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, rgba(32, 26, 15, 0.84), rgba(9, 20, 30, 0.86));
+  border: 1px solid rgba(242, 207, 139, 0.58);
+  box-shadow: 0 10px 28px rgba(4, 10, 18, 0.48), 0 0 16px rgba(242, 207, 139, 0.16);
+  opacity: 1;
+  transition: opacity 280ms ease, transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+  animation: asc-echo-in 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.asc-echo-toast.is-leaving {
+  opacity: 0;
+  transform: translate3d(-50%, 10px, 0);
+}
+
+.asc-echo-tag {
+  font: 700 10.5px/1 var(--asc-sans);
+  letter-spacing: 0.08em;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ffe7a8, #e5b459);
+  color: #162028;
+  flex-shrink: 0;
+}
+
+.asc-echo-text {
+  font: 500 12.5px/1.35 var(--asc-sans);
+  color: #fff6e0;
+  text-shadow: 0 1px 4px rgba(5, 12, 18, 0.72);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes asc-echo-in {
+  from {
+    opacity: 0;
+    transform: translate3d(-50%, 12px, 0) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(-50%, 0, 0) scale(1);
+  }
+}
+
+/* ============================================================================
+ * 7. Interactive Modals (.asc-modal)
+ *    Base Camp Pack (4选2) · Cairn/Summit Flag · National-Geo Expedition Poster
+ * ============================================================================ */
+.asc-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 7;
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding:
+    max(14px, calc(env(safe-area-inset-top, 0px) + 10px))
+    14px
+    max(14px, calc(env(safe-area-inset-bottom, 0px) + 10px));
+  background: rgba(6, 8, 12, 0.72);
+  box-sizing: border-box;
+}
+
+.asc-modal {
+  position: relative;
+  width: min(480px, 100%);
+  max-height: 100%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 22px 22px 20px;
+  border-radius: 26px;
+  background: rgba(13, 16, 20, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.76), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  color: var(--asc-ink);
+  box-sizing: border-box;
+}
+
+.asc-modal.is-wide {
+  width: min(552px, 100%);
+}
+
+.asc-modal.is-poster {
+  width: min(530px, 100%);
+  padding: 0;
+  overflow-x: hidden;
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+@keyframes asc-modal-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.asc-modal-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 4;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--asc-muted);
+  font-size: 20px;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.asc-modal-close.is-on-hero {
+  background: rgba(13, 16, 20, 0.68);
+  border-color: rgba(255, 255, 255, 0.18);
+  color: var(--asc-ink);
+}
+
+.asc-modal-close:hover {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(229, 183, 118, 0.44);
+  color: #ffffff;
+}
+
+.asc-modal-eyebrow {
+  display: block;
+  font: 600 10.5px/1.3 var(--asc-sans);
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  color: var(--asc-gold);
+  margin-bottom: 4px;
+  padding-right: 44px;
+  text-wrap: balance;
+}
+
+.asc-modal-title {
+  margin: 0 0 6px;
+  padding-right: 36px;
+  font: 500 22px/1.28 var(--asc-serif);
+  letter-spacing: 0.03em;
+  color: var(--asc-ink);
+}
+
+.asc-modal-sub {
+  margin: 0 0 14px;
+  font: 400 12.5px/1.52 var(--asc-sans);
+  color: var(--asc-muted);
+}
+
+/* Mode Segmented Switcher inside Pack Modal */
+.asc-mode-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.asc-mode-opt {
+  min-height: 50px;
+  padding: 9px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: rgba(255, 255, 255, 0.035);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 140ms ease, background-color 140ms ease, transform 110ms ease;
+}
+
+.asc-mode-opt strong {
+  display: block;
+  font: 600 12.5px/1.25 var(--asc-sans);
+  color: var(--asc-ink);
+}
+
+.asc-mode-opt span {
+  display: block;
+  margin-top: 2px;
+  font-size: 10.5px;
+  line-height: 1.3;
+  color: var(--asc-muted);
+}
+
+.asc-mode-opt.is-selected {
+  border-color: rgba(229, 183, 118, 0.56);
+  background: rgba(229, 183, 118, 0.10);
+}
+
+.asc-mode-opt.is-selected strong {
+  color: var(--asc-gold-bright);
+}
+
+.asc-mode-opt:active {
+  transform: scale(0.98);
+}
+
+/* Pack 4选2 Card Grid */
+.asc-pack-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+  margin-bottom: 14px;
+}
+
+.asc-pack-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-height: 92px;
+  padding: 12px 13px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: rgba(255, 255, 255, 0.035);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 150ms ease, background-color 150ms ease, transform 110ms ease;
+}
+
+.asc-pack-card:hover {
+  border-color: rgba(229, 183, 118, 0.44);
+}
+
+.asc-pack-card.is-selected {
+  border-color: rgba(229, 183, 118, 0.62);
+  background: rgba(229, 183, 118, 0.09);
+}
+
+.asc-pack-card:active {
+  transform: scale(0.98);
+}
+
+.asc-pack-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.asc-pack-tag {
+  font: 600 10px/1.1 var(--asc-sans);
+  letter-spacing: 0.06em;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--asc-muted);
+}
+
+.asc-pack-card.is-selected .asc-pack-tag {
+  background: rgba(229, 183, 118, 0.18);
+  color: var(--asc-gold-bright);
+}
+
+.asc-pack-check {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.24);
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  color: transparent;
+  flex-shrink: 0;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.asc-pack-card.is-selected .asc-pack-check {
+  background: var(--asc-gold);
+  border-color: var(--asc-gold-bright);
+  color: #14120f;
+}
+
+.asc-pack-card strong {
+  font: 600 13.5px/1.25 var(--asc-sans);
+  color: var(--asc-ink);
+  margin-top: 2px;
+}
+
+.asc-pack-card span {
+  font: 400 11px/1.38 var(--asc-sans);
+  color: var(--asc-muted);
+}
+
+.asc-pack-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font: 500 12px/1.3 var(--asc-sans);
+  color: var(--asc-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.asc-pack-status b {
+  color: var(--asc-gold-bright);
+}
+
+/* Flag / Cairn Modal Presets & Input */
+.asc-flag-presets {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 12px;
+}
+
+.asc-flag-preset {
+  min-height: 44px;
+  padding: 10px 13px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--asc-ink);
+  font: 400 12.5px/1.4 var(--asc-serif);
+  letter-spacing: 0.03em;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 140ms ease, background-color 140ms ease, transform 110ms ease;
+}
+
+.asc-flag-preset:hover {
+  border-color: rgba(229, 183, 118, 0.48);
+}
+
+.asc-flag-preset.is-selected {
+  border-color: rgba(229, 183, 118, 0.62);
+  background: rgba(229, 183, 118, 0.10);
+  color: var(--asc-gold-bright);
+}
+
+.asc-flag-preset:active {
+  transform: scale(0.99);
+}
+
+.asc-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.asc-input {
+  width: 100%;
+  min-height: 44px;
+  padding: 9px 13px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--asc-ink);
+  font: 400 13px/1.35 var(--asc-sans);
+  box-sizing: border-box;
+}
+
+.asc-input::placeholder {
+  color: rgba(250, 249, 246, 0.38);
+}
+
+/* ============================================================================
+ * 7b. Editorial Expedition Postcard (MockLife V3 Carbon Cinema)
+ * ============================================================================ */
+.asc-poster-hero {
+  position: relative;
+  width: 100%;
+  height: 184px;
+  overflow: hidden;
+  background: #0d1014;
+}
+
+.asc-poster-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.asc-poster-fallback {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 70% 42%, rgba(229, 183, 118, 0.36), transparent 55%),
+    linear-gradient(175deg, #10161e 0%, #24303e 48%, #6d503c 80%, #0d1014 100%);
+}
+
+.asc-poster-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 12, 15, 0.48) 0%,
+    rgba(10, 12, 15, 0.14) 44%,
+    rgba(13, 16, 20, 0.88) 90%,
+    rgba(13, 16, 20, 0.99) 100%
+  );
+}
+
+.asc-poster-top {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 56px 0 20px;
+}
+
+.asc-poster-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.asc-poster-ngbar {
+  display: block;
+  width: 2.5px;
+  height: 26px;
+  background: var(--asc-gold);
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.asc-poster-brand span {
+  display: block;
+  font: 600 10px/1.2 var(--asc-sans);
+  letter-spacing: 0.14em;
+  color: var(--asc-gold-bright);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+}
+
+.asc-poster-brand small {
+  display: block;
+  margin-top: 2px;
+  font: 500 10.5px/1.2 var(--asc-sans);
+  color: rgba(250, 249, 246, 0.78);
+}
+
+/* Editorial GPS Coordinate & Verification Stamp (replaces mobile-game rank seal!) */
+.asc-poster-gps {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+.asc-poster-gps b {
+  font: 600 10.5px/1.2 var(--asc-sans);
+  letter-spacing: 0.08em;
+  color: var(--asc-gold-bright);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.9);
+}
+
+.asc-poster-gps span {
+  font: 500 9.5px/1.2 var(--asc-sans);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(250, 249, 246, 0.74);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.9);
+}
+
+.asc-poster-title-block {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 14px;
+  z-index: 2;
+}
+
+.asc-poster-crest {
+  margin: 0;
+  font: 500 22px/1.2 var(--asc-serif);
+  letter-spacing: 0.08em;
+  color: var(--asc-ink);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+}
+
+.asc-poster-sub {
+  margin: 4px 0 0;
+  font: 400 12px/1.38 var(--asc-sans);
+  color: rgba(250, 249, 246, 0.80);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+}
+
+.asc-poster-body {
+  padding: 14px 20px 18px;
+}
+
+.asc-elev-card {
+  padding: 11px 12px 8px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  margin-bottom: 12px;
+}
+
+.asc-elev-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.asc-card-sec-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.asc-card-sec-label {
+  font: 600 10.5px/1.2 var(--asc-sans);
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  color: var(--asc-gold);
+}
+
+.asc-card-sec-badge {
+  font: 500 10.5px/1 var(--asc-sans);
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--asc-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.asc-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 12px;
+}
+
+.asc-card-grid.is-four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.asc-card-stat {
+  padding: 9px 10px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.asc-card-stat small {
+  display: block;
+  font-size: 10px;
+  color: var(--asc-muted);
+}
+
+.asc-card-stat strong {
+  display: block;
+  margin-top: 3px;
+  font: 600 13.5px/1.15 var(--asc-sans);
+  color: var(--asc-ink);
+}
+
+.asc-poster-quote-box {
+  margin-bottom: 14px;
+}
+
+.asc-summit-quote {
+  margin: 0;
+  padding: 10px 13px;
+  border-left: 2px solid var(--asc-gold);
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 0 12px 12px 0;
+  font: 400 13px/1.55 var(--asc-serif);
+  letter-spacing: 0.03em;
+  color: var(--asc-ink);
+}
+
+.asc-summit-author {
+  display: block;
+  margin-top: 5px;
+  font: 400 11px/1.3 var(--asc-sans);
+  font-style: normal;
+  letter-spacing: 0.04em;
+  color: var(--asc-muted);
+  text-align: right;
+}
+
+/* Modal Action Buttons (MockLife V3 Warm Cream Portal Pill Primary) */
+.asc-modal-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.asc-modal-actions.is-poster-actions {
+  flex-wrap: wrap;
+}
+
+.asc-modal-actions.is-poster-actions .asc-modal-btn.is-primary {
+  flex: 1.6 1 180px;
+}
+
+.asc-modal-btn {
+  flex: 1;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--asc-ink);
+  font: 550 13px/1 var(--asc-sans);
+  letter-spacing: 0.03em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 110ms ease, background-color 140ms ease, opacity 140ms ease, filter 140ms ease;
+}
+
+.asc-modal-btn.is-primary {
+  background: linear-gradient(180deg, #fcf9f2 0%, #ebe0cc 100%);
+  border: none;
+  color: #14120f;
+  font-weight: 600;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.36);
+}
+
+.asc-modal-btn.is-primary:hover {
+  filter: brightness(1.04);
+}
+
+.asc-modal-btn.is-quiet-btn {
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.10);
+  color: var(--asc-muted);
+}
+
+.asc-modal-btn.is-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.asc-modal-btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* ============================================================================
+ * 8. Medium Viewports (701px..1179px)
+ * ============================================================================ */
+@media (min-width: 701px) and (max-width: 1179px) {
+  .asc-act-bar {
+    max-width: calc(100vw - 240px);
+  }
+
+  .asc-radio {
+    width: min(520px, calc(100vw - 120px));
+  }
+}
+
+/* ============================================================================
+ * 9. Mobile Portrait Responsive Layout (<= 700px, Verified for 390x844 iPhone 15)
+ *    - Pure borderless typographic sub-line cleanly below .cwm-head & left of right rail
+ *    - Single Contextual Whisper centered above safe-area, strictly clear of left thumbstick
+ *    - Guaranteed 0.0 px² HUD overlap across ALL states
+ * ============================================================================ */
+@media (max-width: 700px) {
+  .asc-cinema-bar {
+    height: 28px;
+  }
+
+  .asc-track-card {
+    left: 16px;
+    bottom: calc(258px + env(safe-area-inset-bottom, 0px));
+    max-width: calc(100vw - 32px);
+    padding: 4px 0 4px 11px;
+  }
+
+  .cwm-walk.is-shell-embedded .asc-track-card {
+    bottom: calc(286px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .cwm-walk:has(.sc-descent-dock[data-scope="summit"]:not([hidden])) .asc-track-card {
+    bottom: calc(204px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .cwm-walk.is-shell-embedded:has(.sc-descent-dock[data-scope="summit"]:not([hidden])) .asc-track-card {
+    bottom: calc(246px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .asc-track-title {
+    font-size: 16px;
+  }
+
+  .asc-track-place {
+    font-size: 11px;
+  }
+
+  .asc-opening-title {
+    top: 19%;
+  }
+
+  /* Pure borderless typographic sub-line strictly left of top-right compact menu dot */
+  .asc-act-bar {
+    top: var(--asc-below-head, calc(env(safe-area-inset-top, 0px) + 48px));
+    left: var(--asc-head-left, 14px);
+    max-width: calc(100vw - 74px);
+    font-size: 11px;
+    letter-spacing: 0.03em;
+  }
+
+  /* Borderless Film-Subtitle Sherpa Radio in upper-mid clear lane */
+  .asc-radio {
+    top: var(--asc-upper-clear, calc(env(safe-area-inset-top, 0px) + 120px));
+    bottom: auto;
+    left: 12px;
+    right: 12px;
+    transform: none;
+    width: auto;
+    max-width: calc(100vw - 24px);
+    padding: 6px 12px;
+    text-align: center;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(5, 13, 21, 0.46) 10%,
+      rgba(5, 13, 21, 0.46) 90%,
+      transparent 100%
+    );
+    animation: asc-radio-in 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .asc-radio.is-leaving {
+    transform: translate3d(0, -6px, 0);
+  }
+
+  .asc-radio-line {
+    font-size: 11.5px;
+    line-height: 1.42;
+  }
+
+  /* Wonder / Relic Field-Journal Card in clean upper-mid lane on Mobile */
+  .asc-wonder-card {
+    top: var(--asc-upper-clear, calc(env(safe-area-inset-top, 0px) + 120px));
+    left: 12px;
+    right: 12px;
+    width: auto;
+    padding: 9px 12px 10px;
+  }
+
+  .asc-wonder-head {
+    gap: 5px;
+  }
+
+  .asc-wonder-eyebrow {
+    font-size: 9px;
+    letter-spacing: 0.06em;
+  }
+
+  .asc-wonder-stamp,
+  .asc-wonder-meta,
+  .asc-wonder-sub {
+    font-size: 9.5px;
+    padding: 2px 6px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .asc-wonder-title {
+    font-size: 13.5px;
+  }
+
+  .asc-wonder-story {
+    font-size: 11.5px;
+    line-height: 1.45;
+  }
+
+  /* Single Contextual Whisper: strictly right of bottom-left thumbstick (98px + 14px gap) with clean wrapping */
+  .asc-whisper,
+  .asc-whisper.is-visible {
+    bottom: max(30px, calc(env(safe-area-inset-bottom, 0px) + 22px));
+    left: 112px;
+    right: 14px;
+    transform: none !important;
+    max-width: none;
+    width: auto;
+    padding: 9px 12px;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    text-align: center;
+  }
+
+  .asc-whisper-text {
+    max-width: none;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    line-height: 1.38;
+  }
+
+  .asc-journal-trigger {
+    min-height: 40px;
+    padding: 6px 12px;
+    font-size: 11.5px;
+  }
+
+  .asc-dz-bar {
+    right: 12px;
+    bottom: max(112px, calc(env(safe-area-inset-bottom, 0px) + 104px));
+    gap: 6px;
+  }
+
+  .asc-dz-btn {
+    min-height: 40px;
+    padding: 0 12px;
+    font-size: 11.5px;
+  }
+
+  .asc-whisper.is-passive {
+    padding: 10px 8px;
+    letter-spacing: 0.04em;
+  }
+
+  .sc-trail:has(.sc-task:not([hidden])) .asc-whisper {
+    right: 124px;
+  }
+
+  .cwm-walk.is-shell-embedded .asc-whisper {
+    bottom: max(90px, calc(env(safe-area-inset-bottom, 0px) + 84px));
+  }
+
+  .asc-hud.has-descent-dock .asc-whisper,
+  .cwm-walk:has(.sc-descent-dock:not([hidden])) .asc-whisper {
+    bottom: max(84px, calc(env(safe-area-inset-bottom, 0px) + 78px));
+  }
+
+  /* Pure Cinema Flyover on Mobile */
+  .asc-flyover-head {
+    top: max(22px, calc(env(safe-area-inset-top, 0px) + 18px));
+    width: calc(100vw - 28px);
+  }
+
+  .asc-flyover-title {
+    font-size: 16.5px;
+    letter-spacing: 0.06em;
+  }
+
+  .asc-flyover-sub {
+    font-size: 11px;
+  }
+
+  .asc-flyover-skip {
+    right: 16px;
+    bottom: max(24px, calc(env(safe-area-inset-bottom, 0px) + 18px));
+    font-size: 11.5px;
+  }
+
+  .cwm-walk.is-shell-embedded .asc-flyover-skip {
+    bottom: max(86px, calc(env(safe-area-inset-bottom, 0px) + 80px));
+  }
+
+  /* Descent Spatial Echo Toast cleanly above mobile ski/glide controls */
+  .asc-echo-toast {
+    left: 14px;
+    right: 14px;
+    bottom: calc(168px + env(safe-area-inset-bottom, 0px));
+    transform: none;
+    max-width: none;
+    border-radius: 12px;
+    padding: 8px 12px;
+    animation: asc-fade-in 240ms ease both;
+  }
+
+  .asc-echo-toast.is-leaving {
+    transform: translate3d(0, 8px, 0);
+  }
+
+  .asc-echo-text {
+    font-size: 11.5px;
+  }
+
+  /* Modals & Expedition Postcard fit cleanly on 390x844 iPhone 15 */
+  .asc-modal {
+    padding: 16px 15px 15px;
+    border-radius: 14px;
+  }
+
+  .asc-modal.is-poster {
+    padding: 0;
+  }
+
+  .asc-poster-hero {
+    height: 146px;
+  }
+
+  .asc-poster-crest {
+    font-size: 18px;
+  }
+
+  .asc-poster-body {
+    padding: 12px 15px 16px;
+  }
+
+  .asc-modal-title {
+    font-size: 19px;
+  }
+
+  .asc-mode-opt {
+    padding: 8px 9px;
+  }
+
+  .asc-mode-opt strong {
+    font-size: 11.5px;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+  }
+
+  .asc-pack-grid {
+    gap: 7px;
+  }
+
+  .asc-pack-card {
+    min-height: 82px;
+    padding: 9px 10px;
+  }
+
+  .asc-pack-card strong {
+    font-size: 12.5px;
+  }
+
+  .asc-pack-card span {
+    font-size: 10.5px;
+  }
+
+  .asc-card-grid,
+  .asc-card-grid.is-four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ============================================================================
+ * 8. Mountaineer's Field Journal Modal (珠峰南坡风物志 · V3 Single-Row Tabs)
+ * ============================================================================ */
+.asc-journal-tabs {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  gap: 16px;
+  margin: 10px 0 14px;
+  padding: 0 2px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.asc-journal-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.asc-journal-tab {
+  position: relative;
+  appearance: none;
+  flex-shrink: 0;
+  border: 0;
+  background: transparent;
+  color: rgba(250, 249, 246, 0.48);
+  border-radius: 0;
+  padding: 7px 0 9px;
+  font: 500 12px/1.2 var(--asc-sans);
+  letter-spacing: 0.03em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 140ms ease;
+}
+
+.asc-journal-tab:hover {
+  color: rgba(250, 249, 246, 0.84);
+}
+
+.asc-journal-tab.is-active {
+  color: var(--asc-ink);
+}
+
+.asc-journal-tab.is-active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--asc-gold);
+}
+
+.asc-journal-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: min(56vh, 420px);
+  overflow-y: auto;
+  padding-right: 4px;
+  margin-bottom: 4px;
+}
+
+.asc-journal-entry {
+  padding: 11px 13px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.asc-journal-entry.is-found {
+  border-color: rgba(229, 183, 118, 0.34);
+  background: rgba(229, 183, 118, 0.06);
+}
+
+.asc-journal-entry.is-locked {
+  border-style: solid;
+  border-color: rgba(255, 255, 255, 0.06);
+  background: rgba(255, 255, 255, 0.02);
+  opacity: 0.86;
+}
+
+.asc-journal-entry-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.asc-journal-entry-head strong {
+  font: 500 13.5px/1.3 var(--asc-serif);
+  letter-spacing: 0.02em;
+  color: var(--asc-ink);
+  min-width: 0;
+  flex: 1;
+}
+
+.asc-journal-entry.is-found .asc-journal-entry-head strong {
+  color: var(--asc-gold-bright);
+}
+
+.asc-journal-alt {
+  font: 500 10.5px/1 var(--asc-sans);
+  color: var(--asc-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.asc-journal-badge {
+  font: 500 10px/1 var(--asc-sans);
+  letter-spacing: 0.05em;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--asc-muted);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  flex-shrink: 0;
+}
+
+.asc-journal-badge.is-memorial {
+  background: rgba(250, 249, 246, 0.10);
+  color: var(--asc-ink);
+  border-color: rgba(250, 249, 246, 0.22);
+}
+
+.asc-journal-badge.is-blocked {
+  background: rgba(238, 130, 114, 0.14);
+  color: #f6b2a6;
+  border-color: rgba(238, 130, 114, 0.28);
+}
+
+.asc-journal-badge.is-wildlife {
+  background: rgba(136, 216, 173, 0.14);
+  color: #a8e6c4;
+  border-color: rgba(136, 216, 173, 0.28);
+}
+
+.asc-journal-badge.is-relic,
+.asc-journal-badge.is-overlook {
+  background: rgba(229, 183, 118, 0.14);
+  color: var(--asc-gold-bright);
+  border-color: rgba(229, 183, 118, 0.30);
+}
+
+.asc-journal-desc,
+.asc-journal-hint {
+  margin: 0;
+  font: 400 12px/1.55 var(--asc-sans);
+  color: rgba(250, 249, 246, 0.84);
+}
+
+.asc-journal-hint {
+  color: rgba(250, 249, 246, 0.56);
+  font-style: normal;
+}
+
+.asc-journal-tribute {
+  display: inline-block;
+  margin-top: 6px;
+  font: 500 10.5px/1.2 var(--asc-sans);
+  color: var(--asc-gold-bright);
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 360px) {
+  .asc-act-bar {
+    max-width: calc(100vw - 136px);
+    font-size: 10.5px;
+  }
+
+  .asc-whisper {
+    max-width: calc(100vw - 188px);
+    padding: 9px 10px;
+    font-size: 11.5px;
+    letter-spacing: 0.04em;
+  }
+
+  .asc-pack-grid,
+  .asc-mode-switch {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .asc-hypoxia-vignette.is-active,
+  .asc-gust-vignette.is-warning,
+  .asc-gust-vignette.is-active,
+  .asc-whisper.is-gust .asc-whisper-line,
+  .asc-vhf-bars i,
+  .asc-eq-bars i {
+    animation: none;
+  }
+
+  .asc-radio,
+  .asc-echo-toast,
+  .asc-flyover-head,
+  .asc-opening-title,
+  .asc-track-card,
+  .asc-wonder-card,
+  .asc-modal-backdrop,
+  .asc-modal {
+    animation: none;
+  }
+}

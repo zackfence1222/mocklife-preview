@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kura Tāwhiti / Castle Hill — 3D Reconstruction Vertical Slice</title>
+    <link rel="stylesheet" href="./style.css" />
+      <script type="importmap">
+      {
+        "imports": {
+          "three": "../../vendor/three/three.webgpu.min.js",
+          "three/webgpu": "../../vendor/three/three.webgpu.min.js",
+          "three/tsl": "../../vendor/three/three.tsl.min.js",
+          "three/addons/": "../../vendor/three/addons/",
+          "three/examples/jsm/": "../../vendor/three/addons/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="viewport"></div>
+    <div id="fps-badge" class="fps-badge">-- FPS</div>
+
+    <aside id="hud">
+      <div class="hud-header">
+        <div>
+          <h1>Kura Tāwhiti · Castle Hill</h1>
+          <p class="subtitle">43°14′S 171°43′E · 710 m ASL · Vertical Slice</p>
+        </div>
+        <button id="btn-toggle-hud" title="Collapse/Expand HUD">☰</button>
+      </div>
+
+      <div id="hud-body">
+        <div class="section">
+          <div class="section-title">Stage 02 Frozen Replay Cameras (Keys 1–7)</div>
+          <div id="cam-buttons" class="btn-grid"></div>
+          <button id="btn-autowalk" class="action-btn">▶ Continuous DOC Track Walk</button>
+        </div>
+
+        <div class="section">
+          <div class="section-title">Stage 05/06 Multi-Pass & Probe Diagnostics</div>
+          <select id="diag-mode">
+            <option value="final">Final Composite (16:30 WNW Sun)</option>
+            <option value="clay">Diagnostic: Clay Depth / Silhouette</option>
+            <option value="albedo">Diagnostic: Albedo Only (Unlit)</option>
+            <option value="direct">Diagnostic: Direct Sunlight Only</option>
+            <option value="indirect">Diagnostic: Indirect Bounce + Sky Only</option>
+            <option value="probe03_rotate90">Probe 03: Rotate Sun +90° (Delight Check)</option>
+          </select>
+
+          <div class="toggles">
+            <label><input type="checkbox" id="toggle-colliders" /> Collision Proxies</label>
+            <label><input type="checkbox" id="toggle-tussock" checked /> 3-Layer Flora</label>
+            <label><input type="checkbox" id="toggle-fog" checked /> Aerial Medium</label>
+            <label><input type="checkbox" id="toggle-postfx" checked /> GTAO + Bloom</label>
+          </div>
+
+          <div class="tier-row">
+            <span>Quality Tier:</span>
+            <select id="tier-select">
+              <option value="high">High (2048 Shadows · 100% Tussock)</option>
+              <option value="base">Base (1024 Shadows · 45% Tussock)</option>
+            </select>
+          </div>
+          <button id="btn-run-probes" class="action-btn" style="margin-top:8px;background:rgba(40,68,94,0.8);border-color:rgba(130,190,240,0.45);">🔍 Run Stage 06 Automated Probes</button>
+          <pre id="probe-output" class="telemetry" style="display:none;max-height:140px;overflow:auto;background:rgba(0,0,0,0.45);padding:6px;border-radius:6px;white-space:pre-wrap;"></pre>
+        </div>
+
+        <div class="controls-hint">
+          <strong>Walk:</strong> WASD / Arrows (Shift = Fast) · <strong>Look:</strong> Drag Mouse
+        </div>
+        <div id="telemetry" class="telemetry">Initializing WebGPU...</div>
+      </div>
+    </aside>
+
+    <script type="module" src="../../v2/scenes/kura-tawhiti-castle-hill/main.mjs"></script>
+  </body>
+</html>

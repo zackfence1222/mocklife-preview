@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><script src="../field-pack/fetch.js?build=scene-visits-20261125"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#faf9f6">
+<title>地点目录 · 寰行</title>
+<style>
+:root { color-scheme:light; --paper:#faf9f6; --ink:#1c302e; --muted:#546760; --line:#d7ddd6; --wash:#eeeee9; --accent:#23584c; }
+* { box-sizing:border-box; }
+[hidden] { display:none !important; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.48 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB",system-ui,sans-serif; }
+button,input,select { color:inherit; font:inherit; }
+button,a { -webkit-tap-highlight-color:transparent; touch-action:manipulation; }
+button { border:0; padding:0; background:transparent; cursor:pointer; }
+button:active,a:active { opacity:.78; }
+:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+input:focus-visible { outline:0; }
+a { color:var(--accent); }
+svg { width:20px; height:20px; flex:none; fill:none; stroke:currentColor; stroke-linecap:round; stroke-linejoin:round; stroke-width:1.75; }
+main { max-width:1064px; margin:auto; padding: max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(36px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left)); }
+.heading,.tools,.search,.filter,.section-head,.back,.sheet-head,.feature-meta { display:flex; align-items:center; }
+.heading { gap:4px; min-height:44px; margin:0 0 12px; }
+h1,h2,h3,p { margin:0; }
+h1 { font-size:clamp(27px,4vw,36px); line-height:1.18; font-weight:700; letter-spacing:-.045em; }
+.back { justify-content:center; flex:none; width:44px; height:44px; color:var(--accent); text-decoration:none; margin-inline-start:-10px; }
+.back svg { width:22px; height:22px; stroke-width:2; }
+.tools { gap:8px; }
+.search,.filter { background:var(--wash); border-radius:11px; height:44px; }
+.search { flex:1; min-width:0; padding:0 12px; gap:8px; color:var(--muted); }
+.search:focus-within { box-shadow:0 0 0 2px var(--accent); }
+.search input { border:0; background:transparent; outline:0; width:100%; min-width:0; height:100%; padding:0; color:var(--ink); }
+.search input::placeholder { color:var(--muted); opacity:1; }
+.filter { justify-content:center; gap:6px; padding:0 12px; font-size:15px; font-weight:600; }
+.walk-filter { display:flex; align-items:center; gap:6px; min-height:44px; margin-top:4px; padding:0 10px; border-radius:11px; color:var(--accent); font-size:14px; font-weight:600; }
+.walk-filter[aria-pressed="true"] { background:#e0ebe2; }
+.walk-filter svg { width:18px;height:18px; }
+.filter[data-active] { background:#e0ebe2; color:#214c3f; }
+.feature { position:relative; isolation:isolate; display:flex; align-items:flex-end; width:100%; height:clamp(99px,26vw,156px); overflow:hidden; border-radius:13px; margin-top:16px; background:#244542; text-align:left; text-decoration:none; color:white; }
+.feature img,.feature::after { position:absolute; inset:0; width:100%; height:100%; z-index:-1; }
+.feature img { object-fit:cover; object-position:50% 16%; }
+.feature::after { content:""; background:linear-gradient(90deg,rgba(10,30,30,.8),rgba(10,30,30,.34) 45%,rgba(10,30,30,.03) 76%); }
+.feature-copy { padding:12px 16px; }
+.feature-title { font-size:clamp(21px,4vw,26px); font-weight:650; line-height:1.3; letter-spacing:.015em; }
+.feature-meta { margin:2px 0 0; gap:5px; font-size:13px; }
+.feature-meta svg { width:13px; height:13px; }
+.section-head { margin:20px 0 10px; justify-content:space-between; gap:8px; align-items:baseline; }
+.section-head h2 { font-size:18px; line-height:1.35; font-weight:650; }
+#count { color:var(--muted); font-size:13px; white-space:nowrap; font-variant-numeric:tabular-nums; }
+#results { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px 12px; }
+.place { width:100%; text-align:left; text-decoration:none; display:flex; flex-direction:column; align-items:stretch; color:inherit; }
+.photo { position:relative; overflow:hidden; width:100%; aspect-ratio:1.58; background:var(--wash); border-radius:10px; }
+.photo img { display:block; width:100%; height:100%; object-fit:cover; }
+.walk-available { position:absolute; right:7px; bottom:7px; display:flex; align-items:center; gap:4px; padding:4px 7px; border-radius:12px; background:#152b2ce8; color:#fff7e4; font-size:11px; }
+.walk-available::before { content:""; width:13px;height:13px;background:currentColor;mask:url("../assets/icons/footprints.svg") center/contain no-repeat;-webkit-mask:url("../assets/icons/footprints.svg") center/contain no-repeat; }
+.place strong { margin:7px 0 1px; line-height:1.32; font-size:16px; font-weight:650; overflow-wrap:anywhere; }
+.place small { color:var(--muted); font-size:13px; line-height:1.4; overflow-wrap:anywhere; }
+.place .media-kind { color:#505f58; font-size:12px; }
+#scope-note,#load-status { margin-top:14px; color:var(--muted); font-size:14px; }
+#scope-note { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+#scope-note a { display:inline-flex; align-items:center; min-height:44px; white-space:nowrap; }
+.empty { padding:36px 16px; text-align:center; }
+.empty p { color:var(--muted); margin:4px 0 10px; }
+.text-action { min-height:44px; padding:0 6px; color:var(--accent); font-weight:600; }
+dialog { color:var(--ink); background:var(--paper); border:0; padding:0; box-shadow:0 12px 48px #112a2433; }
+dialog::backdrop { background:rgba(15,27,26,.43); }
+html:has(dialog[open]) { overflow:hidden; }
+.sheet { width:min(440px,100%); max-width:100%; max-height:90dvh; border-radius:22px 22px 0 0; margin:auto auto 0; }
+.sheet-inner { padding:12px 18px max(20px,env(safe-area-inset-bottom)); }
+.sheet-head { justify-content:space-between; gap:12px; }
+.sheet-head h2 { font-size:23px; letter-spacing:-.025em; }
+.sheet-head .text-action { margin-inline-end:-5px; }
+.fields { margin:10px 0 16px; }
+.fields label { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:4px 0; min-height:52px; border-bottom:1px solid var(--line); }
+.fields label span { flex:none; color:var(--muted); }
+.fields select { text-align:right; min-width:0; max-width:69%; min-height:44px; border:0; border-radius:0; background:transparent; font-size:16px; cursor:pointer; }
+.apply { display:block; width:100%; min-height:46px; border-radius:12px; background:var(--accent); color:#fff; font-weight:650; }
+.reset-row { text-align:center; margin-top:4px; }
+.detail { width:min(480px,100%); max-height:90dvh; }
+.detail .sheet-head { padding:4px 16px; }
+.detail-photo { display:block; width:100%; height:auto; max-height:43dvh; object-fit:contain; background:#e7e9e3; }
+.detail-body { padding:14px 18px 22px; }
+.detail-body h2 { font-size:24px; line-height:1.3; }
+.detail-body p,.detail-body li,.detail-body details { font-size:14px; }
+.detail-body p { margin-top:6px; color:var(--muted); }
+.detail-body details { margin-top:10px; }
+.detail-body h3 { font-size:16px; margin:16px 0 3px; }
+.detail-body ul { margin:0; padding-left:20px; }
+.detail-body summary { min-height:44px; align-content:center; cursor:pointer; color:var(--accent); }
+.detail-body a { overflow-wrap:anywhere; }
+@media (max-width:350px) {
+  main { padding-left:max(12px,env(safe-area-inset-left)); padding-right:max(12px,env(safe-area-inset-right)); }
+  #results { gap:14px 10px; }
+}
+@media (min-width:620px) {
+  main { padding:28px 26px 50px; }
+  .heading { margin-bottom:14px; }
+  #results { grid-template-columns:repeat(3,minmax(0,1fr)); gap:21px 16px; }
+  .sheet { margin:auto; border-radius:20px; }
+  .feature img { object-position:50% 16%; }
+  .feature-copy { padding:20px 24px; }
+}
+@media (min-width:890px) {
+  #results { grid-template-columns:repeat(4,minmax(0,1fr)); }
+}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden">
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="m15 4-8 8 8 8"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="m16 16 4.5 4.5"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 7h6m5 0h7M3 17h9m5 0h4"/><circle cx="11.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></symbol>
+</svg>
+<main>
+  <header>
+    <div class="heading"><a id="back" class="back" hidden><svg aria-hidden="true"><use href="#i-back"/></svg></a><h1 id="title" tabindex="-1">地点目录</h1></div>
+    <div class="tools">
+      <label class="search"><svg aria-hidden="true"><use href="#i-search"/></svg><input id="term" type="search" placeholder="搜索地点或作品" aria-label="搜索地点或作品" autocomplete="off" enterkeyhint="search"></label>
+      <button id="filter" class="filter" aria-haspopup="dialog" aria-controls="filters"><svg aria-hidden="true"><use href="#i-filter"/></svg><span>筛选</span></button>
+    </div>
+    <button type="button" id="walk-only" class="walk-filter" aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4v11l-9 4-9-4z M3 7l9 4 9-4m-9 4v11"/></svg>可进入 3D 场景</button>
+  </header>
+  <a id="feature" class="feature" hidden><img id="feature-photo" alt=""><div class="feature-copy"><div class="feature-title">日本动画巡礼</div><div class="feature-meta"><span id="feature-count"></span><svg aria-hidden="true"><use href="#i-next"/></svg></div></div></a>
+  <p id="scope-note" hidden><span>护照已关闭 · 仅显示境内地点</span><a href="../index.html?view=passport">护照设置</a></p>
+  <p id="load-status" role="status">正在载入地点…</p>
+  <div class="section-head" hidden id="section-head"><h2 id="section-title">全部地点</h2><span id="count" role="status"></span></div>
+  <section id="results" aria-labelledby="section-title"></section>
+  <div class="empty" id="empty" hidden><h3>没有找到地点</h3><p>试试其他关键词，或放宽筛选条件。</p><button class="text-action" id="clear">清除搜索和筛选</button></div>
+</main>
+<dialog class="sheet" id="filters" aria-labelledby="filters-title">
+  <form class="sheet-inner" id="filter-form">
+    <div class="sheet-head"><h2 id="filters-title">筛选地点</h2><button id="cancel" type="button" class="text-action">取消</button></div>
+    <div class="fields">
+      <label><span>主分类</span><select id="group"><option value="">全部分类</option></select></label>
+      <label><span>地区</span><select id="area"><option value="">全部地区</option></select></label>
+      <label><span>兴趣</span><select id="tag"><option value="">全部兴趣</option></select></label>
+      <label><span>内容</span><select id="state"><option value="">全部内容</option><option value="walk">可进入 3D 场景</option><option value="story">有作品</option><option value="empty">尚无作品</option></select></label>
+    </div>
+    <button class="apply" id="apply" type="submit">显示地点</button>
+    <div class="reset-row"><button class="text-action" id="reset" type="button">重置筛选</button></div>
+  </form>
+</dialog>
+<dialog class="sheet detail" id="preview" aria-labelledby="place-title">
+  <div class="sheet-head"><span>地点影像</span><button type="button" class="text-action" id="close-preview">关闭</button></div>
+  <img class="detail-photo" id="preview-photo" alt="">
+  <div class="detail-body"><h2 id="place-title"></h2><p id="place-region"></p><p id="place-caption"></p><section id="stories"></section><details id="sources"><summary>影像来源</summary><div id="credit"></div></details></div>
+</dialog>
+<script type="application/json" id="data">[]</script>
+<script>
+'use strict';
+async function startDirectory() {
+const $ = id => document.getElementById(id);
+const hosted = /^https?:$/.test(location.protocol) && /\/field-atlas\/directory(?:\.html)?$/.test(location.pathname);
+const owner = window.frameElement?.hasAttribute('data-world-directory') ? window.frameElement : null;
+function inform(action, view, id) {
+  owner?.dispatchEvent(new CustomEvent('worlddirectory',{detail:{action,view,id}}));
+}
+const fileMode = location.protocol === 'file:';
+const fromWorld = hosted && (() => {
+  if (!document.referrer) return false;
+  const ref = new URL(document.referrer);
+  const app = new URL('../',location.href);
+  const entryPaths = [app.pathname,app.pathname.replace(/\/$/,''),app.pathname + 'index',app.pathname + 'index.html'];
+  return ref.origin === app.origin && entryPaths.includes(ref.pathname);
+})();
+if (fromWorld && !Object.hasOwn(history.state || {},'directoryFromWorld')) {
+  history.replaceState({...history.state,directoryFromWorld:true},'');
+}
+let worldModel, savedPreference, directoryRevision = 0;
+const records = new Map();
+async function readAvailableRows() {
+  if (!hosted) return JSON.parse($('data').textContent);
+  worldModel ||= await import('../world-catalog.mjs?build=scene-visits-20261125');
+  const raw = localStorage.getItem('mocklife-travel-v5');
+  let input = {};
+  try { input = JSON.parse(raw || '{}'); } catch {}
+  const travel = worldModel.readSavedTravel(input);
+  const progress = worldModel.getExplorationProgress([],travel);
+  const visible = new Map(progress.places.filter(p => p.visible).map(p => [p.id,p]));
+  const file = travel.passport ? 'directory-places.json' : 'directory-domestic.json';
+  if (!records.has(file)) {
+    const response = await fetch('./' + file);
+    if (!response.ok) throw new Error('地点清单暂未载入');
+    records.set(file,await response.json());
+  }
+  if (raw !== localStorage.getItem('mocklife-travel-v5')) return readAvailableRows();
+  savedPreference = raw;
+  $('scope-note').hidden = travel.passport;
+  const regions = new Map(worldModel.WORLD_REGIONS.map(region => [region.id,region.label]));
+  const visits = worldModel.visitDirectoryPlaces;
+  const byId = new Map(records.get(file).map(row => [row.id,row]));
+  for (const row of visits) byId.set(row.id,row);
+  return [...byId.values()].filter(row => visible.has(row.id)).map(row => {
+    const place = visible.get(row.id);
+    return {...row, area:regions.get(place.regionCode) || row.continent, aliases:place.searchAliases || [], walk:place.playable && row.walk};
+  });
+}
+let rows = null;
+let directoryReady = false;
+const collectionNames = {japan:'日本动画巡礼',anime:'影视与动漫'};
+const fields = ['group','area','tag','state'];
+
+const tidy = text => text.normalize('NFKC').toLocaleLowerCase().replace(/[\p{P}\p{Z}\p{S}]/gu,'');
+function searchIndex() { return new Map(rows.map(row => [row.id,tidy([row.name,row.id,row.work,row.country,row.region,row.continent,row.area,row.group,row.theme,...(row.aliases || []),...row.tags,...row.stories].join(' '))])); }
+let searchable;
+function inCollection(row, collection) {
+  if (collection === 'japan') return row.country === '日本' && row.tags.includes('影视与动漫') && Boolean(row.work.trim());
+  if (collection === 'anime') return row.tags.includes('影视与动漫');
+  return true;
+}
+function loadView() {
+  const params = new URLSearchParams(fileMode && location.hash ? location.hash.slice(1) : location.search);
+  const wanted = params.get('collection');
+  const collection = wanted && (!rows || rows.some(row => inCollection(row,wanted))) ? wanted : '';
+  return {collection: Object.hasOwn(collectionNames,collection) ? collection : '', term:params.get('q') || '',
+    group:params.get('group') || '', area:params.get('area') || '', tag:params.get('tag') || '', state:params.get('state') || ''};
+}
+function viewURL(view) {
+  const url = new URL(location.href);
+  const params = new URLSearchParams();
+  const build = new URL(location.href).searchParams.get('build');
+  if (build && !fileMode) params.set('build',build);
+  for (const key of ['collection','term',...fields]) {
+    if (view[key]) params.set(key === 'term' ? 'q' : key,view[key]);
+  }
+  if (fileMode) url.hash = params.toString();
+  else url.search = params.toString();
+  return url;
+}
+let current = loadView();
+$('term').value = current.term;
+$('term').addEventListener('input',() => applyView({...current,term:$('term').value}));
+rows = await readAvailableRows();
+searchable = searchIndex();
+current = loadView();
+directoryReady = true;
+const defaultFilters = {term:'',group:'',area:'',tag:'',state:''};
+function matches(row, view, term) {
+  return inCollection(row,view.collection) && (!view.group || row.group === view.group) &&
+    (!view.area || (row.area || row.continent) === view.area) && (!view.tag || row.tags.includes(view.tag)) && (!view.state ||
+    (view.state === 'walk' ? row.walk : view.state === 'story' ? row.stories.length > 0 : row.stories.length === 0)) &&
+    (!term || searchable.get(row.id).includes(term));
+}
+function matching(view) {
+  const term = tidy(view.term.trim());
+  return rows.filter(row => matches(row,view,term));
+}
+function element(tag, value, className) {
+  const node = document.createElement(tag);
+  if (value) node.textContent = value;
+  if (className) node.className = className;
+  return node;
+}
+function keepPosition() {
+  history.replaceState({...history.state, directoryY:scrollY},'');
+  if(owner)inform('view',{search:viewURL(current).search,y:scrollY});
+}
+function paintCard(row, index) {
+  const card = element(hosted ? 'a' : 'button', '', 'place');
+  card.dataset.id = row.id;
+  if (hosted) card.href = '../index.html?destination=' + encodeURIComponent(row.id);
+  else card.type = 'button';
+  const frame = element('span','','photo');
+  const photo = new Image();
+  photo.alt = '';
+  photo.style.objectPosition = row.position;
+  photo.loading = index < 4 ? 'eager' : 'lazy';
+  photo.decoding = 'async';
+  photo.src = row.photo;
+  frame.append(photo);
+  if(row.walk)frame.append(element('span','3D 已开放','walk-available'));
+  card.append(frame,element('strong',row.name),element('small',row.work ? '《' + row.work + '》' : [row.country,row.theme].filter(Boolean).join(' · ')));
+  if (row.imageType) card.append(element('small',row.imageType,'media-kind'));
+  return card;
+}
+function render() {
+  const hit = matching(current);
+  const active = fields.filter(key => Boolean(current[key])).length;
+  const searching = Boolean(current.term.trim());
+  $('title').textContent = collectionNames[current.collection] || '地点目录';
+  document.title = $('title').textContent + ' · 寰行';
+  $('term').value = current.term;
+  $('back').hidden = !current.collection && !hosted;
+  $('back').href = current.collection ? viewURL({...defaultFilters,collection:''}) : '../index.html?view=globe';
+  $('back').setAttribute('aria-label',current.collection ? '返回地点目录' : '返回世界');
+  $('walk-only').hidden = false;
+  $('walk-only').setAttribute('aria-pressed', String(current.state === 'walk'));
+  $('filter').toggleAttribute('data-active',Boolean(active));
+  $('filter').lastElementChild.textContent = active ? '筛选 ' + active : '筛选';
+  const feature = rows.find(row => row.id === 'jp-koan-camp');
+  $('feature').hidden = !feature || Boolean(current.collection || active || searching);
+  if (feature && !$('feature').hidden) {
+    $('feature-photo').src = feature.photo;
+    $('feature-count').textContent = rows.filter(row => inCollection(row,'japan')).length + ' 个取景地';
+  } else $('feature-photo').removeAttribute('src');
+  $('section-title').textContent = searching ? '搜索结果' : active ? '筛选结果' : current.collection ? '取景地点' : '全部地点';
+  if (current.collection === 'anime' && !active && !searching) $('section-title').textContent = '相关地点';
+  $('count').textContent = hit.length + ' 个地点';
+  $('results').replaceChildren(...hit.map(paintCard));
+  $('empty').hidden = Boolean(hit.length);
+}
+function applyView(next) {
+  current = next;
+  history.replaceState({...history.state,directoryY:0},'',viewURL(current));
+  if (directoryReady) render();
+  if(owner)inform('view',{search:viewURL(current).search,y:0});
+}
+function openCollection(event) {
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  keepPosition();
+  if(owner){inform('collection',{search:new URL($('feature').href).search,y:0});return;}
+  history.pushState({fromDirectory:true,directoryY:0},'',$('feature').href);
+  current = loadView();
+  render();
+  window.scrollTo(0,0);
+  $('title').focus({preventScroll:true});
+}
+$('feature').href = viewURL({...defaultFilters,collection:'japan'});
+$('feature').addEventListener('click',openCollection);
+$('back').addEventListener('click',event => {
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  if(owner){event.preventDefault();inform('back');return;}
+  if (!current.collection) {
+    if (history.state?.directoryFromWorld) { event.preventDefault(); history.back(); }
+    return;
+  }
+  event.preventDefault();
+  if (history.state?.fromDirectory) history.back();
+  else { applyView({...defaultFilters,collection:''}); window.scrollTo(0,0); }
+});
+function restore() {
+  const y = history.state?.directoryY || 0;
+  current = loadView();
+  render();
+  requestAnimationFrame(() => window.scrollTo(0,y));
+}
+window.addEventListener('popstate', restore);
+async function syncVisibility() {
+  if (!hosted || savedPreference === localStorage.getItem('mocklife-travel-v5')) return;
+  const revision = ++directoryRevision;
+  $('results').replaceChildren();
+  $('feature').hidden = true;
+  try {
+    const available = await readAvailableRows();
+    if (revision !== directoryRevision) return;
+    rows = available;
+    searchable = searchIndex();
+    populateOptions();
+    restore();
+  } catch { rows = []; searchable = new Map(); populateOptions(); render(); showDirectoryError(); }
+}
+window.addEventListener('pageshow', async event => { if (event.persisted) { await syncVisibility(); restore(); } });
+window.addEventListener('storage',event => { if (event.key === 'mocklife-travel-v5' || event.key === null) syncVisibility(); });
+document.addEventListener('visibilitychange',() => { if (!document.hidden) syncVisibility(); });
+const initialY = Number(owner?.dataset.scroll) || history.state?.directoryY || 0;
+if(owner){
+  window.addEventListener('scrollend',keepPosition);
+  $('scope-note').querySelector('a').addEventListener('click',event=>{
+    if(event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)return;
+    event.preventDefault();keepPosition();inform('passport');
+  });
+}
+$('term').addEventListener('keydown',e => { if (e.key === 'Enter') $('term').blur(); });
+$('clear').addEventListener('click',() => { applyView({...current,...defaultFilters}); $('term').focus(); });
+function addOptions(id, values) {
+  for (const value of [...new Set(values)].sort((a,b) => a.localeCompare(b,'zh-CN'))) $(id).add(new Option(value,value));
+}
+function populateOptions() {
+  $('group').length = $('area').length = $('tag').length = 1;
+  addOptions('area',rows.map(p => p.area || p.continent).filter(Boolean));
+  addOptions('group',rows.map(p => p.group));
+  addOptions('tag',rows.flatMap(p => p.tags));
+}
+populateOptions();
+const draftFilters = () => Object.fromEntries(fields.map(key => [key,$(key).value]));
+function updateDraft() {
+  $('apply').textContent = '显示 ' + matching({...current,...draftFilters()}).length + ' 个地点';
+  $('reset').disabled = !fields.some(key => $(key).value);
+  $('reset').hidden = $('reset').disabled;
+}
+$('filter').addEventListener('click',() => {
+  for (const key of fields) $(key).value = current[key];
+  updateDraft();
+  $('filters').showModal();
+});
+$('walk-only').addEventListener('click',() => applyView({...current,state:current.state==='walk'?'':'walk'}));
+$('filter-form').addEventListener('change',updateDraft);
+$('filter-form').addEventListener('submit',event => {
+  event.preventDefault();
+  applyView({...current,...draftFilters()});
+  $('filters').close();
+});
+$('reset').addEventListener('click',() => { fields.forEach(key => { $(key).value = ''; }); updateDraft(); });
+$('cancel').addEventListener('click',() => $('filters').close());
+function link(label,href) {
+  const a = element('a',label);
+  a.href = href;
+  a.target = '_blank';
+  a.rel = 'noopener';
+  return a;
+}
+function preview(row) {
+  $('preview-photo').src = row.photo;
+  $('preview-photo').alt = row.caption;
+  $('place-title').textContent = row.name;
+  $('place-region').textContent = [row.country,row.region?.includes(row.country) ? '' : row.region,row.work && '《' + row.work + '》'].filter(Boolean).join(' · ');
+  $('place-caption').textContent = [row.imageType,row.caption].filter(Boolean).join(' · ');
+  $('stories').replaceChildren();
+  if (row.stories.length) {
+    const list = element('ul');
+    list.append(...row.stories.map(title => element('li',title)));
+    $('stories').append(element('h3','相关作品'),list);
+  }
+  $('credit').replaceChildren(element('p',row.credit));
+  if (row.license) $('credit').append(row.licenseUrl ? link(row.license,row.licenseUrl) : element('span',row.license),document.createTextNode(' · '));
+  $('credit').append(link('原始影像',row.source));
+  $('sources').open = false;
+  $('preview').showModal();
+}
+$('results').addEventListener('click',event => {
+  const card = event.target.closest('.place');
+  if (!card) return;
+  keepPosition();
+  if(owner && !(event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)){
+    event.preventDefault();inform('place',undefined,card.dataset.id);return;
+  }
+  if (!hosted) preview(rows.find(row => row.id === card.dataset.id));
+});
+$('close-preview').addEventListener('click',() => $('preview').close());
+for (const dialog of [$('filters'),$('preview')]) {
+  dialog.addEventListener('click',e => {
+    const box = dialog.getBoundingClientRect();
+    if (e.target === dialog && (e.clientX < box.left || e.clientX > box.right || e.clientY < box.top || e.clientY > box.bottom)) dialog.close();
+  });
+}
+$('load-status').hidden = true;
+$('section-head').hidden = false;
+render();
+if (initialY) requestAnimationFrame(() => window.scrollTo(0,initialY));
+}
+function showDirectoryError() {
+  const status = document.getElementById('load-status');
+  status.hidden = false;
+  status.textContent = '地点目录暂未载入。';
+  const button = document.createElement('button');
+  button.className = 'text-action';
+  button.textContent = '重新载入';
+  button.onclick = () => location.reload();
+  status.append(button);
+}
+startDirectory().catch(showDirectoryError);
+</script>
+</body></html>

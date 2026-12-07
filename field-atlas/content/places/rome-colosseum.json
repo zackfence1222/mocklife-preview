@@ -1,0 +1,132 @@
+{
+  "id": "rome-colosseum",
+  "name": "罗马斗兽场",
+  "shortName": "罗马斗兽场",
+  "theme": "世界遗产漫游",
+  "group": "culture",
+  "activity": "culture",
+  "activityLabel": "世界遗产漫游",
+  "interests": ["建筑与城市", "历史与记忆", "世界遗产"],
+  "region": "欧洲 · 意大利",
+  "country": "意大利",
+  "countryCode": "IT",
+  "lat": 41.8902,
+  "lon": 12.4922,
+  "hero": {
+    "url": "./scene-visits/covers/rome-colosseum.webp",
+    "thumb": "./scene-visits/covers/rome-colosseum.webp",
+    "kind": "photograph",
+    "alt": "罗马斗兽场看台侧廊三维实景",
+    "caption": "斗兽场二层看台侧廊与中央竞技场地下木构遗迹",
+    "credit": "Jean-Pol Grandmont & Brian Trepanier (CC BY / CC BY-SA) · MockLife 实景配准",
+    "sourceUrl": "./scene-visits/landmarks/credits.html",
+    "position": "50% 50%"
+  },
+  "playable": true,
+  "storyCount": 1,
+  "intro": "沿弗拉维安圆形剧场上层石拱侧廊缓步向前，穿过凝灰岩与石灰华砌筑的连续拱券，走到护栏边缘俯瞰中央竞技场与地下升降兽笼的砖石隔墙。",
+  "anchors": [
+    {
+      "id": "arcade-west",
+      "name": "二层看台环形侧廊",
+      "lon": 12.4916,
+      "lat": 41.8903,
+      "kind": "culture",
+      "description": "三维漫游起点，石灰华石柱与罗马混凝土筒形拱顶交错投下斜阳。",
+      "sourceUrl": "./scene-visits/landmarks/credits.html",
+      "basis": "三维漫游起点"
+    },
+    {
+      "id": "arena-overlook",
+      "name": "竞技场内侧护栏观景位",
+      "lon": 12.4922,
+      "lat": 41.8902,
+      "kind": "view",
+      "description": "凭栏俯瞰椭圆形中央场地（Hypogeum）及远端多层看台剖面。",
+      "sourceUrl": "./scene-visits/landmarks/credits.html",
+      "basis": "核心观景机位"
+    },
+    {
+      "id": "arch-constantine",
+      "name": "君士坦丁凯旋门",
+      "lon": 12.490667,
+      "lat": 41.889763,
+      "kind": "culture",
+      "description": "毗邻斗兽场西南广场的公元 315 年三拱门纪念碑。",
+      "sourceUrl": "https://www.openstreetmap.org/copyright",
+      "basis": "周边遗产地标"
+    },
+    {
+      "id": "celio-park",
+      "name": "西里欧考古公园",
+      "lon": 12.490833,
+      "lat": 41.887946,
+      "kind": "park",
+      "description": "斗兽场南侧坡地上的古罗马石刻与神庙基址园林。",
+      "sourceUrl": "https://www.openstreetmap.org/copyright",
+      "basis": "周边考古区"
+    }
+  ],
+  "route": {
+    "label": "看台环形石拱侧廊 → 内侧护栏俯瞰点",
+    "kind": "footway",
+    "lengthM": 68,
+    "attribution": "MockLife 斗兽场侧廊实景漫游路线",
+    "sourceUrl": "./scene-visits/landmarks/credits.html",
+    "coordinates": [
+      [12.4916, 41.8903],
+      [12.49185, 41.89026],
+      [12.49205, 41.89022],
+      [12.4922, 41.8902]
+    ]
+  },
+  "guide": {
+    "title": "斗兽场看台侧廊 · 空间观察节点",
+    "caption": "从外环拱廊步入向阳内廊，对照石灰华承重墩、罗马砖补砌与中央地下层。",
+    "nodes": [
+      {
+        "label": "二层看台环形侧廊",
+        "elevation": 24,
+        "value": "石灰华石拱与地面接触阴影",
+        "lat": 41.8903,
+        "lon": 12.4916
+      },
+      {
+        "label": "砖石叠涩过渡跨",
+        "elevation": 24,
+        "value": "古罗马混凝土与红砖修缮痕迹",
+        "lat": 41.89024,
+        "lon": 12.49195
+      },
+      {
+        "label": "竞技场内侧护栏观景位",
+        "elevation": 24,
+        "value": "俯瞰地下层隔墙与对面看台",
+        "lat": 41.8902,
+        "lon": 12.4922
+      }
+    ]
+  },
+  "observations": [
+    {
+      "title": "三种石材的分工",
+      "text": "斗兽场并非单一石料建成：外环主承重柱采用蒂沃利采石场的浅色石灰华（Travertine），径向内墙使用较轻的火山凝灰岩，而高处拱顶则浇筑掺入火山灰的古罗马轻质混凝土。"
+    },
+    {
+      "title": "实拍配准与远景透视还原",
+      "text": "三维场景结合 Brian Trepanier 的场地几何（CC BY 4.0）与 Jean-Pol Grandmont 的现场多角度实拍，在近景保留可自由碰撞漫步的立体石券，并将远处看台实拍按真实相机焦距配准至同一空间。"
+    }
+  ],
+  "facts": [
+    { "label": "始建年代", "value": "公元 70–80 年（弗拉维安王朝）" },
+    { "label": "漫游层标高", "value": "约 24 m（看台二层内侧廊）" },
+    { "label": "建筑长短轴", "value": "189 m × 156 m" },
+    { "label": "网格与碰撞", "value": "Meshopt 压缩 + Three-Mesh-BVH" },
+    { "label": "图像与模型许可", "value": "CC BY 4.0 / CC BY-SA 4.0" }
+  ],
+  "sources": [
+    { "label": "实景漫游素材与摄影配准来源", "url": "./scene-visits/landmarks/credits.html" },
+    { "label": "UNESCO 世界遗产名录 · 罗马历史中心", "url": "https://whc.unesco.org/en/list/91/" }
+  ],
+  "reading": []
+}

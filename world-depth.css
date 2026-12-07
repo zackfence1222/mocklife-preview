@@ -1,0 +1,30 @@
+.world-v7 .world-depth-control{min-width:44px;min-height:44px}
+.world-v7 .atlas-view-tools{gap:4px}
+.world-v7 .atlas-view-tools .regional-perspective{display:none}
+.world-v7[data-tier=regional] .atlas-view-tools .regional-perspective{display:flex}
+.world-v7[data-tier=regional-loading] .world-depth-control{opacity:.5;pointer-events:none}
+.world-regional-layer{position:absolute;inset:0;z-index:1;opacity:0;pointer-events:none;transition:opacity .3s ease}
+.world-regional-layer.is-ready{opacity:1;pointer-events:auto}
+.world-regional-layer:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#03101b7a,transparent 28%,transparent 45%,#04111c4a 63%,#030d17e8 84%,#030c14 100%);z-index:2}
+.world-regional-layer .regional-labels,.world-regional-layer .regional-credit{z-index:3}
+.world-v7[data-tier=regional] #world-globe{visibility:hidden}
+.world-v7 .world-depth-control:disabled{color:#84969b;opacity:.55}
+.world-v7 .regional-point[data-kind] .globe-point-dot{left:50%;top:50%;transform:translate(-50%,-50%)}
+.world-v7 .regional-point.has-label>.globe-point-label{display:block}
+@media(prefers-reduced-motion:reduce){.world-regional-layer{transition:none}}
+
+.world-regional-layer:after{background:linear-gradient(180deg,#03101bd9 0%,#03101b9e 20%,#03101b28 34%,transparent 45%,#04111c4a 63%,#030d17e8 84%,#030c14 100%)}
+.world-regional-layer .regional-credit{font-size:9px;color:#c5d5d4;opacity:1;line-height:1.5}
+.world-depth-transit{position:absolute;z-index:4;left:28px;right:28px;top:42%;pointer-events:none;color:#e4d1a6;text-shadow:0 1px 10px #03111c}
+.world-depth-transit>span{display:block;width:70px;height:1px;background:#d9c18e99;transform-origin:left;animation:depth-transit 1.2s ease-in-out infinite}
+.world-depth-transit>p{margin-top:12px;font-size:12px;letter-spacing:.08em}
+.world-v7[data-tier=regional-loading] .earth-loading{display:none}
+@keyframes depth-transit{0%,100%{transform:scaleX(.25);opacity:.4}50%{transform:scaleX(1);opacity:1}}
+@media(max-width:350px){.world-regional-layer .regional-credit{font-size:9px}.world-depth-transit{left:24px;right:24px}}
+@media(prefers-reduced-motion:reduce){.world-depth-transit>span{animation:none}}
+/* Shade the ground, keeping geographic labels and required credits above it. */
+.world-regional-layer:after{display:none}
+.world-regional-layer .regional-map:after{content:'';position:absolute;inset:0;pointer-events:none;z-index:1;background:linear-gradient(180deg,#03101bd9 0%,#03101b9e 20%,#03101b28 34%,transparent 45%,#04111c4a 63%,#030d17e8 84%,#030c14 100%)}
+.world-regional-layer .regional-credit{color:#d4e1dd;text-shadow:0 1px 3px #000,0 1px 9px #03101b}
+.world-regional-layer .regional-credit{right:100px;max-width:calc(100% - 122px);overflow-wrap:anywhere}
+@media(min-width:800px){.world-regional-layer .regional-credit{max-width:370px}}

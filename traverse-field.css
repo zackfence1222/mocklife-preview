@@ -1,0 +1,31 @@
+.sc-field-tools {
+  position:absolute;z-index:3;right:16px;bottom:max(89px,calc(env(safe-area-inset-bottom) + 82px));
+  display:flex;align-items:flex-end;flex-direction:column;gap:5px;max-width:min(62vw,240px);pointer-events:none;
+}
+.sc-trail:not([data-state=walking]) .sc-field-tools {display:none}
+.sc-field-tools button {
+  min-height:44px;padding:7px 9px;color:#fff2d7;background:transparent;
+  border:0;border-bottom:1px solid #e4dab392;border-radius:0;text-shadow:0 1px 3px #182536,0 0 6px #162631;
+  font:inherit;font-size:13px;pointer-events:auto;
+}
+.sc-field-caption {
+  padding:2px;color:var(--ink);text-shadow:0 1px 3px #172638,0 0 5px #102031;
+  font-size:12px;line-height:1.5;text-align:left;
+}
+.sc-field-tools canvas {width:118px;height:auto;border:1px solid #3d4338;border-radius:1px}
+.sc-field-page {max-height:86%;overflow-y:auto;touch-action:pan-y}
+.sc-field-page h2 {font-size:26px}
+.sc-field-page p {line-height:1.7;max-width:34em}
+.sc-field-page a {display:inline-flex;align-items:center;min-height:44px;color:#dce6da;font-size:12px;margin-bottom:8px}
+@media(max-width:355px) and (max-height:640px) {
+  .sc-field-tools {right:12px;bottom:max(25px,calc(env(safe-area-inset-bottom) + 14px));max-width:57vw}
+  .sc-field-tools canvas {width:96px}
+}
+
+.sc-trail:has(.sc-field-tools:not([hidden])) .cwm-teach {visibility:hidden}
+
+/* Keep active observation exit button cleanly visible and tappable on both touch and desktop */
+.sc-field-tools:not([data-mode=offer]):not([data-mode=sketch]) button {
+  pointer-events:auto;min-height:40px;padding:7px 14px;border-radius:999px;
+  background:rgba(13,16,20,.84);border:1px solid rgba(229,183,118,.38);color:#faf9f6;
+}

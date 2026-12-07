@@ -1,0 +1,229 @@
+/* MockLife v3.0 Optical Ink & Atmospheric Zero-Box Primitives (8 V3* + Bridge) */
+html, body {
+  background: var(--v3-surface-bg);
+  color: var(--v3-ink-1);
+  font-family: var(--v3-font-sans);
+  transition: background 240ms var(--v3-ease-camera-push), color 240ms var(--v3-ease-camera-push);
+}
+.ml-experience-layer { background: var(--v3-cinema-bg); }
+.ml-world-canvas-layer { background: radial-gradient(circle at 50% 42%, #131820 0%, var(--v3-cinema-bg) 78%); }
+
+/* 1. V3ProgressiveVeil — Max 2 Safari-safe GPU blur layers + -webkit-mask-image */
+.v3-progressive-veil {
+  position: absolute; left: 0; right: 0; height: 104px;
+  pointer-events: none; z-index: 4; transform: translateZ(0);
+}
+.v3-progressive-veil, .v3-progressive-veil * { pointer-events: none !important; }
+.v3-progressive-veil.is-top, .v3-progressive-veil[data-position="top"] { top: 0; bottom: auto; }
+.v3-progressive-veil.is-bottom, .v3-progressive-veil[data-position="bottom"] { top: auto; bottom: 0; }
+.v3-progressive-veil > i { position: absolute; inset: 0; display: block; }
+.v3-progressive-veil.is-top > i:nth-child(1),
+.v3-progressive-veil[data-position="top"] > i:nth-child(1) {
+  -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 42%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 42%, transparent 100%);
+}
+.v3-progressive-veil.is-top > i:nth-child(2),
+.v3-progressive-veil[data-position="top"] > i:nth-child(2) {
+  -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 56%);
+  mask-image: linear-gradient(to bottom, #000 0%, transparent 56%);
+  background: linear-gradient(to bottom, rgba(var(--v3-scene-scrim-rgb), 0.38) 0%, transparent 100%);
+}
+.v3-progressive-veil.is-bottom > i:nth-child(1),
+.v3-progressive-veil[data-position="bottom"] > i:nth-child(1) {
+  -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+  -webkit-mask-image: linear-gradient(to top, #000 0%, #000 42%, transparent 100%);
+  mask-image: linear-gradient(to top, #000 0%, #000 42%, transparent 100%);
+}
+.v3-progressive-veil.is-bottom > i:nth-child(2),
+.v3-progressive-veil[data-position="bottom"] > i:nth-child(2) {
+  -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+  -webkit-mask-image: linear-gradient(to top, #000 0%, transparent 56%);
+  mask-image: linear-gradient(to top, #000 0%, transparent 56%);
+  background: linear-gradient(to top, rgba(var(--v3-scene-scrim-rgb), var(--v3-scrim-gain)) 0%, transparent 100%);
+}
+
+/* 2. V3NakedTabRail — Borderless hairline typography rail */
+.v3-naked-tab-rail {
+  position: relative; display: flex; align-items: center; gap: 18px;
+  overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+}
+.v3-naked-tab-rail.has-baseline {
+  width: 100%; flex: 1 1 auto;
+  border-bottom: 1px solid var(--v3-hairline);
+}
+.v3-naked-tab-rail::-webkit-scrollbar { display: none; }
+.v3-naked-tab {
+  position: relative; flex: none; display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  min-width: 44px; min-height: 44px; padding: 0 4px; color: var(--v3-ink-3); font-size: 14px; font-weight: 400; white-space: nowrap;
+  transition: color var(--v3-dur-micro) ease, transform var(--v3-dur-micro) var(--v3-spring-snappy);
+}
+.v3-naked-tab:hover { color: var(--v3-ink-2); }
+.v3-naked-tab:active { transform: scale(0.96); }
+.v3-naked-tab[aria-selected="true"], .v3-naked-tab[aria-pressed="true"], .v3-naked-tab.is-active {
+  color: var(--v3-ink-1); font-weight: 600;
+}
+.v3-naked-tab[aria-selected="true"]::after,
+.v3-naked-tab[aria-pressed="true"]::after,
+.v3-naked-tab.is-active::after {
+  content: ""; position: absolute; left: 50%; bottom: 4px; width: 20px; height: 2px;
+  border-radius: var(--v3-r-pill); background: var(--v3-ink-1); transform: translateX(-50%);
+  transition: transform var(--v3-dur-morph) var(--v3-spring-snappy), opacity var(--v3-dur-micro) ease;
+}
+.v3-naked-tab-rail.has-baseline .v3-naked-tab[aria-selected="true"]::after,
+.v3-naked-tab-rail.has-baseline .v3-naked-tab.is-active::after {
+  bottom: 0;
+}
+
+/* 3. V3LiquidPill — ONLY focal frosted glass control (max 1 per viewport plane) */
+.v3-liquid-pill {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  min-height: 44px; padding: 0 20px; border: 0; border-radius: var(--v3-r-pill);
+  background: var(--v3-glass); color: var(--v3-glass-ink);
+  -webkit-backdrop-filter: var(--v3-glass-filter); backdrop-filter: var(--v3-glass-filter);
+  box-shadow: var(--v3-glass-specular), var(--v3-glass-shadow);
+  font-size: 13.5px; font-weight: 600; letter-spacing: 0.015em; white-space: nowrap;
+  transition: transform var(--v3-dur-micro) var(--v3-spring-snappy), filter var(--v3-dur-micro) ease, opacity var(--v3-dur-micro) ease;
+}
+.v3-liquid-pill.is-portal {
+  background: var(--v3-portal-gradient); color: var(--v3-portal-ink);
+  -webkit-backdrop-filter: none; backdrop-filter: none;
+  box-shadow: var(--v3-portal-rim), var(--v3-portal-shadow);
+}
+.v3-liquid-pill.is-portal:hover:not(:disabled) { filter: brightness(1.03); }
+.v3-liquid-pill.is-portal .v3-liquid-pill-icon { color: var(--v3-signal-bronze); display: inline-flex; }
+.v3-liquid-pill:active:not(:disabled) { transform: scale(0.96); }
+
+/* 4. V3SpatialPortalCard — Borderless 12px media card */
+.v3-spatial-portal-card {
+  position: relative; display: flex; flex-direction: column; border: 0; background: transparent; box-shadow: none;
+  transition: transform var(--v3-dur-micro) var(--v3-spring-snappy);
+}
+.v3-spatial-portal-card:active { transform: scale(0.985); }
+.v3-spatial-portal-media {
+  position: relative; overflow: hidden; border-radius: var(--v3-r-media); background: var(--v3-surface-tonal);
+}
+.v3-spatial-portal-media img, .v3-spatial-portal-media video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.v3-portal-dot {
+  display: inline-block; width: 6px; height: 6px; border-radius: 50%;
+  background: var(--v3-signal-3d); box-shadow: 0 0 8px rgba(229, 183, 118, 0.75);
+}
+
+/* 5. V3OpticalActionGlyph — Naked ink glyph (>=44x44 hit target, zero circles) */
+.v3-optical-action-glyph {
+  display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+  min-width: 44px; min-height: 44px; padding: 0 6px; border: 0; background: transparent;
+  color: var(--v3-ink-2); font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;
+  transition: color var(--v3-dur-micro) ease, transform var(--v3-dur-micro) var(--v3-spring-snappy);
+}
+.v3-optical-action-glyph.is-over-media { color: var(--v3-cinema-ink-1); filter: drop-shadow(0 1px 8px rgba(0, 0, 0, 0.42)); }
+.v3-optical-action-glyph.is-liked, .v3-optical-action-glyph[aria-pressed="true"].is-heart { color: var(--v3-heart); }
+.v3-optical-action-glyph:active:not(:disabled) { transform: scale(0.9); }
+
+/* 6. V3AdaptiveSheet — Polarity-aware fluid spatial sheet (solid optical surface, zero glass-on-glass) */
+.ml-spatial-sheet.v3-adaptive-sheet,
+.ml-spatial-sheet.v3-adaptive-sheet.is-dragging {
+  border: 0; border-radius: var(--v3-r-sheet) var(--v3-r-sheet) 0 0;
+  background: rgba(13, 16, 20, 0.95);
+  -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+  box-shadow: 0 -18px 48px rgba(0, 0, 0, 0.54), inset 0 0.5px 0 rgba(255, 255, 255, 0.16);
+  transition: transform var(--v3-dur-morph) var(--v3-spring-snappy), background var(--v3-dur-morph) ease;
+}
+.ml-spatial-sheet.v3-adaptive-sheet.is-dragging { transition: none; }
+.ml-spatial-sheet.v3-adaptive-sheet[data-detent="peek"] { background: rgba(13, 16, 20, 0.93); }
+.ml-spatial-sheet.v3-adaptive-sheet[data-detent="full"] { background: rgba(12, 15, 19, 0.97); }
+.ml-spatial-sheet.v3-adaptive-sheet[data-polarity="paper"] {
+  background: rgba(252, 251, 248, 0.96); color: var(--v3-paper-ink-1);
+  box-shadow: 0 -14px 40px rgba(20, 22, 25, 0.14), inset 0 0.5px 0 rgba(255, 255, 255, 0.9);
+}
+.ml-spatial-sheet.v3-adaptive-sheet::after {
+  height: calc(var(--ml-tabbar-reserve) + 28px);
+  background: linear-gradient(180deg, rgba(13, 16, 20, 0) 0%, rgba(13, 16, 20, 0.86) 44%, rgba(13, 16, 20, 0.98) 100%);
+}
+.ml-spatial-sheet.v3-adaptive-sheet[data-detent="peek"]::after {
+  opacity: 0;
+}
+.ml-spatial-sheet.v3-adaptive-sheet[data-polarity="paper"]::after {
+  background: linear-gradient(180deg, rgba(252, 251, 248, 0) 0%, rgba(252, 251, 248, 0.90) 48%, rgba(252, 251, 248, 0.98) 100%);
+}
+.ml-spatial-sheet.v3-adaptive-sheet .ml-sheet-grabber-bar { width: 34px; height: 3.5px; background: rgba(250, 249, 246, 0.24); }
+.ml-spatial-sheet.v3-adaptive-sheet[data-polarity="paper"] .ml-sheet-grabber-bar { background: rgba(20, 22, 25, 0.18); }
+@media (min-width: 820px) {
+  .ml-spatial-sheet.v3-adaptive-sheet {
+    border: 0; border-radius: var(--v3-r-sheet); background: rgba(13, 16, 20, 0.94) !important;
+    box-shadow: 0 22px 60px rgba(0, 0, 0, 0.52), inset 0 0.5px 0 rgba(255, 255, 255, 0.14), 0 0 0 0.5px rgba(255, 255, 255, 0.08);
+  }
+  .ml-spatial-sheet.v3-adaptive-sheet::after {
+    height: 36px; opacity: 1;
+    background: linear-gradient(180deg, rgba(13, 16, 20, 0) 0%, rgba(13, 16, 20, 0.96) 100%);
+  }
+}
+
+/* 7. V3ViewfinderHUD — Silent optical viewfinder with 2.5s auto-recede */
+.v3-viewfinder-hud {
+  position: absolute; inset: 0; pointer-events: none; z-index: 8;
+  transition: opacity var(--v3-dur-morph) var(--v3-ease-chrome-out);
+}
+.v3-viewfinder-hud.is-idle { opacity: 0.24; }
+.v3-viewfinder-hud .v3-hud-interactive, .v3-viewfinder-hud button { pointer-events: auto; }
+
+/* 8. V3EtchedMetaLine — 11px SF Mono hairline telemetry */
+.v3-etched-meta-line {
+  display: inline-flex; align-items: center; flex-wrap: wrap; gap: 5px;
+  font: var(--v3-type-etched); font-variant-numeric: tabular-nums; letter-spacing: 0.03em; color: var(--v3-ink-3);
+}
+.v3-etched-meta-line.is-over-media { color: var(--v3-cinema-ink-2); text-shadow: 0 1px 6px rgba(0, 0, 0, 0.48); }
+.v3-etched-sep { opacity: 0.52; }
+
+/* Optical Exposure-Ramp Bridge & Portal Stage */
+.v3-exposure-vignette {
+  position: fixed; inset: 0; z-index: 14; pointer-events: none; opacity: 0;
+  background: radial-gradient(circle at 50% 48%, rgba(10, 12, 15, 0) 26%, rgba(10, 12, 15, 0.92) 100%);
+  transition: opacity 240ms var(--v3-ease-camera-push);
+}
+.v3-exposure-vignette.is-active { opacity: 1; }
+.v3-portal-stage {
+  position: fixed; inset: 0; z-index: 15; pointer-events: none;
+  contain: layout style; overflow: hidden; will-change: transform, opacity;
+}
+.v3-portal-stage > .v3-portal-media { width: 100%; height: 100%; object-fit: cover; will-change: transform, filter, opacity; }
+
+/* Slimmed 52px Tactile Liquid-Glass Floating Tab Bar */
+.ml-tabbar.v3-tabbar {
+  width: min(268px, calc(100vw - 32px)); height: var(--v3-tabbar-height); bottom: var(--v3-tabbar-offset);
+  padding: 4px; border: 0; border-radius: var(--v3-r-pill); background: var(--v3-glass);
+  -webkit-backdrop-filter: var(--v3-glass-filter); backdrop-filter: var(--v3-glass-filter);
+  box-shadow: var(--v3-glass-specular), var(--v3-glass-shadow);
+}
+.ml-tabbar.v3-tabbar .ml-tabbar-glider {
+  top: 4px; bottom: 4px; left: 4px; width: calc((100% - 8px) / 3);
+  background: var(--v3-glass-active-wash);
+  box-shadow: inset 0 0.5px 0 rgba(255, 255, 255, 0.22), 0 2px 10px rgba(0, 0, 0, 0.24);
+  transition: transform 280ms var(--v3-spring-snappy), background 200ms ease;
+}
+[data-polarity="paper"]:not([data-theme="nocturne"]) .ml-tabbar.v3-tabbar .ml-tabbar-glider {
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(20, 22, 25, 0.09), 0 0 0 0.5px rgba(20, 22, 25, 0.05);
+}
+.ml-tabbar.v3-tabbar .ml-tabbar-btn {
+  min-height: 44px; gap: 2px; color: var(--v3-ink-3); font-size: 10.5px; font-weight: 500; letter-spacing: 0.03em;
+}
+.ml-tabbar.v3-tabbar .ml-tabbar-btn svg { width: 17px; height: 17px; transition: color 180ms ease; }
+.ml-tabbar.v3-tabbar .ml-tabbar-btn:hover { color: var(--v3-ink-2); }
+.ml-tabbar.v3-tabbar .ml-tabbar-btn[aria-current="page"] { color: var(--v3-ink-1); font-weight: 600; }
+[data-polarity="paper"]:not([data-theme="nocturne"]) .ml-tabbar.v3-tabbar .ml-tabbar-btn[aria-current="page"] svg {
+  color: var(--v3-signal-bronze);
+}
+[data-polarity="cinema"] .ml-tabbar.v3-tabbar .ml-tabbar-btn[aria-current="page"] svg,
+[data-theme="nocturne"] .ml-tabbar.v3-tabbar .ml-tabbar-btn[aria-current="page"] svg {
+  color: var(--v3-signal-3d);
+}
+
+/* Fullscreen overlay background isolation (preserves scrollTop while blocking background hit/focus leaks) */
+body.v3-overlay-note-open .ml-story-surface,
+body.v3-overlay-note-open .ml-tabbar { visibility: hidden; pointer-events: none; }
+body.v3-overlay-atelier-open .ml-profile-surface,
+body.v3-overlay-atelier-open .ml-story-surface,
+body.v3-overlay-atelier-open .ml-spatial-sheet,
+body.v3-overlay-atelier-open .ml-tabbar { visibility: hidden; pointer-events: none; }

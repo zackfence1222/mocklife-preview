@@ -1,0 +1,257 @@
+// Place pins, walking labels and documentary covers share a stable field id.
+// Source routes own the measured lengths. Wind is a scene preset in m/s.
+const countries = {
+  FR: ['法国', 'europe', '欧洲'], US: ['美国', 'north-america', '北美洲'],
+  NA: ['纳米比亚', 'africa', '非洲'], IS: ['冰岛', 'europe', '欧洲'],
+  PT: ['葡萄牙', 'europe', '欧洲'], CH: ['瑞士', 'europe', '欧洲'],
+  NZ: ['新西兰', 'oceania', '大洋洲'],
+};
+
+const places = {
+  birhakeim: {
+    name: '比尔哈凯姆桥', short: '塞纳河上的铁桥', area: '巴黎', walkArea: '比尔哈凯姆桥',
+    english: 'Pont de Bir-Hakeim', country: 'FR', region: '法兰西岛', activity: 'citywalk',
+    start: '塞纳河左岸', end: '帕西桥头', lat: 48.856745, lon: 2.286700,
+    invitation: '顺着桥柱走，到河心转身，从塞纳河上看埃菲尔铁塔。',
+    about: '河心的天鹅岛托着这座双层桥。行人从下层过河，巴黎地铁在头顶穿行。今天的桥建于 1903 至 1906 年，当时叫帕西桥。',
+    dataNote: '桥柱、高架和铁塔以地理位置和建筑外形为依据建模。封面拍摄的是塞纳河上的双层桥身。',
+    source: 'https://www.paris.fr/pages/le-pont-bir-hakeim-retrouve-une-seconde-jeunesse-cet-ete-8169',
+    aliases: ['Paris', 'Bir-Hakeim', 'Bir Hakeim', 'Pont de Passy', '桥下', '埃菲尔铁塔', '巴黎', '塞纳河'],
+    surface: 'paving', wind: 2, tint: '#d4b998', vista: {label: '看埃菲尔铁塔', yaw: 2.095, pitch: .16, target: [2.29450, 48.85837]},
+  },
+  crissy: {
+    name: '克里西海滨步道', short: '走向鱼雷码头', area: '旧金山', walkArea: '克里西海岸',
+    english: 'Crissy Field · Torpedo Wharf', country: 'US', region: '加利福尼亚州', activity: 'hiking',
+    start: '西段海滨步道', end: '鱼雷码头入口', lat: 37.808467, lon: -122.470649,
+    invitation: '沿海湾向西走，到鱼雷码头望向金门大桥的红色桥塔。',
+    about: '金门海峡把旧金山湾接到太平洋。克里西海滨步道西段贴着湾岸，尽头的 L 形鱼雷码头如今是公共钓鱼栈桥，桥根紧邻 Warming Hut 小屋。',
+    dataNote: '路线依据美国国家公园管理局步道中线。水面、桥塔、码头与海岸植物为场景模拟。',
+    source: 'https://www.nps.gov/thingstodo/torpedo-wharf-fishing.htm',
+    factSources: ['https://www.nps.gov/places/000/17-enjoying-crissy-field.htm', 'https://www.nps.gov/goga/learn/photosmultimedia/now-and-then-fort-point.htm'],
+    aliases: ['Crissy Field', 'Torpedo Wharf', 'Golden Gate', 'Presidio', 'San Francisco', '旧金山', '金门大桥', '克里西', '鱼雷码头'],
+    surface: 'gravel', wind: 4, tint: '#acc9c6', vista: {label: '看金门大桥', yaw: -2.624, pitch: .035, target: [-122.47839, 37.81993]},
+  },
+  lowerfalls: {
+    name: '优胜美地下瀑布', short: '下瀑布溪桥', area: '优胜美地国家公园', walkArea: '下瀑布步道',
+    english: 'Lower Yosemite Fall Trail', country: 'US', region: '加利福尼亚州', activity: 'hiking',
+    start: '南侧林径', end: '瀑布溪桥', lat: 37.749859, lon: -119.595803,
+    invitation: '沿林径走到溪桥旁，抬头寻找岩壁上落下的白练。',
+    about: '优胜美地瀑布分成几段，最低的一段从花岗岩壁上落下约 98 米。木桥跨过崖脚的优胜美地溪。春末水量大时桥边会飘来水雾，夏末瀑布却常会断流。',
+    dataNote: '路线依据美国国家公园管理局步道中线。水流、溪岸和林木为模拟，水量不随现实季节更新。',
+    source: 'https://www.nps.gov/yose/planyourvisit/lowerfalltrail.htm',
+    aliases: ['Yosemite Falls', 'Lower Yosemite Fall', 'Yosemite Creek', '优胜美地', '约塞米蒂', '约塞米蒂瀑布', '瀑布溪桥'],
+    surface: 'paving', wind: 1.5, tint: '#adbfaa', vista: {label: '看下瀑布', yaw: -3.004, pitch: .18, target: [-119.59655, 37.75131]},
+  },
+  muirwoods: {
+    name: '缪尔红杉林', short: '大教堂林径', area: '缪尔森林国家纪念地', walkArea: '红杉溪',
+    english: 'Redwood Creek Trail · Cathedral Grove', country: 'US', region: '加利福尼亚州', activity: 'hiking',
+    start: '三号桥林径', end: '大教堂林地', lat: 37.898408, lon: -122.575942,
+    invitation: '循着红杉溪走进林间，在巨大的红杉脚下仰望树冠。',
+    about: '主步道沿红杉溪穿过古老的海岸红杉林。在名为“大教堂”的这片林地，1945 年参加旧金山会议的各国代表曾聚在树下，纪念富兰克林·罗斯福。',
+    dataNote: '路线依据美国国家公园管理局步道中线。单株树、树冠和溪面依林地特征布置。',
+    source: 'https://www.nps.gov/muwo/planyourvisit/brochure-audio-description.htm',
+    factSources: ['https://www.nps.gov/articles/the-united-nations-memorial-service-at-muir-woods.htm'],
+    aliases: ['Muir Woods', 'Cathedral Grove', 'Redwood Creek', '红杉林', '缪尔', '穆尔森林', '大教堂林地'],
+    surface: 'boardwalk', wind: 1, tint: '#a7b397', vista: {label: '仰看红杉树冠', yaw: -1.57, pitch: .82},
+  },
+  dune45: {
+    name: '45 号沙丘', short: '红沙脊线', area: '纳米布沙海', walkArea: '45 号沙丘',
+    english: 'Dune 45', country: 'NA', region: '哈达普区', activity: 'hiking',
+    start: '北侧沙脊下段', end: '沙脊高处', lat: -24.729516, lon: 15.471920,
+    invitation: '沿红沙脊往上走，看两侧的沙坡怎样分开光与影。',
+    about: '这是纳米布沙海东缘的一座星形沙丘。来自不同方向的风堆起几条沙脊，它们在高处汇合。在地面看，向阳坡与背光坡之间像划出了一道弯曲的线。',
+    dataNote: '步行段按沙脊走势制作。风会改变现实中的沙脊，场景中的沙纹、坡面和风属于模拟。',
+    source: 'https://science.nasa.gov/earth/earth-observatory/namib-sand-sea-149130/',
+    aliases: ['Dune 45', 'Sossusvlei', 'Sesriem', 'Namib', '纳米布', '索苏斯弗雷', '四十五号沙丘', '45号沙丘'],
+    surface: 'sand', wind: 3.5, tint: '#d99b70', vista: {label: '看红沙脊', yaw: .163, pitch: .10},
+  },
+  whitesands: {
+    name: '白沙丘间栈道', short: '石膏沙丘栈道', area: '白沙国家公园', walkArea: '白沙栈道',
+    english: 'Interdune Boardwalk', country: 'US', region: '新墨西哥州', activity: 'hiking',
+    start: '栈道南口', end: '观景平台', lat: 32.796100, lon: -106.238158,
+    invitation: '沿架空栈道穿过白色沙丘，到平台回看沙间长出的草丛。',
+    about: '这里的白沙主要由石膏晶粒组成。栈道从沙丘之间的低地架起，让人贴近生长在沙中的植物，脚步又不会踩上脆弱的地表。途中有一座遮阳棚。',
+    dataNote: '路线依据美国国家公园管理局栈道中线。栏杆、棚架、沙面与植被为模拟。',
+    source: 'https://www.nps.gov/thingstodo/hiking-interdune-boardwalk.htm',
+    aliases: ['White Sands', 'Interdune Boardwalk', '新墨西哥', '白沙', '石膏沙丘', '丘间栈道'],
+    surface: 'boardwalk', wind: 2.8, tint: '#d7d4b9', vista: {label: '望白色沙丘', yaw: 2.80, pitch: .015},
+  },
+  thingvellir: {
+    name: '辛格韦德利裂谷', short: '阿尔曼纳峡谷步道', area: '辛格韦德利国家公园', walkArea: '阿尔曼纳峡谷',
+    english: 'Almannagjá · Þingvellir', country: 'IS', region: '冰岛南部', activity: 'hiking',
+    start: '哈基德观景台', end: '法律岩南侧', lat: 64.259342, lon: -21.122553,
+    invitation: '沿黑色岩壁之间的路缓行，回望两侧参差的崖顶。',
+    about: '阿尔曼纳峡谷位于辛格韦德利裂谷带的西缘。西壁比东侧地面高，岩壁间留出了通道。几个世纪以来，人们曾沿这些道路前往辛格韦德利参加议会。',
+    dataNote: '观景对象是地表断崖。近处岩壁、碎石和步道表面依裂谷的形貌建模。',
+    source: 'https://www.thingvellir.is/fraedsla/oernefni/a/almannagja/',
+    aliases: ['Thingvellir', 'Þingvellir', 'Almannagjá', 'Almannagja', '冰岛裂谷', '辛格维利尔', '辛格韦德利'],
+    surface: 'gravel', wind: 3, tint: '#acb49e', vista: {label: '看裂谷西壁', yaw: -1.31, pitch: .27, target: [-21.1236996,64.2591993,125.5]},
+  },
+  saolourenco: {
+    name: '圣洛伦索海岬', short: '火山海岬步道', area: '马德拉岛', walkArea: '圣洛伦索海岬',
+    english: 'Vereda da Ponta de São Lourenço · PR 8', country: 'PT', region: '马德拉自治区', activity: 'hiking',
+    start: '阿布拉湾入口', end: '前段岬肩', lat: 32.746706, lon: -16.698302,
+    invitation: '从阿布拉湾的山径走向岬脊，看大西洋伸进火山岩岸。',
+    about: '圣洛伦索半岛伸向马德拉岛东端。这里的玄武岩来自火山，半干旱的气候和常吹的北风使植被低矮。在 PR 8 的开头，行走视线便能越过坡背落到大西洋上。',
+    dataNote: '本段取 PR 8 靠近阿布拉湾的一截。地表细节、海面和低矮植被为模拟。',
+    source: 'https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-8-vereda-da-ponta-de-sao-lourenco/',
+    aliases: ['Madeira', 'Machico', 'Ponta de São Lourenço', 'Sao Lourenco', 'Baía d’Abra', 'PR8', 'PR 8', '马德拉', '圣洛伦索'],
+    surface: 'soil', wind: 4.5, tint: '#c99e78', vista: {label: '望大西洋海岬', yaw: 1.76, pitch: -.035},
+  },
+  riffelsee: {
+    name: '里费尔湖', short: '湖岸望马特洪峰', area: '采尔马特', walkArea: '里费尔湖岸',
+    english: 'Riffelsee · Zermatt', country: 'CH', region: '瓦莱州', activity: 'hiking',
+    start: '罗滕博登下方', end: '里费尔湖东岸', lat: 45.983279, lon: 7.762774,
+    invitation: '沿湖边的小径换一个角度，看马特洪峰从水面上方升起。',
+    about: '里费尔湖位于采尔马特上方，海拔约 2,757 米。湖岸西望正对马特洪峰。无风时水面可以映出峰尖，风一起，山仍在原处，倒影却会散开。',
+    dataNote: '湖面、岩块和近岸植被为模拟。封面记录的是一次平静水面上的倒影。',
+    source: 'https://zermatt.swiss/en/p/riffelsee-01tVj000005DnxqIAC',
+    aliases: ['Riffelsee', 'Riffelseeweg', 'Matterhorn', 'Zermatt', '里费尔湖', '利菲尔湖', '马特洪峰', '采尔马特'],
+    surface: 'soil', wind: 1.4, tint: '#b8c9ca', vista: {label: '看马特洪峰', yaw: -1.469, pitch: .032, target: [7.65861, 45.97639]},
+  },
+  milford: {
+    name: '米尔福德峡湾', short: '峡湾岸边步道', area: '峡湾国家公园', walkArea: '米尔福德岸边',
+    english: 'Milford Foreshore Walk · Piopiotahi', country: 'NZ', region: '南地大区', activity: 'hiking',
+    start: '岸边林径', end: '北侧潮岸', lat: -44.670398, lon: 167.922359,
+    invitation: '从山毛榉林边走到潮滩，隔着峡湾寻找米特峰尖顶。',
+    about: '从皮奥皮奥塔希的海岸步道，可以穿过山毛榉林，走到沙质潮间带。隔着峡湾望去，米特峰从海面拔起约 1,692 米，尖顶和两侧的山壁勾出峡湾的轮廓。',
+    dataNote: '这段位于峡湾内端的岸边。林木、潮间带和水面为模拟，潮位不随现实潮汐更新。',
+    source: 'https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-foreshore-walk/',
+    factSources: ['https://www.doc.govt.nz/milfordroad'],
+    aliases: ['Milford Sound', 'Piopiotahi', 'Milford Foreshore Walk', 'Mitre Peak', 'Fiordland', '米尔福德', '峡湾', '麦特峰', '米特峰'],
+    surface: 'gravel', wind: 2, tint: '#aabdb0', vista: {label: '看米特峰', yaw: -2.241, pitch: .055, target: [167.85624, -44.63288]},
+  },
+};
+
+// Generated by tools/ten-editorial/build_covers.py from the public photo credits.
+// BEGIN GENERATED COVERS
+const photos = {
+  "birhakeim": {
+    "subject": "比尔哈凯姆桥上成排的铁柱和跨过塞纳河的桥拱",
+    "author": "Jerome Bon",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pont_de_Bir-Hakeim,_Paris_October_19,_2008.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "position": "81% 50%",
+    "path": "./assets/national-trails/covers/birhakeim-thumb.webp",
+    "largePath": "./assets/national-trails/covers/birhakeim.webp",
+    "width": 464,
+    "height": 368
+  },
+  "crissy": {
+    "subject": "鱼雷码头背后的金门大桥桥塔",
+    "author": "Ryan Flores",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Bridge,_Tunnel,_and_Pier_Meet_in_the_San_Francisco_Bay.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "position": "33% 52%",
+    "path": "./assets/national-trails/covers/crissy-thumb.webp",
+    "largePath": "./assets/national-trails/covers/crissy.webp",
+    "width": 464,
+    "height": 253
+  },
+  "lowerfalls": {
+    "subject": "从步行桥近看下优胜美地瀑布和花岗岩溪床",
+    "author": "Steveshelokhonov",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lower_Yosemite_Fall_as_viewed_from_the_bridge_20220523_170443_HDR.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "position": "50% 38%",
+    "path": "./assets/national-trails/covers/lowerfalls-thumb.webp",
+    "largePath": "./assets/national-trails/covers/lowerfalls.webp",
+    "width": 360,
+    "height": 281
+  },
+  "muirwoods": {
+    "subject": "缪尔森林大教堂林地的步道和海岸红杉",
+    "author": "Nagarjun",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cathedral_grove.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "position": "34% 60%",
+    "path": "./assets/national-trails/covers/muirwoods-thumb.webp",
+    "largePath": "./assets/national-trails/covers/muirwoods.webp",
+    "width": 310,
+    "height": 288
+  },
+  "dune45": {
+    "subject": "晨光下 45 号沙丘弯曲的主脊",
+    "author": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:006_Dune_45_in_Sossusvlei_at_sunrise_Photo_by_Giles_Laurent.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "position": "51% 42%",
+    "path": "./assets/national-trails/covers/dune45-thumb.webp",
+    "largePath": "./assets/national-trails/covers/dune45.webp",
+    "width": 464,
+    "height": 285
+  },
+  "whitesands": {
+    "subject": "白沙国家公园石膏沙丘间的架空栈道",
+    "author": "Dana Robbins / NPS",
+    "license": "Public domain",
+    "sourceUrl": "https://www.nps.gov/npgallery/AssetDetail/20e3c7da-c96a-4162-a576-040f991400d4",
+    "licenseUrl": "https://www.nps.gov/npgallery/AssetDetail/20e3c7da-c96a-4162-a576-040f991400d4",
+    "position": "50% 46%",
+    "path": "./assets/national-trails/covers/whitesands-thumb.webp",
+    "largePath": "./assets/national-trails/covers/whitesands.webp",
+    "width": 464,
+    "height": 340
+  },
+  "thingvellir": {
+    "subject": "阿尔曼纳峡谷里的步道和两侧熔岩崖壁",
+    "author": "Mickaël Delcey (Silverkey)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Almannagj%C3%A1_rainy.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "position": "48% 54%",
+    "path": "./assets/national-trails/covers/thingvellir-thumb.webp",
+    "largePath": "./assets/national-trails/covers/thingvellir.webp",
+    "width": 464,
+    "height": 297
+  },
+  "saolourenco": {
+    "subject": "从阿布拉湾步道望向圣洛伦索海岬",
+    "author": "Simo Räsänen",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ponta_de_S%C3%A3o_Louren%C3%A7o_at_Baia_da_Abra_in_Machico,_Madeira,_Portugal,_2023_May.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "position": "44% 55%",
+    "path": "./assets/national-trails/covers/saolourenco-thumb.webp",
+    "largePath": "./assets/national-trails/covers/saolourenco.webp",
+    "width": 464,
+    "height": 291
+  },
+  "riffelsee": {
+    "subject": "里费尔湖面映出的马特洪峰",
+    "author": "Dirk Beyer",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matterhorn_Riffelsee_2005-06-11.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "position": "50% 51%",
+    "path": "./assets/national-trails/covers/riffelsee-thumb.webp",
+    "largePath": "./assets/national-trails/covers/riffelsee.webp",
+    "width": 464,
+    "height": 351
+  },
+  "milford": {
+    "subject": "从潮岸望向麦特峰和米尔福德峡湾",
+    "author": "Pavel Špindler",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milford_Sound_-_Mitre_Peak_-_panoramio.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "position": "52% 46%",
+    "path": "./assets/national-trails/covers/milford-thumb.webp",
+    "largePath": "./assets/national-trails/covers/milford.webp",
+    "width": 410,
+    "height": 309
+  }
+};
+// END GENERATED COVERS
+
+export const TEN_TRAILS = Object.freeze(Object.fromEntries(Object.entries(places).map(([id, place]) => {
+  const [countryName, continent, continentName] = countries[place.country];
+  const cover = photos[id];
+  return [id, {...place, countryName, continent, continentName, cover, subject: cover.subject,
+    focus: cover.position, thumbHeight: cover.height}];
+})));

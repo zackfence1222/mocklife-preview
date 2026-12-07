@@ -1,0 +1,157 @@
+/* Play HUD: two quiet header lines, one action cue, and the scene in between.
+   Context remains next to the gesture surface (XAG 114); fewer labels permit
+   readable mobile type rather than scaling the whole HUD down (XAG 101). */
+.immersive-play.field-play{position:relative;isolation:isolate;display:block;height:100dvh;min-height:0;max-width:none;overflow:hidden;background:#091922;box-shadow:none}
+.immersive-play.field-play .scene-wrap{position:absolute;inset:0;width:100%;height:100%;min-height:0!important;margin:0;z-index:0;flex:none}
+.immersive-play.field-play .scene-wrap:after{background:linear-gradient(180deg,#06141db8, #06141d52 96px,transparent 180px,transparent 64%,#06141d20);z-index:1;pointer-events:none}
+.immersive-play.field-play .play-top{position:absolute;top:env(safe-area-inset-top);right:12px;z-index:6;display:flex;align-items:center;justify-content:flex-end;padding:8px 0;min-height:60px;background:none}
+.immersive-play.field-play .journey-menu-trigger{width:44px;min-width:44px;height:44px;min-height:44px;padding:12px;background:#0b202540;border:1px solid #dce9db24;border-radius:50%;color:#f0eee0}
+.immersive-play.field-play .scene-caption{position:absolute;top:calc(20px + env(safe-area-inset-top));left:20px;right:140px;bottom:auto;margin:0;text-shadow:0 1px 8px #071922;z-index:4}
+.immersive-play.field-play .scene-caption h2{font:400 18px/1.4 'Songti SC','STSong',serif;letter-spacing:.04em;color:#f1f0e4;white-space:nowrap}
+.immersive-play.field-play .scene-topline{position:absolute;top:calc(8px + env(safe-area-inset-top));left:auto;right:68px;z-index:5;display:flex;justify-content:flex-end;gap:0}
+.immersive-play.field-play .scene-clock{display:flex;align-items:center;justify-content:center;min-width:60px;min-height:44px;padding:0 4px;background:none;border:0;border-radius:0;backdrop-filter:none;text-align:right}
+.immersive-play.field-play .scene-clock strong{font-size:15px;font-weight:400;line-height:1.4;color:#e9dbb9;font-variant-numeric:tabular-nums;text-shadow:0 1px 8px #071922}
+.immersive-play.field-play .hud{position:absolute;top:calc(56px + env(safe-area-inset-top));left:20px;right:20px;z-index:5;display:flex;align-items:center;gap:20px;padding:0;background:none}
+.immersive-play.field-play .metric{position:relative;display:flex;align-items:center;gap:6px;min-height:44px;min-width:64px;padding:0 0 8px;background:none;text-align:left;color:#f0eee0;text-shadow:0 1px 3px #05151e,0 0 8px #05151e}
+.immersive-play.field-play .metric small{font-size:12px;line-height:1.5;color:#d1dfda;white-space:nowrap}
+.immersive-play.field-play .metric strong{font-size:16px;font-weight:500;line-height:1.5;font-variant-numeric:tabular-nums;white-space:nowrap}
+.immersive-play.field-play .metric .track{position:absolute;bottom:8px;left:0;width:100%;height:2px;margin:0;background:#d7e5da40;opacity:.8}
+.immersive-play.field-play .metric .track>span{background:#d2e0cf}
+.immersive-play.field-play .metric .warning{color:#ffd0a4}
+.immersive-play.field-play .metric-warning .track>span{background:#ffc68f}
+.immersive-play.field-play .metric-warning:after{content:'!';font-size:12px;color:#ffd0a4}
+/* Progress, weather, provenance and the full rule copy are available in the
+   paused journey tools. None competes with the current action on the scene. */
+.immersive-play.field-play .scene-caption p,.immersive-play.field-play .scene-badge,.immersive-play.field-play .scene-progress,.immersive-play.field-play .scene-clock span,.immersive-play.field-play .weather,.immersive-play.field-play .scene-source{display:none}
+.immersive-play.field-play .play-bottom{position:absolute;left:0;right:0;bottom:0;z-index:4;display:flex;flex-direction:column;align-items:stretch;gap:0;max-width:none;min-height:0;padding:32px 20px calc(20px + env(safe-area-inset-bottom));background:linear-gradient(180deg,transparent,#06141d55 28%,#06141db0);overflow:visible;pointer-events:none;border:0}
+.immersive-play.field-play .play-bottom>*{pointer-events:auto;max-width:480px;width:100%;margin-inline:auto}
+.immersive-play.field-play .instruction{order:6;margin:8px auto 0;text-align:center;min-height:24px;color:#f1eedc}
+.immersive-play.field-play .instruction>strong,.immersive-play.field-play .instruction>#instruction-sub,.immersive-play.field-play #control-pad .pad-title,.immersive-play.field-play #control-pad .pad-sub,.immersive-play.field-play #control-pad .pad-left,.immersive-play.field-play #control-pad .pad-right{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.immersive-play.field-play .instruction .current-cue{display:block;font-size:14px;font-weight:400;line-height:1.6;color:#f1eedc;text-shadow:0 1px 8px #071922}
+.immersive-play.field-play .failure-note{order:0;margin:0 auto 8px;padding:0;max-height:none;overflow:visible;background:none;border:0;border-radius:0;color:#d4ddd4;font-size:12px;line-height:1.6;text-align:left}
+.immersive-play.field-play .feedback-summary{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;padding:8px 0;border:0;background:none;color:#d4ddd4;font:inherit;text-align:left;text-shadow:0 1px 4px #06141d}
+.immersive-play.field-play .feedback-summary>span:last-child{flex:none;white-space:nowrap;color:#e8d6ac}
+
+.immersive-play.field-play #local-meter{order:1;display:block;margin:0 auto 12px;max-width:240px}
+.immersive-play.field-play #local-meter:empty,.immersive-play.field-play #local-meter.wall-idle,.immersive-play.field-play[data-return-only=true] #local-meter,.immersive-play.field-play[data-intent=choose-posture] #local-meter,.immersive-play.field-play[data-intent=recover] #local-meter{display:none}
+.immersive-play.field-play .bridge-footing{display:none}
+.immersive-play.field-play .gauge{margin:0}
+.immersive-play.field-play .gauge .rail{height:4px;border-radius:4px;background:linear-gradient(90deg,#dbac8066,#cfddcf33 28%,#cfddcf33 72%,#dbac8066)}
+.immersive-play.field-play .gauge .safe{top:0;bottom:0;border:0;border-radius:4px;background:#b9d6a5b8}
+.immersive-play.field-play .gauge .safe:after{border-color:#e7e5c777}
+.immersive-play.field-play .gauge .needle{top:-4px;bottom:-4px;width:3px;border-radius:3px;box-shadow:0 0 5px #e4c59755;background:#f2d4a0}
+.immersive-play.field-play .gauge .row{display:none}
+.immersive-play.field-play .action-meter{padding:4px 8px;border-radius:4px;background:#0c25318a;text-shadow:0 1px 3px #06141d;display:flex;align-items:center;gap:12px;margin:0;font-size:12px;line-height:1.5;color:#d6e1d8}
+.immersive-play.field-play .action-meter strong{font-size:12px;min-width:40px;font-weight:400;font-variant-numeric:tabular-nums}
+.immersive-play.field-play .action-meter .mini-progress{height:3px;margin:0;background:#bed0ce40}
+.immersive-play.field-play .mini-progress{height:3px;margin:0;background:#bed0ce40;border-radius:2px}
+.immersive-play.field-play .mini-progress>span{background:#dbc89d}
+.immersive-play.field-play .wall-action-meter>span,.immersive-play.field-play .wall-action-meter>strong{display:none}
+.immersive-play.field-play .wall-action-meter>.mini-progress{height:3px}
+.immersive-play.field-play #ridge-postures{order:2;display:flex;justify-content:center;gap:4px;width:auto;max-width:100%;margin:0 auto 4px;padding:2px;border:1px solid #d4ded32b;border-radius:24px;background:#0b202550}
+.immersive-play.field-play #ridge-postures.hidden{display:none}
+.immersive-play.field-play #ridge-postures button{position:relative;display:flex;align-items:center;justify-content:center;min-width:108px;min-height:44px;height:44px;padding:0 16px;border:0;border-radius:22px;background:none;box-shadow:none;color:#c3d2cf;opacity:1;touch-action:manipulation}
+.immersive-play.field-play #ridge-postures button strong{font-size:13px;font-weight:400;line-height:1.5}
+.immersive-play.field-play #ridge-postures button[aria-pressed=true]{color:#f0dfb8;background:#e3d2ac18;box-shadow:inset 0 0 0 1px #d5c39850}
+.immersive-play.field-play #ridge-postures button:disabled{opacity:.6}
+.immersive-play.field-play #outlook{order:3;display:block;max-width:480px;margin:0 auto 8px;padding:0;background:none;border:0;border-radius:0;color:#d0ded8}
+.immersive-play.field-play #outlook.hidden{display:none}
+.immersive-play.field-play #outlook .ridge-budget-summary{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:44px;padding:4px 0;border:0;background:none;color:#d0ded8;font-size:12px;line-height:1.5}
+.immersive-play.field-play #outlook .ridge-budget-summary strong{font-size:12px;font-weight:400;white-space:nowrap;color:#e4d7b7}
+.immersive-play.field-play #outlook.warning .ridge-budget-summary{color:#ffd0a4}
+.immersive-play.field-play #outlook.warning .ridge-budget-summary strong{color:#ffd0a4}
+.immersive-play.field-play #outlook.warning{border-left:2px solid #e3b489;background:#17252bb8;padding-inline:8px}
+.immersive-play.field-play #outlook .row{justify-content:center;gap:12px;font-size:12px}
+.immersive-play.field-play #outlook small{display:block;font-size:12px;line-height:1.5;color:#d0ded8;text-align:center}
+.immersive-play.field-play #control-pad{order:5;position:relative;display:block;width:100%;max-width:480px;min-height:72px;height:72px;padding:0;margin:0 auto;border:0!important;border-radius:0;background:transparent!important;box-shadow:none!important;overflow:visible;color:#e8e4d0;touch-action:none}
+.immersive-play.field-play #control-pad:before{content:'';position:absolute;top:4px;left:calc(50% - 28px);width:56px;height:56px;border:1px solid #e1d8b59c;border-radius:50%;background:#d2d9c70a;transform:none;box-shadow:inset 0 0 16px #d1d8c508;transition:transform 180ms ease,border-color 180ms ease,box-shadow 180ms ease;pointer-events:none}
+.immersive-play.field-play #control-pad:after{content:'';position:absolute;top:29px;left:calc(50% - 3px);width:6px;height:6px;border-radius:50%;background:#e5dbb8;opacity:.9;pointer-events:none}
+.immersive-play.field-play #control-pad .thumb{position:absolute;top:23px;left:calc(50% - 9px);width:18px;height:18px;border:1px solid #f2dca7;border-radius:50%;background:#eadbb519;opacity:0;transition:opacity 120ms;pointer-events:none}
+.immersive-play.field-play #control-pad .wall-gesture{display:none}
+.immersive-play.field-play #control-pad.climb:before{top:4px;left:calc(50% - 84px);width:168px;height:56px;border:1px solid #dddbbd70;border-radius:12px;background:#16303a55;box-shadow:none}
+.immersive-play.field-play #control-pad.climb:after,.immersive-play.field-play #control-pad.climb .thumb{display:none}
+.immersive-play.field-play #control-pad.climb .wall-gesture{position:absolute;display:flex;align-items:center;justify-content:center;top:12px;left:calc(50% - 20px);width:40px;height:40px;color:#efdfb3;pointer-events:none;transition:transform 120ms ease}
+.immersive-play.field-play #control-pad.climb .wall-gesture .icon{width:44px;height:44px;flex-basis:44px}
+.immersive-play.field-play #control-pad.climb[data-wall-direction=left]:not(.at-contact) .wall-gesture .icon{transform:scaleX(-1)}
+.immersive-play.field-play #control-pad.climb.holding:before{transform:none;background:#d4c59618}
+.immersive-play.field-play #control-pad .primary-intent-label{display:none}
+.immersive-play.field-play #control-pad.intent-action{display:flex;align-items:center;justify-content:center;min-height:56px;height:56px;padding:12px 16px;border:1px solid #e2d4b2!important;border-radius:8px;background:#decfa9!important;color:#142832;box-shadow:0 4px 16px #06141d33!important;touch-action:manipulation}
+.immersive-play.field-play #control-pad.intent-action:before,.immersive-play.field-play #control-pad.intent-action:after,.immersive-play.field-play #control-pad.intent-action .thumb,.immersive-play.field-play #control-pad.intent-action .wall-gesture{display:none}
+.immersive-play.field-play #control-pad.intent-action .primary-intent-label{display:flex;align-items:center;justify-content:center;gap:12px;font-size:16px;line-height:1.5;font-weight:500}
+.immersive-play.field-play #control-pad.intent-action .primary-intent-label .icon{width:20px;height:20px;flex-basis:20px}
+.immersive-play.field-play[data-intent=retreat] .instruction{order:4;min-height:0;margin:0 0 4px}
+.immersive-play.field-play[data-intent=choose-posture] .instruction,.immersive-play.field-play[data-intent=recover] .instruction{order:4;margin:0 0 12px}
+.immersive-play.field-play[data-intent=retreat] #outlook.warning,.immersive-play.field-play[data-intent=choose-posture] #outlook.warning{border:0;background:none;padding:0}
+.immersive-play.field-play[data-intent=retreat] #outlook{margin-bottom:8px}
+.immersive-play.field-play[data-intent=retreat] #outlook .ridge-budget-summary{font-size:14px;justify-content:space-between;text-align:left}
+.immersive-play.field-play[data-intent=retreat] #outlook .ridge-budget-summary strong{font-size:12px}
+.immersive-play.field-play .retreat-option{order:6;min-height:44px;margin:4px auto 0;padding:8px;border:0;background:none;color:#e7d5ad;font-size:13px}
+.immersive-play.field-play .retreat-option.hidden{display:none}
+.immersive-play.field-play #control-pad.holding:before{transform:scale(1.08);border-color:#f0d39a;box-shadow:0 0 20px #dac59525,inset 0 0 20px #d7d6ae15}
+.immersive-play.field-play #control-pad.holding .thumb{opacity:1}
+.immersive-play.field-play #control-pad.at-contact:before{border-color:#d7eac0;box-shadow:0 0 20px #b9d79544}
+.immersive-play.field-play #control-pad[data-feedback=footholdSaved]:before{animation:footing-confirm 700ms ease-out}
+@keyframes footing-confirm{0%{border-color:#e5edc8;box-shadow:0 0 0 4px #d8e6b933}100%{box-shadow:0 0 0 12px transparent}}
+.immersive-play.field-play #control-pad.pad-locked{opacity:.5}
+.immersive-play.field-play #control-pad.auto-hidden,.immersive-play.field-play #control-pad.selecting-path,.immersive-play.field-play[data-pending=true] #control-pad{display:none}
+.immersive-play.field-play[data-risk=high] #control-pad:before{border-color:#f6b57f}
+.immersive-play.field-play[data-risk=high] .current-cue,.immersive-play.field-play[data-risk=high] .action-meter{color:#ffd0a4}
+.immersive-play.field-play #walk-preview{display:none}
+.immersive-play.field-play #journey-tools{order:5;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:8px 0;background:none;border:0;border-bottom:1px solid #d2dcce33;border-radius:0;color:#dfddc9;font-size:13px;text-align:left}
+.immersive-play.field-play #journey-tools.hidden{display:none}
+.immersive-play.field-play .scene-path-choices{position:absolute;top:auto;height:auto;min-height:0;align-items:flex-end;left:20px;right:20px;bottom:calc(80px + env(safe-area-inset-bottom));max-width:480px;margin-inline:auto;display:flex;justify-content:center;gap:12px;padding:0;border:0;background:none;z-index:4}
+.immersive-play.field-play .scene-path-choices.hidden{display:none}
+.immersive-play.field-play .scene-path-choices .choice{transform:none;flex:1;min-height:72px;padding:12px;border:1px solid #d9cdaf59;border-radius:8px;background:#0d2531c2;box-shadow:none;color:#e0e5d7;text-align:left;backdrop-filter:blur(8px)}
+.immersive-play.field-play .scene-path-choices .choice strong{font-size:14px;font-weight:400;color:#f0dfb8}
+.immersive-play.field-play .scene-path-choices .choice small{display:block;margin-top:4px;color:#d1ded8;font-size:12px;line-height:1.5}
+.immersive-play.field-play .toast{position:absolute;top:calc(112px + env(safe-area-inset-top));height:auto;min-height:0;bottom:auto;left:20px;right:20px;max-width:480px;margin-inline:auto;padding:8px 12px;border:0;border-radius:4px;background:#0c2531c7;box-shadow:none;color:#ede2c4;font-size:13px;line-height:1.6;text-align:center;backdrop-filter:blur(8px);pointer-events:none}
+.immersive-play.field-play .toast.moment{left:50%;right:auto;max-width:calc(100% - 40px);width:max-content;transform:translateX(-50%);padding:6px 12px;background:#0c2531b8;color:#e7e4ce;font-size:12px}
+.immersive-play.field-play .toast.warning{border-left:2px solid #e3b489;color:#ffdbb5;text-align:left}
+#overlay.journey-menu{align-items:flex-end}
+#overlay.journey-menu>.dialog{display:flex;flex-direction:column;width:100%;max-width:520px;height:min(88dvh,760px);max-height:88dvh;overflow:hidden;margin:0;padding:24px 24px calc(20px + env(safe-area-inset-bottom));border-radius:0;background:#0c202af7;border:0;border-top:1px solid #c0d1cd29}
+#overlay.journey-menu>.dialog>.eyebrow,#overlay.journey-menu>.dialog>h2{flex:none}
+#overlay.journey-menu .journey-menu-scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;scrollbar-width:thin;scrollbar-color:#cab78766 #a0bdbe12;padding-right:8px;scroll-padding-block:12px}
+#overlay.journey-menu .journey-menu-scroll::-webkit-scrollbar{width:4px}
+#overlay.journey-menu .journey-menu-scroll::-webkit-scrollbar-track{background:#a0bdbe12}
+#overlay.journey-menu .journey-menu-scroll::-webkit-scrollbar-thumb{background:#cab78780;border-radius:4px}
+
+#overlay.journey-menu .eyebrow{font-size:11px;letter-spacing:.1em;color:#bdcecb}
+#overlay.journey-menu h2{font:400 24px/1.4 'Songti SC','STSong',serif;margin:8px 0}
+#overlay.journey-menu .journey-menu-context{font-size:12px;line-height:1.7;color:#b6cccD;margin-bottom:16px}
+#overlay.journey-menu .journey-menu-list{border-top:1px solid #b8cecb24}
+#overlay.journey-menu .journey-menu-list button{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:56px;padding:12px 0;border:0;border-bottom:1px solid #b8cecb24;border-radius:0;background:none;color:#e0e5d9;text-align:left;font-size:14px;line-height:1.5}
+#overlay.journey-menu .journey-menu-list small{display:block;font-size:12px;line-height:1.6;color:#b1c8cb;margin-top:2px}
+#overlay.journey-menu .journey-menu-list button>span:last-child{font-size:14px;color:#b7c4bc}
+#overlay.journey-menu .journey-menu-list button.is-danger{color:#f0c09c}
+#overlay.journey-menu .journey-menu-list button:disabled{opacity:.45}
+#overlay.journey-menu .modal-actions{position:relative;flex:none;display:block;margin-top:0;padding-top:16px;background:#0c202a;border-top:1px solid #b8cecb24}
+#overlay.journey-menu .modal-actions:before{content:"";position:absolute;top:-12px;left:0;right:0;height:12px;background:linear-gradient(transparent,#0c202a99);pointer-events:none}
+#overlay.journey-menu .modal-actions>.primary{min-height:48px;border-radius:4px;background:#d9c595;color:#172c37;font-size:14px}
+#overlay.journey-menu .journey-credits{margin-top:8px;border-bottom:1px solid #b8cecb24;color:#b1c8cb;font-size:12px;line-height:1.7}
+#overlay.journey-menu .journey-credits summary{display:flex;align-items:center;min-height:44px;color:#d7e1d8;font-size:13px;cursor:pointer}
+#overlay.journey-menu .journey-credits summary:after{content:'＋';margin-left:auto}
+#overlay.journey-menu .journey-credits[open] summary:after{content:'−'}
+#overlay.journey-menu .journey-credits a{display:flex;align-items:center;min-height:44px;color:#e6d5ac;text-decoration:underline;text-underline-offset:4px}
+@media(max-height:700px){
+ .immersive-play.field-play .play-bottom{padding:24px 16px calc(16px + env(safe-area-inset-bottom))}
+ .immersive-play.field-play .hud{left:16px;right:16px;gap:16px}
+ .immersive-play.field-play .scene-caption{left:16px}
+ .immersive-play.field-play .instruction{margin-top:4px}
+ .immersive-play.field-play #local-meter{margin-bottom:8px;max-width:216px}
+ .immersive-play.field-play #outlook{margin-bottom:4px}
+ .immersive-play.field-play #control-pad{height:64px;min-height:64px}
+ .immersive-play.field-play #control-pad:before{top:4px;width:48px;height:48px;left:calc(50% - 24px)}
+ .immersive-play.field-play #control-pad:after{top:25px}
+ .immersive-play.field-play #control-pad .thumb{top:19px}
+ .immersive-play.field-play #control-pad.climb:before{top:4px;left:calc(50% - 84px);width:168px;height:56px}
+ .immersive-play.field-play #control-pad.climb .wall-gesture{top:12px}
+ .immersive-play.field-play .scene-path-choices{left:16px;right:16px;bottom:72px}
+ .immersive-play.field-play .failure-note{max-height:none;padding:0}
+}
+@media(min-width:800px){.immersive-play.field-play .hud{max-width:900px;left:max(40px,calc((100vw - 900px)/2));right:auto}.immersive-play.field-play .scene-caption{left:max(40px,calc((100vw - 900px)/2))}.immersive-play.field-play .scene-topline{right:max(92px,calc((100vw - 820px)/2))}.immersive-play.field-play .play-top{right:max(24px,calc((100vw - 960px)/2))}.immersive-play.field-play .play-bottom{padding-bottom:32px}}
+@media(prefers-reduced-motion:reduce){.immersive-play.field-play #control-pad:before,.immersive-play.field-play #control-pad .thumb{transition:none;animation:none!important}}
+#overlay .summit-photo{border-radius:3px}
+#overlay .summit-moment{padding:24px 0;background:transparent;border-radius:0;border-block:1px solid #b8cecb38;text-align:left}
+#overlay .summit-moment strong{color:#ebd6a7;font-weight:400}
+#overlay .summit-moment p{color:#cedbd4;font-size:12px;line-height:1.8;margin-top:12px}
+#overlay .dialog h2[tabindex="-1"]:focus{outline:none}

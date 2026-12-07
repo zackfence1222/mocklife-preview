@@ -1,0 +1,17 @@
+/* A brief at the edge of the actual scene; detailed rules stay optional. */
+#overlay.challenge-onboarding{align-items:flex-end;justify-content:center;padding:18px 26px calc(22px + env(safe-area-inset-bottom));background:linear-gradient(180deg,#06131b0a 25%,#07182455 48%,#071824ee 68%,#071824 100%);backdrop-filter:none}
+#overlay.challenge-onboarding>.dialog{display:flex;flex-direction:column;width:100%;max-width:460px;max-height:calc(100dvh - 100px);border:0;border-radius:0;padding:0;background:none;box-shadow:none;color:#e8eee5;overflow:hidden}
+#overlay.challenge-onboarding .eyebrow{display:none}
+#overlay.challenge-onboarding h2{font:400 30px/1.4 'Songti SC','STSong',serif;letter-spacing:.05em;margin:0 0 8px;flex:none}
+#overlay.challenge-onboarding .dialog-content{padding:0;flex:0 1 auto;overflow:auto;min-height:0;overscroll-behavior:contain}
+.lesson-brief{display:flex;align-items:center;gap:14px;padding:0 0 7px}.lesson-scene-sketch{display:block;flex:none;width:92px;height:52px;fill:none;stroke:#bccbd0;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin:0 0 10px}
+.lesson-scene-sketch .lesson-contact{stroke:#e4d0a2;fill:#e4d0a211}.lesson-scene-sketch .lesson-motion{stroke:#f0dfb7;stroke-width:2}
+#overlay.challenge-onboarding .lesson-action{font:500 18px/1.5 system-ui;letter-spacing:.02em;margin:0 0 5px;color:#f1eee1}
+
+#overlay.challenge-onboarding .lesson-risk{font-size:11px;line-height:1.7;color:#b4c5c8;margin:0}
+.lesson-rules{border-top:1px solid #d4e0d521;margin-top:5px}.lesson-rules summary{display:flex;align-items:center;justify-content:space-between;min-height:44px;font-size:12px;line-height:1.5;color:#beced0;cursor:pointer;list-style:none}.lesson-rules summary:after{content:'＋';font-size:18px;font-weight:300}.lesson-rules[open] summary:after{content:'−'}.lesson-rules summary::-webkit-details-marker{display:none}
+#overlay.challenge-onboarding .lesson-rules p{font:12px/1.9 system-ui;color:#b7c9cb;margin:8px 0 12px}
+#overlay.challenge-onboarding .modal-actions{flex:none;margin:6px 0 0;display:block}
+#overlay.challenge-onboarding .modal-actions>.primary{display:flex;align-items:center;justify-content:space-between;background:var(--game-accent);width:100%;border:1px solid var(--game-accent);border-radius:5px;min-height:56px;padding:12px 18px;color:var(--game-ink);font:15px system-ui;text-align:left;letter-spacing:.06em}
+#overlay.challenge-onboarding .modal-actions>.primary:after{content:'→';font:300 25px system-ui}
+@media(max-height:650px){#overlay.challenge-onboarding{padding:14px 22px 18px}#overlay.challenge-onboarding>.dialog{max-height:calc(100dvh - 70px)}#overlay.challenge-onboarding h2{font-size:26px;margin-bottom:4px}.lesson-scene-sketch{width:78px;height:44px;margin-bottom:6px}#overlay.challenge-onboarding .lesson-action{font-size:16px}.lesson-brief{padding-bottom:3px}#overlay.challenge-onboarding .modal-actions>.primary{min-height:50px}}

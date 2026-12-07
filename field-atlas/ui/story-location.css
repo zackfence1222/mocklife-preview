@@ -1,0 +1,33 @@
+/* The locator keeps its cover position and opens the same point on the globe. */
+.story-home .sh-location-inset {
+  position: absolute;
+  z-index: 2;
+  top: calc(env(safe-area-inset-top) + 62px);
+  right: var(--sh-edge);
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  margin: 0;
+  width: clamp(60px, 17vw, 76px);
+  pointer-events: none;
+  user-select: none;
+}
+.story-home .sh-location-inset[hidden] { display: none; }
+.sh-location-inset .pa-location-globe {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 1px 4px #0a1d2690);
+}
+.sh-location-inset figcaption {
+  font: 650 12px/1.4 var(--ge-font, system-ui);
+  color: #fff;
+  letter-spacing: .04em;
+  text-shadow: 0 0 3px #0e242def, 0 1px 5px #041723;
+}
+@container story (min-width:760px) and (min-aspect-ratio:1/1) {
+  .story-home .sh-location-inset { right:calc(44% + var(--sh-edge)); top:calc(env(safe-area-inset-top) + 58px); }
+}
+@container story (max-height:460px) {
+  .story-home .sh-location-inset { top:calc(env(safe-area-inset-top) + 48px); width:48px; }
+}

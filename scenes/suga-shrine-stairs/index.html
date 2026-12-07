@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#1e1738" />
+    <title>须贺神社红色扶手阶梯 · 时空滤镜巡礼</title>
+    <link rel="stylesheet" href="./style.css" />
+      <script type="importmap">
+      {
+        "imports": {
+          "three": "../../vendor/three/three.webgpu.min.js",
+          "three/webgpu": "../../vendor/three/three.webgpu.min.js",
+          "three/tsl": "../../vendor/three/three.tsl.min.js",
+          "three/addons/": "../../vendor/three/addons/",
+          "three/examples/jsm/": "../../vendor/three/addons/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app">
+      <!-- WebGL Canvas -->
+      <canvas id="scene-canvas" aria-label="须贺神社红色扶手阶梯三维场景"></canvas>
+
+      <!-- Reunion / Shutter Screen Flash Overlay -->
+      <div id="screen-flash" class="screen-flash" aria-hidden="true"></div>
+
+      <!-- Mode A: Anime Viewfinder Overlay -->
+      <div id="photo-viewfinder" class="photo-viewfinder hidden" aria-hidden="true">
+        <div class="vf-grid"></div>
+        <div class="vf-corner tl"></div>
+        <div class="vf-corner tr"></div>
+        <div class="vf-corner bl"></div>
+        <div class="vf-corner br"></div>
+        <div class="vf-score-pill">
+          <span id="vf-rank" class="vf-rank">S</span>
+          <span id="vf-score-text" class="vf-score-text">构图 88 · 阶梯延伸向天际</span>
+        </div>
+      </div>
+
+      <!-- Top Compact Header HUD -->
+      <header class="top-hud">
+        <div class="brand-pill">
+          <span class="brand-dot"></span>
+          <div class="brand-texts">
+            <span class="brand-title">须贺神社 · 男坂</span>
+            <span class="brand-sub">东京新宿四谷</span>
+          </div>
+        </div>
+
+        <div class="mode-switch" role="tablist" aria-label="玩法切换">
+          <button id="btn-mode-puzzle" class="mode-btn active" role="tab" aria-selected="true">
+            时空解谜
+          </button>
+          <button id="btn-mode-photo" class="mode-btn" role="tab" aria-selected="false">
+            定格拍照
+          </button>
+        </div>
+
+        <div class="hud-actions">
+          <div class="stat-pill" title="回忆碎片进度">
+            <span class="stat-icon">✦</span>
+            <span id="stat-fragments">0/3</span>
+          </div>
+          <div class="stat-pill" title="致敬彩蛋进度">
+            <span class="stat-icon">🎀</span>
+            <span id="stat-eggs">0/2</span>
+          </div>
+          <button id="btn-audio" class="icon-btn" aria-label="切换音效" title="切换音效">
+            🔊
+          </button>
+        </div>
+      </header>
+
+      <!-- Floating Toast Notification -->
+      <div id="toast-banner" class="toast-banner hidden" role="status" aria-live="polite"></div>
+
+      <!-- Bottom Thumb-Friendly Control Dock -->
+      <section class="bottom-dock">
+        <!-- Camera Presets Strip (Horizontally Scrollable on Mobile) -->
+        <div class="preset-strip" id="preset-strip">
+          <button class="preset-chip active" data-preset="mid_stair_reunion">红绳重逢</button>
+          <button class="preset-chip" data-preset="iconic_top_down">俯拍天际</button>
+          <button class="preset-chip" data-preset="lower_approach_up">阶梯仰望</button>
+          <button class="preset-chip" data-preset="shrine_gate_overlook">神社鸟居</button>
+          <button class="preset-chip" data-preset="side_alley_view">四谷街角</button>
+        </div>
+
+        <!-- Mode C: Spacetime Filter Puzzle Panel -->
+        <div id="panel-puzzle" class="control-card">
+          <div class="puzzle-header">
+            <div class="chapter-tabs" id="chapter-tabs">
+              <button class="chap-btn active" data-chapter="0">碎片 I</button>
+              <button class="chap-btn" data-chapter="1">碎片 II</button>
+              <button class="chap-btn" data-chapter="2">碎片 III</button>
+            </div>
+            <div class="resonance-badge" id="resonance-badge">
+              共鸣度 <strong id="resonance-pct">0%</strong>
+            </div>
+          </div>
+
+          <p class="puzzle-hint" id="puzzle-hint">
+            左右滑动时间轴，让两位旅行者在阶梯拐角处通过光影错位重逢
+          </p>
+
+          <!-- Dual-Layer Timeline Slider -->
+          <div class="timeline-row">
+            <span class="time-label noon">☀️ 正午</span>
+            <div class="slider-wrap">
+              <input
+                id="timeline-slider"
+                type="range"
+                min="0"
+                max="1000"
+                value="140"
+                step="1"
+                aria-label="时空滤镜时间轴"
+              />
+              <div class="resonance-bar-track">
+                <div id="resonance-fill" class="resonance-bar-fill"></div>
+              </div>
+            </div>
+            <span class="time-label dusk">🌆 逢魔</span>
+          </div>
+
+          <button id="btn-lock-reunion" class="reunion-cta hidden">
+            ✦ 光影交汇 · 点击定格重逢
+          </button>
+        </div>
+
+        <!-- Mode A: Iconic Photo Mode Panel -->
+        <div id="panel-photo" class="control-card hidden">
+          <div class="photo-controls">
+            <div class="photo-sliders">
+              <label class="mini-slider">
+                <span>焦距 <strong id="fov-val">46mm</strong></span>
+                <input id="photo-fov-slider" type="range" min="28" max="68" value="46" />
+              </label>
+              <label class="mini-slider">
+                <span>天色 <strong id="photo-time-val">正午</strong></span>
+                <input id="photo-time-slider" type="range" min="0" max="1000" value="820" />
+              </label>
+            </div>
+            <button id="btn-shutter" class="shutter-btn" aria-label="按下快门拍照">
+              <span class="shutter-inner"></span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Memory Fragment Unlocked Modal -->
+      <div id="memory-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+        <div class="modal-card memory-card">
+          <div class="modal-tag">✦ 回忆碎片已解锁</div>
+          <h2 id="memory-title">阶梯天际 · 逢魔重逢</h2>
+          <p id="memory-subtitle" class="modal-sub"></p>
+          <blockquote id="memory-quote" class="modal-quote"></blockquote>
+          <div class="modal-actions">
+            <button id="btn-memory-next" class="primary-btn">继续巡礼</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Postcard Photo Result Modal -->
+      <div id="postcard-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+        <div class="modal-card postcard-card">
+          <div class="postcard-frame">
+            <img id="postcard-img" alt="须贺神社打卡明信片" />
+            <div class="postcard-stamp">
+              <span>須賀神社</span>
+              <strong id="postcard-rank">S+</strong>
+            </div>
+          </div>
+          <p id="postcard-caption" class="postcard-caption"></p>
+          <div class="modal-actions">
+            <a id="btn-download-photo" class="primary-btn" download="suga-shrine-postcard.png">
+              保存明信片
+            </a>
+            <button id="btn-close-postcard" class="secondary-btn">继续拍摄</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="../../v2/scenes/suga-shrine-stairs/main.mjs"></script>
+  </body>
+</html>

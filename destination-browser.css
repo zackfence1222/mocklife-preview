@@ -1,0 +1,255 @@
+/* Owns only the destination browser. Other atlas sheets keep their layout. */
+#overlay .atlas-dialog:has(> .destination-browser) {
+  height: min(94dvh, 920px);
+  max-height: min(94dvh, 920px);
+  width: 100%;
+  max-width: 760px;
+  background: #10232d;
+  border-radius: 12px 12px 0 0;
+}
+
+.destination-browser {
+  --browser-ink: #e4eade;
+  --browser-muted: #b2c7c9;
+  --browser-line: #bad0d42c;
+  --browser-accent: #e0c895;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  height: 100%;
+  color: var(--browser-ink);
+}
+
+.destination-browser .atlas-sheet-handle { height: 16px; flex-basis: 16px; }
+.destination-browser-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 0 0 auto;
+  gap: 16px;
+  padding: 0 20px 8px;
+}
+#overlay .destination-browser-header h2 { margin: 0; font-size: 26px; }
+.destination-browser-close {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  min-height: 44px;
+  flex: 0 0 44px;
+  padding: 0;
+  color: var(--browser-ink);
+  background: transparent;
+  border: 1px solid var(--browser-line);
+  border-radius: 50%;
+}
+.destination-browser-close .icon { width: 20px; height: 20px; }
+.destination-browser-controls { position: relative; flex: 0 0 auto; padding: 0 20px; }
+.destination-browser-search {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding-left: 12px;
+  border: 1px solid var(--browser-line);
+  border-radius: 4px;
+  background: #0c1c27;
+}
+.destination-browser-search > .icon { width: 18px; height: 18px; color: var(--browser-muted); }
+.destination-browser-search input {
+  width: 0;
+  min-width: 0;
+  min-height: 44px;
+  flex: 1;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  color: var(--browser-ink);
+  font: inherit;
+  font-size: 16px;
+}
+.destination-browser-search input::placeholder { color: #8fabb4; }
+.destination-browser-search input::-webkit-search-cancel-button { -webkit-appearance: none; display: none; }
+.destination-browser-search input:placeholder-shown + button { visibility: hidden; }
+.destination-browser-search button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  min-height: 44px;
+  padding: 0;
+  color: var(--browser-muted);
+  background: transparent;
+}
+.destination-browser-search button .icon { width: 16px; height: 16px; }
+.destination-browser-activities {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 8px 0 0;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+}
+.destination-browser-activities::-webkit-scrollbar { display: none; }
+.destination-browser-activities button {
+  flex: 0 0 auto;
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--browser-muted);
+  font-size: 14px;
+}
+.destination-browser-activities button[aria-pressed="true"] {
+  color: var(--browser-accent);
+  border-bottom-color: var(--browser-accent);
+}
+.destination-browser-toolbar { display: flex; align-items: center; gap: 16px; min-height: 44px; }
+.destination-browser-toolbar > span { margin-right: auto; color: #8fabb4; font-size: 12px; }
+.destination-browser-toolbar details { position:relative; flex:0 0 auto; width:max-content; padding:0; margin:0; border:0; }
+.destination-browser-toolbar summary {
+  display:inline-flex;
+  white-space:nowrap;
+  width:max-content;
+  min-width:44px;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  list-style: none;
+  color: var(--browser-muted);
+  font-size: 12px;
+  cursor: pointer;
+}
+.destination-browser-toolbar summary::-webkit-details-marker { display: none; }
+.destination-browser-toolbar summary::after { display: none; }
+.destination-browser-toolbar summary .icon { width: 14px; height: 14px; }
+.destination-browser-filter-state { color:var(--browser-accent); }
+.destination-browser-toolbar details > div {
+  position: absolute;
+  z-index: 5;
+  top: 44px;
+  right: 0;
+  display: grid;
+  width: 232px;
+  padding: 8px 12px;
+  border: 1px solid var(--browser-line);
+  background: #142b36;
+  box-shadow: 0 12px 32px #020c1466;
+}
+.destination-browser-toolbar details button,
+.destination-browser-toolbar details a,
+.destination-browser-toolbar details label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  padding: 8px 4px;
+  color: var(--browser-ink);
+  background: transparent;
+  text-align: left;
+  font-size: 14px;
+  text-decoration: none;
+}
+.destination-browser-toolbar select { font-size:16px; max-width: 140px; min-height: 44px; background: #10232d; color: var(--browser-ink); }
+.destination-browser-toolbar button[aria-pressed="true"] { color: var(--browser-accent); }
+.destination-browser-toolbar button[aria-pressed="true"]::after { content: '✓'; }
+.destination-browser-all { min-height: 44px; padding: 8px 0; color: var(--browser-accent); background: transparent; font-size: 14px; }
+.destination-browser-results {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  align-items: start;
+  align-content: start;
+  flex: 1;
+  gap: 20px 12px;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4px 20px calc(24px + env(safe-area-inset-bottom));
+  scrollbar-width: thin;
+  scrollbar-color: #446773 transparent;
+}
+.destination-card {
+  display: block;
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  text-align: left;
+  background: transparent;
+  color: var(--browser-ink);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.destination-card-image {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 4px;
+  background: #203844;
+}
+.destination-card-image > img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+.destination-card-caption { display: grid; gap: 3px; padding: 7px 0 0; min-width: 0; }
+.destination-card-caption strong,
+.destination-card-caption > span { display:block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.destination-card-caption strong { font: 550 15px/1.4 system-ui,-apple-system,"PingFang SC",sans-serif; color: #f0f1e7; }
+.destination-card-caption > span { font-size: 12px; line-height: 1.5; color: var(--browser-muted); }
+.destination-card-state {
+  position:absolute; left:6px; top:6px; padding:2px 5px; border-radius:2px;
+  background:#0c202ae8; color:#f3e3be; font:11px/1.4 system-ui;
+}
+.destination-card[aria-current="true"] .destination-card-image { box-shadow:0 0 0 1px var(--browser-accent); }
+.destination-theme-card .destination-card-caption > span { color:var(--browser-accent); }
+.destination-theme-card .destination-card-caption .icon { display:inline-block; width:12px; height:12px; vertical-align:-1px; }
+.destination-records-title { grid-column:1/-1; margin:4px 0 -6px; padding-top:12px; border-top:1px solid var(--browser-line); color:var(--browser-muted); font:500 13px/1.5 system-ui; }
+.destination-record { min-height:48px; }
+.destination-record .destination-card-caption { padding-top:0; }
+.destination-record .destination-card-state { position:static; padding:0; background:transparent; }
+.destination-browser-empty, .destination-collection-invite, .destination-browser-passport { grid-column:1/-1; }
+.destination-collection-invite figure {
+  position:relative; width:100%; aspect-ratio:2.3; margin:0; overflow:hidden; border-radius:4px;
+  background:#203844;
+}
+.destination-collection-invite figure img { position:absolute; inset:0; display:block; width:100%; height:100%; object-fit:cover; }
+.destination-collection-invite p { margin:12px 0 3px; font:13px/1.5 system-ui; color:var(--browser-muted); }
+.destination-collection-invite button { display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:0; background:none; border:0; color:var(--browser-accent); font-size:14px; }
+.destination-collection-invite button .icon { width:15px; height:15px; }
+.destination-browser-header .browser-title-tennis,
+.destination-browser-header .browser-title-diving { display:none; }
+.destination-browser:has([data-world-activity="tennis"][aria-pressed="true"]) .browser-title-default,
+.destination-browser:has([data-world-activity="diving"][aria-pressed="true"]) .browser-title-default { display:none; }
+.destination-browser:has([data-world-activity="tennis"][aria-pressed="true"]) .browser-title-tennis,
+.destination-browser:has([data-world-activity="diving"][aria-pressed="true"]) .browser-title-diving { display:inline; }
+.destination-browser-passport { display: flex; align-items: center; gap: 12px; padding: 16px 0; min-height: 76px; border-top: 1px solid var(--browser-line); border-radius: 0; background: transparent; color: var(--browser-ink); text-align: left; }
+.destination-browser-passport > span:not(.icon) { flex: 1; display: grid; gap: 4px; }
+.destination-browser-passport strong { font-weight: 500; font-size: 16px; }
+.destination-browser-passport small { color: var(--browser-muted); font-size: 12px; }
+.destination-browser-empty { padding: 24px 0 40px; }
+.destination-browser-empty h3 { font-size: 20px; font-weight: 500; }
+.destination-browser-empty button { margin-top: 16px; min-height: 44px; padding: 8px 16px; border: 1px solid var(--browser-line); border-radius: 4px; background: transparent; color: var(--browser-ink); }
+.destination-browser button:focus-visible,
+.destination-browser summary:focus-visible,
+.destination-browser a:focus-visible { outline: 2px solid var(--browser-accent); outline-offset: 3px; }
+.destination-browser-search:focus-within { border-color: var(--browser-accent); }
+.destination-card:active .destination-card-image { opacity: .82; }
+
+@media (max-width: 350px) {
+  .destination-browser-header, .destination-browser-controls { padding-inline: 16px; }
+  .destination-browser-results { padding-inline: 16px; gap: 16px 10px; }
+  .destination-card-caption strong { font-size:14px; }
+}
+@media (min-width: 620px) {
+  .destination-browser-results { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+@media (min-width: 800px) {
+  #overlay .atlas-dialog:has(> .destination-browser) { width:min(76vw,1000px); max-width:1000px; height:calc(100dvh - 50px); max-height:920px; }
+  .destination-browser-results { gap:24px 16px; }
+}
+@media (min-width: 1200px) {
+  .destination-browser-results { grid-template-columns:repeat(4,minmax(0,1fr)); }
+}

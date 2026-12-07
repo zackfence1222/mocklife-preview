@@ -1,0 +1,26 @@
+{
+  "id": "matterhorn",
+  "center": [7.657639, 45.976615],
+  "levels": [
+    { "half": 25000, "z": 9, "geom": 0 },
+    { "half": 3800, "z": 12, "geom": 0, "encoded": {} },
+    { "half": 950, "z": 14, "geom": 0, "encoded": {} }
+  ],
+  "points": [
+    { "id": "schwarzsee", "name": "黑湖礼拜堂 2,580m", "lon": 7.70778, "lat": 45.9901, "kind": "route" },
+    { "id": "hirli", "name": "希尔利冰碛脊 2,880m", "lon": 7.6942, "lat": 45.98853, "kind": "view" },
+    { "id": "hornli", "name": "赫恩利山屋 3,260m", "lon": 7.6768, "lat": 45.98225, "kind": "camp" },
+    { "id": "solvay", "name": "索尔维崖棚 4,003m", "lon": 7.6626, "lat": 45.9781, "kind": "camp" },
+    { "id": "summit", "name": "马特洪峰瑞士顶 4,478m", "lon": 7.657639, "lat": 45.976615, "kind": "peak" }
+  ],
+  "related": ["riffelsee", "everest", "fuji"],
+  "labels": [
+    ["马特洪峰 4,478m", 0, 0, "peak"],
+    ["黑湖 2,580m", 3875, -1500, "camp"],
+    ["赫恩利山屋 3,260m", 1481, -627, "camp"],
+    ["采尔马特 Zermatt", 7068, -4902, "town"],
+    ["切尔维尼亚 Cervinia", -2059, 4694, "town"],
+    ["罗莎峰 4,634m", 16171, 4416, "peak"],
+    ["魏斯峰 4,506m", 4518, -13875, "peak"]
+  ]
+}

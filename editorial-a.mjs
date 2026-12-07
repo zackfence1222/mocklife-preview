@@ -1,0 +1,167 @@
+export default [
+  {
+    id: 'highline-biscuit-freight', placeId: 'highline', category: '城市漫步',
+    title: '奥利奥曾经坐火车离开曼哈顿',
+    dek: '在纽约高线的阶梯上坐下，车流从脚下过。沿这条高架再往南，火车却曾在这个高度一头开进饼干厂。',
+    beats: [
+      {title: '一车面粉送上楼', text: '第十大道两边的砖楼都属于同一家饼干公司。1932 年，为了接上货运铁路，工厂改建了东边的楼。列车在离地约九米的地方开进厂房，把牛奶和面粉送到楼上。'},
+      {title: '回程的货车装什么', text: '出厂的车厢里有苏打饼干、无花果饼，也有奥利奥。厂房后来成了切尔西市场。如今在西十五街和十六街之间，步道上那段有顶的通廊，正是货车曾停靠装卸的地方。'},
+    ],
+    source: {name: '高线公园之友 · 切尔西工厂历史导览', url: 'https://assets.thehighline.org/pdf/historical-tours-112608.pdf'},
+    visualHint: '第十大道观景台有本地步行场景和实景照片。饼干厂是沿线历史地点，厂内装卸过程见正文。',
+  },
+  {
+    id: 'constitution-signers-handwriting', placeId: 'constitution-gardens', category: '城市漫步',
+    title: '湖心岛上的五十六种笔迹',
+    dek: '沿宪法花园北岸看湖，水中有座小岛。岛上的石头各自留着一个人的签名。',
+    beats: [
+      {title: '把手写的名字搬到石上', text: '现实中，过木桥登上签署者岛，会遇到排成半圆的五十六块花岗岩。每块石头纪念一位《独立宣言》签署者，石面按原稿复制了那个人亲笔写下的名字。'},
+      {title: '签名旁还写了什么', text: '石上另刻有签署者的姓名、职业和家乡。顺着半圆读过去，同一份宣言便有了五十六个不同的来处。纪念地在 1984 年 7 月 2 日揭幕，这一天距独立表决整整 208 年。'},
+    ],
+    source: {name: '美国国家公园管理局 · 签署者纪念地', url: 'https://www.nps.gov/places/000/56-signers-of-the-declaration-of-independence-memorial.htm'},
+    visualHint: '本地步行段在湖北岸。封面为草地、湖与华盛顿纪念碑，岛桥、签名石细节见公园资料。',
+  },
+  {
+    id: 'sydney-one-sphere', placeId: 'sydney', category: '建筑人文',
+    title: '把歌剧院的屋顶拼回一个球',
+    dek: '从水边看，悉尼歌剧院的白色屋壳有高有低。要造出这些不同的轮廓，工程师先得找到它们相同的地方。',
+    beats: [
+      {title: '一把弯尺遇到的难题', text: '工程师请建筑师伍重给出屋顶曲线时，他把塑料尺压弯，在纸上描下想要的形状。照早期图纸施工，每片屋壳的曲线各不相同，建造它们的模板很难重复使用。'},
+      {title: '从同一球面取形', text: '设计团队后来把大小各异的屋壳都看作同一个球面上截下来的部分。取的范围可以有大有小，弯曲的规律却相同。看照片时，试着把一大一小两道屋脊的弧线接着往外延伸。'},
+    ],
+    source: {name: '悉尼歌剧院 · 屋壳的球面解法', url: 'https://www.sydneyoperahouse.com/our-story/the-spherical-solution'},
+    visualHint: '海港拍摄的歌剧院外观，能对照不同大小的屋壳。早期图纸、模型和模板属于建筑史。',
+  },
+  {
+    id: 'barcelona-gatehouses', placeId: 'barcelona', category: '建筑人文',
+    title: '古埃尔公园门口，谁住哪一座？',
+    dek: '顺着山坡往下看，两栋覆着碎瓷的房子隔门相望。一栋留下了门卫的生活，另一栋留下了来访者的等待。',
+    beats: [
+      {title: '从奥洛特街进门', text: '站在公园外面向入口，左手边的门房用来接待访客，里面设有等候室和电话亭。右手边是门卫住的房子。照片从园内朝街道拍摄，画面左右恰好相反。'},
+      {title: '为什么屋顶能这样拐弯', text: '两座屋顶都采用加泰罗尼亚传统的砖拱做法，表面再铺碎瓷片。仔细看弧面，小片瓷砖能顺着起伏排列，一直包到屋脊上。'},
+    ],
+    source: {name: '古埃尔公园 · 入口与两座门房', url: 'https://parkguell.barcelona/index.php/ca/park-historic/espais-emblematics/accesos-pavellons'},
+    visualHint: '从园内朝城市拍摄的实景照片，入口两座门房均入镜。接待室与门卫住宅的历史用途据园方说明。',
+  },
+  {
+    id: 'kyoto-stage-facing', placeId: 'kyoto', category: '建筑人文',
+    title: '在清水舞台上，把最好的风景留在背后',
+    dek: '站到木台边沿，京都在眼前。若是来这里献舞，就得转过身去。原来有人站在这里时，殿里的观音才是这场表演的观众。',
+    beats: [
+      {title: '先从侧面看一眼', text: '正殿贴着音羽山的陡坡，木台一路伸到树梢上方。从侧面看，台前排着一根根榉木柱，横木从中穿过。脚下这片平地，是靠整排木架从坡上托起来的。'},
+      {title: '表演时，城市在身后', text: '寺方记载，这个舞台用来向正殿供奉的观音献艺。人朝着殿内站，便背对了京都。能乐、狂言都曾在这里演过，如今遇到特别的法会，台上仍有奉纳表演。'},
+    ],
+    source: {name: '清水寺 · 本堂与清水舞台', url: 'https://www.kiyomizudera.or.jp/en/learn/'},
+    visualHint: '本堂、伸出山坡的舞台及其下方格架为地点实景。正文说明寺方记载的礼仪方向。',
+  },
+  {
+    id: 'beijing-prayer-axis', placeId: 'beijing', category: '建筑人文',
+    title: '天坛还有一处没有屋顶的祭坛',
+    dek: '三层檐的祈年殿常常独占照片。把它放回整座天坛，就会发现脚下这条轴线还通往一处露天祭坛。',
+    beats: [
+      {title: '先认北边的三层檐', text: '祈年殿位于天坛祭祀建筑群的北部。明清两代，皇帝在这里举行祈谷礼，为收成祈愿。照片里层层收小的圆屋顶，给天坛的这一端标出了位置。'},
+      {title: '沿轴线找南端', text: '从祈年殿往南，一条高出地面的通道把它与皇穹宇、圜丘坛连在一起。到了圜丘，头顶就是天空。两处礼仪空间共用一条南北轴线，一端有大殿，另一端是露天的圆坛。'},
+    ],
+    source: {name: '联合国教科文组织世界遗产中心 · 北京天坛', url: 'https://whc.unesco.org/en/list/881/'},
+    visualHint: '封面拍到祈年殿正面。圜丘坛与通道的相对位置依据世界遗产说明。',
+  },
+  {
+    id: 'hoian-timber-repair', placeId: 'citywalk-hoian-old-town', category: '建筑人文',
+    title: '来远桥修好后，旧木头去了哪里？',
+    dek: '会安来远桥有一整座瓦屋顶。2024 年修复收尾时，人们关心的一件事是，桥上还能留下多少原来的材料。',
+    beats: [
+      {title: '一根梁也要单独判断', text: '修复人员先拍摄、测绘并用三维技术记录桥体，再逐件检查梁、地板、椽子和瓦片。能用的构件得到加固并装回桥上。以体积计算，近六成的木料得以保留，旧瓦则留下了近三成。'},
+      {title: '为新旧留下分寸', text: '木构件保留木头本色，新换或加固的部分只涂无色防护剂。屋脊装饰却要恢复颜色，团队从残存的原色和会安同类建筑中找依据。同一座桥上，木头与彩饰各有各的修法。'},
+    ],
+    source: {name: '会安文化遗产保护管理中心 · 来远桥修复报告', url: 'https://hoianheritage.net/en/specialised-exchanges/research-exchange/information-on-the-restoration-results-of-the-japanese-covered-bridge-hoi-an-12.html'},
+    visualHint: '来远桥桥身和屋顶的地点照片。材料留存量与工序来自修复报告，拍摄画面不用于判定某块木料的新旧。',
+  },
+  {
+    id: 'rio-tiles-between-neighbourhoods', placeId: 'rio', category: '城市漫步',
+    title: '把各地的瓷砖贴在同一条街上',
+    dek: '塞拉隆阶梯的颜色密得让人忘了它本来通向哪里。顺着台阶往上，一端是拉帕街区，另一端是圣特雷莎。',
+    beats: [
+      {title: '先有两头的街坊', text: '这里是一段连接两个街区的公共阶梯。1990 年，智利艺术家豪尔赫·塞拉隆开始在这里创作。行人从拉帕往山坡上走，这条路本身也就成了观看作品的路线。'},
+      {title: '再看每一级的正面', text: '两百一十五级台阶上铺有来自世界各地的数千块彩砖。照片里横向的一条条色带，正是一级一级台阶竖起来的那一面。退远看是一整道彩色坡面，走近才分得出每块砖的图案。'},
+    ],
+    source: {name: '里约市旅游局 · 塞拉隆阶梯与周边街区', url: 'https://riotur.rio/editorial/boulevard-selaron-escadaria-selaron/'},
+    visualHint: '实景照片从阶梯底部向上拍摄，可观察级面、色带和贴砖。',
+  },
+  {
+    id: 'wimbledon-soil-bounce', placeId: 'wimbledon-centre-court', category: '特色球场',
+    title: '温网草地开赛前，先过一吨重的滚筒',
+    dek: '坐在看台上，中央球场像一整块绿毯。球落地究竟能弹多高，大半要看绿毯下面那层土。',
+    beats: [
+      {title: '五月，场上最重的家伙', text: '赛前养护时，五月每周要用一吨重的滚筒压实土面。地面如果太软，球鞋一蹬就容易留下凹痕，下一球落上去，就可能弹得出人意料。'},
+      {title: '草叶还得活过这场比赛', text: '比赛时草留八毫米，每天修剪。土要硬、要干，活草却得喝水。所以白天看见的是干爽平整的球场，到了夜里，养护团队还会给草坪浇一点水。'},
+    ],
+    source: {name: '温布尔登锦标赛 · 草地球场养护', url: 'https://www.wimbledon.com/en_GB/about/grass_courts'},
+    visualHint: '中央球场比赛实景。照片可辨草地和白线，土壤硬度及八毫米剪草高度取自赛事养护资料。',
+  },
+  {
+    id: 'shanghai-eight-petals', placeId: 'shanghai-qizhong-court', category: '特色球场',
+    title: '旗忠球场的八片花瓣',
+    dek: '从看台望向中央球场，观众看到的是被看台围住的一块蓝地。把视线移到场顶，整座体育场还有第二个轮廓。',
+    beats: [
+      {title: '一朵能开合的玉兰', text: '负责赛事的迈克尔·卢埃瓦诺回忆，头一次见到八片式可开启屋顶的方案时，他担心这样的设计过于大胆。设计者解释，那八片构件合在一起，是上海的玉兰花，他才明白这个外形为何属于这里。'},
+      {title: '先有球场，后有大师赛', text: '旗忠网球中心在 2005 年启用，最初连续四年承办年终大师杯。今天人们熟悉的上海大师赛到 2009 年才在这里开赛。屋顶下这块场地，先后见证了两种不同的赛事。'},
+    ],
+    source: {name: '上海大师赛 · 旗忠网球中心二十年', url: 'https://en.rolexshanghaimasters.com/en/media/news/shanghai-2025-savour-the-spectacle'},
+    visualHint: '照片从看台俯看中央球场，八片屋顶的外部轮廓与开合方式据赛事方记载。',
+  },
+  {
+    id: 'monte-carlo-terraces', placeId: 'monte-carlo-country-club', category: '特色球场',
+    title: '蒙特卡洛的球场，怎么建到了法国？',
+    dek: '从中央球场越过红土和看台，海就在后面。要在这片斜坡上放下一组平整的球场，第一步是找到足够的地。',
+    beats: [
+      {title: '旧球场在车库顶上', text: '1921 年，俱乐部还叫费斯塔乡村俱乐部，三块球场都架在车库屋顶。1925 年，法国名将苏珊·朗格朗回来比赛，球迷乔治·巴特勒觉得场地配不上她的球技，随后游说各方另建球场。'},
+      {title: '把海边斜坡整成台地', text: '摩纳哥境内空间有限，于是主办方在相邻的法国罗克布吕讷-卡普马丹买地。一千五百多名工人参与修筑台地，每层安放两三块球场，中间留出花木。俱乐部沿用蒙特卡洛之名，脚下却已是法国。'},
+    ],
+    source: {name: '蒙特卡洛乡村俱乐部 · 俱乐部历史', url: 'https://www.mccc.mc/en/history-57'},
+    visualHint: '兰尼埃三世球场有看台实景与正射影像。车库顶球场在旧址，照片展示的是后来的临海场地。',
+  },
+  {
+    id: 'positano-court-by-the-cliff', placeId: 'positano-il-san-pietro-court', category: '特色球场',
+    title: '球场另一边就是卵石滩',
+    dek: '从波西塔诺的山崖往下看，绿色球场紧挨海面。顺着照片找边线，一边很快碰到岩壁，另一边就是狭窄的海岸。',
+    beats: [
+      {title: '在岩壁与海滩之间', text: '圣彼得酒店把一块标准尺寸网球场放在岩壁和卵石滩之间。靠海的一侧，狭长的陆地随着海湾转弯，球场的边线仍然笔直。两条线一起看，最容易读出这片岸边究竟有多窄。'},
+      {title: '去海边先穿过山崖', text: '酒店大堂和海滩俱乐部上下相隔，连接它们的是凿进山崖的电梯。一场球打完，海边还有一条水路，酒店从海滩俱乐部的码头开船去波西塔诺。'},
+    ],
+    source: {name: '波西塔诺圣彼得酒店 · 海滩与球场', url: 'https://www.ilsanpietro.com/facilities/'},
+    visualHint: '照片俯瞰这块球场、岩壁和临海边界。大堂电梯与船班为酒店资料所述设施。',
+  },
+  {
+    id: 'kuda-huraa-dhoni', placeId: 'kuda-huraa-tennis', category: '海岛度假',
+    title: '带球拍上船，一分钟后上场',
+    dek: '在马尔代夫库达呼拉，约好打网球，碰头的地方却是主码头。球场和水上小屋之间还隔着一段海。',
+    beats: [
+      {title: '走到码头换多尼船', text: '照片里，栈道把一间间水上小屋连起来。去海边球场却有另一条路：从度假村主码头乘当地的多尼船，约一分钟就到。打球的人和球拍都得过这段水。'},
+      {title: '那年春天，谁在对面喂球', text: '酒店公布的 2025 年春季课表里，教练是曾拿过 ATP 年终总决赛冠军的达维登科。他安排了两堂团体课，一堂给大人，一堂给孩子。这份旧课表里，初学者也有自己的场次。'},
+    ],
+    source: {name: '四季度假酒店 · 库达呼拉海岛球场及课程记录', url: 'https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=/content/fourseasons_pressroom/en/news/maldiveskh/2025/tennis_training_with'},
+    visualHint: '库达呼拉岛水上小屋的周边实景。海边球场与多尼船行程据度假村说明，画面仅覆盖住宿区。',
+  },
+  {
+    id: 'capri-quisisana-clinic', placeId: 'capri-quisisana-court', category: '海岛度假',
+    title: '卡普里这家酒店最早收的是病人',
+    dek: '奎西萨纳酒店沿街的立面上挂着一排旗帜。它如今接待各地旅人，最初来到这栋房子的人却有另一番缘由。',
+    beats: [
+      {title: '一位医生留在岛上', text: '十九世纪，利物浦医生乔治·西德尼·史密斯·克拉克来到卡普里。他爱上岛上的安娜·伦博，创办了名为 Villa Quisisana 的私人医院，接收肺部疾病患者。几年后，克拉克把它改成旅馆。'},
+      {title: '后来接手的是咖啡馆人家', text: '1981 年，莫尔加诺家族开始经营酒店。家族前辈露琪娅曾在卡普里创办一家咖啡馆，二十世纪初，不同阶层、不同文化背景的人在那里碰面。酒店的来历就这样串起了岛上的诊疗、咖啡馆与旅宿。'},
+    ],
+    source: {name: '卡普里奎西萨纳酒店 · 酒店沿革', url: 'https://www.quisisana.com/en/5-star-hotel-capri-center/history'},
+    visualHint: '球场周边的酒店街面外观。医院、咖啡馆和昔日房间的情况属于酒店史。',
+  },
+  {
+    id: 'rusall-rogaro-village', placeId: 'rusall-terrace', category: '湖畔度假',
+    title: '科莫湖的露台，邻着一个种芦笋的村子',
+    dek: '鲁萨尔酒店泳池边，一排躺椅朝着湖。若把目光从水面移回山坡，这个地方还有一个村庄的名字，罗加罗。',
+    beats: [
+      {title: '从躺椅往山坡上想', text: '罗加罗位于特雷梅佐的山坡上。镇政府记录的当地特产是一种世代栽种的芦笋。今天来这里看湖的旅人，与过去耕种这片坡地的人，认得的是同一个地方。'},
+      {title: '山村的中心在广场', text: '旧石农舍围着一座小广场，广场旁的小礼拜堂建于 1733 年，附近还留有一座中世纪石塔。露台扫描留住的是酒店面朝湖水的一角；农舍、礼拜堂和田地的故事，要到罗加罗村里去找。'},
+    ],
+    source: {name: '特雷梅齐纳镇政府 · 罗加罗村', url: 'https://www.comune.tremezzina.co.it/vivere_il_comune/luoghi/luogo_50.html'},
+    visualHint: '鲁萨尔酒店泳池外露台的扫描封面，含池沿与躺椅。文中广场、礼拜堂和石塔属于附近村庄。',
+  },
+];

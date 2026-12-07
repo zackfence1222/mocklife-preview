@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>江之岛 &amp; 七里滨海岸 — 二次元圣地巡礼</title>
+    <link rel="stylesheet" href="./style.css" />
+      <script type="importmap">
+      {
+        "imports": {
+          "three": "../../vendor/three/three.webgpu.min.js",
+          "three/webgpu": "../../vendor/three/three.webgpu.min.js",
+          "three/tsl": "../../vendor/three/three.tsl.min.js",
+          "three/addons/": "../../vendor/three/addons/",
+          "three/examples/jsm/": "../../vendor/three/addons/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <canvas id="scene-canvas"></canvas>
+
+    <!-- Top Header Bar -->
+    <header class="top-bar">
+      <div class="title-card">
+        <div class="title-badge">SHONAN PILGRIMAGE · 神奈川</div>
+        <h1>江之岛 &amp; 七里滨海岸</h1>
+        <p class="subtitle">跨海大桥 · 仲见世通 · 神社石阶 · 海烛展望台 · 夕阳沙滩</p>
+      </div>
+
+      <div class="top-controls">
+        <div class="pill-group" aria-label="时段切换">
+          <button class="pill-btn time-btn active" data-time="sunset"><span class="btn-ico">🌅</span><span class="btn-lbl-full"> 湘南夕阳</span><span class="btn-lbl-short"> 夕阳</span></button>
+          <button class="pill-btn time-btn" data-time="afternoon"><span class="btn-ico">☀️</span><span class="btn-lbl-full"> 青春晴午</span><span class="btn-lbl-short"> 晴午</span></button>
+          <button class="pill-btn time-btn" data-time="dusk"><span class="btn-ico">🌆</span><span class="btn-lbl-full"> 逢魔蓝调</span><span class="btn-lbl-short"> 蓝调</span></button>
+        </div>
+        <button id="btn-audio" class="pill-btn">🔇 海风音效: 关</button>
+        <button id="btn-mode-toggle" class="pill-btn accent-btn">🦅 保护仙贝大作战</button>
+      </div>
+    </header>
+
+    <!-- Mobile Virtual Thumbstick for Walking (bottom-left, touch/mobile only) -->
+    <div id="touch-joystick" class="touch-joystick" aria-label="漫游摇杆">
+      <div class="joystick-base">
+        <div id="joystick-knob" class="joystick-knob"></div>
+      </div>
+      <span class="joystick-label">移动</span>
+    </div>
+
+    <!-- Mobile Quick Floating Bar (shown only on mobile <= 768px in Mode B) -->
+    <div id="mobile-quick-bar" class="mobile-quick-bar">
+      <button id="btn-mobile-drawer" class="mobile-chip">📋 寻物 <strong id="mobile-progress">0/15</strong></button>
+      <button id="btn-mobile-hint" class="mobile-chip mobile-chip-gold">💡 提示</button>
+    </div>
+
+    <!-- Mode B: Hidden Object Pilgrimage Panel (Desktop Right Side / Mobile Bottom Sheet) -->
+    <aside id="hidden-object-panel" class="hud-panel">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <div class="panel-header">
+        <div>
+          <div class="panel-kicker">玩法 B · 高密度寻物</div>
+          <h2>江之岛长卷寻物 <span id="total-progress" class="progress-badge">0 / 15</span></h2>
+        </div>
+        <button id="btn-toggle-list" class="mini-btn" title="折叠/展开清单">清单</button>
+        <button id="btn-close-sheet" class="mini-btn mobile-only-btn" title="收起抽屉">收起</button>
+      </div>
+
+      <div class="category-grid">
+        <div class="cat-chip">🐱 岛猫 <strong id="count-cats">0/10</strong></div>
+        <div class="cat-chip">🦅 仙贝 <strong id="count-senbei">0/1</strong></div>
+        <div class="cat-chip">🎸 贴纸 <strong id="count-stickers">0/2</strong></div>
+        <div class="cat-chip">✨ 彩蛋 <strong id="count-eggs">0/2</strong></div>
+      </div>
+
+      <div id="checklist-items" class="checklist-items"></div>
+
+      <div class="panel-footer">
+        <button id="btn-hint" class="hint-btn">💡 寻物提示指引</button>
+        <span class="ctrl-tip ctrl-tip-desktop">左键旋转 · 滚轮缩放 · 点击目标收集</span>
+        <span class="ctrl-tip ctrl-tip-mobile">左下摇杆漫步 · 单指旋转 · 双指缩放 · 点按收集</span>
+      </div>
+    </aside>
+
+    <!-- Mode D: Kite-Dodge Mini-Game HUD (Hidden by default) -->
+    <section id="kite-dodge-hud" class="kd-hud hidden">
+      <div class="kd-card">
+        <div class="panel-kicker">玩法 D · 轻节奏/时机交互</div>
+        <h2>🦅 保护章鱼仙贝大作战</h2>
+        <div class="kd-stats">
+          <div>仙贝完整度: <span id="kd-hp">🍘🍘🍘</span></div>
+          <div>波次: <strong id="kd-wave">0 / 8</strong></div>
+          <div>得分: <strong id="kd-score">0</strong></div>
+        </div>
+        <p id="kd-status" class="kd-status">观察天空老鹰与地面收缩红圈，进入金圈时点击驱赶！</p>
+        <div class="kd-actions">
+          <button id="btn-kd-action" class="hint-btn">✋ 挥手驱赶 / 闪避 (Space)</button>
+          <button id="btn-kd-restart" class="mini-btn">重新开始</button>
+          <button id="btn-kd-exit" class="mini-btn">退出</button>
+        </div>
+      </div>
+      <div id="kd-banner" class="kd-banner"></div>
+    </section>
+
+    <!-- Bottom Scroll Viewpoints Strip -->
+    <nav class="bottom-nav" aria-label="长卷巡礼机位">
+      <button class="view-btn active" data-view="long_scroll_overview">🗾 长卷全景</button>
+      <button class="view-btn" data-view="beach_sunset">🏖️ 夕阳沙滩</button>
+      <button class="view-btn" data-view="benten_bridge">🌉 跨海大桥</button>
+      <button class="view-btn" data-view="nakamise_street">🏮 仲见世通</button>
+      <button class="view-btn" data-view="shrine_steps">⛩️ 神社石阶</button>
+      <button class="view-btn" data-view="sea_candle_deck">🗼 海烛展望</button>
+    </nav>
+
+    <!-- Floating Discovery Toast -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Completion Goshuin Stamp Modal -->
+    <div id="victory-modal" class="modal">
+      <div class="modal-card">
+        <div class="stamp-seal">江之岛<br />巡礼达成</div>
+        <h2>🎉 江之岛 &amp; 七里滨全收集达成！</h2>
+        <p>你找到了躲藏在湘南海岸的 10 只岛猫、从老鹰爪下抢回的章鱼仙贝、隐藏的乐队贴纸，以及沙滩与石阶上的青春致敬彩蛋！</p>
+        <button id="btn-close-victory" class="hint-btn">继续欣赏湘南夕阳</button>
+      </div>
+    </div>
+
+    <script type="module" src="../../v2/scenes/enoshima-shichirigahama/main.mjs"></script>
+  </body>
+</html>

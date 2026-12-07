@@ -1,0 +1,89 @@
+/* The destination continues the same journey as the world: scene, title, action. */
+body:has(.detail-v8){background:#07131e}
+.detail-v8{--summit-ink:#eeeee3;--summit-soft:#c0cfcf;--summit-gold:#e0c48e;--summit-night:#07131e;background:var(--summit-night);color:var(--summit-ink)}
+.detail-v8 .terrain-wrap{background:#cad7dd}
+.detail-v8:after{background:linear-gradient(180deg,#06121bdd 0%,#07131eaa 18%,#07131e55 27%,transparent 38%,transparent 47%,#07131e57 64%,#07131ee8 84%,#07131e 100%)}
+.detail-v8.is-winter:after{background:linear-gradient(180deg,#04121de0 0%,#061522ad 18%,#06152255 27%,transparent 38%,transparent 47%,#06152261 64%,#061522ec 84%,#061522 100%)}
+.detail-v8 .summit-header{padding:calc(22px + env(safe-area-inset-top)) 24px 8px;gap:12px;text-shadow:0 1px 10px #07111b80}
+.detail-v8 .summit-icon-button{width:auto;min-width:60px;min-height:44px;gap:5px;justify-content:flex-start;border:0;border-radius:0;background:none;backdrop-filter:none;color:#e2ebe7;font-size:12px}
+.detail-v8 .summit-icon-button>.icon{width:17px;height:17px;flex-basis:17px}
+.detail-v8 .summit-header>div{flex:1;min-width:0;gap:3px}
+.detail-v8 .summit-header>div>span{font-size:10px;letter-spacing:.08em;color:#c3d0d0}
+.detail-v8 .summit-header strong{font-size:14px;letter-spacing:.035em;color:#edf0e7;font-weight:500;white-space:nowrap}
+.detail-v8 .summit-text-button{padding:4px 0;min-height:44px;border:0;border-radius:0;background:none;color:#e0e7e2;font-size:12px;letter-spacing:.04em;white-space:nowrap}
+.detail-v8 .summit-weather{left:25px;top:calc(100px + env(safe-area-inset-top));max-width:calc(100% - 150px);min-height:48px;padding:0;gap:8px;border:0;border-radius:0;background:none;backdrop-filter:none;color:#edf0e8;text-shadow:0 1px 8px #071724cc}
+.detail-v8 .summit-weather>span .icon{width:18px;height:18px;flex-basis:18px;filter:drop-shadow(0 1px 4px #0b1b26)}
+.detail-v8 .summit-weather>div{gap:4px;min-width:0}
+.detail-v8 .summit-weather strong{font-size:12px;letter-spacing:.025em;font-weight:500;line-height:1.35}
+.detail-v8 .summit-weather small{font-size:11px;line-height:1.4;color:#d1dddd}
+.detail-v8 .summit-weather>.icon{width:12px;height:12px;flex-basis:12px;margin-left:1px;filter:drop-shadow(0 1px 4px #0b1b26)}
+.detail-v8 .summit-season{right:24px;top:calc(100px + env(safe-area-inset-top));padding:0;gap:4px;flex-direction:row;border:0;border-radius:0;background:none;backdrop-filter:none}
+.detail-v8 .summit-season>button{position:relative;min-width:44px;min-height:48px;padding:7px 4px;border:0;border-radius:0;background:none;color:#d2dfe0;font-size:12px;text-shadow:0 1px 8px #071724cc;box-shadow:none}
+.detail-v8 .summit-season>button.active,.detail-v8.is-winter .summit-season>button.active{background:none;box-shadow:none;color:#ffe4b1}
+.detail-v8 .summit-season>button.active:after{content:'';position:absolute;left:50%;bottom:3px;width:17px;height:1px;transform:translateX(-50%);background:var(--summit-gold);box-shadow:0 0 8px #e0c48e30}
+.detail-v8 .summit-camera-tools{right:23px;bottom:calc(286px + env(safe-area-inset-bottom));gap:8px}
+.detail-v8 .summit-camera-tools>button,.detail-v8 .summit-camera-tools>button:first-child{width:44px;min-width:44px;min-height:44px;padding:4px 0;gap:4px;border:0;border-radius:0;background:none;backdrop-filter:none;color:#f0f0e8;text-shadow:0 1px 7px #081826}
+.detail-v8 .summit-camera-tools .icon{width:18px;height:18px;flex-basis:18px;filter:drop-shadow(0 1px 4px #081826)}
+.detail-v8 .summit-camera-tools span:not(.icon){font-size:10px}
+.detail-v8 .summit-map-status{left:25px;right:24px;bottom:calc(234px + env(safe-area-inset-bottom));min-height:44px;font-size:10px;color:#c0cfcf;text-shadow:0 1px 9px #06131dd9}
+.detail-v8 .summit-map-status>button{display:inline-flex;align-items:center;gap:5px;min-height:44px;padding:4px 0;border:0;border-radius:0;background:none;color:#c3d4d5;font-size:10px;text-shadow:0 1px 9px #06131dd9}
+.detail-v8 .summit-map-status .icon{width:12px;height:12px;flex-basis:12px}
+.detail-v8 .summit-dock,.detail-v8.is-winter .summit-dock{left:25px;right:25px;bottom:calc(22px + env(safe-area-inset-bottom));max-width:440px;width:auto;padding:0;background:none;color:var(--summit-ink);border:0;border-radius:0;box-shadow:none;backdrop-filter:none;text-shadow:0 2px 15px #04121b99;pointer-events:none}
+.detail-v8 .summit-dock-title{gap:14px;align-items:flex-end}
+.detail-v8 .summit-dock-title>div>span{display:inline-flex;align-items:center;gap:10px;color:#c4d1ca;font-size:11px;letter-spacing:.1em;line-height:1.4}
+.detail-v8 .summit-dock-title>div>span:before{content:'';width:23px;height:1px;background:#ddc28e;opacity:.8}
+.detail-v8 .summit-dock-title h1{font-family:'Songti SC','STSong','Noto Serif SC',serif;font-size:39px;line-height:1.3;font-weight:500;letter-spacing:.09em;color:var(--summit-ink);margin-top:7px}
+.detail-v8 .summit-dock-title>span{font-size:11px;color:#b8c8c8;margin-bottom:8px}
+.detail-v8 .summit-journey-caption{font-size:12px;line-height:1.8;letter-spacing:.015em;color:#c0cfcf;margin:6px 0 3px}
+.detail-v8 .summit-brief{gap:18px;margin:1px 0 6px;pointer-events:auto}
+.detail-v8 .summit-brief>button{min-height:44px;flex:1;min-width:0;padding:3px 0;font-size:12px;line-height:1.55;color:#cfdbd4;background:none}
+.detail-v8 .summit-brief>button:last-child{justify-content:flex-end;max-width:190px;color:#c5d4d3;text-decoration:underline;text-decoration-color:#c7d3c648;text-underline-offset:5px;font-size:11px}
+.detail-v8 .summit-brief>button>.icon{width:12px;height:12px;flex-basis:12px}
+.detail-v8 .summit-depart-actions{display:block;pointer-events:auto}
+.detail-v8 .summit-depart-actions>.primary{position:relative;display:flex;align-items:center;justify-content:flex-start;min-width:196px;width:min(220px,100%);min-height:52px;padding:6px 42px 8px 0;background:none;color:var(--summit-gold);border:0;border-radius:0;font-size:14px;font-weight:500;letter-spacing:.045em;text-shadow:0 1px 9px #06131dd9;transition:color .18s,transform .18s}
+.detail-v8 .summit-depart-actions>.primary:before{content:'';position:absolute;right:0;top:13px;width:21px;height:21px;background:currentColor;mask:url('./assets/icons/arrow-up-right.svg') center/contain no-repeat;-webkit-mask:url('./assets/icons/arrow-up-right.svg') center/contain no-repeat;transition:transform .18s}
+.detail-v8 .summit-depart-actions>.primary:after{content:'';position:absolute;left:0;right:0;bottom:1px;height:1px;background:linear-gradient(90deg,#dcc28d9c,#dcc28d29)}
+.detail-v8 .summit-depart-actions>.primary:hover{color:#ffedc3}.detail-v8 .summit-depart-actions>.primary:hover:before{transform:translate(3px,-3px)}.detail-v8 .summit-depart-actions>.primary:active{transform:translateY(2px)}
+.detail-v8 .summit-focus-note{left:25px;right:86px;bottom:calc(286px + env(safe-area-inset-bottom));padding:0;border:0;border-radius:0;background:none;color:#d8e4dc;text-shadow:0 1px 10px #03101c;font-size:12px}
+.detail-v8 button:focus-visible,body:has(.detail-v8) #overlay button:focus-visible{outline:2px solid #e6cb96;outline-offset:5px}
+/* Detail information opens in one consistent, readable night-colored layer. */
+.atlas-overlay.is-summit>.dialog.atlas-dialog{background:#0e202cfb;color:#e4ebe3;border-color:#a0bcc32e;box-shadow:0 -12px 60px #0004}
+.is-summit .atlas-sheet-header>div>span{font-size:10px;color:#a2b8be;letter-spacing:.08em}
+.is-summit .atlas-sheet-header h2{font-family:'Songti SC','STSong','Noto Serif SC',serif;font-size:26px;font-weight:500;color:#eef0e5;letter-spacing:.025em}
+.is-summit .atlas-close{width:44px;min-width:44px;min-height:44px;border:0;border-radius:0;background:none;color:#bdcfd1}
+.is-summit .atlas-sheet-handle>span{background:#91aebc55}
+.is-summit .summit-sheet-body{padding-bottom:calc(25px + env(safe-area-inset-bottom));min-height:0;color:#d3e0db}
+.is-summit .summit-sheet-lead{font-size:13px;line-height:1.85;color:#b9ccce;margin-bottom:20px}
+.is-summit .date-row{gap:16px;margin:0 0 22px}
+.is-summit .date-row label{font-size:12px;color:#b9cbcd;min-width:0}
+.is-summit .date-row input,.is-summit .date-row select{color-scheme:dark;min-height:48px;min-width:0;max-width:100%;margin-top:7px;border:0;border-bottom:1px solid #93afb452;border-radius:0;background:#0a172154;color:#ecf0e9;padding:8px 3px;font-size:14px;box-shadow:none}
+.is-summit .date-row select option{background:#10232f;color:#e2eae1}
+.is-summit .summit-sheet-body .forecast{padding:20px 0 0;margin-top:0;border:0;border-top:1px solid #8eafb42e;border-radius:0;background:none;color:#d5e2dc}
+.is-summit .forecast-main{gap:11px}.is-summit .forecast-main>div>strong{font-size:16px;color:#e2eae2}.is-summit .forecast-main>div>p{color:#bacdd0;font-size:12px}
+.is-summit .forecast-icon,.is-summit .forecast-range{color:#d7c99f}.is-summit .forecast-range{font-size:19px}
+.is-summit .forecast-meta{color:#bcced0;font-size:12px;line-height:1.6;flex-wrap:wrap;gap:6px 13px}
+.is-summit .forecast .muted,.is-summit .forecast-range small,.is-summit .forecast .two-col small{color:#a7bfc4;font-size:12px;line-height:1.7}
+.is-summit .summit-sheet-body .primary{min-height:48px;margin-top:22px;background:#ddc58f;color:#192b35;border:0;border-radius:3px;font-size:14px;font-weight:500}
+.is-summit .summit-route-list>button{min-height:92px;padding:16px 0;border-color:#9ab7bc2c;background:none;color:#e0e8df;gap:14px}
+.is-summit .summit-route-list>button>span{font-size:11px;color:#d4bd8c;margin-top:6px}
+.is-summit .summit-route-list strong{font-size:17px;color:#e9eee3;font-weight:500}.is-summit .summit-route-list small{font-size:12px;line-height:1.6;color:#b5cbcc}
+.is-summit .summit-route-list>button>.icon{width:18px;height:18px;flex-basis:18px;color:#d4bd8c}
+.is-summit .atlas-sheet-footnote{font-size:11px;line-height:1.8;color:#9db7c0}
+.is-summit .atlas-text-button{font-size:12px;line-height:1.6;min-height:48px;color:#d7c592;justify-content:flex-start}
+body:has(.detail-v8) #overlay:not(.atlas-overlay)>.dialog{background:#10222dfb;border-color:#9bb8c136;color:#dae6de;box-shadow:0 18px 60px #0004}
+body:has(.detail-v8) #overlay:not(.atlas-overlay)>.dialog h2{font-family:'Songti SC','STSong','Noto Serif SC',serif;font-weight:500;color:#eff0e4}
+body:has(.detail-v8) #overlay:not(.atlas-overlay)>.dialog .muted,body:has(.detail-v8) #overlay:not(.atlas-overlay)>.dialog p{color:#b8cbcd}
+body:has(.detail-v8) #overlay .requirement-item{border-color:#9bb8c12b}body:has(.detail-v8) #overlay .requirement-item strong{color:#e2eae2}
+body:has(.detail-v8) #overlay .requirement-item small{color:#b5cbd0}body:has(.detail-v8) #overlay .requirement-item.met>span{color:#c1d5a9}
+body:has(.detail-v8) #overlay .qualification-callout{background:#203740;color:#b8cdd0}
+body:has(.detail-v8) #overlay .modal-actions>.primary{background:#ddc58f;color:#1b303b;border-radius:4px}
+body:has(.detail-v8) #overlay .modal-actions>.secondary{background:#233c48;color:#d6e2df;border-radius:4px}
+body:has(.detail-v8) #overlay a{color:#dec997}
+@media(min-width:800px){.detail-v8 .summit-header{padding:28px 40px 8px;gap:18px}.detail-v8 .summit-header>div{flex:0 1 auto}.detail-v8 .summit-text-button{margin-left:auto}.detail-v8 .summit-weather{left:41px;top:104px;max-width:260px}.detail-v8 .summit-season{right:40px;top:105px}.detail-v8 .summit-dock,.detail-v8.is-winter .summit-dock{left:42px;right:auto;bottom:36px;width:430px;max-width:430px;padding:0;background:none;border-radius:0}.detail-v8 .summit-dock-title h1{font-size:47px}.detail-v8 .summit-journey-caption{font-size:13px}.detail-v8 .summit-map-status{left:42px;right:40px;bottom:286px}.detail-v8 .summit-camera-tools{right:40px;bottom:80px;flex-direction:row;gap:13px}.detail-v8 .summit-depart-actions>.primary{width:230px}.detail-v8:after{background:linear-gradient(180deg,#06121bdf,#07131eaa 18%,transparent 40%),linear-gradient(0deg,#07131ef2,transparent 51%),linear-gradient(90deg,#07131e4a,transparent 48%)}.detail-v8.is-winter:after{background:linear-gradient(180deg,#04121de0,#061522ad 18%,transparent 40%),linear-gradient(0deg,#061522f5,transparent 51%),linear-gradient(90deg,#06152250,transparent 48%)}}
+@media(max-height:700px){.detail-v8 .summit-header{padding-top:calc(14px + env(safe-area-inset-top))}.detail-v8 .summit-weather{top:calc(88px + env(safe-area-inset-top))}.detail-v8 .summit-season{top:calc(88px + env(safe-area-inset-top))}.detail-v8 .summit-dock,.detail-v8.is-winter .summit-dock{bottom:calc(16px + env(safe-area-inset-bottom))}.detail-v8 .summit-dock-title h1{font-size:33px;margin-top:5px}.detail-v8 .summit-dock-title>div>span{font-size:10px}.detail-v8 .summit-dock-title>span{font-size:10px;margin-bottom:6px}.detail-v8 .summit-journey-caption{font-size:11px;margin-top:5px}.detail-v8 .summit-brief{gap:12px;margin-bottom:4px}.detail-v8 .summit-brief>button{font-size:11px}.detail-v8 .summit-brief>button:last-child{font-size:10px;max-width:150px}.detail-v8 .summit-depart-actions>.primary{min-height:48px;width:200px;font-size:13px}.detail-v8 .summit-map-status{bottom:calc(212px + env(safe-area-inset-bottom))}.detail-v8 .summit-camera-tools{bottom:calc(264px + env(safe-area-inset-bottom))}.detail-v8:after{background:linear-gradient(180deg,#06121bdd 0%,#07131eaa 23%,#07131e44 32%,#07131e17 42%,#07131ea8 61%,#07131ef0 84%,#07131e 100%)}.detail-v8.is-winter:after{background:linear-gradient(180deg,#04121de0 0%,#061522ad 23%,#06152244 32%,#0615221d 42%,#061522b0 61%,#061522f3 84%,#061522 100%)}}
+@media(max-width:350px){.detail-v8 .summit-header{padding-inline:20px;gap:10px}.detail-v8 .summit-icon-button{min-width:54px}.detail-v8 .summit-header strong{font-size:13px}.detail-v8 .summit-header>div>span{font-size:9px}.detail-v8 .summit-text-button{font-size:11px}.detail-v8 .summit-weather{left:21px;gap:6px;max-width:calc(100% - 137px)}.detail-v8 .summit-weather strong{font-size:11px}.detail-v8 .summit-weather small{font-size:10px}.detail-v8 .summit-season{right:20px}.detail-v8 .summit-season>button{min-width:44px;font-size:11px}.detail-v8 .summit-dock,.detail-v8.is-winter .summit-dock{left:22px;right:22px}.detail-v8 .summit-brief{gap:10px}.detail-v8 .summit-map-status{left:22px;right:21px;font-size:9px}.detail-v8 .summit-map-status>button{font-size:9px}.detail-v8 .summit-camera-tools{right:20px}.detail-v8 .summit-focus-note{left:22px;right:81px}}
+@media(prefers-reduced-motion:reduce){.detail-v8 *{transition:none!important}body:has(.detail-v8) #overlay *{transition:none!important}}
+
+.detail-v8 .summit-text-button{min-width:44px}
+.detail-v8.is-winter .summit-depart-actions>.primary{background:none;color:var(--summit-gold);border:0;border-radius:0}
+.dialog[tabindex="-1"]:focus{outline:none}

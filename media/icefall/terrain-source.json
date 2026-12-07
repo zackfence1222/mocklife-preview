@@ -1,0 +1,32 @@
+{
+  "id": "S2B_45RVM_20240216_0_L2A",
+  "sources": [
+    "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/R/VM/2024/2/S2B_45RVM_20240216_0_L2A/B04.tif",
+    "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/R/VM/2024/2/S2B_45RVM_20240216_0_L2A/B03.tif",
+    "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/R/VM/2024/2/S2B_45RVM_20240216_0_L2A/B02.tif"
+  ],
+  "timeUTC": "2024-02-16T05:00:51.306Z",
+  "sourceCRS": "EPSG:32645",
+  "sourceTransform": [
+    10,
+    0,
+    399960,
+    0,
+    -10,
+    3200040
+  ],
+  "bounds": [
+    86.81,
+    27.945,
+    87.0,
+    28.065
+  ],
+  "crs": "EPSG:4326",
+  "pixels": [
+    1890,
+    1340
+  ],
+  "bands": "B04/B03/B02, 10 m reflectance; one common transfer curve (display only)",
+  "credit": "Contains modified Copernicus Sentinel data (2024). Extracted, resampled, tone-mapped and draped onto independently sourced elevation; not a current survey.",
+  "sha256": "b55323ee37f3e956d7ac3079052ab2ad24adfc812d349c9bd4fe9c9919597dd9"
+}

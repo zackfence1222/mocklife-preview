@@ -1,0 +1,31 @@
+/* Shared dialog ownership: contextual sheets, action lists and optional reading.
+   Scene-specific journey/onboarding layers keep their own composition. */
+#overlay.dialog-sheet{align-items:flex-end;justify-content:center;padding:0;background:#030d174d;backdrop-filter:blur(3px)}
+#overlay.dialog-sheet>.dialog{position:relative;display:flex;flex-direction:column;width:100%;max-width:560px;max-height:calc(100dvh - 76px);padding:24px 26px calc(22px + env(safe-area-inset-bottom));border:0;border-top:1px solid #c4d3d52b;border-radius:14px 14px 0 0;background:#0c202bef;box-shadow:none;gap:0;overflow:hidden}
+#overlay.dialog-sheet .modal-actions,#overlay.dialog-sheet h2{flex:none}
+#overlay.dialog-sheet>.dialog>h2{font:400 28px/1.4 'Songti SC','STSong',serif;letter-spacing:.03em;padding-right:38px;margin:0 0 18px;color:#edf0e7}
+.modal-dismiss{position:absolute;right:14px;top:15px;width:44px;height:44px;display:grid;place-items:center;padding:10px;border:0;border-radius:0;background:none;color:#bacdd0;cursor:pointer}.modal-dismiss svg{width:20px;height:20px;stroke:currentColor;stroke-width:1.5;fill:none}
+#overlay.dialog-sheet .dialog-content{overflow-y:auto;overscroll-behavior:contain;min-height:0;flex:1;padding-right:3px}
+#overlay.dialog-sheet .dialog-content>p{font-size:13px;line-height:1.85;color:#c3d2d0;margin:0 0 12px}
+#overlay.modal-action-list>.dialog{max-height:calc(100dvh - 96px)}
+#overlay.dialog-sheet.modal-action-list .dialog-content{flex:0 0 auto;overflow:visible}
+#overlay.modal-action-list .modal-actions{display:flex;flex-direction:column;overflow-y:auto;min-height:0;flex:1;margin:8px 0 0;gap:0}
+#overlay.modal-action-list .modal-actions>button{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:64px;padding:12px 0;border:0;border-top:1px solid #c6d8d225;border-radius:0;background:none;color:#e4eae2;box-shadow:none;text-align:left;font:14px/1.5 system-ui;letter-spacing:.01em;flex:none}
+#overlay.modal-action-list .modal-actions>button:after{content:'↗';font:300 22px system-ui;color:#c4bc9f;margin-left:12px}
+.modal-action-copy{display:grid;gap:5px}.modal-action-copy>small{font-size:11px;color:#9fb7bd;font-weight:400;line-height:1.5}
+#overlay.modal-action-list .modal-actions>.modal-cancel,#overlay.modal-action-list .modal-actions>.modal-auxiliary{min-height:48px;margin-top:8px;text-align:center;justify-content:center;font-size:12px;color:#b6c9cb}
+#overlay.modal-action-list .modal-actions>.modal-cancel:after,#overlay.modal-action-list .modal-actions>.modal-auxiliary:after{display:none}
+#overlay.dialog-sheet .dialog-content>.practice-context{font-size:12px;color:#b5c8cc;margin-bottom:5px}
+#overlay.dialog-sheet .dialog-content>.practice-boundary{font-size:11px;color:#99b2ba;margin-bottom:8px}
+@media(max-height:650px){#overlay.dialog-sheet>.dialog{padding:18px 22px 18px;max-height:calc(100dvh - 48px)}#overlay.dialog-sheet>.dialog>h2{font-size:25px;margin-bottom:12px}.modal-dismiss{top:9px;right:10px}#overlay.modal-action-list .modal-actions>button{min-height:57px;padding:9px 0}}
+
+#overlay.modal-selection .modal-actions{flex:0 1 auto;min-height:0;overflow:auto}
+#overlay.modal-selection .profile-choice{position:relative;min-height:48px;margin:0;padding:12px 32px 12px 0;border:0;border-top:1px solid var(--game-rule);border-radius:0;background:none;box-shadow:none}
+#overlay.modal-selection .profile-choice.is-selected::after{content:'✓';position:absolute;top:14px;right:4px;color:var(--game-accent)}
+#overlay.modal-selection .modal-cancel{margin-top:12px}
+
+#overlay .dialog>h2[tabindex="-1"]:focus{outline:none}
+
+.exploration-passport{display:flex;align-items:center;gap:12px;min-height:88px;margin:0 0 16px;color:var(--game-accent);border-block:1px solid var(--game-rule)}
+.exploration-passport svg{width:44px;height:44px;fill:none;stroke:currentColor;stroke-width:1.1}
+.exploration-passport span{font:11px/1.5 system-ui;letter-spacing:.16em}

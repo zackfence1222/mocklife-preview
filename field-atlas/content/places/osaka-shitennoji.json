@@ -1,0 +1,130 @@
+{
+  "id": "osaka-shitennoji",
+  "name": "大阪四天王寺五重塔",
+  "shortName": "四天王寺五重塔",
+  "theme": "东方古建漫游",
+  "group": "culture",
+  "activity": "culture",
+  "activityLabel": "东方古建漫游",
+  "interests": ["建筑与城市", "历史与记忆", "东方木构"],
+  "region": "亚洲 · 日本",
+  "country": "日本",
+  "countryCode": "JP",
+  "lat": 34.6535,
+  "lon": 135.5167,
+  "hero": {
+    "url": "./scene-visits/covers/osaka-shitennoji.webp",
+    "thumb": "./scene-visits/covers/osaka-shitennoji.webp",
+    "kind": "photograph",
+    "alt": "大阪四天王寺五重塔三维实景",
+    "caption": "四天王寺中心伽蓝白砂庭院、朱漆回廊与五重塔重檐",
+    "credit": "Hyppolyte de Saint-Rambert & Pufacz · MockLife 古建细部重建",
+    "sourceUrl": "./scene-visits/landmarks/credits.html",
+    "position": "50% 50%"
+  },
+  "playable": true,
+  "storyCount": 1,
+  "intro": "踏入四天王寺中心伽蓝西南侧的白砂庭院，沿青石阶走近弁柄朱漆涂装的回廊与门屋，在近处仰看五重塔层层出挑的平行椽、斗拱与熏瓦飞檐。",
+  "anchors": [
+    {
+      "id": "courtyard-west",
+      "name": "西南白砂庭院",
+      "lon": 135.51635,
+      "lat": 34.65332,
+      "kind": "culture",
+      "description": "三维漫游起点，白灰泥墙与朱漆柱廊围合出开阔的中轴伽蓝院落。",
+      "sourceUrl": "./scene-visits/landmarks/credits.html",
+      "basis": "三维漫游起点"
+    },
+    {
+      "id": "pagoda-steps",
+      "name": "五重塔基坛石阶",
+      "lon": 135.5167,
+      "lat": 34.6535,
+      "kind": "view",
+      "description": "走近塔座石阶，仰看初层飞檐下的平行垂木、铜风铎与瓦当细部。",
+      "sourceUrl": "./scene-visits/landmarks/credits.html",
+      "basis": "核心仰视机位"
+    },
+    {
+      "id": "kobo-statue",
+      "name": "西门参道与弘法大师像",
+      "lon": 135.515467,
+      "lat": 34.653425,
+      "kind": "culture",
+      "description": "中心伽蓝西侧石鸟居与参道交汇处。",
+      "sourceUrl": "https://www.openstreetmap.org/copyright",
+      "basis": "寺院周边节点"
+    },
+    {
+      "id": "koshindo-park",
+      "name": "南大门与庚申堂",
+      "lon": 135.51603,
+      "lat": 34.650597,
+      "kind": "park",
+      "description": "沿四天王寺南北中轴向南延伸的历史街区。",
+      "sourceUrl": "https://www.openstreetmap.org/copyright",
+      "basis": "中轴线参照"
+    }
+  ],
+  "route": {
+    "label": "伽蓝西南白砂庭院 → 朱漆廊门 → 五重塔基坛石阶",
+    "kind": "footway",
+    "lengthM": 48,
+    "attribution": "MockLife 中心伽蓝实景漫步线",
+    "sourceUrl": "./scene-visits/landmarks/credits.html",
+    "coordinates": [
+      [135.51635, 34.65332],
+      [135.5165, 34.6534],
+      [135.5167, 34.6535]
+    ]
+  },
+  "guide": {
+    "title": "四天王寺伽蓝 · 庭院至塔座观察线",
+    "caption": "顺着白砂院落走近五重塔基座，体会飞鸟时代中轴对称“四天王寺式伽蓝配置”。",
+    "nodes": [
+      {
+        "label": "西南白砂庭院",
+        "elevation": 18,
+        "value": "远看朱漆回廊合围下的五重塔全身比例",
+        "lat": 34.65332,
+        "lon": 135.51635
+      },
+      {
+        "label": "回廊转角与铜铃",
+        "elevation": 18,
+        "value": "近看弁柄漆木纹、漆喰白墙与熏瓦屋面",
+        "lat": 34.6534,
+        "lon": 135.5165
+      },
+      {
+        "label": "五重塔基坛石阶",
+        "elevation": 19,
+        "value": "仰看五层递减出檐与塔顶相轮",
+        "lat": 34.6535,
+        "lon": 135.5167
+      }
+    ]
+  },
+  "observations": [
+    {
+      "title": "日本最古老的官寺轴线格局",
+      "text": "四天王寺由圣德太子于推古天皇元年（593 年）创建。其中门、五重塔、金堂、讲堂自南向北严格排列在一条直线上，四周以回廊环绕，被称为“四天王寺式伽蓝配置”。"
+    },
+    {
+      "title": "木构、漆喰与熏瓦的材质层次",
+      "text": "三维场景依据实拍照片重修门面、石阶与院落比例，并为白灰泥（漆喰）、弁柄红涂木构件、风化桧木与银灰熏瓦赋予微表面凹凸纹理，使斜阳在檐下呈现温润的木石质感。"
+    }
+  ],
+  "facts": [
+    { "label": "创建渊源", "value": "公元 593 年（圣德太子发愿）" },
+    { "label": "五重塔总高", "value": "约 39.2 m（含塔刹相轮）" },
+    { "label": "台地海拔", "value": "约 18 m（上町台地）" },
+    { "label": "伽蓝布局", "value": "中门 · 塔 · 金堂 · 讲堂南北一直线" },
+    { "label": "构件与摄影来源", "value": "CC BY 4.0 / CC BY-SA 4.0 / CC0" }
+  ],
+  "sources": [
+    { "label": "四天王寺五重塔建筑与实拍署名", "url": "./scene-visits/landmarks/credits.html" }
+  ],
+  "reading": []
+}

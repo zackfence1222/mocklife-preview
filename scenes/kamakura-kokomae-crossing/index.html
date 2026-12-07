@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <title>镰仓高校前平交道 · 名场面定格拍照</title>
+    <link rel="stylesheet" href="./style.css" />
+      <script type="importmap">
+      {
+        "imports": {
+          "three": "../../vendor/three/three.webgpu.min.js",
+          "three/webgpu": "../../vendor/three/three.webgpu.min.js",
+          "three/tsl": "../../vendor/three/three.tsl.min.js",
+          "three/addons/": "../../vendor/three/addons/",
+          "three/examples/jsm/": "../../vendor/three/addons/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="canvas-container"></div>
+
+    <!-- Camera shutter white flash -->
+    <div id="shutter-flash" class="shutter-flash"></div>
+
+    <!-- Walkable boundary warning toast -->
+    <div id="boundary-toast" class="boundary-toast hidden">已到达道口安全线，禁止跨越栏杆！</div>
+
+    <!-- Anime DSLR Photo Viewfinder Overlay (Gameplay A: 名场面定格拍照) -->
+    <div id="viewfinder" class="viewfinder hidden">
+      <div class="vf-grid-v vf-gv1"></div>
+      <div class="vf-grid-v vf-gv2"></div>
+      <div class="vf-grid-h vf-gh1"></div>
+      <div class="vf-grid-h vf-gh2"></div>
+
+      <div class="vf-corner vf-tl"></div>
+      <div class="vf-corner vf-tr"></div>
+      <div class="vf-corner vf-bl"></div>
+      <div class="vf-corner vf-br"></div>
+
+      <!-- Sea-horizon centerline reticle -->
+      <div class="vf-center-cross" id="vf-reticle">
+        <span class="vf-reticle-dot"></span>
+      </div>
+
+      <div class="vf-hud-top">
+        <div class="vf-film-tag">SHONAN 400 · <span id="vf-best-score">最佳: --</span></div>
+        <div class="vf-timing-banner" id="vf-timing-hint">等待江之电车头驶向海平面中线…</div>
+        <div class="vf-top-right">
+          <span class="vf-focal-tag" id="vf-focal">38mm</span>
+          <button id="btn-exit-photo" class="vf-exit-btn" title="退出拍照 (Esc)">✕ 退出</button>
+        </div>
+      </div>
+
+      <!-- Live 4-condition status pills -->
+      <div class="vf-conditions">
+        <span class="cond-pill ok" id="cond-tourist">游客避让 ✓</span>
+        <span class="cond-pill ok" id="cond-car">汽车避让 ✓</span>
+        <span class="cond-pill wait" id="cond-wind">海风发丝 …</span>
+        <span class="cond-pill wait" id="cond-train">车头中线 0.5s</span>
+      </div>
+
+      <!-- Zoom & Shutter controls -->
+      <div class="vf-hud-bottom">
+        <div class="vf-zoom-bar">
+          <button id="btn-zoom-out" class="vf-mini-btn" title="广角 (Q)">− 广角</button>
+          <span class="vf-move-hint">WASD 走位避让 · 拖拽微调 · 滚轮变焦</span>
+          <button id="btn-zoom-in" class="vf-mini-btn" title="长焦 (E)">+ 长焦</button>
+        </div>
+        <div class="vf-shutter-row">
+          <button id="btn-vf-train" class="vf-side-btn">呼叫电车</button>
+          <button id="btn-shutter" class="shutter-btn" title="按下快门 (Space)">
+            <span class="shutter-inner"></span>
+          </button>
+          <button id="btn-vf-audio" class="vf-side-btn">铃声开</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Global Mobile / Touch Virtual Joystick (works in both Photo Mode & Free Walk Mode!) -->
+    <div class="touch-joystick" id="touch-joystick" aria-label="移动摇杆">
+      <div class="joy-base" id="joy-base">
+        <div class="joy-knob" id="joy-knob"></div>
+      </div>
+      <div class="joy-label">拖动走位</div>
+    </div>
+
+    <!-- Polaroid Snapshot Scoring Modal -->
+    <div id="snapshot-modal" class="snapshot-modal hidden">
+      <div class="polaroid-card">
+        <img id="snapshot-img" alt="圣地巡礼打卡照" />
+        <div class="polaroid-caption">
+          <div class="polaroid-title" id="snapshot-title">镰仓高校前 · 湘南的夏天</div>
+          <div class="polaroid-score" id="snapshot-score">S+ · 100分</div>
+        </div>
+        <div class="polaroid-breakdown" id="snapshot-breakdown"></div>
+        <div class="polaroid-actions">
+          <a id="snapshot-download" download="kamakura-kokomae-anime.png" class="pill-btn primary">保存明信片</a>
+          <button id="snapshot-retry" class="pill-btn retry">再来一班电车</button>
+          <button id="snapshot-close" class="pill-btn">继续巡礼</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Top-left anime title badge -->
+    <header class="title-badge">
+      <div class="badge-jp" id="badge-jp">鎌倉高校前 1号踏切 · EN08 · 4.7km</div>
+      <h1 class="badge-cn" id="badge-cn">镰仓高校前平交道</h1>
+      <div class="badge-sub">
+        <span class="dot-live" id="train-status-dot"></span>
+        <span id="train-status-text">江之电 305-355 即将通过道口</span>
+      </div>
+      <div class="badge-sightline" id="badge-sightline">视线: 205°–235° SSW（坡道→平交道+海面+江之岛）</div>
+    </header>
+
+    <!-- Enoden 10km 6-Station Pilgrimage Route Bar -->
+    <nav class="route-bar" id="route-bar" aria-label="江之电10km圣地路线">
+      <button class="route-stop" data-station="en15_kamakura">
+        <span class="rs-code">EN15</span><span class="rs-name">镰仓</span><span class="rs-stamp"></span>
+      </button>
+      <span class="rs-arrow">›</span>
+      <button class="route-stop" data-station="en09_shichirigahama">
+        <span class="rs-code">EN09</span><span class="rs-name">七里滨</span><span class="rs-stamp"></span>
+      </button>
+      <span class="rs-arrow">›</span>
+      <button class="route-stop active" data-station="en08_kamakurakokomae">
+        <span class="rs-code">EN08</span><span class="rs-name">镰仓高校前</span><span class="rs-stamp"></span>
+      </button>
+      <span class="rs-arrow">›</span>
+      <button class="route-stop" data-station="en07_koshigoe">
+        <span class="rs-code">EN07</span><span class="rs-name">腰越</span><span class="rs-stamp"></span>
+      </button>
+      <span class="rs-arrow">›</span>
+      <button class="route-stop" data-station="en06_enoshima">
+        <span class="rs-code">EN06</span><span class="rs-name">江之岛</span><span class="rs-stamp"></span>
+      </button>
+      <span class="rs-arrow">›</span>
+      <button class="route-stop" data-station="en01_fujisawa">
+        <span class="rs-code">EN01</span><span class="rs-name">藤泽</span><span class="rs-stamp"></span>
+      </button>
+    </nav>
+
+    <!-- Live Real-3D Enoden Coastal Ride HUD (1:1 2.3km + 1x/2x/4x speed selector & live odometer!) -->
+    <div id="ride-hud" class="ride-hud hidden">
+      <div class="rh-top">
+        <span class="rh-badge" id="rh-odometer">江ノ電 305 · 35 km/h · 0.00 km</span>
+        <span class="rh-landmark" id="rh-landmark">正在经过：七里滨冲浪海岸</span>
+      </div>
+      <div class="rh-actions">
+        <div class="segmented" id="ride-speed-buttons">
+          <button class="seg-btn" data-speed="1">1× 实速</button>
+          <button class="seg-btn active" data-speed="2">2× 观光</button>
+          <button class="seg-btn" data-speed="4">4× 快进</button>
+        </div>
+        <div class="segmented" id="ride-view-buttons">
+          <button class="seg-btn active" data-ride-view="cab">车头展望</button>
+          <button class="seg-btn" data-ride-view="window">车窗观海</button>
+          <button class="seg-btn" data-ride-view="chase">车后高空</button>
+        </div>
+        <button id="btn-ride-arrive" class="pill-btn primary">立即下车直达</button>
+      </div>
+    </div>
+
+    <!-- Cinematic Enoden Terminal Transition Overlay (used only for EN15/EN01 terminals) -->
+    <div id="ride-overlay" class="ride-overlay hidden">
+      <div class="ride-window-frame">
+        <div class="ride-top-strip">江ノ電 305-355 · SHONAN COASTAL LINE (10.0 km)</div>
+        <div class="ride-center-info">
+          <div class="ride-badge" id="ride-dest-code">EN09</div>
+          <div class="ride-title" id="ride-dest-title">下一站：七里滨海岸</div>
+          <div class="ride-sub" id="ride-dest-sub">视线: 265°–298° WNW · 海岸线行驶中…</div>
+          <div class="ride-progress-track"><div class="ride-progress-fill" id="ride-progress-fill"></div></div>
+          <button id="btn-skip-ride" class="pill-btn">立即直达</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pilgrimage Stamp Book Modal (巡礼手账 & 印章收集) -->
+    <div id="stamp-modal" class="snapshot-modal hidden">
+      <div class="stamp-book-card">
+        <div class="sb-header">
+          <div>
+            <div class="badge-jp">ENODEN 10.0 KM PILGRIMAGE LOG</div>
+            <h2 class="sb-title">江之电圣地巡礼手账</h2>
+          </div>
+          <div class="sb-progress-badge" id="sb-progress">已集章 0 / 6</div>
+        </div>
+        <div class="sb-grid" id="sb-grid"></div>
+        <div class="polaroid-actions">
+          <button id="btn-next-station" class="pill-btn primary">乘江之电前往下一站</button>
+          <button id="stamp-close" class="pill-btn">返回场景</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom camera & gameplay dock -->
+    <nav class="control-dock" id="control-dock">
+      <div class="dock-row camera-row" id="camera-buttons">
+        <button class="cam-btn active" data-cam="iconic_slamdunk">经典名场面</button>
+        <button class="cam-btn" data-cam="crossing_closeup">红白栏杆特写</button>
+        <button class="cam-btn" data-cam="enoden_passing">江之电掠海</button>
+        <button class="cam-btn" data-cam="route134_side">134公路侧望</button>
+        <button class="cam-btn" data-cam="look_back_hill">回望坡道</button>
+        <button class="cam-btn" data-cam="overview_coastal">湘南全景</button>
+      </div>
+      <div class="dock-row action-row">
+        <div class="segmented" id="time-buttons">
+          <button class="seg-btn active" data-time="afternoon">盛夏午后</button>
+          <button class="seg-btn" data-time="morning">清晨海风</button>
+          <button class="seg-btn" data-time="sunset">湘南黄昏</button>
+        </div>
+        <button class="tool-btn" id="btn-call-train">呼叫江之电</button>
+        <button class="tool-btn" id="btn-scenic-ride">乘电车观海</button>
+        <button class="tool-btn" id="btn-walk-mode">坡道步行</button>
+        <button class="tool-btn" id="btn-stamp-book">巡礼手账 0/6</button>
+        <button class="tool-btn" id="btn-audio">开启道口铃声</button>
+        <button class="tool-btn accent" id="btn-photo-mode">名场面定格拍照</button>
+        <button class="tool-btn ghost" id="btn-toggle-hud" title="隐藏/显示UI (H)">纯净模式</button>
+      </div>
+    </nav>
+
+    <!-- Top-right controls & walkable coordinate chip (desktop) -->
+    <div class="hint-chip" id="hint-chip">WASD 安全区移动 · 拖拽视角 · 空格快门</div>
+
+    <script type="module" src="../../v2/scenes/kamakura-kokomae-crossing/main.mjs"></script>
+  </body>
+</html>

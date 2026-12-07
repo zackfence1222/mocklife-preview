@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>新宿御苑·木质凉亭 — 二次元雨中庭园</title>
+    <link rel="stylesheet" href="./style.css" />
+      <script type="importmap">
+      {
+        "imports": {
+          "three": "../../vendor/three/three.webgpu.min.js",
+          "three/webgpu": "../../vendor/three/three.webgpu.min.js",
+          "three/tsl": "../../vendor/three/three.tsl.min.js",
+          "three/addons/": "../../vendor/three/addons/",
+          "three/examples/jsm/": "../../vendor/three/addons/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <canvas id="scene-canvas"></canvas>
+
+    <!-- Wallpaper Restore Pill (visible only in Pure Wallpaper Mode) -->
+    <button id="btn-exit-wallpaper" class="wallpaper-restore hidden">🌿 显示界面</button>
+
+    <!-- Top Header Bar -->
+    <header id="top-bar" class="top-bar">
+      <div class="title-card">
+        <div class="title-badge">SHINJUKU GYOEN · 东京</div>
+        <h1>新宿御苑·木质凉亭</h1>
+        <p class="subtitle">梅雨翠绿 · 池塘涟漪 · 木质长椅 · 透明雨伞 · 丁达尔耶稣光</p>
+      </div>
+
+      <div class="top-controls">
+        <div class="pill-group" aria-label="玩法切换">
+          <button class="pill-btn mode-btn active" data-mode="rhythm">
+            <span class="btn-ico">🎹</span><span class="btn-lbl-full"> 雨滴音游</span><span class="btn-lbl-short"> 音游</span>
+          </button>
+          <button class="pill-btn mode-btn" data-mode="diorama">
+            <span class="btn-ico">🌿</span><span class="btn-lbl-full"> 微缩凉亭</span><span class="btn-lbl-short"> 布置</span>
+          </button>
+        </div>
+        <button id="btn-audio" class="pill-btn">🔇 雨声钢琴: 关</button>
+        <button id="btn-wallpaper" class="pill-btn accent-btn">🖼️ 壁纸</button>
+      </div>
+    </header>
+
+    <!-- Mobile Virtual Thumbstick (bottom-left, touch/mobile only) -->
+    <div id="touch-joystick" class="touch-joystick" aria-label="漫游摇杆">
+      <div class="joystick-base">
+        <div id="joystick-knob" class="joystick-knob"></div>
+      </div>
+      <span class="joystick-label">漫步</span>
+    </div>
+
+    <!-- Mobile Quick Action Bar (<= 768px) -->
+    <div id="mobile-quick-bar" class="mobile-quick-bar">
+      <button id="btn-mobile-drawer" class="mobile-chip">🎛️ 面板</button>
+      <button id="btn-mobile-beat" class="mobile-chip mobile-chip-gold">💧 轻触涟漪</button>
+    </div>
+
+    <!-- Floating Rhythm Feedback Banner -->
+    <div id="rhythm-banner" class="rhythm-banner"></div>
+
+    <!-- Right-Side Panel (Desktop) / Collapsible Bottom Sheet (Mobile) -->
+    <aside id="control-panel" class="hud-panel">
+      <div class="sheet-handle" aria-hidden="true"></div>
+
+      <!-- MODE D/C: RAINDROP RHYTHM & WEATHER CLEARING -->
+      <section id="panel-rhythm" class="panel-section">
+        <div class="panel-header">
+          <div>
+            <div class="panel-kicker">玩法 D / C · 轻节奏放晴</div>
+            <h2>雨滴涟漪钢琴曲</h2>
+          </div>
+          <button id="btn-close-sheet-1" class="mini-btn mobile-only-btn">收起</button>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-box">
+            <span>得分</span>
+            <strong id="rhythm-score">0</strong>
+          </div>
+          <div class="stat-box">
+            <span>连击 COMBO</span>
+            <strong id="rhythm-combo">0</strong>
+          </div>
+          <div class="stat-box">
+            <span>致敬彩蛋</span>
+            <strong id="egg-count">0 / 2</strong>
+          </div>
+        </div>
+
+        <div class="sunlight-meter">
+          <div class="meter-row">
+            <span>🌦️ 放晴 &amp; 丁达尔耶稣光</span>
+            <strong id="sunlight-pct">14%</strong>
+          </div>
+          <div class="meter-track">
+            <div id="sunlight-fill" class="meter-fill" style="width: 14%"></div>
+          </div>
+        </div>
+
+        <p class="panel-desc">
+          雨滴落入翡翠池塘激起涟漪，在光环重合时<strong>轻触水面涟漪</strong>（或点击下方节拍键）奏出治愈钢琴曲，连击越高天色越放晴！
+        </p>
+
+        <div class="action-stack">
+          <button id="btn-rhythm-start" class="primary-btn">🎹 开始雨滴音游</button>
+          <button id="btn-rhythm-beat" class="gold-btn hidden">✨ 节拍轻触 (Space)</button>
+        </div>
+
+        <div class="egg-hint">
+          💡 彩蛋提示：切至「长椅近景」点击摊开的<strong>鞋履设计草图本</strong>与斜倚木柱的<strong>透明塑料伞</strong>
+        </div>
+      </section>
+
+      <!-- MODE E: PAVILION DIORAMA & HEALING WALLPAPER -->
+      <section id="panel-diorama" class="panel-section hidden">
+        <div class="panel-header">
+          <div>
+            <div class="panel-kicker">玩法 E · 微缩场景还原</div>
+            <h2>雨中凉亭治愈布置</h2>
+          </div>
+          <button id="btn-close-sheet-2" class="mini-btn mobile-only-btn">收起</button>
+        </div>
+
+        <div class="sub-label">凉亭物件摆放（点按切换）</div>
+        <div class="prop-grid">
+          <button class="prop-btn active" data-prop="umbrella">🌂 透明雨伞: 收起</button>
+          <button class="prop-btn active" data-prop="sketchbook">📖 鞋履素描本</button>
+          <button class="prop-btn active" data-prop="coffee">☕ 热咖啡</button>
+          <button class="prop-btn active" data-prop="chocolate">🍫 黑巧克力</button>
+          <button class="prop-btn active" data-prop="hydrangea">💐 紫阳花瓶</button>
+          <button class="prop-btn" data-prop="shoeLast">👞 手工鞋楦</button>
+        </div>
+
+        <div class="sub-label">天色与光影预设</div>
+        <div class="preset-grid">
+          <button class="preset-btn" data-preset="monsoon">🌧️ 梅雨绵绵</button>
+          <button class="preset-btn" data-preset="drizzle">🌦️ 细雨微光</button>
+          <button class="preset-btn" data-preset="sunshower">✨ 太阳雨·耶稣光</button>
+          <button class="preset-btn" data-preset="after_rain">☀️ 雨后初晴</button>
+        </div>
+
+        <div class="slider-group">
+          <label>
+            <span>🌧️ 雨量大小</span>
+            <input id="slider-rain" type="range" min="0" max="100" value="86" />
+          </label>
+          <label>
+            <span>✨ 放晴 / 耶稣光</span>
+            <input id="slider-sun" type="range" min="0" max="100" value="14" />
+          </label>
+        </div>
+
+        <button id="btn-diorama-wallpaper" class="primary-btn">🖼️ 纯享治愈壁纸模式</button>
+      </section>
+
+      <div class="panel-footer">
+        <span class="ctrl-tip ctrl-tip-desktop">左键旋转 · 滚轮缩放 · 点击水面激起涟漪</span>
+        <span class="ctrl-tip ctrl-tip-mobile">左下摇杆漫步 · 单指旋转 · 双指缩放 · 点按涟漪</span>
+      </div>
+    </aside>
+
+    <!-- Bottom Camera Viewpoints Strip -->
+    <nav id="bottom-nav" class="bottom-nav" aria-label="场景视角">
+      <button class="view-btn active" data-view="pavilion_overview">🏡 凉亭全景</button>
+      <button class="view-btn" data-view="pond_ripples">💧 池塘涟漪</button>
+      <button class="view-btn" data-view="bench_closeup">📖 长椅近景</button>
+      <button class="view-btn" data-view="bridge_vista">🌉 拱桥回望</button>
+      <button class="view-btn" data-view="tyndall_canopy">✨ 林间耶稣光</button>
+    </nav>
+
+    <!-- Floating Discovery / Status Toast -->
+    <div id="toast" class="toast"></div>
+
+    <script type="module" src="../../v2/scenes/shinjuku-gyoen-pavilion/main.mjs"></script>
+  </body>
+</html>

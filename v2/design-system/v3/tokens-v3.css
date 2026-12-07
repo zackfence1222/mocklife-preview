@@ -1,0 +1,143 @@
+/* MockLife v3.0 Design Tokens · Dual-Polarity ("Warm Paper" -> "Carbon Cinema") */
+:root,
+[data-polarity="paper"] {
+  color-scheme: light;
+  /* Polarity A — Warm Museum Gallery Paper */
+  --v3-paper-bg: #f7f6f2;
+  --v3-paper-elevated: #ffffff;
+  --v3-paper-tonal: rgba(20, 22, 25, 0.042);
+  --v3-paper-ink-1: #141619;
+  --v3-paper-ink-2: rgba(20, 22, 25, 0.72);
+  --v3-paper-ink-3: rgba(20, 22, 25, 0.46);
+  --v3-paper-hairline: rgba(20, 22, 25, 0.075);
+
+  /* Polarity B — Neutral Carbon Cinema */
+  --v3-cinema-bg: #0a0c0f;
+  --v3-cinema-surface: #13161a;
+  --v3-cinema-ink-1: rgba(250, 249, 246, 0.96);
+  --v3-cinema-ink-2: rgba(244, 242, 237, 0.76);
+  --v3-cinema-ink-3: rgba(236, 234, 228, 0.50);
+  --v3-cinema-ink-ghost: rgba(250, 249, 246, 0.24);
+  --v3-cinema-hairline: rgba(250, 249, 246, 0.09);
+
+  /* Active Semantic Mapping (defaults to Paper) */
+  --v3-surface-bg: var(--v3-paper-bg);
+  --v3-surface-elevated: var(--v3-paper-elevated);
+  --v3-surface-tonal: var(--v3-paper-tonal);
+  --v3-ink-1: var(--v3-paper-ink-1);
+  --v3-ink-2: var(--v3-paper-ink-2);
+  --v3-ink-3: var(--v3-paper-ink-3);
+  --v3-hairline: var(--v3-paper-hairline);
+  --v3-glass: var(--v3-glass-light);
+  --v3-glass-ink: #141619;
+  --v3-glass-active-wash: rgba(20, 22, 25, 0.075);
+
+  /* Adaptive Scene Chromatics & Restrained Accents */
+  --v3-scene-scrim-rgb: 10, 12, 16;
+  --v3-scrim-gain: 0.72;
+  --v3-portal-bg: #f6f0e4;
+  --v3-portal-gradient: linear-gradient(180deg, #fcf9f2 0%, #ebe0cc 100%);
+  --v3-portal-rim: inset 0 1px 0 rgba(255, 255, 255, 0.92), inset 0 -0.5px 0 rgba(128, 96, 48, 0.24);
+  --v3-portal-shadow: 0 12px 30px -6px rgba(0, 0, 0, 0.36), 0 2px 8px rgba(0, 0, 0, 0.22);
+  --v3-portal-ink: #14120f;
+  --v3-signal-3d: #e5b776;
+  --v3-signal-bronze: #9a6b2f;
+  --v3-heart: #ff4d5a;
+  --v3-safe: #4cc394;
+  --v3-warn: #e59a4e;
+  --v3-danger: #e26450;
+
+  /* Liquid Glass (Max 1 Focal Instance Per Viewport Plane) */
+  --v3-glass-dark: rgba(14, 17, 22, 0.64);
+  --v3-glass-light: rgba(251, 249, 244, 0.84);
+  --v3-glass-specular: inset 0 0.5px 0 rgba(255, 255, 255, 0.85), 0 0 0 0.5px rgba(20, 22, 25, 0.08);
+  --v3-glass-specular-dark: inset 0 0.5px 0 rgba(255, 255, 255, 0.22), inset 0 -0.5px 0 rgba(0, 0, 0, 0.28), 0 0 0 0.5px rgba(255, 255, 255, 0.10);
+  --v3-glass-shadow: 0 12px 32px -10px rgba(20, 22, 25, 0.16), 0 2px 8px rgba(20, 22, 25, 0.06);
+  --v3-glass-shadow-dark: 0 14px 36px -8px rgba(0, 0, 0, 0.48), 0 2px 10px rgba(0, 0, 0, 0.24);
+  --v3-glass-filter: blur(22px) saturate(1.55);
+
+  /* Typography — 2-Weight Sans Spine (400/600) + Editorial Serif + 500 Mono */
+  --v3-font-sans: "SF Pro Display", "SF Pro Text", "PingFang SC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --v3-font-serif: "New York", "Songti SC", "Noto Serif CJK SC", "STSong", Georgia, serif;
+  --v3-font-mono: "SF Mono", ui-monospace, Menlo, monospace;
+  --v3-type-hero: 600 clamp(21px, 5.4vw, 28px)/1.25 var(--v3-font-sans);
+  --v3-type-editorial: 600 clamp(22px, 5.5vw, 28px)/1.3 var(--v3-font-serif);
+  --v3-type-title: 600 15px/1.38 var(--v3-font-sans);
+  --v3-type-body: 400 14.5px/1.68 var(--v3-font-sans);
+  --v3-type-meta: 400 12px/1.35 var(--v3-font-sans);
+  --v3-type-etched: 500 11px/1.2 var(--v3-font-mono);
+
+  /* Radii, Gutters & Safe Reserves */
+  --v3-r-media: 12px;
+  --v3-r-sheet: 26px;
+  --v3-r-pill: 999px;
+  --v3-gutter-mobile: 8px;
+  --v3-gutter-desktop: 14px;
+  --v3-safe-top: env(safe-area-inset-top, 0px);
+  --v3-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --v3-tabbar-height: 52px;
+  --v3-tabbar-offset: calc(10px + var(--v3-safe-bottom));
+
+  /* Physical Motion Curves & Durations */
+  --v3-spring-snappy: linear(0, 0.014, 0.056 2.4%, 0.21 5.6%, 0.64 13%, 0.86 19%, 0.97 25%, 1.015 32%, 1.02 39%, 1.008 52%, 1.001 68%, 1 100%);
+  --v3-ease-camera-push: cubic-bezier(0.22, 1, 0.36, 1);
+  --v3-ease-camera-dolly: cubic-bezier(0.16, 1, 0.3, 1);
+  --v3-ease-chrome-out: cubic-bezier(0.4, 0, 1, 1);
+  --v3-dur-micro: 140ms;
+  --v3-dur-morph: 340ms;
+  --v3-dur-push: 560ms;
+  --v3-dur-pull: 380ms;
+
+  /* Bridge legacy --ml-* layout reserves */
+  --ml-tabbar-height: var(--v3-tabbar-height);
+  --ml-tabbar-offset: var(--v3-tabbar-offset);
+  --ml-tabbar-reserve: calc(var(--v3-tabbar-height) + var(--v3-tabbar-offset) + 12px);
+}
+
+/* 1-Flag Nocturne Gallery Parity */
+[data-theme="nocturne"] {
+  color-scheme: dark;
+  --v3-paper-bg: #111316;
+  --v3-paper-elevated: #181b20;
+  --v3-paper-tonal: rgba(255, 255, 255, 0.055);
+  --v3-paper-ink-1: rgba(250, 249, 246, 0.95);
+  --v3-paper-ink-2: rgba(244, 242, 237, 0.74);
+  --v3-paper-ink-3: rgba(236, 234, 228, 0.48);
+  --v3-paper-hairline: rgba(255, 255, 255, 0.08);
+  --v3-surface-bg: var(--v3-paper-bg);
+  --v3-surface-elevated: var(--v3-paper-elevated);
+  --v3-surface-tonal: var(--v3-paper-tonal);
+  --v3-ink-1: var(--v3-paper-ink-1);
+  --v3-ink-2: var(--v3-paper-ink-2);
+  --v3-ink-3: var(--v3-paper-ink-3);
+  --v3-hairline: var(--v3-paper-hairline);
+  --v3-glass: var(--v3-glass-dark);
+  --v3-glass-ink: var(--v3-cinema-ink-1);
+  --v3-glass-active-wash: rgba(255, 252, 245, 0.12);
+  --v3-glass-specular: var(--v3-glass-specular-dark);
+  --v3-glass-shadow: var(--v3-glass-shadow-dark);
+}
+
+[data-polarity="cinema"] {
+  color-scheme: dark;
+  --v3-surface-bg: var(--v3-cinema-bg);
+  --v3-surface-elevated: var(--v3-cinema-surface);
+  --v3-surface-tonal: rgba(255, 255, 255, 0.06);
+  --v3-ink-1: var(--v3-cinema-ink-1);
+  --v3-ink-2: var(--v3-cinema-ink-2);
+  --v3-ink-3: var(--v3-cinema-ink-3);
+  --v3-hairline: var(--v3-cinema-hairline);
+  --v3-glass: var(--v3-glass-dark);
+  --v3-glass-ink: var(--v3-cinema-ink-1);
+  --v3-glass-active-wash: rgba(255, 252, 245, 0.12);
+  --v3-glass-specular: var(--v3-glass-specular-dark);
+  --v3-glass-shadow: var(--v3-glass-shadow-dark);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --v3-spring-snappy: linear; --v3-ease-camera-push: linear;
+    --v3-ease-camera-dolly: linear; --v3-ease-chrome-out: linear;
+    --v3-dur-micro: 1ms; --v3-dur-morph: 1ms; --v3-dur-push: 1ms; --v3-dur-pull: 1ms;
+  }
+}

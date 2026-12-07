@@ -1,0 +1,140 @@
+.evt-peak-inscription,
+.evt-peak-bearing {
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
+  --peak-shadow: #172932;
+  text-shadow: 0 1px 2px var(--peak-shadow), 0 0 3px var(--peak-shadow);
+}
+.evt-peak-inscription[hidden],
+.evt-peak-bearing[hidden],
+.evt-peak-rim[hidden],
+.cwm-walk:not([data-state="walking"]) :is(.evt-peak-inscription, .evt-peak-bearing, .evt-peak-rim) {
+  display: none;
+}
+.evt-peak-inscription {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  z-index: 1;
+  color: #fff3d7;
+  --peak-radius: 6.5px;
+  --peak-leader: 11px;
+  --peak-turn: 34deg;
+}
+.evt-peak-point {
+  position: absolute;
+  left: calc(0px - var(--peak-radius));
+  top: calc(0px - var(--peak-radius));
+  width: calc(2 * var(--peak-radius));
+  height: calc(2 * var(--peak-radius));
+  box-sizing: border-box;
+  border: 1.7px solid #ffe6ac;
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: 0 0 0 1.15px #23363f, inset 0 0 0 1px #31434a;
+}
+.evt-peak-line {
+  position: absolute;
+  left: -.5px;
+  bottom: 0;
+  width: 1px;
+  height: var(--peak-leader);
+  background: #fff0cb;
+  transform-origin: bottom;
+  transform: rotate(var(--peak-turn)) translateY(calc(0px - var(--peak-radius)));
+  box-shadow: 0 0 0 .6px #223741bd;
+}
+.evt-peak-inscription > span {
+  position: absolute;
+  left: 13px;
+  top: -29px;
+  font: 650 16px/20px "Songti SC", "STSong", "Noto Serif CJK SC", serif;
+  letter-spacing: .08em;
+  text-shadow: 0 1px 2px #112735, 0 0 2px #112735, 0 0 4px #172e38;
+}
+.evt-peak-inscription[data-side="left"] { --peak-turn: -34deg; }
+.evt-peak-inscription[data-side="left"] > span { left: auto; right: 13px; }
+.evt-peak-inscription[data-vertical="below"] > .evt-peak-line {
+  bottom: auto;
+  top: 0;
+  transform-origin: top;
+  transform: rotate(calc(0deg - var(--peak-turn))) translateY(var(--peak-radius));
+}
+.evt-peak-inscription[data-vertical="below"] > span { top: 10px; }
+.evt-peak-inscription[data-kind="location"] {
+  --peak-radius: 3.5px;
+  --peak-leader: 14px;
+}
+.evt-peak-inscription[data-kind="location"] > .evt-peak-point {
+  border: 1px solid #f7e9c8;
+  box-shadow: 0 0 0 1px #23363f;
+}
+.evt-peak-inscription[data-kind="location"] > span { font-size: 14px; font-weight: 600; }
+.evt-peak-bearing {
+  position: static;
+  align-self: flex-end;
+  max-width: calc(100vw - 40px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  color: #f5f4e9;
+  font: 500 11px/16px system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.sc-trail .evt-peak-bearing {
+  display: none !important;
+}
+.evt-peak-bearing > span {
+  font: 600 13px/16px "Songti SC", "STSong", "Noto Serif CJK SC", serif;
+  letter-spacing: .06em;
+  color: #fff3d9;
+}
+.evt-peak-bearing > b { font-weight: 500; }
+.evt-peak-bearing > small { font: inherit; }
+.evt-peak-bearing > small:not(:empty)::before { content: '·'; margin-right: 4px; }
+.cwm-frame > .evt-peak-bearing {
+  position: absolute;
+  top: calc(env(safe-area-inset-top) + 126px);
+  right: max(14px, env(safe-area-inset-right));
+}
+.sc-mini:has(> .evt-peak-rim) {
+  position: relative;
+  overflow: visible;
+}
+.evt-peak-rim {
+  position: absolute;
+  inset: 0;
+  transform: rotate(var(--peak-azimuth, 0deg));
+  pointer-events: none;
+}
+.evt-peak-rim::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: calc(50% - .5px);
+  width: 1px;
+  height: 9px;
+  background: #d6e4df;
+  box-shadow: 0 0 1px #1c313e;
+}
+.evt-peak-rim > svg {
+  position: absolute;
+  top: -7px;
+  left: calc(50% - 9px);
+  width: 18px;
+  height: 14px;
+  transform: rotate(calc(0deg - var(--peak-azimuth, 0deg)));
+  filter: drop-shadow(0 1px 1px #142b35);
+}
+.evt-peak-rim[data-polar]::before { display: none; }
+.evt-peak-rim[data-polar] > svg {
+  top: -9px;
+  left: calc(50% - 8px);
+  width: 16px;
+  height: 12px;
+}

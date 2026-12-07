@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <title>下北泽 SHELTER 地下街区 · 摇滚节奏与寻物巡礼</title>
+    <link rel="stylesheet" href="./style.css" />
+      <script type="importmap">
+      {
+        "imports": {
+          "three": "../../vendor/three/three.webgpu.min.js",
+          "three/webgpu": "../../vendor/three/three.webgpu.min.js",
+          "three/tsl": "../../vendor/three/three.tsl.min.js",
+          "three/addons/": "../../vendor/three/addons/",
+          "three/examples/jsm/": "../../vendor/three/addons/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="canvas-container"></div>
+
+    <!-- Dramatic white-pink spotlight burst flash on Mango Box break -->
+    <div id="concert-flash" class="concert-flash"></div>
+
+    <!-- Top-left Anime District Title Badge -->
+    <header class="title-badge">
+      <div class="badge-jp">SHIMOKITAZAWA · B1F LIVEHOUSE</div>
+      <h1 class="badge-cn">下北泽 SHELTER 地下街区</h1>
+    </header>
+
+    <!-- ============================================================ -->
+    <!-- GAMEPLAY D: 轻节奏/时机交互 — 芒果纸箱破壳 Live 演出 HUD      -->
+    <!-- ============================================================ -->
+    <div id="rhythm-overlay" class="rhythm-overlay hidden">
+      <div class="rhythm-top-bar">
+        <div class="rhythm-stats">
+          <div class="rhythm-score" id="rhythm-score">000000</div>
+          <div class="rhythm-combo" id="rhythm-combo">0 COMBO</div>
+        </div>
+        <div class="rhythm-status-pill" id="rhythm-status">📦 芒果纸箱中 · 再连击 12 次冲破纸箱！</div>
+        <button id="btn-exit-rhythm" class="mini-close-btn">✕ 退出</button>
+      </div>
+
+      <div class="rhythm-progress-track">
+        <div class="rhythm-progress-fill" id="rhythm-progress-fill"></div>
+      </div>
+
+      <!-- Center Judgement Pop-up & Box Break Celebration Banner -->
+      <div id="box-break-banner" class="box-break-banner hidden">
+        💥 冲破芒果纸箱！全场聚光灯开启！SCORE x2
+      </div>
+      <div id="rhythm-judge" class="rhythm-judge">PERFECT!</div>
+
+      <!-- Bottom Mobile-First 3-Lane Rhythm Highway & Big Touch Pads -->
+      <div class="rhythm-bottom-stage">
+        <canvas id="rhythm-canvas" class="rhythm-canvas"></canvas>
+        <div class="lane-pads">
+          <button class="lane-pad lane-0" data-lane="0">
+            <span class="pad-key">A</span>
+            <span class="pad-label">左弦</span>
+          </button>
+          <button class="lane-pad lane-1" data-lane="1">
+            <span class="pad-key">S</span>
+            <span class="pad-label">中弦</span>
+          </button>
+          <button class="lane-pad lane-2" data-lane="2">
+            <span class="pad-key">D</span>
+            <span class="pad-label">右弦</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rhythm Game Result Modal -->
+    <div id="rhythm-result-modal" class="modal-backdrop hidden">
+      <div class="anime-card">
+        <div class="card-kicker">SHELTER B1F · LIVE RESULT</div>
+        <div class="res-rank-row">
+          <span class="res-rank" id="res-rank">S+</span>
+          <div class="res-metrics">
+            <div>得分 <strong id="res-score">0</strong></div>
+            <div>最大连击 <strong id="res-combo">0</strong></div>
+            <div>准确度 <strong id="res-acc">100%</strong></div>
+          </div>
+        </div>
+        <div class="res-box-badge" id="res-box-badge">🌟 已冲破芒果纸箱 · 全场聚光灯达成！</div>
+        <div class="card-actions">
+          <button id="btn-rhythm-replay" class="pill-btn accent">再来一首 ANCORE!</button>
+          <button id="btn-rhythm-back" class="pill-btn">返回下北泽街区</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- GAMEPLAY B: 高密度寻物 — 4件乐队装备 + 1只社恐小猫 HUD        -->
+    <!-- ============================================================ -->
+    <div id="hunt-hud" class="hunt-hud hidden">
+      <div class="hunt-header">
+        <span class="hunt-title">🔍 下北泽寻物 <strong id="hunt-count">0/5</strong></span>
+        <div class="hunt-header-actions">
+          <button id="btn-hunt-hint" class="mini-accent-btn">💡 提示</button>
+          <button id="btn-exit-hunt" class="mini-close-btn">✕ 退出</button>
+        </div>
+      </div>
+      <div class="hunt-checklist" id="hunt-checklist"></div>
+    </div>
+
+    <div id="hunt-toast" class="hunt-toast hidden"></div>
+
+    <!-- Hidden Object Complete Modal -->
+    <div id="hunt-complete-modal" class="modal-backdrop hidden">
+      <div class="anime-card">
+        <div class="card-kicker">MISSION COMPLETE · 下北泽巡礼</div>
+        <h2 class="card-title">🎉 乐队装备与社恐小猫全部找到！</h2>
+        <p class="card-desc">4 件演出装备已集齐，躲在“完熟芒果”纸箱里的三花小猫也探出了头！准备好去 B1F SHELTER 登台演出了吗？</p>
+        <div class="card-actions">
+          <button id="btn-hunt-to-rhythm" class="pill-btn accent">🎸 立即进入 B1F 舞台演出</button>
+          <button id="btn-hunt-replay" class="pill-btn">再找一次</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Virtual Joystick (shown in Walk Mode) -->
+    <div class="touch-joystick hidden" id="touch-joystick" aria-label="移动摇杆">
+      <div class="joy-base" id="joy-base">
+        <div class="joy-knob" id="joy-knob"></div>
+      </div>
+      <div class="joy-label">拖动走位</div>
+    </div>
+
+    <!-- Bottom Mobile-Responsive Camera & Gameplay Dock -->
+    <nav class="control-dock" id="control-dock">
+      <div class="dock-row scroll-row" id="camera-buttons">
+        <button class="cam-btn active" data-cam="street_entrance">街区入口</button>
+        <button class="cam-btn" data-cam="poster_stairs">海报楼梯</button>
+        <button class="cam-btn" data-cam="livehouse_stage">B1F 舞台</button>
+        <button class="cam-btn" data-cam="music_vending">乐器与贩卖机</button>
+        <button class="cam-btn" data-cam="vintage_alley">古着店与纸箱</button>
+        <button class="cam-btn" data-cam="district_overview">街区俯瞰</button>
+      </div>
+      <div class="dock-row action-row">
+        <div class="segmented" id="time-buttons">
+          <button class="seg-btn active" data-time="night">霓虹初夜</button>
+          <button class="seg-btn" data-time="sunset">黄昏</button>
+          <button class="seg-btn" data-time="afternoon">午后</button>
+        </div>
+        <button class="tool-btn accent" id="btn-rhythm-mode">🎸 芒果纸箱 Live</button>
+        <button class="tool-btn secondary" id="btn-hunt-mode">🔍 寻物与小猫</button>
+        <button class="tool-btn" id="btn-walk-mode">🚶 步行漫游</button>
+        <button class="tool-btn" id="btn-audio">🔊 音效开</button>
+        <button class="tool-btn ghost" id="btn-toggle-hud">纯净</button>
+      </div>
+    </nav>
+
+    <script type="module" src="../../v2/scenes/shimokitazawa-shelter/main.mjs"></script>
+  </body>
+</html>

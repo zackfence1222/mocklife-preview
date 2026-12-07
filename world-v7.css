@@ -1,0 +1,74 @@
+/* World is a destination scene. Controls remain outside the scene's story. */
+.world-v7{--journey-ink:#f1eee2;--journey-gold:#ddc28e;--journey-soft:#b1c3c6}
+.world-v7 #world-globe:after{background:linear-gradient(180deg,#020b1240 0%,transparent 26%,transparent 48%,#020c164a 62%,#030d17e8 84%,#030c14 100%)}
+.world-v7 .atlas-world-header{padding:calc(24px + env(safe-area-inset-top)) 28px 8px}
+.world-v7 .atlas-brand strong{font-size:18px;font-weight:500;letter-spacing:.24em;color:#ebeee6}
+.world-v7 .atlas-browse-trigger{min-height:44px;gap:10px;padding:0;background:none;border:0;border-radius:0;backdrop-filter:none;color:#cad9da;font-size:12px;letter-spacing:.08em}
+.atlas-index-glyph{display:block!important;width:17px;height:11px;position:relative;border-top:1px solid #b4c6c8;border-bottom:1px solid #b4c6c8;background:transparent!important;padding:0!important;border-radius:0!important}
+.atlas-index-glyph:before{content:'';position:absolute;left:0;top:4px;width:11px;height:1px;background:#b4c6c8}
+.world-v7 .atlas-orbit-label{top:calc(89px + env(safe-area-inset-top));left:29px;color:#a9bfc3;font-size:11px;letter-spacing:.09em}
+.world-v7 .atlas-view-tools{top:calc(88px + env(safe-area-inset-top));right:27px}
+.world-v7 .atlas-view-tools>button,.world-v7 .atlas-view-tools>button:first-child{width:auto;min-width:44px;min-height:44px;flex-direction:row;gap:7px;padding:0;background:none;border:0;border-radius:0;backdrop-filter:none;color:#c1d2d5}
+.world-v7 .atlas-view-tools>button>span:not(.icon){font-size:11px;letter-spacing:.1em}
+.world-v7 .atlas-view-tools .icon{width:15px;height:15px;flex-basis:15px}
+.world-v7 .atlas-passport-link{position:absolute;right:28px;bottom:calc(266px + env(safe-area-inset-bottom));z-index:5;display:flex;align-items:center;gap:6px;min-height:44px;padding:0;border:0;border-radius:0;background:none;color:#a9bfc3;font-size:11px;letter-spacing:.04em;text-shadow:0 2px 8px #00101b}
+.atlas-passport-link .icon{width:13px;height:13px;flex-basis:13px}
+.world-v7 .world-dock{left:28px;right:28px;bottom:calc(91px + env(safe-area-inset-bottom));padding:0;width:auto;max-width:440px;border:0;border-radius:0;background:none;box-shadow:none;backdrop-filter:none;color:var(--journey-ink);transition:opacity .2s,transform .25s;pointer-events:none}
+.journey-reveal{pointer-events:none;text-shadow:0 2px 16px #01101be0;animation:journey-reveal .32s cubic-bezier(.2,.75,.25,1) both}
+.journey-eyebrow{display:flex;align-items:center;gap:10px;font-size:11px;line-height:1.5;letter-spacing:.12em;color:#b8ccc9;font-weight:400}
+.journey-hairline{display:inline-block;height:1px;width:23px;flex:0 0 23px;background:var(--journey-gold);opacity:.8}
+.journey-readiness{margin-left:2px;letter-spacing:0;color:#9aacb3;font-size:10px}
+.journey-title{font-family:'Songti SC','STSong','Noto Serif SC',serif;font-size:42px;font-weight:500;line-height:1.3;letter-spacing:.13em;margin:9px 0 7px;color:var(--journey-ink)}
+.journey-caption{font-size:12px;line-height:1.8;color:var(--journey-soft);margin:0;max-width:310px;letter-spacing:.025em}
+.journey-actions{display:flex;align-items:center;gap:24px;margin-top:12px;pointer-events:auto}
+.journey-enter{position:relative;display:flex;align-items:center;justify-content:space-between;gap:36px;min-width:164px;min-height:50px;padding:4px 0 7px;background:none;color:#e1c798;font-size:14px;font-weight:500;letter-spacing:.06em;border:0;border-radius:0;transition:color .18s,transform .18s;text-shadow:0 1px 12px #081725}
+.journey-enter:after{content:'';position:absolute;left:0;right:0;bottom:1px;height:1px;background:linear-gradient(90deg,#dcc28d9c,#dcc28d29);transform-origin:left;transition:transform .2s,opacity .2s}
+.journey-enter .icon{width:21px;height:21px;flex:0 0 21px;transition:transform .2s}
+.journey-enter:hover{color:#ffebbd}.journey-enter:hover .icon{transform:translate(3px,-3px)}.journey-enter:active{transform:translateY(2px);color:#fff4dc}.journey-enter:active:after{opacity:.4}
+.journey-resume{background:none;border:0;border-radius:0;min-height:48px;padding:4px 0;color:#adbdc1;font-size:11px;text-decoration:underline;text-underline-offset:5px;text-decoration-color:#9eb1b54d}
+.world-v7:has(.globe-surface.is-dragging) .world-dock{opacity:.3;transform:translateY(6px)}
+.world-v7 .bottom-nav.two-tabs{min-height:61px;width:230px;max-width:calc(100% - 40px);left:50%;right:auto;transform:translateX(-50%);bottom:0;background:none;border:0;border-radius:0;box-shadow:none;backdrop-filter:none;gap:45px;padding:6px 0 calc(8px + env(safe-area-inset-bottom));justify-content:center}
+.world-v7 .two-tabs button{position:relative;flex:none;min-width:64px;min-height:44px;gap:8px;padding:5px 4px;color:#829aa5;background:none;border:0;border-radius:0}
+.world-v7 .two-tabs button.active{color:#e6e8dd}.world-v7 .two-tabs button.active:after{content:'';position:absolute;width:15px;height:1px;left:50%;bottom:0;transform:translateX(-50%);background:#d8bd86}
+.world-v7 .two-tabs button>.icon{width:18px;height:18px;flex-basis:18px}.world-v7 .two-tabs button>span:not(.icon){font-size:11px;letter-spacing:.08em}
+/* The index is a utilitarian layer, never another panel on the globe. */
+.atlas-index-utilities{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 22px 6px;flex-shrink:0}
+.atlas-index-utilities>button{background:none;color:#8da8b0;min-height:40px;border:0;border-radius:0;padding:0;font-size:11px;text-decoration:underline;text-decoration-color:#98b0b02b;text-underline-offset:5px}
+/* Every point is a geographic destination, never a numeric cluster. */
+.world-v7 .globe-point{border:0!important;background:none!important;box-shadow:none!important}
+.world-v7 .globe-point .globe-point-dot{width:7px;height:7px;min-width:7px;background:#bdd0d0;border:1px solid #edf6ecb3;box-shadow:0 0 0 4px #b9dad510,0 0 14px #04142240;border-radius:50%}
+.world-v7 .globe-point .globe-point-label{font-size:12px;font-weight:400;line-height:1.4;padding:3px 0;border:0;border-radius:0;background:none;color:#d6e4de;box-shadow:none;text-shadow:0 1px 5px #031321,0 2px 14px #02101ee6}
+.world-v7 .globe-point.selected .globe-point-dot{width:8px;height:8px;min-width:8px;background:#f2d49b;border-color:#fff2cf;box-shadow:0 0 0 6px #e4c88e20,0 0 0 11px #e4c88e09,0 0 20px #edc88380}
+.world-v7 .globe-point.selected .globe-point-label{background:none;border:0;border-radius:0;box-shadow:none;color:#f0dbaf;font-weight:500;letter-spacing:.08em}
+.world-v7 .globe-region .globe-point-dot{width:8px;height:8px;min-width:8px;border-radius:0;transform:rotate(45deg);background:#b5c7c529;border:1px solid #c0d1ce99;box-shadow:0 0 0 4px #c1d9da08}
+.world-v7 .globe-region .globe-point-label{font-size:14px;letter-spacing:.18em;color:#e2e8df}
+.world-v7 button:focus-visible{outline:2px solid #e5c990;outline-offset:5px}
+@keyframes journey-reveal{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+@media(min-width:800px){.world-v7 .atlas-world-header{padding:28px 40px 8px}.world-v7 .atlas-orbit-label{left:41px;top:95px}.world-v7 .atlas-view-tools{right:40px;top:93px}.world-v7 .world-dock{left:42px;right:auto;bottom:70px;width:400px}.journey-title{font-size:50px}.journey-caption{font-size:13px}.world-v7 .atlas-passport-link{right:40px;bottom:80px}.world-v7 .bottom-nav.two-tabs{bottom:14px}.journey-actions{margin-top:17px}}
+@media(max-height:700px){.world-v7 .atlas-world-header{padding-top:calc(15px + env(safe-area-inset-top))}.world-v7 .atlas-orbit-label{top:74px}.world-v7 .atlas-view-tools{top:68px}.world-v7 .world-dock{bottom:calc(70px + env(safe-area-inset-bottom))}.journey-title{font-size:34px;margin-block:6px}.journey-caption{font-size:11px}.journey-eyebrow{font-size:10px}.journey-actions{margin-top:5px}.journey-enter{min-height:46px;font-size:13px;min-width:153px}.world-v7 .atlas-passport-link{bottom:calc(245px + env(safe-area-inset-bottom))}.atlas-index-utilities{padding-bottom:3px}.atlas-index-utilities>button{font-size:10px;min-height:36px}}
+@media(max-width:350px){.world-v7 .atlas-world-header{padding-inline:23px}.world-v7 .atlas-orbit-label{left:24px;font-size:10px}.world-v7 .atlas-view-tools{right:22px}.world-v7 .world-dock{left:24px;right:24px;padding:0}.world-v7 .atlas-passport-link{right:24px;font-size:10px}.journey-actions{gap:17px}.journey-resume{font-size:10px}.journey-readiness{font-size:9px}.atlas-index-utilities{padding-inline:20px}}
+@media(prefers-reduced-motion:reduce){.journey-reveal{animation:none}.world-v7 *{transition:none!important}}
+
+.atlas-world-invitation,.journey-recenter{display:none}
+.world-v7[data-mode=overview] .journey-reveal{display:none}
+.world-v7[data-mode=overview] .atlas-world-invitation{display:block;animation:journey-reveal .3s ease both}
+.world-v7[data-mode=overview] .atlas-world-invitation .journey-title{font-size:34px;letter-spacing:.06em}
+.world-v7[data-selection=offscreen][data-mode=orbit] .journey-recenter{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:3px 0;pointer-events:auto;background:none;border:0;border-radius:0;color:#ccb58b;font-size:11px;text-underline-offset:5px;text-decoration:underline;text-decoration-color:#bba77a45}
+.journey-recenter .icon{width:13px;height:13px;flex-basis:13px}
+@media(max-width:350px){.world-v7[data-mode=overview] .atlas-world-invitation .journey-title{font-size:30px}}
+@media(min-width:800px){.world-v7[data-mode=overview] .atlas-world-invitation .journey-title{font-size:42px}}
+@media(prefers-reduced-motion:reduce){.world-v7[data-mode=overview] .atlas-world-invitation{animation:none}}
+
+.world-v7 .globe-point[data-label-side=below]>.globe-point-label{left:50%;right:auto;top:calc(100% + 6px);bottom:auto;transform:translateX(-50%)}
+.atlas-search input::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
+.atlas-filter-hint{display:none}
+@media(max-width:350px){.atlas-filter-hint{display:block;color:#78959e;font-size:9px;line-height:1.4;margin:0 0 3px;text-align:right}}
+.world-v7 .globe-point[data-kind=mountain] .globe-point-dot{width:17px;height:17px;min-width:17px;border:0;border-radius:0;background:#d4dfd7;box-shadow:none;mask:url('./assets/icons/mountain-snow.svg') center/contain no-repeat;-webkit-mask:url('./assets/icons/mountain-snow.svg') center/contain no-repeat}
+.world-v7 .globe-point[data-kind=city] .globe-point-dot{width:15px;height:15px;min-width:15px;border:0;border-radius:0;box-shadow:none;mask:url('./assets/icons/footprints.svg') center/contain no-repeat;-webkit-mask:url('./assets/icons/footprints.svg') center/contain no-repeat}
+.world-v7 .globe-point.selected[data-kind] .globe-point-dot{background:#f2d59b}
+.world-v7 .globe-point.selected:before{content:'';position:absolute;left:50%;top:50%;width:32px;height:32px;transform:translate(-50%,-50%);border-radius:50%;border:1px solid #e1c28c80;box-shadow:0 0 19px #e6c28125;pointer-events:none}
+
+.atlas-region-invitation{display:none}
+.world-v7[data-browse=region] .journey-reveal{display:none}
+.world-v7[data-browse=region][data-mode=orbit] .atlas-region-invitation{display:block;animation:journey-reveal .3s ease both}
+@media(prefers-reduced-motion:reduce){.world-v7[data-browse=region][data-mode=orbit] .atlas-region-invitation{animation:none}}

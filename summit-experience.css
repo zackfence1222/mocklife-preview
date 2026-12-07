@@ -1,0 +1,72 @@
+/* Summit is a view, not a notification. The photograph is visibly a photograph. */
+#overlay.summit-surface{position:fixed;inset:0;z-index:100;display:block;padding:0;margin:0;background:transparent;overflow:hidden;backdrop-filter:none}
+.summit-experience{position:absolute;inset:0;isolation:isolate;overflow:hidden;background:#1b3c54;color:#f0f2e7;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;--summit-altitude:0;--summit-arrival:0;--summit-controls:0;--summit-transition:0;--summit-view:0;--summit-grounded:0}
+.summit-photograph,.summit-departure,.summit-shade{position:absolute;inset:0;pointer-events:none}
+.summit-photograph{overflow:hidden;z-index:2;opacity:var(--summit-view)}
+.summit-photograph img{width:100%;height:100%;object-fit:cover;object-position:50% 58%;transform-origin:50% 80%;will-change:transform}
+.summit-departure{z-index:1;background-size:cover;background-position:center;opacity:1;transform:translate3d(0,calc(var(--summit-view)*2%),0) scale(calc(1 + var(--summit-view)*.04));transform-origin:center bottom}
+.photograph-grade{position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(rgba(219,153,99,var(--photo-warm,0)),rgba(219,153,99,var(--photo-warm,0))),linear-gradient(rgba(6,19,43,var(--photo-night,0)),rgba(6,19,43,var(--photo-night,0)))}
+.summit-experience[data-entry-graded="false"] .summit-departure:after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(219,153,99,var(--photo-warm,0)),rgba(219,153,99,var(--photo-warm,0))),linear-gradient(rgba(6,19,43,var(--photo-night,0)),rgba(6,19,43,var(--photo-night,0)))}
+.summit-grounded{position:absolute;z-index:4;left:24px;right:24px;top:61%;opacity:var(--summit-grounded);color:#e6e8d8;text-align:center;font-size:12px;letter-spacing:.12em;text-shadow:0 1px 10px #071c28;pointer-events:none}
+.summit-shade{z-index:3;background:linear-gradient(180deg,#06151c2e,transparent 24%,transparent 58%,#06151c22 72%,#06151c85);opacity:var(--summit-transition)}
+.summit-experience button,.summit-experience a{font:inherit;color:inherit}
+.summit-experience button:focus-visible,.summit-experience a:focus-visible{outline:1px solid #f0ead4;outline-offset:6px}
+.summit-skip{position:absolute;top:calc(12px + env(safe-area-inset-top));right:24px;z-index:5;display:flex;gap:16px;align-items:center;min-height:44px;padding:0;background:none;border:0;border-radius:0;font-size:10px!important;font-weight:400;letter-spacing:.04em;text-shadow:0 1px 8px #0a243666}
+.summit-skip[hidden]{display:none}
+.summit-arrival{position:absolute;z-index:4;left:24px;right:24px;top:calc(24px + env(safe-area-inset-top));pointer-events:none;opacity:var(--summit-altitude);transform:translateY(calc((1 - var(--summit-altitude))*8px));text-shadow:0 1px 12px #0a243644}
+.summit-mode{font-size:9px;font-weight:400;letter-spacing:.18em;color:#dce7e4;line-height:1.6;margin:0 0 8px}
+.summit-arrival h1{font:400 clamp(28px,8vw,42px)/1.2 'Songti SC','STSong',serif;letter-spacing:.04em;margin:0;color:#f1f2e5}
+.summit-arrival h1 span{font:400 13px/1.2 -apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:0;margin-left:3px}
+.summit-time{opacity:var(--summit-arrival);font-size:10px;line-height:1.7;letter-spacing:.03em;color:#d8e4e0;margin-top:10px}
+.summit-footer{position:absolute;left:24px;right:24px;bottom:calc(46px + env(safe-area-inset-bottom));z-index:5;max-width:520px;margin-inline:auto;opacity:var(--summit-controls);transform:translateY(calc((1 - var(--summit-controls))*8px));text-align:left}
+.summit-frozen,.summit-scope{font-size:10px;line-height:1.8;font-weight:400;color:#c4d5d5;letter-spacing:.015em;margin:0}
+.summit-return{display:flex;align-items:center;justify-content:space-between;gap:32px;min-height:52px;max-width:280px;width:100%;padding:4px 0;margin:10px 0 8px;border:0;border-bottom:1px solid #d5d5bb73;border-radius:0;background:none;color:#f0ead4!important;text-align:left;font-size:16px!important;letter-spacing:.04em;font-weight:400}
+.summit-return:disabled{pointer-events:none}
+.summit-return>span:last-child{font-size:24px;font-weight:300}
+.summit-source{position:absolute;z-index:5;left:24px;bottom:calc(8px + env(safe-area-inset-bottom));display:flex;align-items:center;min-height:32px;font-size:8px!important;letter-spacing:.03em;text-decoration:none;color:#bdcfd0!important;opacity:var(--summit-controls)}
+/* The return closes the journey in the same landscape, with facts behind a fold. */
+.expedition-result.journey-aftermath{position:relative;isolation:isolate;display:block;overflow-y:auto;height:100dvh;background:#0a202c;color:#e5ece3}
+.journey-aftermath .aftermath-landscape{position:fixed;inset:0;z-index:-2;pointer-events:none;background:#143448}
+.journey-aftermath .aftermath-landscape img{width:100%;height:100%;object-fit:cover;object-position:var(--aftermath-photo-position,50% 65%);filter:saturate(.82)}
+.journey-aftermath .aftermath-landscape:after{content:'';position:absolute;inset:0;z-index:4;background:linear-gradient(180deg,#06182115,transparent 20%,#061821b8 32%,#061821d1 45%,#061821e6 78%,#061821f2)}
+.journey-aftermath[data-outcome=assisted] .aftermath-landscape img{filter:saturate(.35) brightness(.78)}
+.journey-aftermath .aftermath-content{--aftermath-copy-top:40dvh;position:relative;z-index:0;max-width:760px;margin-inline:auto;padding:var(--aftermath-copy-top) 24px calc(112px + env(safe-area-inset-bottom));min-height:100dvh}
+/* The text backing moves with the content. A viewport-fixed photo gradient
+   alone loses contrast when expanded details scroll into the bright horizon. */
+.journey-aftermath .aftermath-content:before{content:'';position:absolute;top:calc(var(--aftermath-copy-top) - 24px);left:0;right:0;bottom:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,transparent,#071d28ed 24px,#071d28f5 160px)}
+.journey-aftermath .aftermath-heading{text-shadow:0 1px 10px #06182199}
+.journey-aftermath .aftermath-heading .eyebrow{font-size:11px;letter-spacing:.13em;color:#d0dddc;line-height:1.8}
+.journey-aftermath .aftermath-heading h1{font:400 29px/1.5 'Songti SC','STSong',serif;letter-spacing:.035em;margin:8px 0 10px;color:#edf0e5}
+.journey-aftermath .aftermath-heading>p{max-width:560px;font-size:14px;font-weight:400;line-height:1.8;color:#d9e4df;margin-bottom:16px}
+.journey-aftermath .journey-trace{display:flex;align-items:center;gap:0;flex-wrap:wrap;list-style:none;padding:0;margin:20px 0;color:#cedbd7}
+.journey-aftermath .journey-trace li{display:flex;align-items:center;font-size:12px;line-height:2.2;white-space:nowrap}
+.journey-aftermath .journey-trace li+li:before{content:'';display:inline-block;width:12px;margin:0 7px;border-top:1px solid #d7d6bc55}
+.journey-aftermath .aftermath-details{margin-top:12px;padding-block:8px;border-block:1px solid #bfd1ce26;background:none;border-radius:0}
+.journey-aftermath .aftermath-details>summary{min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none;cursor:pointer;font-size:13px;line-height:1.8;color:#d9e4df}
+.journey-aftermath .aftermath-details>summary::-webkit-details-marker{display:none}
+.journey-aftermath .aftermath-details>summary:after{content:'＋';font-size:17px;color:#d8d0af;font-weight:300}
+.journey-aftermath .aftermath-details[open]>summary:after{content:'−'}
+.journey-aftermath .aftermath-details-body{padding:12px 0 8px}
+.journey-aftermath .aftermath-details-body h2{font:400 16px/1.7 'Songti SC','STSong',serif;margin:20px 0 8px;color:#dbe4d9}
+.journey-aftermath .aftermath-details-body p,.journey-aftermath .aftermath-details-body small{font-size:13px;line-height:1.8;color:#c5d8d7;margin:8px 0}
+.journey-aftermath .aftermath-stats{display:flex;align-items:center;flex-wrap:wrap;gap:10px 20px;margin:4px 0 16px;color:#d4ddcf;font-size:11px;line-height:1.8;font-variant-numeric:tabular-nums}
+.journey-aftermath .aftermath-actions{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;justify-content:center;margin:0;padding:20px 24px calc(20px + env(safe-area-inset-bottom));background:linear-gradient(transparent,#061821e8 24%,#061821f5)}
+.journey-aftermath .aftermath-world{display:flex;align-items:center;justify-content:space-between;gap:32px;min-height:52px;width:100%;max-width:712px;padding:6px 0;border:0;border-bottom:1px solid #d5d5bb73;border-radius:0;background:none;color:#f0ead4;font-size:15px;font-weight:400;text-align:left;letter-spacing:.03em}
+.journey-aftermath .aftermath-world span{font-size:24px;font-weight:300}
+.journey-aftermath .aftermath-secondary{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:8px}
+.journey-aftermath .aftermath-secondary button,.journey-aftermath .aftermath-details-body button{min-height:44px;padding:0;background:none;border:0;border-radius:0;color:#b9cece;font-size:10px;font-weight:400;text-align:left}
+@media(max-height:620px){.summit-arrival{left:20px;right:20px;top:calc(20px + env(safe-area-inset-top))}.summit-arrival h1{font-size:28px}.summit-mode{font-size:8px}.summit-time{font-size:9px;margin-top:8px}.summit-skip{right:20px}.summit-footer{left:20px;right:20px;bottom:calc(38px + env(safe-area-inset-bottom))}.summit-frozen,.summit-scope{font-size:9px}.summit-return{min-height:48px;font-size:14px!important;max-width:240px}.summit-source{left:20px;font-size:7px!important}.journey-aftermath .aftermath-content{--aftermath-copy-top:32dvh;padding:var(--aftermath-copy-top) 20px calc(112px + env(safe-area-inset-bottom))}.journey-aftermath .aftermath-heading h1{font-size:25px}.journey-aftermath .aftermath-heading>p{font-size:14px}.journey-aftermath .journey-trace{margin-block:12px}.journey-aftermath .aftermath-details{margin-top:8px}}
+@media(min-width:800px){.summit-arrival{left:48px;top:48px}.summit-skip{right:48px;top:32px}.summit-footer{left:48px;right:48px;max-width:none;bottom:64px}.summit-return{max-width:320px}.summit-source{left:48px;bottom:20px}.journey-aftermath .aftermath-content{padding-top:44dvh}.summit-photograph img{object-position:50% 53%}}
+@media(prefers-reduced-motion:reduce){.summit-photograph img{will-change:auto}.summit-arrival,.summit-footer{transform:none}}
+
+/* Quiet live resources; exact fatigue and decimals stay in body details. */
+.immersive-play.field-play .hud{display:flex;align-items:center;gap:24px}
+.immersive-play.field-play .metric{flex:0 1 auto;min-width:66px}
+.immersive-play.field-play .metric.hidden{display:none}
+@media(max-height:700px){.immersive-play.field-play .hud{gap:20px}.immersive-play.field-play .metric{min-width:60px}}
+
+.summit-scope:empty{display:none}
+.summit-experience{outline:none}
+
+.journey-aftermath .aftermath-heading>.aftermath-arrival-time{font-size:9px;line-height:1.7;margin:-3px 0 12px;color:#c8d9d8}
+.journey-aftermath .aftermath-photo-note a{color:#d8d4bd;text-decoration:none}

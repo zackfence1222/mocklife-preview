@@ -1,0 +1,39 @@
+/* Destination is a landscape with a route invitation, not a settings dashboard. */
+.detail-map-page .destination-header{position:absolute;inset:0 0 auto;padding:calc(14px + env(safe-area-inset-top)) 20px 12px;display:flex;align-items:flex-start;gap:8px;z-index:4!important}
+.destination-header button{border:0;border-radius:0;background:none;color:#edf0e8;text-shadow:0 1px 8px #04131ccc;min-height:48px;touch-action:manipulation}
+.destination-back{display:flex;align-items:center;gap:7px;padding:0 6px 0 0;font-size:13px;min-width:62px;flex:none}
+.destination-back .icon{width:19px;height:19px;flex-basis:19px}
+.destination-window{display:flex;align-items:center;justify-content:flex-end;gap:9px;flex:1;min-width:0;padding:0 6px;text-align:right}
+.destination-window-copy{display:grid;gap:5px;min-width:0}.destination-window-heading{display:flex;justify-content:flex-end;align-items:center;gap:9px;font-size:12px;line-height:1.5}
+.destination-window-heading>span{color:#d7c99f}.destination-window-heading strong{font:400 13px/1.5 system-ui!important;color:#eff1e8;letter-spacing:0!important}
+.destination-window-copy>small{font-size:10px;line-height:1.5;color:#c0d0d3;white-space:nowrap}.destination-window>.icon{width:12px;height:12px;flex-basis:12px;opacity:.7}
+.destination-more{display:grid;place-items:center;flex:0 0 44px;width:44px;padding:0}.destination-more svg{width:22px;height:22px}
+.detail-map-page:after{background:linear-gradient(180deg,#06121bb8,transparent 27%,transparent 54%,#07131e62 66%,#07131eef 87%,#07131e)!important}
+.detail-map-page .destination-map-tools{position:absolute;right:22px;bottom:calc(225px + env(safe-area-inset-bottom));z-index:4;pointer-events:auto}
+.destination-route-view{display:flex;align-items:center;gap:8px;min-height:48px;padding:8px 4px;border:0;border-radius:0;background:none;color:#e8ece3;font:12px system-ui;text-shadow:0 1px 7px #04121c}
+.destination-route-view svg{width:20px;height:20px;filter:drop-shadow(0 1px 5px #07131e)}
+.detail-map-page .destination-dock{left:26px;right:26px;bottom:calc(24px + env(safe-area-inset-bottom));max-width:480px;z-index:3;pointer-events:none}
+.destination-route-title h1{font:400 clamp(34px,9vw,44px)/1.35 'Songti SC','STSong','Noto Serif SC',serif;letter-spacing:.06em;color:#eeeee3;margin:0}
+.destination-caption{font-size:12px;line-height:1.8;color:#c0d0cd;letter-spacing:.02em;margin:8px 0 22px}
+.destination-access-reason{font-size:12px;line-height:1.7;color:#edc6a5;border-left:2px solid #cdb28c;padding-left:10px;margin:0 0 10px;pointer-events:auto}
+.destination-dock>.destination-depart {
+  display:flex; align-items:center; justify-content:space-between; width:min(340px,100%);
+  min-height:54px; padding:10px 17px; border:1px solid #e5d29e; border-radius:5px;
+  background:#e5d29e; color:#162b31; pointer-events:auto; font-size:16px; font-weight:650; text-align:left;
+}
+.destination-depart:after{content:'→';font:400 22px/1 system-ui}
+.destination-dock>.destination-depart:active{background:#d7be86}
+.destination-legacy[hidden]{display:none!important}
+.detail-map-page .summit-focus-note{bottom:calc(242px + env(safe-area-inset-bottom));font-size:11px;line-height:1.7}
+.departure-season-switch{margin:0 0 18px;max-width:260px}.departure-season-switch button{flex:1}
+.expedition-prepare .exp-header #packing-route-season{max-width:48%;text-align:center;line-height:1.5}
+.packing-footer>div>span{display:block;max-width:280px}.packing-footer .is-blocked{color:#e7bda3}
+@media(max-width:350px){.detail-map-page .destination-header{padding-inline:16px;gap:0}.destination-back{min-width:54px;font-size:12px}.destination-window{gap:6px;padding-inline:2px}.destination-window-heading{gap:6px}.destination-window-heading strong{font-size:12px!important}.destination-window-copy>small{font-size:9px}.detail-map-page .destination-dock{left:20px;right:20px;bottom:20px}.destination-caption{font-size:11px;margin-bottom:16px}.destination-route-title h1{font-size:34px}.detail-map-page .destination-map-tools{right:18px;bottom:210px}.packing-footer>div{font-size:10px}.packing-footer>.exp-primary{min-width:114px!important}}
+@media(max-height:650px){.detail-map-page .destination-header{padding-top:8px}.detail-map-page .destination-dock{bottom:16px}.destination-caption{margin:5px 0 12px}.destination-route-title h1{font-size:32px}.destination-dock>.destination-depart{min-height:50px}.detail-map-page .destination-map-tools{bottom:180px}.detail-map-page .summit-focus-note{bottom:195px}}
+
+.detail-map-page[data-reference="local"] .terrain-wrap{visibility:visible;pointer-events:none}
+.detail-map-page[data-reference="local"] .terrain-wrap{background:#132334}
+.detail-map-page[data-reference="local"] .terrain-poster{position:absolute;inset:8% 0 0;height:92%;object-position:24% center;mask-image:linear-gradient(transparent,#000 5%)}
+.detail-map-page[data-reference="terrain"] .destination-photo-credit{display:none}
+.destination-route-title .destination-summit-height{align-self:end;display:inline-block;margin:.2em 0 .25em;color:#d9c8a0;font:13px/1.4 system-ui;white-space:nowrap}
+.summit-sheet-body .fg-everest-map{margin:0 0 12px}.summit-sheet-body .fg-everest-map img{width:100%;max-height:220px;object-fit:contain}.summit-sheet-body .fg-everest-map figcaption{font:11px/1.5 system-ui;color:#b7c7c4}

@@ -1,0 +1,114 @@
+.everest-expedition{position:fixed;inset:0;isolation:isolate;overflow:hidden;background:#102b3a;color:#edf0e6;font:14px system-ui,-apple-system,'PingFang SC',sans-serif;touch-action:none;pointer-events:auto}
+.everest-expedition [hidden]{display:none!important}.ee-scene,.ee-look,.ee-shade{position:absolute;inset:0}.ee-scene canvas{width:100%;height:100%;display:block}.ee-look{z-index:1;touch-action:none}.ee-shade{z-index:1;pointer-events:none;background:linear-gradient(180deg,#06141bcc,transparent 32%,transparent 70%,#071824a6)}
+.everest-expedition button{font:inherit;cursor:pointer;touch-action:manipulation}.everest-expedition button:focus-visible,.ee-stick:focus-visible,.ee-climb:focus-visible{outline:2px solid #eedaae;outline-offset:4px}.everest-expedition svg{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.ee-header{position:absolute;z-index:3;top:calc(12px + env(safe-area-inset-top));left:22px;right:18px;display:flex;align-items:center;justify-content:space-between;gap:14px;pointer-events:none}.ee-header>div{min-width:0}.ee-header h1{font:400 16px/1.5 'Songti SC','STSong',serif;margin:0;color:#edf0e6;letter-spacing:.07em}.ee-header time{display:block;font-size:11px;line-height:1.5;color:#bbced0;font-variant-numeric:tabular-nums}.ee-icon{display:grid;place-items:center;width:48px;height:48px;padding:12px;background:#0b233c35;border:1px solid #c1d2d326;border-radius:50%;color:#e5eae2;pointer-events:auto}.ee-icon svg{width:22px;height:22px}
+.ee-vitals{position:absolute;z-index:3;top:calc(70px + env(safe-area-inset-top));left:22px;right:22px;pointer-events:auto}.ee-vitals .gv-vital{min-height:54px}.ee-target{position:absolute;z-index:3;top:calc(var(--ee-nav-top,132px) + env(safe-area-inset-top));left:22px;max-width:calc(100% - 44px);display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 11px;border:1px solid #bfd2d32b;border-radius:22px;background:#0e25395c;color:#e1e8dc;font-size:12px;line-height:1.4;text-shadow:0 1px 5px #07131e;pointer-events:auto}.ee-target span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ee-target small{flex:none;color:#c2cec3;font-size:11px;font-variant-numeric:tabular-nums}.ee-nav-arrow{flex:none;width:19px;height:19px;transform-origin:center}.everest-expedition:has(.gv-oxygen:not([hidden])){--ee-nav-top:184px}
+.ee-warning{position:absolute;z-index:3;left:24px;right:24px;bottom:calc(211px + env(safe-area-inset-bottom));padding:8px 10px;border-left:2px solid #d8b393;background:#122b33d9;color:#ead5b5;font-size:12px;line-height:1.65;pointer-events:none}
+.ee-controls{position:absolute;z-index:3;inset:auto 24px calc(24px + env(safe-area-inset-bottom));display:flex;align-items:flex-end;justify-content:space-between;gap:16px;pointer-events:none}.ee-stick-wrap{display:grid;gap:9px;justify-items:center;flex:none}.ee-stick{position:relative;box-sizing:border-box;width:112px;height:112px;border:1px solid #d2d6c86b;border-radius:50%;background:#0e273738;touch-action:none;pointer-events:auto}.ee-stick:before{content:'';position:absolute;inset:12px;border:1px solid #dbe2d929;border-radius:50%}.ee-knob{position:absolute;left:50%;top:50%;width:38px;height:38px;border:1px solid #f0e3c3b3;border-radius:50%;background:#bdc8bc4d;transform:translate(-50%,-50%);pointer-events:none}.ee-stick-wrap small{font-size:10px;color:#cfdbd7;text-shadow:0 1px 5px #05131d}.ee-context{display:flex;flex-direction:column;gap:8px;align-items:flex-end;max-width:190px;pointer-events:auto}.ee-context:empty{display:none}.ee-context>button{background:#102a36cf;color:#e9d4a6;border:1px solid #bfcdba63;border-radius:3px;min-height:48px;padding:10px 16px;font-size:13px;text-align:center}.ee-context>small{font-size:11px;line-height:1.65;color:#d0ded7;max-width:180px;text-align:right;text-shadow:0 1px 4px #04121c}
+.ee-climb{width:176px;min-height:90px;border:1px solid #d5caa966;border-radius:3px;background:#0c253480;color:#f0e1ba;display:grid;place-items:center;align-content:center;gap:7px;padding:10px;box-sizing:border-box;touch-action:none;pointer-events:auto}.ee-climb svg{width:28px;height:28px}.ee-climb small{font-size:11px;color:#c0d0d0}.ee-strides{display:flex;gap:6px;width:100%}.ee-strides button{flex:1;min-height:44px;padding:7px 9px;border:1px solid #b4c7c444;border-radius:3px;background:#102935c9;color:#c7d6d0;font-size:11px}.ee-strides button[aria-pressed=true]{border-color:#dfc796;color:#efddaf;background:#dfc79618}
+.ee-panel{pointer-events:auto;position:absolute;z-index:5;inset:0;display:flex;align-items:flex-end;justify-content:center;padding:70px 24px calc(22px + env(safe-area-inset-bottom));box-sizing:border-box;background:linear-gradient(180deg,#06131b12 24%,#07182466 48%,#071824f5 76%,#071824);touch-action:pan-y}.ee-panel-inner{pointer-events:auto;width:100%;max-width:460px;max-height:100%;display:flex;flex-direction:column;min-height:0}.ee-panel-heading{display:flex;align-items:center;gap:12px;flex:none;margin:0 0 12px}.ee-panel h2{font:400 30px/1.45 'Songti SC','STSong',serif;margin:0;letter-spacing:.05em;flex:1}.ee-panel-back{display:flex;align-items:center;gap:5px;min-height:44px;padding:6px 0;background:none;border:0;color:#bfd0d1;font-size:12px;margin-bottom:8px}.ee-panel-body{overflow-y:auto;min-height:0;overscroll-behavior:contain}.ee-panel-body>p{font-size:13px;line-height:1.85;color:#becfd0;margin:0 0 15px}.ee-panel-body>.ee-intro-line{font-size:15px;color:#e7e9dc}.ee-panel-body>.ee-meta{font-size:11px;color:#9eb6c0;line-height:1.8}.ee-panel .ee-primary{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:56px;padding:14px 20px;margin:18px 0 0;font-size:15px;letter-spacing:.06em;flex:none}.ee-primary:after{content:'→';font:300 25px system-ui}.ee-command{width:100%;margin-top:10px}.ee-panel .game-command{flex:none}.ee-context .game-command{width:auto;margin:0}
+.ee-facts{display:grid;grid-template-columns:1fr 1fr;margin:8px 0 20px;gap:18px 20px}.ee-facts dt{color:#9fb9bf;font-size:11px;margin-bottom:5px}.ee-facts dd{color:#e3e8de;font-size:18px;margin:0;font-variant-numeric:tabular-nums}.ee-panel details{border-top:1px solid #bacdd02b;margin-top:8px}.ee-panel summary{font-size:12px;min-height:44px;line-height:44px;color:#b2c8cd;cursor:pointer}.ee-panel details p{color:#a9c1c7;font-size:12px;line-height:1.9;margin:4px 0 12px}.ee-panel details a{color:#d4c399}.ee-path-list{list-style:none;padding:0;margin:4px 0 16px}.ee-path-list li{display:flex;justify-content:space-between;gap:12px;min-height:38px;align-items:center;border-left:1px solid #a5bdc448;padding:5px 0 5px 14px;font-size:12px;color:#aec4c8}.ee-path-list li.is-visited{color:#e1d6b2}.ee-path-list small{font-size:10px;color:#9bb7c0}.ee-summit-number{font:300 44px/1.3 system-ui;color:#e2d2aa;margin:0 0 12px}.ee-summit-number small{font-size:15px;margin-left:8px}.ee-toast{position:absolute;z-index:6;top:calc(var(--ee-nav-top,132px) + 54px + env(safe-area-inset-top));left:24px;right:24px;color:#e8d2ad;background:#0d2634de;padding:10px 12px;font-size:12px;line-height:1.6;pointer-events:none}
+@media(max-width:350px){.ee-header{left:18px;right:14px}.ee-vitals{left:18px;right:18px}.ee-controls{left:20px;right:20px;gap:12px}.ee-stick{width:96px;height:96px}.ee-context{max-width:154px}.ee-climb{width:156px;min-height:84px}.ee-panel{padding-inline:22px}.ee-panel h2{font-size:27px}.ee-warning{left:20px;right:20px;font-size:11px}.ee-target{left:20px;right:20px}}
+@media(max-height:650px){.ee-header{top:6px}.ee-header h1{font-size:14px}.ee-vitals{top:60px}.ee-vitals .gv-vital{min-height:49px}.everest-expedition{--ee-nav-top:118px}.everest-expedition:has(.gv-oxygen:not([hidden])){--ee-nav-top:170px}.ee-target{font-size:11px}.ee-controls{bottom:18px}.ee-stick{width:96px;height:96px}.ee-warning{bottom:180px}.ee-panel{padding-top:56px;padding-bottom:18px}.ee-panel h2{font-size:26px}.ee-panel .ee-primary{min-height:50px;margin-top:10px}.ee-command{min-height:48px}.ee-summit-number{font-size:38px}}
+
+.ee-panel h2:focus{outline:none}.ee-pause-tools{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0 8px}.ee-tool{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;min-height:76px;border:1px solid #bdd0d22e;border-radius:6px;background:#c7d8db0c;color:#cbd9d7;font-size:12px}.ee-tool svg{width:24px;height:24px;color:#d4deD7}.ee-tool:active{background:#c7d8db1c}.ee-pause-risk{font-size:12px!important;color:#e5c39f!important;border-left:2px solid #d8b393;padding-left:10px}.ee-panel[data-panel="pause"] .ee-primary{margin-top:18px;min-height:60px;font-size:16px}.ee-panel[data-panel="pause"] .ee-panel-inner{max-width:390px}@media(max-height:650px){.ee-pause-tools{margin-top:18px}.ee-tool{min-height:68px}.ee-panel[data-panel="pause"] .ee-primary{min-height:56px}}
+
+.everest-expedition[data-overlay] .ee-vitals,.everest-expedition[data-overlay] .ee-target{visibility:hidden}.everest-expedition[data-overlay] .ee-header .ee-icon{visibility:hidden}
+.everest-expedition[data-overlay="map"] .ee-header{visibility:hidden}
+
+.ee-pause-fixed{flex:none}.ee-panel[data-panel="pause"] .ee-panel-body{flex:0 1 auto}
+
+/* The route map is a paused spatial view, with its own compact navigation. */
+.ee-panel[data-panel="map"]{padding:0;background:linear-gradient(180deg,#071824bd,transparent 22%,transparent 76%,#071824b5)}
+.ee-panel[data-panel="map"] .ee-panel-inner{height:100%;max-height:none;max-width:none}
+.ee-map-header{position:absolute;top:calc(12px + env(safe-area-inset-top));left:18px;right:22px;display:flex;align-items:center;gap:12px}
+.ee-map-header h2{font:400 20px/1.4 'Songti SC',serif;letter-spacing:.04em}
+.ee-map-header>span{font-size:12px;color:#ccd6cc}
+.ee-map-back{width:44px;min-height:44px;padding:8px;border:0;border-radius:50%;background:#102a365c;color:#e5e9df;font-size:22px!important}
+.ee-map-key{position:absolute;top:calc(68px + env(safe-area-inset-top));left:24px;margin:0;display:flex;gap:18px;color:#e5dec6;font-size:11px;text-shadow:0 1px 4px #071824}
+.ee-map-key span:first-child{color:#f2f1e6}
+.ee-map-footer{position:absolute;bottom:calc(22px + env(safe-area-inset-bottom));left:22px;right:22px;max-width:420px;margin:auto}
+.ee-map-footer .ee-primary{margin:0}
+
+/* The upper part of the summit view belongs to the same draggable mountain. */
+.everest-expedition[data-overlay="summit"] .ee-header{visibility:hidden}
+.ee-panel[data-panel="summit"]{
+ pointer-events:none;
+ background:linear-gradient(0deg,#071721f2,rgba(7,23,33,.72) 17%,transparent 47%);
+}
+.ee-panel[data-panel="summit"] .ee-panel-inner{pointer-events:none;max-width:420px}
+.ee-panel[data-panel="summit"] h2{font:400 clamp(30px,7vw,46px)/1.15 'Songti SC','STSong',serif;letter-spacing:.09em;margin:5px 0}
+.ee-altitude{margin:0;color:#efdbaf;font:500 15px/1.4 system-ui;letter-spacing:.12em}
+.ee-altitude span{font-size:12px}
+.ee-peak-budget{margin:3px 0 13px;font-size:12px;line-height:1.5;color:#e2e5df}
+.ee-peak-actions{display:flex;align-items:center;gap:14px}
+.ee-peak-actions button{pointer-events:auto}
+.ee-panel .ee-peak-actions .ee-primary{flex:1;margin:0;min-height:48px}
+.ee-peak-actions .ee-icon{flex:none}
+
+.ee-panel[data-panel="summit"]{
+ background:linear-gradient(0deg,rgba(8,22,30,.97) 0%,rgba(8,22,30,.74) 13%,transparent 35%);
+ align-items:flex-end;justify-content:flex-start;overflow:hidden;
+ padding:0 max(20px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left));
+}
+.ee-panel[data-panel="summit"] .ee-panel-inner{width:100%;max-width:540px;margin:0;padding:0;overflow:visible;background:none;border:0}
+.ee-summit-inscription{text-shadow:0 1px 5px #071721}
+.ee-summit-place,.ee-summit-time{margin:0;font:500 13px/1.45 system-ui,sans-serif;color:#f1f1e9}
+.ee-summit-place span{color:#cab891}
+.ee-panel[data-panel="summit"] h2{font:400 clamp(28px,7vw,40px)/1.2 'Songti SC','STSong',serif;letter-spacing:.04em;color:#fffaf0;margin:4px 0 3px}
+.ee-summit-time{font-size:12px;color:#d9dfdb}
+.ee-summit-lower{margin-top:14px;border-top:1px solid #e2e5dc5c;padding-top:8px}
+.ee-summit-lower .ee-peak-budget{margin:0;color:#eceee5}
+.ee-summit-lower .ee-peak-actions{display:flex;justify-content:space-between;gap:16px}
+.ee-panel[data-panel="summit"] .ee-primary{flex:none;width:auto;min-height:44px;padding:0 8px 0 0;background:transparent;border:0;color:#fff3cb;font-size:16px;font-weight:600;text-align:left;box-shadow:none}
+.ee-panel[data-panel="summit"] .ee-primary::after{margin-left:10px}
+.ee-panel[data-panel="summit"] .ee-icon{background:#172931a8;width:44px;height:44px}
+.everest-expedition[data-summit-risk="oxygen"] .ee-peak-budget{color:#ffe2ac;font-weight:650}
+@media(max-height:650px){.ee-summit-lower{margin-top:7px}.ee-panel[data-panel="summit"]{padding-bottom:max(8px,env(safe-area-inset-bottom))}}
+
+/* The terminal panel already owns the stop reason and actions. A last-tick
+   warning cannot outlive it. Keep the true location above readable copy. */
+.everest-expedition[data-overlay="result"] :is(.ee-warning,.ee-toast,.ee-header,.ee-vitals,.ee-target){visibility:hidden}
+.ee-panel[data-panel="result"]{background:linear-gradient(180deg,rgba(7,22,30,.08) 6%,rgba(7,22,30,.84) 32%,rgba(7,22,30,.96) 68%)}
+.ee-panel[data-panel="result"] .ee-panel-body>p{color:#eef1eb}
+.ee-panel[data-panel="result"] .ee-panel-body>p.ee-meta{color:#c9d7d6}
+
+.bc-walk{pointer-events:auto;box-sizing:border-box;position:absolute;inset:0;display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;justify-items:stretch;overflow:auto;background:#182a32;color:#eef1e9;font-family:system-ui,sans-serif}
+.bc-walk header,.bc-titles,.bc-control{width:min(100%,520px);margin:auto;box-sizing:border-box}
+.bc-walk header{display:flex;align-items:center;justify-content:space-between;padding:calc(4px + env(safe-area-inset-top)) 20px 0;font-size:13px;color:#c3d1cd}
+.bc-back,.bc-buttons button{min-height:44px;border:1px solid #809493;background:#253a42;color:#f1f2e8;border-radius:4px;font:inherit;cursor:pointer}
+.bc-back{padding:0 9px;background:none;border:0}.bc-titles{padding:10px 24px 14px}.bc-titles h1{font:400 29px/1.3 'Songti SC',serif;margin:0}.bc-titles p,.bc-control p{font-size:14px;line-height:1.5;margin:5px 0;color:#d3dbd6}
+.bc-map{display:block;width:100%;height:100%;min-height:110px;max-width:600px;justify-self:center;background:#293e47}.bc-map text{font:12px system-ui;fill:#f3f0df;paint-order:stroke;stroke:#273c44;stroke-width:3px;stroke-linejoin:round}
+.bc-control{padding:12px 24px calc(14px + env(safe-area-inset-bottom));text-align:center}.bc-readout{font-size:15px;min-height:24px;font-variant-numeric:tabular-nums}.bc-buttons{display:flex;gap:10px;margin:8px 0}.bc-buttons button{flex:1;user-select:none;touch-action:none;-webkit-touch-callout:none}.bc-buttons button[data-bc-step="1"]{background:#ddc898;color:#1d2e33;border-color:#ddc898}.bc-buttons button[aria-disabled="true"]{opacity:.45}.bc-buttons button:active:not([aria-disabled="true"]){outline:2px solid #e4d9ba}.bc-control small{font-size:12px;color:#b5c1bd}
+
+.everest-expedition .ee-story-cue{position:absolute;z-index:2;left:22px;bottom:calc(175px + env(safe-area-inset-bottom));max-width:min(320px,calc(100% - 44px));min-height:44px;padding:9px 14px;border:0;border-left:2px solid #d8c394;border-radius:0;background:linear-gradient(90deg,#0a1a22dd,#0a1a2280);color:#f1eddf;text-align:left;font:14px/1.5 "Songti SC","STSong",serif;text-shadow:0 1px 5px #071722;cursor:pointer}
+.everest-expedition .ee-story-cue[hidden],.everest-expedition[data-overlay] .ee-story-cue{display:none}
+.everest-expedition .ee-story-page{max-width:440px;color:#e4e8de;margin:0 auto 18px}
+.ee-story-page .ee-story-byline,.ee-story-archive small{color:#d7c59d;font:12px/1.5 system-ui}
+.ee-story-page h2{font:400 clamp(24px,6vw,34px)/1.3 "Songti SC",serif;margin:5px 0 12px}
+.ee-story-page p{font:15px/1.85 system-ui;margin:0 0 12px}
+.ee-story-page blockquote{margin:12px 0;padding-left:12px;border-left:2px solid #cdb78e;color:#d1dcd2;font:14px/1.7 system-ui}
+.ee-story-page a{display:inline-flex;min-height:44px;align-items:center;color:#ddcda9;font:12px/1.5 system-ui;text-underline-offset:3px}
+.ee-story-archive button{width:100%;display:grid;text-align:left;gap:4px;color:#e7e5d8;border:0;background:none;min-height:44px;padding:8px 0}
+@media(max-height:650px){.everest-expedition .ee-story-cue{bottom:calc(153px + env(safe-area-inset-bottom));left:16px;font-size:13px}}
+
+.ee-journey-journal>summary,.ee-story-archive>summary{padding:12px 0;color:#ddcfaa;cursor:pointer;min-height:44px;box-sizing:border-box}
+.ee-journey-journal ul{list-style:none;padding:0;margin:0}.ee-journey-journal li{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:6px 0}.ee-journey-journal strong{font:400 15px/1.5 "Songti SC",serif;color:#e4e6dc}.ee-journey-journal li span{font:12px/1.5 system-ui;color:#bcc9c6}
+
+.ee-panel[data-panel=story] .ee-panel-inner{display:flex;flex-direction:column;max-height:100%;overflow:hidden}
+.ee-panel[data-panel=story] .ee-story-page{flex:0 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;touch-action:pan-y}
+.ee-panel[data-panel=story] .ee-panel-inner>button{flex-shrink:0}
+.ee-route-sketch{border-top:1px solid #9fb3aa3b}
+.ee-route-sketch>summary{cursor:pointer;min-height:44px;display:list-item;padding:12px 0;color:#d9cfb3;font-size:14px;box-sizing:border-box}
+.ee-route-sketch figure{margin:4px 0 14px}.everest-expedition .ee-route-sketch svg{width:100%;height:auto;stroke:none;fill:initial}
+.ee-route-sketch figcaption{font:11px/1.6 system-ui;color:#a3b5b6}.ee-route-sketch dl{margin:8px 0 12px}.ee-route-sketch dl>div{display:flex;gap:10px;margin:5px 0}.ee-route-sketch dt{flex:none;font-size:13px;color:#d6c6a6}.ee-route-sketch dd{font-size:13px;line-height:1.55;margin:0}.ee-story-page .ee-route-sketch p{font-size:14px;line-height:1.65}
+
+.ee-top-actions{flex:none;display:flex;gap:7px;align-items:center;pointer-events:auto}
+.everest-expedition .ee-test-control{min-height:44px;border:0;border-radius:3px;padding:0 7px;color:#eee9d9;font:12px/1.3 system-ui;background:#091a2359}
+.ee-test-control span,.ee-test-shortcut small{color:#d1c19b;font:10px/1.3 system-ui;letter-spacing:.06em;border:1px solid #c0b4937a;padding:2px 4px;border-radius:2px}
+.everest-expedition .ee-test-shortcut{min-height:44px;padding:6px 3px;align-self:flex-start;border:0;background:none;color:#e4d8bb;cursor:pointer;font:13px/1.5 system-ui}
+.ee-peak-caption{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.ee-peak-caption .ee-test-shortcut{pointer-events:auto;white-space:nowrap;align-self:auto}
+.ee-panel .ee-peak-actions .ee-primary{white-space:nowrap;min-width:0}
+
+

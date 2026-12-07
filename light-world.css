@@ -1,0 +1,21 @@
+.light-world{position:absolute;inset:0;overflow:hidden;isolation:isolate;background:#0c2334;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab}
+.light-world:active{cursor:grabbing}
+.light-world:focus-visible{outline:2px solid #edd3a0;outline-offset:-4px}
+.light-world-image{position:absolute;top:0;left:0;display:block;width:1024px!important;height:512px!important;max-width:none!important;object-fit:fill;pointer-events:none;transform-origin:0 0;will-change:transform}
+.light-world-labels{position:absolute;inset:0;pointer-events:none}
+.light-world-pin{position:absolute;top:-22px;left:-22px;width:44px;height:44px;min-height:0;padding:0;border:0;background:transparent;color:#f5f1e5;pointer-events:auto;cursor:pointer}
+.light-world-pin::before{content:"";position:absolute;top:18px;left:18px;box-sizing:border-box;width:9px;height:9px;border:1.5px solid #f5f0de;border-radius:50%;background:#3d4f54;box-shadow:0 0 0 3px #0c171f66,0 1px 6px #07141fcc}
+.light-world-pin[data-kind=group]::before{top:16px;left:16px;width:13px;height:13px;background:#1b303b70}
+.light-world-pin[data-selected=true]{z-index:1}
+.light-world-pin[data-selected=true]::before{background:#edd29a;border-color:#fff0cc;box-shadow:0 0 0 5px #cdb68755,0 0 4px #13222c}
+.light-world-pin:focus-visible{outline:2px solid #efd59c;outline-offset:-5px;border-radius:50%}
+.light-world-name{position:absolute;left:34px;top:50%;transform:translateY(-50%);max-width:150px;padding:3px 7px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#f4f0e4;background:#11242ee0;border-radius:3px;font:12px/1.6 system-ui,sans-serif;letter-spacing:.025em;text-align:left;pointer-events:auto}
+.light-world-name span,.light-world-name small{display:block;overflow:hidden;text-overflow:ellipsis}
+.light-world-name small{font:10px/1.4 system-ui;color:#b7c9cb}
+.light-world-name[hidden],.light-world-name small[hidden]{display:none}
+.light-world-pin[data-side=left] .light-world-name{right:34px;left:auto}
+.light-world-pin[data-side=above] .light-world-name{left:50%;top:0;transform:translate(-50%,-100%)}
+.light-world-pin[data-side=below] .light-world-name{left:50%;top:47px;transform:translateX(-50%)}
+.light-world-pin[data-selected=true] .light-world-name{color:#f0d59b}
+.light-world-pin:focus-visible .light-world-name{display:block}
+.light-world-status{position:absolute;left:16px;top:100px;font:12px/1.65 system-ui;color:#ccd9db}

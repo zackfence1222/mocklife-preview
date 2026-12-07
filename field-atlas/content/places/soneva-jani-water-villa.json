@@ -1,0 +1,139 @@
+{
+  "id": "soneva-jani-water-villa",
+  "name": "Soneva Jani 水屋与珊瑚礁",
+  "shortName": "马代水屋与礁区",
+  "theme": "海岛与潜游",
+  "group": "water",
+  "activity": "island",
+  "activityLabel": "海岛与潜游",
+  "interests": ["海洋与潜水", "自然观察", "海岛漫游"],
+  "region": "亚洲 · 马尔代夫",
+  "country": "马尔代夫",
+  "countryCode": "MV",
+  "lat": 5.7200,
+  "lon": 73.4140,
+  "hero": {
+    "url": "./scene-visits/covers/r03-water-villa.webp",
+    "thumb": "./scene-visits/covers/r03-water-villa.webp",
+    "kind": "photograph",
+    "alt": "Soneva Jani 水屋与碧蓝泻湖三维实景",
+    "caption": "诺努环礁浅水泻湖上的木栈水屋与珊瑚礁航线",
+    "credit": "MockLife · Soneva Jani & Wildflow Tabuhan P1 实测重建",
+    "sourceUrl": "./scene-visits/tabuhan/journey/credits.html",
+    "position": "50% 50%"
+  },
+  "playable": true,
+  "storyCount": 1,
+  "intro": "推开木制水屋露台走向碧绿泻湖，在室内装备台挑选潜水面镜、推进脚蹼与水下相机；乘船前往基于多视角水下调查重建的 3D 高斯珊瑚礁区，穿过六道光环并定格珊瑚群落。",
+  "anchors": [
+    {
+      "id": "villa-deck",
+      "name": "水屋阳光露台",
+      "lon": 73.4138,
+      "lat": 5.7199,
+      "kind": "water",
+      "description": "R03 水上木屋起居室与泻湖下水阶梯，可在此挑选三槽潜游装备后登船。",
+      "sourceUrl": "./scene-visits/tabuhan/journey/credits.html",
+      "basis": "体验起点"
+    },
+    {
+      "id": "lagoon-jetty",
+      "name": "泻湖木栈码头",
+      "lon": 73.4152,
+      "lat": 5.7208,
+      "kind": "water",
+      "description": "连接主岛美杜法鲁（Medhufaru）与浅水环礁的弯曲木栈道与快艇泊位。",
+      "sourceUrl": "./scene-visits/tabuhan/journey/credits.html",
+      "basis": "船程出发点"
+    },
+    {
+      "id": "medhufaru-island",
+      "name": "美杜法鲁岛岸",
+      "lon": 73.4112,
+      "lat": 5.7265,
+      "kind": "island",
+      "description": "诺努环礁 5.6 公里宽浅水泻湖环抱的珊瑚沙洲主岛。",
+      "sourceUrl": "https://www.openstreetmap.org/copyright",
+      "basis": "OSM 岛岸地标"
+    },
+    {
+      "id": "reef-drop",
+      "name": "外缘珊瑚礁潜点",
+      "lon": 73.4184,
+      "lat": 5.7176,
+      "kind": "diving",
+      "description": "水下互动段采用 Wildflow Tabuhan P1 珊瑚礁实测三维高斯点云（水深约 3–8.5 m）。",
+      "sourceUrl": "./scene-visits/tabuhan/credits.html",
+      "basis": "潜游互动区"
+    }
+  ],
+  "route": {
+    "label": "水屋露台 → 泻湖快艇航线 → 外礁潜点",
+    "kind": "water",
+    "lengthM": 820,
+    "attribution": "MockLife 虚拟船程与潜游导览线",
+    "sourceUrl": "./scene-visits/tabuhan/journey/credits.html",
+    "coordinates": [
+      [73.4138, 5.7199],
+      [73.4152, 5.7208],
+      [73.4169, 5.7194],
+      [73.4184, 5.7176]
+    ]
+  },
+  "guide": {
+    "title": "诺努环礁泻湖 · 水屋出海至珊瑚礁",
+    "caption": "先在水屋室内挑选面镜、脚蹼与水下相机，随后乘快艇驶向礁缘下潜，穿越六道水下光环。",
+    "nodes": [
+      {
+        "label": "水屋阳光露台",
+        "elevation": 2,
+        "value": "室内漫步与潜装选配",
+        "lat": 5.7199,
+        "lon": 73.4138
+      },
+      {
+        "label": "泻湖木栈码头",
+        "elevation": 1,
+        "value": "登船跨越浅水泻湖",
+        "lat": 5.7208,
+        "lon": 73.4152
+      },
+      {
+        "label": "浅礁焦散带",
+        "elevation": -3.5,
+        "value": "阳光折射与鹿角珊瑚",
+        "lat": 5.7194,
+        "lon": 73.4169
+      },
+      {
+        "label": "外缘珊瑚礁潜点",
+        "elevation": -8.5,
+        "value": "3D 高斯礁区六环巡游",
+        "lat": 5.7176,
+        "lon": 73.4184
+      }
+    ]
+  },
+  "observations": [
+    {
+      "title": "浅水泻湖与外礁地形过渡",
+      "text": "诺努环礁内侧泻湖水深大多在 1.5 至 4 米之间，白砂海底将日光反射成高饱和青蓝色；越过环礁边缘后海底迅速向深蓝外海倾斜，造就珊瑚群落最密集的迎流坡。"
+    },
+    {
+      "title": "三维高斯珊瑚礁实测重建",
+      "text": "水下潜游段采用 Wildflow 团队采集的 Tabuhan P1 珊瑚礁多视角水下调查数据，以常驻基底点云配合八叉树分块流式加载，还原盘状珊瑚、鹿角珊瑚与水体焦散光影。"
+    }
+  ],
+  "facts": [
+    { "label": "所在环礁", "value": "马尔代夫诺努环礁 (Noonu Atoll)" },
+    { "label": "水屋三维模型", "value": "MockLife R03 实时室内外木构" },
+    { "label": "水下礁区来源", "value": "Wildflow Tabuhan P1 实测 3DGS" },
+    { "label": "潜游水深范围", "value": "-2.5 m 至 -8.5 m" },
+    { "label": "可选装备槽位", "value": "潜水面镜 / 推进脚蹼 / 水下微单" }
+  ],
+  "sources": [
+    { "label": "潮汐假日 · 水屋与珊瑚礁素材来源", "url": "./scene-visits/tabuhan/journey/credits.html" },
+    { "label": "礁区调查与潜水员模型署名", "url": "./scene-visits/tabuhan/credits.html" }
+  ],
+  "reading": []
+}
