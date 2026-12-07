@@ -1,0 +1,80 @@
+{
+  "generatedAt": "2026-12-04T06:58:51.922Z",
+  "assets": [
+    {
+      "file": "npc-yak.glb",
+      "role": "Himalayan pack yak base mesh (Base Camp caravan)",
+      "license": "CC0 1.0 Universal",
+      "sourceUrl": "https://mint.gg/free-3d-models/domestic-yak",
+      "triangles": 11962,
+      "bytes": 683684,
+      "rigged": false,
+      "animations": []
+    },
+    {
+      "file": "npc-marmot.glb",
+      "role": "Himalayan marmot wildlife (Base Camp moraine)",
+      "license": "CC0 1.0 Universal",
+      "sourceUrl": "https://mint.gg/free-3d-models/prairie-dog",
+      "triangles": 5924,
+      "bytes": 305268,
+      "rigged": false,
+      "animations": []
+    },
+    {
+      "file": "npc-hiker-pack.glb",
+      "role": "Base Camp expedition trekker with pack, rope & poles",
+      "license": "CC0 1.0 Universal",
+      "sourceUrl": "https://mint.gg/free-3d-models/hiker-with-backpack",
+      "triangles": 10594,
+      "bytes": 643788,
+      "rigged": false,
+      "animations": []
+    },
+    {
+      "file": "npc-winter-visitor.glb",
+      "role": "Base Camp winter visitor / Puja altar pilgrim",
+      "license": "CC0 1.0 Universal",
+      "sourceUrl": "https://mint.gg/free-3d-models/woman-in-winter-coat",
+      "triangles": 10772,
+      "bytes": 540588,
+      "rigged": false,
+      "animations": []
+    },
+    {
+      "file": "npc-medic.glb",
+      "role": "Base Camp HRA expedition medic",
+      "license": "CC0 1.0 Universal",
+      "sourceUrl": "https://mint.gg/free-3d-models/paramedic-character",
+      "triangles": 10520,
+      "bytes": 544524,
+      "rigged": false,
+      "animations": []
+    },
+    {
+      "file": "npc-hiker-rigged.glb",
+      "role": "Base Camp walking trekker / yak herder / porter (rigged walk cycle)",
+      "license": "CC0 1.0 Universal",
+      "sourceUrl": "https://grab3d.com/models/characters/hiker/",
+      "triangles": 12600,
+      "bytes": 1084972,
+      "rigged": true,
+      "animations": [
+        "walk"
+      ]
+    },
+    {
+      "file": "npc-climber-rigged.glb",
+      "role": "High-altitude 8000m expedition mountaineer NPCs, Lhotse fixed-rope team, camp ladder worker & roped approach pair",
+      "license": "Derived from repository PR7/map3d climber-web.glb (reuses shared map3d/photo-patch climber PBR atlas)",
+      "sourceUrl": "Prototypes/everest-web-v75/dist/assets/map3d/assets/climber-web.glb",
+      "triangles": 14142,
+      "bytes": 1136584,
+      "rigged": true,
+      "animations": [
+        "Ground_Walk_Shoulder_Repair"
+      ]
+    }
+  ],
+  "totalBytes": 4939408
+}

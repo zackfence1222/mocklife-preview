@@ -1,0 +1,56 @@
+{
+  "license": "NASA Earth Observatory Blue Marble Next Generation; NASA imagery reuse https://science.nasa.gov/earth/faq/. USGS NAIP orthoimagery in the public domain. Natural Earth public domain https://www.naturalearthdata.com/about/terms-of-use/.",
+  "nasaWMTS": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/BlueMarble_NextGeneration/default/GoogleMapsCompatible_Level8/{z}/{y}/{x}.jpeg",
+  "sourceNASA": "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/",
+  "landSource": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_land.geojson",
+  "landSHA256": "1ac90796408bc6ad6911d69448485d3c4dbf2190370080368a09976e1c9f7416",
+  "tiles": {
+    "GIBS": {
+      "8-88-40": "feb4c675cf6208d6b44de80d08386a0bf7b14e4346a56553cfac35834fe1cb7e",
+      "8-88-41": "10ccb0559f4f2e2e273d0dcc308cc97163f17e411243c05c8e137eabeb16bf4e",
+      "8-88-42": "15a28571d955a53706ef948a77409b1c92fd69a2893fd91843d3a3eafd6ccdb6",
+      "8-89-40": "335f3fb83b63d19a287106f8ac7e301b7bb98e9c2c023cee55977547a810b635",
+      "8-89-41": "5d8b95c47b7c85ebb784a6ebda1f87b9400882f29e5c27e89d193d1da2a0647c",
+      "8-89-42": "15f1c2f876ed56304e2316b001b28e2982b594899f34429ceca91fa467570146",
+      "8-90-40": "91b69eb217bbb218036bd7689674ba9fc513d5c545f60efd41a00470e0ec8caf",
+      "8-90-41": "7c70ee9c0688e080b7ad311ab22964cde504d4998ea30ed4aef3350ecf69b1b3",
+      "8-90-42": "389bc670c08e4c03450ab1817b0cd009c1921ccc759d20d891892e052b7abb3c",
+      "8-91-40": "25a1c95a569ac8023beb94d267e5f828585db0022f9c1e57d652898e2780d990",
+      "8-91-41": "5e079981d9124f4de8ceaf01b33569e47e9b7aa408ebd67e5fd252e178c272da",
+      "8-91-42": "77ac0f0684118a2053322ca15284b09b28deafc756d2c4c7a94ea8a83bd77498",
+      "6-20-8": "92ce86043555ddd86f2dc3abea6003d2989d353f20c987fe5a41f5ac63dbca5c",
+      "6-20-9": "a5f33d71142a7631fa2cc64f0b0f42d7b04e6c237a2a699c72a1ad49a6d5fcad",
+      "6-20-10": "851873f7f206cc4bd73a282c529edf464295bc99a2c83b60ea50b0cc5433af69",
+      "6-20-11": "196abe239ce9d3b75d329657d5e808e1eda6547f0883f2f9a50f8983acfbea25",
+      "6-21-8": "9bda521b56d14de4256a29ac0f687a54da6028e4c8e1355f6d2f24bd683711a4",
+      "6-21-9": "f93191cbd420e7604cbba4e58061d6dcf37d3c2e8ba19a990140e2ead4382668",
+      "6-21-10": "5a0abb5de354cbf2a974468ccd63f1a42fcbdf6fa3e31267ab8b05d021e320fe",
+      "6-21-11": "05a4bf3ccd5f4850265b9eeeb1a604a112daff0d840e995c8c8722aba2605dfa",
+      "6-22-8": "37d17ad4358bbe72d2e570e37fc96f6f0fc4bfd80e289a084f4d632a13893f70",
+      "6-22-9": "8ff7ff7851b5604988f361031970afa86b1845e68a69623f7bd0532a191d3bdb",
+      "6-22-10": "f8fd1bf2281c1164a0da7873c1c8c8bcbd82ec7ed9af0e3b1c9a48fcdea9c70d",
+      "6-22-11": "80914529496b3ab448f7abe9b3452380165d1b81e367156b9f034da0e377e007",
+      "6-23-8": "37d17ad4358bbe72d2e570e37fc96f6f0fc4bfd80e289a084f4d632a13893f70",
+      "6-23-9": "2e8a32be8f88f0ce9b0072b1d197f0571587b54baec0417acb158cf7572453fc",
+      "6-23-10": "ba7cdd63b9f71904e504a7564b3b66a0dbdb2d15ec5806e5a4f4ed50dd74d7f8",
+      "6-23-11": "e7ba257f00dfe8811c0906de11e0314a226ffeefdba59b22b55b1c2427d7fc75"
+    },
+    "projectNASA": {
+      "5/5/11.webp": "e70eb211c80164021031be4d1a39ea706841b5b47954d5af79c025d1bd8582a0",
+      "5/4/10.webp": "7de2194a88247e8961f84d5e81036e0551cdaee83fb0ffaac4a0816085d24cd2",
+      "5/5/10.webp": "51fac973f3d25133e66ddaa8c1f1378485c840ab1684a98acc0d6f59cc7bd953",
+      "5/4/11.webp": "5e17bca26b79f1c2fba49963fc1521705d5e934c7a9835aab6057b659748efe8"
+    }
+  },
+  "geometry": "Two 1024 pixel north-up panels with pixel-edge extents centred on the route datum. Left ±156 km (NASA GIBS z8, NAIP land-only spatial high frequencies); right ±632 km (NASA GIBS z6). Both use project archived NASA z5 in the overlap. Alpha encodes 0.5 plus half the Natural Earth 1:10m land fraction. Scene-scale USGS 3DEP seaboundary remains authoritative close to the islands. Ocean brightness follows Blue Marble with one common display transform. No navigation or tide information.",
+  "panelsHalfExtentM": [
+    156000.0,
+    632000.0
+  ],
+  "file": "regional-atlas.webp",
+  "sha256": "1e2dccdbb8546ee68272043a97310faf172d876db34ec671fa67846833aa3143",
+  "bytes": 313160,
+  "retrievedUTC": "2026-11-12",
+  "globalWaterMask": "Eight unused 132 by 132 panel-corner alpha blocks include two-pixel gutters and store a 512 by 256 Natural Earth fractional land mask in equirectangular geography. Used to match display tone across open global ocean. NASA global RGB still supplies land, shelf, and global ocean variation.",
+  "wideNAIP": "560598762c7743a56eb89cdc290cc5b71181c0ea0f64a695508b0fa31dd240ba"
+}

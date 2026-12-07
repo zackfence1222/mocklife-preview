@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "checkedDate": "2026-11-04",
+  "placeId": "fuji",
+  "kind": "archived-elevation-tiles",
+  "runtimeRegistered": false,
+  "provider": "Geospatial Information Authority of Japan (国土地理院)",
+  "product": "GSI elevation tiles derived from DEM10B",
+  "sourceNominalMeshMetres": 10,
+  "license": "GSI Contents Use Terms / Public Data License 1.0, tile list category 2",
+  "licenseUrl": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+  "attribution": "出典：国土地理院 地理院タイル（標高タイル） https://maps.gsi.go.jp/development/ichiran.html",
+  "tileScheme": "XYZ Web Mercator, x east / y south",
+  "boundsWGS84": [
+    138.603515625,
+    35.24561909420682,
+    138.8671875,
+    35.4606699514953
+  ],
+  "heightUnit": "metres",
+  "encodingQuantumMetres": 0.01,
+  "encoding": "v=65536*R+256*G+B; v<8388608: h=v*.01; v>8388608: h=(v-16777216)*.01; v=8388608: missing",
+  "sourceProcessing": "GSI publishes linearly smoothed/resampled values from its foundational DEM; archived PNG bytes are unchanged.",
+  "sampleSpacingAtFocusMetresApprox": 31.16819010347774,
+  "verticalDatum": "Published GSI elevation; geoid/realization and per-tile survey epoch were not independently verified in this batch.",
+  "routeGeometry": null,
+  "captureDate": null,
+  "limitations": "Not a new measured route or current snow surface. 0.01m encoding is not vertical accuracy; the z12 sampling grid is not a 10m runtime mesh. No blending, mesh, collision, geographic registration or camera change is installed by this archive.",
+  "documents": [
+    {
+      "path": "gsi-dem-spec.html",
+      "url": "https://maps.gsi.go.jp/development/demtile.html",
+      "bytes": 9186,
+      "sha256": "910d8d176cd77ce98e89cbc73b5414c78ab5cc074fecd5872299481bddec7a95"
+    },
+    {
+      "path": "gsi-tile-list.html",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html",
+      "bytes": 464296,
+      "sha256": "925b6d8371b112486360567ecf8e7aab964fd55526bf027ab32f1ef16e047b5b"
+    },
+    {
+      "path": "gsi-use-terms.html",
+      "url": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+      "bytes": 23271,
+      "sha256": "5388d2854a05f3e7b41cb980ecfb2de75b315de68e0d9c94b9334c11e580739e"
+    }
+  ],
+  "tiles": [
+    {
+      "z": 12,
+      "x": 3625,
+      "y": 1616,
+      "path": "12-3625-1616.png",
+      "url": "https://cyberjapandata.gsi.go.jp/xyz/dem_png/12/3625/1616.png",
+      "boundsWGS84": [
+        138.603515625,
+        35.38904996691167,
+        138.69140625,
+        35.4606699514953
+      ],
+      "dimensions": [
+        256,
+        256
+      ],
+      "bytes": 109841,
+      "sha256": "d58a00ba15b14f755943b56a83aeaf17aabd723271dc3d0cbc248b8b9d311663",
+      "validSamples": 65536,
+      "missingSamples": 0,
+      "elevationRangeMetres": [
+        875.21,
+        1939.71
+      ]
+    },
+    {
+      "z": 12,
+      "x": 3626,
+      "y": 1616,
+      "path": "12-3626-1616.png",
+      "url": "https://cyberjapandata.gsi.go.jp/xyz/dem_png/12/3626/1616.png",
+      "boundsWGS84": [
+        138.69140625,
+        35.38904996691167,
+        138.779296875,
+        35.4606699514953
+      ],
+      "dimensions": [
+        256,
+        256
+      ],
+      "bytes": 114817,
+      "sha256": "b616a1c546134e06da58085082b997f4c72f1869f67cd058652e8e53ec3a2d95",
+      "validSamples": 65536,
+      "missingSamples": 0,
+      "elevationRangeMetres": [
+        951.48,
+        2504.32
+      ]
+    },
+    {
+      "z": 12,
+      "x": 3627,
+      "y": 1616,
+      "path": "12-3627-1616.png",
+      "url": "https://cyberjapandata.gsi.go.jp/xyz/dem_png/12/3627/1616.png",
+      "boundsWGS84": [
+        138.779296875,
+        35.38904996691167,
+        138.8671875,
+        35.4606699514953
+      ],
+      "dimensions": [
+        256,
+        256
+      ],
+      "bytes": 103032,
+      "sha256": "49f6cba18278e025ec36ab6d22ffc52509002e322893a3d84a41c2c2a93ae661",
+      "validSamples": 65536,
+      "missingSamples": 0,
+      "elevationRangeMetres": [
+        861.09,
+        1661.31
+      ]
+    },
+    {
+      "z": 12,
+      "x": 3625,
+      "y": 1617,
+      "path": "12-3625-1617.png",
+      "url": "https://cyberjapandata.gsi.go.jp/xyz/dem_png/12/3625/1617.png",
+      "boundsWGS84": [
+        138.603515625,
+        35.31736632923787,
+        138.69140625,
+        35.38904996691167
+      ],
+      "dimensions": [
+        256,
+        256
+      ],
+      "bytes": 114896,
+      "sha256": "49a7ede24547b3c3e73a1bf667c8cafe540d45008e66c7861a823610e8752866",
+      "validSamples": 65536,
+      "missingSamples": 0,
+      "elevationRangeMetres": [
+        526.92,
+        1996.5
+      ]
+    },
+    {
+      "z": 12,
+      "x": 3626,
+      "y": 1617,
+      "path": "12-3626-1617.png",
+      "url": "https://cyberjapandata.gsi.go.jp/xyz/dem_png/12/3626/1617.png",
+      "boundsWGS84": [
+        138.69140625,
+        35.31736632923787,
+        138.779296875,
+        35.38904996691167
+      ],
+      "dimensions": [
+        256,
+        256
+      ],
+      "bytes": 127126,
+      "sha256": "0ef68d900af0a8f92df3d1cd79f065ffe922b06188e44c411197c843fcfb9e2e",
+      "validSamples": 65536,
+      "missingSamples": 0,
+      "elevationRangeMetres": [
+        1315.34,
+        3770.54
+      ]
+    },
+    {
+      "z": 12,
+      "x": 3627,
+      "y": 1617,
+      "path": "12-3627-1617.png",
+      "url": "https://cyberjapandata.gsi.go.jp/xyz/dem_png/12/3627/1617.png",
+      "boundsWGS84": [
+        138.779296875,
+        35.31736632923787,
+        138.8671875,
+        35.38904996691167
+      ],
+      "dimensions": [
+        256,
+        256
+      ],
+      "bytes": 111938,
+      "sha256": "fa1c44682ee52bfba0cd9213db058e9537dd9ea74f377bd9c46e72c45a4ed076",
+      "validSamples": 65536,
+      "missingSamples": 0,
+      "elevationRangeMetres": [
+        695.45,
+        1964.15
+      ]
+    },
+    {
+      "z": 12,
+      "x": 3625,
+      "y": 1618,
+      "path": "12-3625-1618.png",
+      "url": "https://cyberjapandata.gsi.go.jp/xyz/dem_png/12/3625/1618.png",
+      "boundsWGS84": [
+        138.603515625,
+        35.24561909420682,
+        138.69140625,
+        35.31736632923787
+      ],
+      "dimensions": [
+        256,
+        256
+      ],
+      "bytes": 110859,
+      "sha256": "583e1a8c182ff8cfcf61d7432a7575b0a64eff621fb784474827c6cf6679e009",
+      "validSamples": 65536,
+      "missingSamples": 0,
+      "elevationRangeMetres": [
+        175.1,
+        1310.58
+      ]
+    },
+    {
+      "z": 12,
+      "x": 3626,
+      "y": 1618,
+      "path": "12-3626-1618.png",
+      "url": "https://cyberjapandata.gsi.go.jp/xyz/dem_png/12/3626/1618.png",
+      "boundsWGS84": [
+        138.69140625,
+        35.24561909420682,
+        138.779296875,
+        35.31736632923787
+      ],
+      "dimensions": [
+        256,
+        256
+      ],
+      "bytes": 112882,
+      "sha256": "bacde6843a87f7c47977887bfa2ac41093819baee7ad96f99184685f2e19d4c2",
+      "validSamples": 65536,
+      "missingSamples": 0,
+      "elevationRangeMetres": [
+        496.33,
+        1707.49
+      ]
+    },
+    {
+      "z": 12,
+      "x": 3627,
+      "y": 1618,
+      "path": "12-3627-1618.png",
+      "url": "https://cyberjapandata.gsi.go.jp/xyz/dem_png/12/3627/1618.png",
+      "boundsWGS84": [
+        138.779296875,
+        35.24561909420682,
+        138.8671875,
+        35.31736632923787
+      ],
+      "dimensions": [
+        256,
+        256
+      ],
+      "bytes": 109412,
+      "sha256": "4448c8b15a704e51129bdabc79eae607d502c6b919d33c4337e07e9a1a593fcd",
+      "validSamples": 65536,
+      "missingSamples": 0,
+      "elevationRangeMetres": [
+        482.0,
+        1443.59
+      ]
+    }
+  ]
+}

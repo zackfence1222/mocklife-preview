@@ -1,0 +1,20 @@
+[
+  {
+    "asset": "camp-high.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Summit_camp_Everest.jpg",
+    "author": "Tirthakanji; timestamp removal by Nagualdesign; white balance by Blutgretchen",
+    "license": "CC BY-SA 3.0",
+    "changes": "Use official 1280px thumbnail; game display crop and grading only. Historical location photograph, not current weather.",
+    "bytes": 473248,
+    "sha256": "acf7058d47e4a221bc33b019c2dc86fa004432156cf4328c7fa5ea0a393b5090"
+  },
+  {
+    "asset": "camp-base.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Everest_Base_Camp_on_a_Stormy_Day.jpg",
+    "author": "Daniel Oberhaus",
+    "license": "CC BY-SA 4.0",
+    "changes": "Use official 1280px thumbnail; game display crop and grading only. Historical location photograph, not current weather.",
+    "bytes": 433916,
+    "sha256": "1ed18a9a5e781ee0188b5a9f275dc8fb4929419f3fc43b824697f5ff64720c9d"
+  }
+]

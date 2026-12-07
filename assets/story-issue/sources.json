@@ -1,0 +1,370 @@
+{
+  "edition": "2026-11-20",
+  "assets": {
+    "anacapa-islets.webp": {
+      "sha256": "3ad0b2b9f05803a77a6619fc8b8d5c74d42a2f4d3f1e7b22c74d22e4c027dbe8",
+      "bytes": 18142,
+      "type": "annotated-aerial",
+      "source": "../world/places/trail-surveys/anacapa-shore-neighborhood.webp",
+      "credit": "USDA NAIP / USGS National Map · MockLife 裁切，加指示圈及地名。",
+      "sourceUrl": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "referenceUrl": "https://www.nps.gov/chis/planyourvisit/hiking-anacapa-island.htm"
+    },
+    "camp.jpg": {
+      "sha256": "69aa04dd124fd661ccb688a50081c1d0c2f9b7cb35ca929add053129b095ee1d",
+      "bytes": 97723,
+      "type": "game-engine-still",
+      "source": "MockLife field-walk-49",
+      "scope": "当代珠峰大本营的虚拟场景。帐篷、人物和行走不代表 1953 年首登营地的历史复原。"
+    },
+    "camp.mp4": {
+      "sha256": "e662b8fc6b71079fe5f4d87df83735f222c4c427f25b7db5e3114d9fa3f2ed86",
+      "bytes": 957137,
+      "type": "game-engine-film",
+      "source": "MockLife field-walk-49",
+      "scope": "当代珠峰大本营的虚拟场景。帐篷、人物和行走不代表 1953 年首登营地的历史复原。"
+    },
+    "island-strait.jpg": {
+      "sha256": "5795a37a8bc896b936fa55e917b70bd16d2d0e3664c5e01299d68658b0ede26d",
+      "bytes": 52088,
+      "type": "game-engine-still",
+      "source": "MockLife field-walk-49",
+      "scope": "三岛关系辅以场景地理资产 anacapa-shore-neighborhood.webp 的裁切图 islet-chain.webp。地面镜头无法逐一辨认三岛。"
+    },
+    "island-strait.mp4": {
+      "sha256": "90393434d3dca7cdbb4626872b852831df99606b5d93afa221f515f8eaf1795b",
+      "bytes": 322243,
+      "type": "game-engine-film",
+      "source": "MockLife field-walk-49",
+      "scope": "三岛关系辅以场景地理资产 anacapa-shore-neighborhood.webp 的裁切图 islet-chain.webp。地面镜头无法逐一辨认三岛。"
+    },
+    "map-barcelona.webp": {
+      "sha256": "c41b7261182f3e4e9eea9984ad2c2a1de435cd44a949250ad7642adb9b9df2e4",
+      "bytes": 72044,
+      "type": "registered-regional-imagery",
+      "source": "../place-atlases/barcelona.webp",
+      "catalogue": "../place-atlases/sources.json",
+      "sourceSha256": "1a7826604c724707ee630dc6d24e1afe1dfaa12ddf94335adb65bba7d681df1a",
+      "credit": "EOX IT Services GmbH · Copernicus Sentinel 2016 · CC BY 4.0",
+      "sourceUrl": "https://cloudless.eox.at/documentation/faq",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "裁去上下等量边缘，取宽度相等的方形；缩放为590像素，按原始 anchorX、anchorY 对应像素加圈及北向，然后转为WebP。"
+    },
+    "map-beijing.webp": {
+      "sha256": "b0344ad579e7a8cc528b723917c65d577c3c45613160832d357f222fc7223352",
+      "bytes": 76612,
+      "type": "registered-regional-imagery",
+      "source": "../place-atlases/beijing.webp",
+      "catalogue": "../place-atlases/sources.json",
+      "sourceSha256": "eb6121178aa4b3f6278506aedded2b1f86e0fc2493b26091ffb2719348673960",
+      "credit": "EOX IT Services GmbH · Copernicus Sentinel 2016 · CC BY 4.0",
+      "sourceUrl": "https://cloudless.eox.at/documentation/faq",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "裁去上下等量边缘，取宽度相等的方形；缩放为590像素，按原始 anchorX、anchorY 对应像素加圈及北向，然后转为WebP。"
+    },
+    "map-belize-great-blue-hole.webp": {
+      "sha256": "e24afb9fccaeabdcdb5451b7dee89695e7715cdb90db36d50f28a897d83c2f2a",
+      "bytes": 8710,
+      "type": "registered-regional-imagery",
+      "source": "../place-atlases/belize-great-blue-hole.webp",
+      "catalogue": "../place-atlases/sources.json",
+      "sourceSha256": "ec985bad195951f6cec5a118fea23479577f628b25766c14b8bf9364f880161c",
+      "credit": "EOX IT Services GmbH · Copernicus Sentinel 2016 · CC BY 4.0",
+      "sourceUrl": "https://cloudless.eox.at/documentation/faq",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "裁去上下等量边缘，取宽度相等的方形；缩放为590像素，按原始 anchorX、anchorY 对应像素加圈及北向，然后转为WebP。"
+    },
+    "map-capri-quisisana-court.webp": {
+      "sha256": "4295bd4ff8db4b475d355b5b27c0655aa73e5d5132f952de295e5306f74846fb",
+      "bytes": 8244,
+      "type": "registered-regional-imagery",
+      "source": "../place-atlases/capri-quisisana-court.webp",
+      "catalogue": "../place-atlases/sources.json",
+      "sourceSha256": "3460325b72d81e19c24d89927e70f37c012639250fbeb615c69483679bddb06b",
+      "credit": "EOX IT Services GmbH · Copernicus Sentinel 2016 · CC BY 4.0",
+      "sourceUrl": "https://cloudless.eox.at/documentation/faq",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "裁去上下等量边缘，取宽度相等的方形；缩放为590像素，按原始 anchorX、anchorY 对应像素加圈及北向，然后转为WebP。"
+    },
+    "map-citywalk-hoian-old-town.webp": {
+      "sha256": "f53479993f2d259ccc3e813a7d471c14e4e1d2ab32a9f8fb8680bde7ead68b76",
+      "bytes": 45562,
+      "type": "registered-regional-imagery",
+      "source": "../place-atlases/citywalk-hoian-old-town.webp",
+      "catalogue": "../place-atlases/sources.json",
+      "sourceSha256": "d42da6e3488c32d9886ec419aa521eb98e084f7aa82770232302c32f806bfd76",
+      "credit": "EOX IT Services GmbH · Copernicus Sentinel 2016 · CC BY 4.0",
+      "sourceUrl": "https://cloudless.eox.at/documentation/faq",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "裁去上下等量边缘，取宽度相等的方形；缩放为590像素，按原始 anchorX、anchorY 对应像素加圈及北向，然后转为WebP。"
+    },
+    "map-galapagos.webp": {
+      "sha256": "e019f0193bc657cb9038154a53ea9843ff7534132f0651ee9fe7bc4ae5aaa52c",
+      "bytes": 5316,
+      "type": "registered-regional-imagery",
+      "source": "../place-atlases/galapagos.webp",
+      "catalogue": "../place-atlases/sources.json",
+      "sourceSha256": "f2f32d403013d62cef4e49a80202698caf32eba9602936eae0eb146acd982ecc",
+      "credit": "EOX IT Services GmbH · Copernicus Sentinel 2016 · CC BY 4.0",
+      "sourceUrl": "https://cloudless.eox.at/documentation/faq",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "裁去上下等量边缘，取宽度相等的方形；缩放为590像素，按原始 anchorX、anchorY 对应像素加圈及北向，然后转为WebP。"
+    },
+    "map-kuda-huraa-tennis.webp": {
+      "sha256": "825a80f9f4da41ea23c5ae4ea98903d87df0f255ff4cd05117f5278072cdda42",
+      "bytes": 11436,
+      "type": "registered-regional-imagery",
+      "source": "../place-atlases/kuda-huraa-tennis.webp",
+      "catalogue": "../place-atlases/sources.json",
+      "sourceSha256": "8cdcb6b11b251686f82527051a4bf89b5a38e1fa9fd2636abfb20e721b087d3d",
+      "credit": "EOX IT Services GmbH · Copernicus Sentinel 2016 · CC BY 4.0",
+      "sourceUrl": "https://cloudless.eox.at/documentation/faq",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "裁去上下等量边缘，取宽度相等的方形；缩放为590像素，按原始 anchorX、anchorY 对应像素加圈及北向，然后转为WebP。"
+    },
+    "map-kyoto.webp": {
+      "sha256": "8be6fceba23516c6637c7889d5916e75fd925920c5545ed65a3b4f2072bf43da",
+      "bytes": 62664,
+      "type": "registered-regional-imagery",
+      "source": "../place-atlases/kyoto.webp",
+      "catalogue": "../place-atlases/sources.json",
+      "sourceSha256": "5545cba62f4360fa940ed060d68f872e183fd87da1f7b0a3db5ed859f5075e43",
+      "credit": "EOX IT Services GmbH · Copernicus Sentinel 2016 · CC BY 4.0",
+      "sourceUrl": "https://cloudless.eox.at/documentation/faq",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "裁去上下等量边缘，取宽度相等的方形；缩放为590像素，按原始 anchorX、anchorY 对应像素加圈及北向，然后转为WebP。"
+    },
+    "map-positano-il-san-pietro-court.webp": {
+      "sha256": "af8c26f8bcdfbef0d3d1ef0cd610853fbacce01976112860f91cf189cf166bb9",
+      "bytes": 24834,
+      "type": "registered-regional-imagery",
+      "source": "../place-atlases/positano-il-san-pietro-court.webp",
+      "catalogue": "../place-atlases/sources.json",
+      "sourceSha256": "9e92944e7d67f5fa048cf73861d98a2f7e5b2819c1124e5bb0bc730d94ef8726",
+      "credit": "EOX IT Services GmbH · Copernicus Sentinel 2016 · CC BY 4.0",
+      "sourceUrl": "https://cloudless.eox.at/documentation/faq",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "裁去上下等量边缘，取宽度相等的方形；缩放为590像素，按原始 anchorX、anchorY 对应像素加圈及北向，然后转为WebP。"
+    },
+    "map-rio.webp": {
+      "sha256": "5db6a86e4d3a43ddf5b67543372013af3b23a60863e4b768def4196fabdee269",
+      "bytes": 41340,
+      "type": "registered-regional-imagery",
+      "source": "../place-atlases/rio.webp",
+      "catalogue": "../place-atlases/sources.json",
+      "sourceSha256": "458ec4a70a2715899d9f8f5056dbf36fd8d1f9baf1a359401b9e795e81d9375f",
+      "credit": "EOX IT Services GmbH · Copernicus Sentinel 2016 · CC BY 4.0",
+      "sourceUrl": "https://cloudless.eox.at/documentation/faq",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "裁去上下等量边缘，取宽度相等的方形；缩放为590像素，按原始 anchorX、anchorY 对应像素加圈及北向，然后转为WebP。"
+    },
+    "map-shanghai-qizhong-court.webp": {
+      "sha256": "2e47375d3408a8ce7265b4ee04fb954022118644d5d2a7a89bbc82df202863c0",
+      "bytes": 61594,
+      "type": "registered-regional-imagery",
+      "source": "../place-atlases/shanghai-qizhong-court.webp",
+      "catalogue": "../place-atlases/sources.json",
+      "sourceSha256": "c023006d1b86a07fc85844c8435ef3de712b0e32c133a9bdeb0c48dfa3a9fdf4",
+      "credit": "EOX IT Services GmbH · Copernicus Sentinel 2016 · CC BY 4.0",
+      "sourceUrl": "https://cloudless.eox.at/documentation/faq",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "裁去上下等量边缘，取宽度相等的方形；缩放为590像素，按原始 anchorX、anchorY 对应像素加圈及北向，然后转为WebP。"
+    },
+    "map-ss-yongala.webp": {
+      "sha256": "40b44a7c0287063e30b0c4139c301d8c47d32bbdbdb29afccefa0f85d60cc274",
+      "bytes": 6692,
+      "type": "registered-regional-imagery",
+      "source": "../place-atlases/ss-yongala.webp",
+      "catalogue": "../place-atlases/sources.json",
+      "sourceSha256": "ba991e600ab4ca2354727816be90f51b8a3b74624dc1a13cb3249f183fd336f9",
+      "credit": "EOX IT Services GmbH · Copernicus Sentinel 2016 · CC BY 4.0",
+      "sourceUrl": "https://cloudless.eox.at/documentation/faq",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "裁去上下等量边缘，取宽度相等的方形；缩放为590像素，按原始 anchorX、anchorY 对应像素加圈及北向，然后转为WebP。"
+    },
+    "map-sydney.webp": {
+      "sha256": "234704743fbcdcae7c9a08cfc0d9200ce21c9e56162bb140dc3e00d42fd0a2ef",
+      "bytes": 79058,
+      "type": "registered-regional-imagery",
+      "source": "../place-atlases/sydney.webp",
+      "catalogue": "../place-atlases/sources.json",
+      "sourceSha256": "ad4ad040e7faa2fe4f485365ea0df410921a6cd8f98e18f3f18a6bacbcd8f0fb",
+      "credit": "EOX IT Services GmbH · Copernicus Sentinel 2016 · CC BY 4.0",
+      "sourceUrl": "https://cloudless.eox.at/documentation/faq",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "裁去上下等量边缘，取宽度相等的方形；缩放为590像素，按原始 anchorX、anchorY 对应像素加圈及北向，然后转为WebP。"
+    },
+    "map-wimbledon-centre-court.webp": {
+      "sha256": "d126b0ff44e7bdd6b7b0066663bb4aedfc68206b6ceff082753aab39d501eb0d",
+      "bytes": 46088,
+      "type": "registered-regional-imagery",
+      "source": "../place-atlases/wimbledon-centre-court.webp",
+      "catalogue": "../place-atlases/sources.json",
+      "sourceSha256": "4d1e450b3d0ed5683e1651d3c06bd2e88d04bcb0d7107f6967cad3598ae1f252",
+      "credit": "EOX IT Services GmbH · Copernicus Sentinel 2016 · CC BY 4.0",
+      "sourceUrl": "https://cloudless.eox.at/documentation/faq",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "processing": "裁去上下等量边缘，取宽度相等的方形；缩放为590像素，按原始 anchorX、anchorY 对应像素加圈及北向，然后转为WebP。"
+    },
+    "paris-airport-section.svg": {
+      "sha256": "e1067749c66b1570c5f14a412bcda1425f9989c552e14b93fe0cb6fadfd12fa0",
+      "bytes": 755,
+      "type": "interpretive-diagram",
+      "sourceUrl": "https://www.paris.fr/pages/8-anecdotes-etonnantes-sur-les-iles-parisiennes-16403",
+      "credit": "MockLife · 根据馆藏说明绘制，示意跑道与下部设施的相对高度；非原图，未按比例复原。"
+    },
+    "paris-overlook.jpg": {
+      "sha256": "3d3995d1e1735ba1ecab9166d299856d1a0a4dd46cb0dd85fe718f709bac7f88",
+      "bytes": 329694,
+      "type": "game-engine-overview",
+      "capture": {
+        "file": "paris-overlook.jpg",
+        "title": "从上方看今天的天鹅岛",
+        "caption": "塞纳河在天鹅岛两侧分流，鲁埃勒铁路桥从画面中部斜跨过岛。MockLife 三维场景重建。",
+        "size_px": [
+          1100,
+          760
+        ],
+        "sha256": "3d3995d1e1735ba1ecab9166d299856d1a0a4dd46cb0dd85fe718f709bac7f88",
+        "project_release": "MockLife V1.8.0 · field-walk-49",
+        "source_root": "work/summit-scene-asset-20261118/frozen-E/dist",
+        "scene": "cygnes, via trail-walk.mjs and cygnes-scene.mjs",
+        "capture": "冻结发布资源经本地 Chromium / WebGL 加载。以单次 QA 取景相机渲染同一巴黎步道场景，仅取其原始画布，无界面拼接。正式游戏与几何、材质、地表、铁路、建筑数据均未修改。",
+        "camera": {
+          "coordinate_system": "冻结模型局部，X 向东、Y 海拔、Z 向南，单位米",
+          "position": [
+            -120,
+            780,
+            180
+          ],
+          "target": [
+            -10,
+            25,
+            0
+          ],
+          "up": [
+            -0.48,
+            0,
+            -0.72
+          ],
+          "vertical_fov_deg": 49
+        },
+        "model_sources": "assets/national-trails/cygnes/terrain-sources.json",
+        "map_reference": "https://www.haropaport.com/sites/default/files/media/downloads/fiche-technique-ile-aux-cygnes2.pdf",
+        "scope": "当代现状的游戏重建；图中没有机场，也未重现 1932 年的城市和建筑。"
+      }
+    },
+    "paris.mp4": {
+      "sha256": "f06af8aaa498078f24efeeb2398a0fd4e14df890be9b824d37f0f5ecfbc94a62",
+      "bytes": 432291,
+      "type": "game-engine-film",
+      "source": "MockLife field-walk-49",
+      "scope": "车次、速度与时刻为游戏模拟；片段没有录音，也没有摄入从远处驶来或整列驶离后的空桥。"
+    },
+    "walk-constitution-gardens.webp": {
+      "sha256": "abf472bf0b369459667055b7a22ce0348cef91bb13c4abb4f7c74e1187b17589",
+      "bytes": 66202,
+      "type": "game-engine-capture",
+      "source": "MockLife field-walk-49, trail-walk.mjs",
+      "trail": "constitution-gardens",
+      "processing": "900 × 640。进入现有步道行走约 0.7 秒后保存正式三维画布；不含 HUD；地貌、物件与人物按各步道的场景来源和模拟边界。"
+    },
+    "walk-crissy.webp": {
+      "sha256": "cf8f1628bbac1a4f7fb198c47d8f9e205e878f84cfbecfaa8fdd798220956a69",
+      "bytes": 39518,
+      "type": "game-engine-capture",
+      "source": "MockLife field-walk-49, trail-walk.mjs",
+      "trail": "crissy",
+      "processing": "900 × 640。进入现有步道行走约 0.7 秒后保存正式三维画布；不含 HUD；地貌、物件与人物按各步道的场景来源和模拟边界。"
+    },
+    "walk-dune45.webp": {
+      "sha256": "fce1060e2111fa1863fcbb11a63637714dc938f092bca6d6979ee682da093331",
+      "bytes": 17414,
+      "type": "game-engine-capture",
+      "source": "MockLife field-walk-49, trail-walk.mjs",
+      "trail": "dune45",
+      "processing": "900 × 640。进入现有步道行走约 0.7 秒后保存正式三维画布；不含 HUD；地貌、物件与人物按各步道的场景来源和模拟边界。"
+    },
+    "walk-highline.webp": {
+      "sha256": "fcda1eb1b5e163a0bc63d9e992a4265d95c30880280ba0700d3bb5d789c6342e",
+      "bytes": 83314,
+      "type": "game-engine-capture",
+      "source": "MockLife field-walk-49, trail-walk.mjs",
+      "trail": "highline",
+      "processing": "900 × 640。进入现有步道行走约 0.7 秒后保存正式三维画布；不含 HUD；地貌、物件与人物按各步道的场景来源和模拟边界。"
+    },
+    "walk-lowerfalls.webp": {
+      "sha256": "fa1e4afd7f32789c6e55e440023b5e1a6cfdf95f3b56b1e28e5648992d334ba6",
+      "bytes": 125518,
+      "type": "game-engine-capture",
+      "source": "MockLife field-walk-49, trail-walk.mjs",
+      "trail": "lowerfalls",
+      "processing": "900 × 640。进入现有步道行走约 0.7 秒后保存正式三维画布；不含 HUD；地貌、物件与人物按各步道的场景来源和模拟边界。"
+    },
+    "walk-milford.webp": {
+      "sha256": "a252086f4510833656ee4475db639cda79f193af8ebe24e0e22c80cf8dc686c8",
+      "bytes": 109390,
+      "type": "game-engine-capture",
+      "source": "MockLife field-walk-49, trail-walk.mjs",
+      "trail": "milford",
+      "processing": "900 × 640。进入现有步道行走约 0.7 秒后保存正式三维画布；不含 HUD；地貌、物件与人物按各步道的场景来源和模拟边界。"
+    },
+    "walk-muirwoods.webp": {
+      "sha256": "8a86ad1cfe332250d1085ae2809a88a3d8ccc3103c5572c77b353ca054e5f1a8",
+      "bytes": 107694,
+      "type": "game-engine-capture",
+      "source": "MockLife field-walk-49, trail-walk.mjs",
+      "trail": "muirwoods",
+      "processing": "900 × 640。进入现有步道行走约 0.7 秒后保存正式三维画布；不含 HUD；地貌、物件与人物按各步道的场景来源和模拟边界。"
+    },
+    "walk-rainier.webp": {
+      "sha256": "93ae4a9ba83cf51a1b919e9ea9526deb6e9b2a654ef0d6a0be326f50203a2a77",
+      "bytes": 59572,
+      "type": "game-engine-capture",
+      "source": "MockLife field-walk-49, trail-walk.mjs",
+      "trail": "rainier",
+      "processing": "900 × 640。进入现有步道行走约 0.7 秒后保存正式三维画布；不含 HUD；地貌、物件与人物按各步道的场景来源和模拟边界。"
+    },
+    "walk-riffelsee.webp": {
+      "sha256": "511564b001e489e5d15d5bdb8721309422c646f928ae5b623b8a5f21503bdce7",
+      "bytes": 78356,
+      "type": "game-engine-capture",
+      "source": "MockLife field-walk-49, trail-walk.mjs",
+      "trail": "riffelsee",
+      "processing": "900 × 640。进入现有步道行走约 0.7 秒后保存正式三维画布；不含 HUD；地貌、物件与人物按各步道的场景来源和模拟边界。"
+    },
+    "walk-saolourenco.webp": {
+      "sha256": "ad8f2898dde98468685c30e68854c1501bda7697754d41767bbc35366fadc081",
+      "bytes": 41330,
+      "type": "game-engine-capture",
+      "source": "MockLife field-walk-49, trail-walk.mjs",
+      "trail": "saolourenco",
+      "processing": "900 × 640。进入现有步道行走约 0.7 秒后保存正式三维画布；不含 HUD；地貌、物件与人物按各步道的场景来源和模拟边界。"
+    },
+    "walk-thingvellir.webp": {
+      "sha256": "29b92aa1a3e9e888a6bf87e7de12bf1bf6e8862dbc1fff3077e59a6b0b3e03a3",
+      "bytes": 43882,
+      "type": "game-engine-capture",
+      "source": "MockLife field-walk-49, trail-walk.mjs",
+      "trail": "thingvellir",
+      "processing": "900 × 640。进入现有步道行走约 0.7 秒后保存正式三维画布；不含 HUD；地貌、物件与人物按各步道的场景来源和模拟边界。"
+    },
+    "walk-whitesands.webp": {
+      "sha256": "6171dbd396ba73046c3f6347346186085185a8ee7f57b7af6d08a901c5e8df46",
+      "bytes": 32308,
+      "type": "game-engine-capture",
+      "source": "MockLife field-walk-49, trail-walk.mjs",
+      "trail": "whitesands",
+      "processing": "900 × 640。进入现有步道行走约 0.7 秒后保存正式三维画布；不含 HUD；地貌、物件与人物按各步道的场景来源和模拟边界。"
+    },
+    "paris-airport.mp4": {
+      "type": "original-visual-explainer",
+      "bytes": 336764,
+      "sha256": "1f20b050ba95f8f45bc3a5716a7d854701f4810d3f8b13eb052ed62d926d4b49",
+      "durationS": 20,
+      "source": "Adrian Pingstone (2002), public domain; contemporary MockLife reconstructed view. Runway overlay and section are interpretive, not to scale. Captions are original. Silent.",
+      "sourceUrl": "https://www.paris.fr/pages/8-anecdotes-etonnantes-sur-les-iles-parisiennes-16403",
+      "referenceUrl": "https://commons.wikimedia.org/wiki/File:Paris_View_from_the_Eiffel_Tower_third_floor_Ile_aux_Cygnes.jpg"
+    }
+  }
+}

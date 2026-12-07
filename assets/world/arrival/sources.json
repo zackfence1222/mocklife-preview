@@ -1,0 +1,31 @@
+{
+  "scene": "Opening frame rendered from the production WGS84 globe; default Everest-centered orbital camera. No controls or labels baked in.",
+  "imagery": "NASA Earth Observatory \u00b7 Blue Marble Next Generation \u00b7 July 2004",
+  "source": "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/",
+  "originalMap": "../regional-base/source.json",
+  "files": [
+    "portrait.webp",
+    "landscape.webp"
+  ],
+  "trailReturn": {
+    "source": "Initial orbital frame of the production WGS84 globe, centered on the selected walking place in WORLD_PLACES. Uses the same local NASA Blue Marble tiles. No labels or cloud-light overlay baked in.",
+    "files": [
+      "anacapa.webp",
+      "constitution-gardens.webp",
+      "crissy.webp",
+      "dune45.webp",
+      "highline.webp",
+      "milford-sound.webp",
+      "muirwoods.webp",
+      "paris.webp",
+      "rainier.webp",
+      "riffelsee.webp",
+      "saolourenco.webp",
+      "thingvellir.webp",
+      "whitesands.webp",
+      "yosemite.webp"
+    ],
+    "capture": "710 x 900 CSS px. Crop (89, 184) through (621, 716), retain atmosphere, remove only the solid space background, WebP quality 74.",
+    "inlinePreview": "112px copies of the same crops in alpine-field-layout.css cover the first paint until the selected image decodes."
+  }
+}

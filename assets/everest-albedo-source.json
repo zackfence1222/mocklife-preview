@@ -1,0 +1,60 @@
+{
+  "albedoUrl": "everest-albedo-v8.webp",
+  "width": 2048,
+  "height": 1465,
+  "bounds": {
+    "west": 86.81,
+    "east": 87.0,
+    "north": 28.065,
+    "south": 27.945
+  },
+  "orientation": "Image top is north; left is west. Local X east / Z south.",
+  "bytes": 582076,
+  "sha256": "954802a97e225137eb56ba3304964c82dd5ef24cf2d069fc483bc84d12949c7c",
+  "nominalPixelSpacingMetres": [
+    9.108443067231873,
+    9.108129438924273
+  ],
+  "decodedRgbaBytes": 12001280,
+  "sources": [
+    {
+      "file": "../../../../work/repo_updates_20261103/everest/web/imagery-refined.jpg",
+      "sha256": "81a09ca3392968c6c21bff03b78a20ce75acca41f0cbfd434c008c4d0843cbb5",
+      "name": "Sentinel-2 L2A 2024-02-16",
+      "bounds": {
+        "west": 86.6,
+        "east": 87.2,
+        "south": 27.75,
+        "north": 28.25
+      },
+      "width": 2400,
+      "height": 2400,
+      "nominalPixelSpacingMetres": [
+        24.54485710748863,
+        23.165641715319357
+      ]
+    },
+    {
+      "file": "../../../../work/repo_updates_20261103/everest/web/core/venus-source-rebuilt.png",
+      "sha256": "f0b28f21e68b7a0ae81aa84416d03d0c8bccbaa900cec2dfa76155cf42ebd2a0",
+      "name": "Venus / CNES / ISA",
+      "license": "CC BY-NC 4.0",
+      "bounds": {
+        "west": 86.85,
+        "east": 86.97,
+        "south": 27.94,
+        "north": 28.02
+      },
+      "blend": "Source alpha times 192-source-pixel inner feather around tile bounds and original no-data holes",
+      "width": 2400,
+      "height": 1600,
+      "nominalPixelSpacingMetres": [
+        4.908971421497842,
+        5.559754011676528
+      ]
+    }
+  ],
+  "scope": "Historical imagery; no current snow/weather inference. Owner-private non-commercial demo; Venus imagery CC BY-NC 4.0.",
+  "method": "Geographic crop/resampling and source-alpha compositing only; no AI synthesis or invented surface details.",
+  "limitation": "About 9m output pixels retain more core imagery detail than the former 1024-wide overview. The Sentinel source is coarser outside the core; output pixel spacing is not DEM precision or surveyed accuracy."
+}

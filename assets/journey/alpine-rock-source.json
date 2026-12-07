@@ -1,0 +1,14 @@
+{
+  "name": "AlpineRockColor",
+  "asset": "rock_boulder_dry",
+  "channel": "Diffuse",
+  "source": "https://polyhaven.com/a/rock_boulder_dry",
+  "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_boulder_dry/rock_boulder_dry_diff_1k.jpg",
+  "license": "CC0-1.0",
+  "sha256": "20f653a42fb24f42aa40641663070d578678da49af18cc1049dbdd4ed8679f3c",
+  "bytes": 859211,
+  "usage": "Near exposed-rock material detail on archived DEM/albedo. Generic CC0 surface, not Everest survey or new geometry.",
+  "processing": "Unchanged original repository 1K JPEG; world-space tiling/fade at runtime.",
+  "repositoryPath": "MockLife/Resources/Assets.xcassets/AlpineRockColor.imageset/texture.jpg",
+  "repositoryCommit": "1a30135f9158dd8cd65f0236704505c44aa305d8"
+}

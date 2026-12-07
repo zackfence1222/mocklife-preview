@@ -1,0 +1,397 @@
+{
+  "id": "birhakeim",
+  "retrievedUTC": "2026-11-12",
+  "scope": "从左岸沿桥上游侧人行道跨过天鹅岛，走到右岸桥头。",
+  "placeReference": "https://www.paris.fr/pages/le-pont-bir-hakeim-retrouve-une-seconde-jeunesse-cet-ete-8169",
+  "route": {
+    "provider": "© OpenStreetMap contributors · OpenFreeMap / OpenMapTiles",
+    "url": "https://www.openstreetmap.org/copyright",
+    "license": "Open Database License 1.0",
+    "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "tilesets": [
+      {
+        "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/8295/5636.pbf",
+        "sha256": "c38462b8e2eb7482b961073332d5248432e78cb6a6c7c435922be4c1ec3aad95"
+      },
+      {
+        "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/8296/5636.pbf",
+        "sha256": "850bd22e9f088f8860cd4f96bd99d1d191f25fd6f56d2cafe2081089f2b58f3f"
+      }
+    ],
+    "method": "Selected a contiguous footpath from the fixed 2026-11-01 OpenFreeMap transportation vector tiles at zoom 14. Coordinates come from mapped path vertices. Section boundaries are projected onto those lines. This is a cartographic derivative, not a ground GPS survey.",
+    "registeredLonLat": [
+      [
+        2.28867963,
+        48.85480914
+      ],
+      [
+        2.28862166,
+        48.85486809
+      ],
+      [
+        2.28855942,
+        48.85491929
+      ],
+      [
+        2.28855729,
+        48.85492104
+      ],
+      [
+        2.28853583,
+        48.8549281
+      ],
+      [
+        2.2884661,
+        48.85498457
+      ],
+      [
+        2.28845708,
+        48.85499369
+      ],
+      [
+        2.28687716,
+        48.85659009
+      ],
+      [
+        2.28681386,
+        48.85665405
+      ],
+      [
+        2.28681386,
+        48.85666
+      ],
+      [
+        2.28681386,
+        48.85666464
+      ],
+      [
+        2.28678703,
+        48.85674229
+      ],
+      [
+        2.28669953,
+        48.85674503
+      ]
+    ],
+    "outputSha256": "a819bc6a73f6266a6fa48f61e42ad83e8215ea3010ce658552f48ed6f6c1df09"
+  },
+  "axes": "WGS84, local spherical equirectangular east/up/south metres, horizontal station from the first point, 1:1 vertical and horizontal scale.",
+  "heightModel": "Reconstructed bridge deck interpolated between IGN RGE ALTI approach samples, 36.72 m (left bank) and 34.39 m (right bank). The intervening deck profile is modelled. Separate river and quays remain below the deck.",
+  "rasters": {
+    "local": {
+      "provider": "IGN · RGE ALTI",
+      "license": "Licence Ouverte / Open Licence 2.0",
+      "documentation": "https://geoservices.ign.fr/rgealti",
+      "licenseUrl": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+      "sourceTiles": [
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES&STYLE=normal&FORMAT=image%2Fx-bil%3Bbits%3D32&TILEMATRIXSET=WGS84G_6_14&TILEMATRIX=14&TILECOL=16591&TILEROW=3744",
+          "sourceSha256": "58c52462ef61269ba53d97b71ee2b265cb7468a5af9af2d8ffe1ae2f457bb366"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES&STYLE=normal&FORMAT=image%2Fx-bil%3Bbits%3D32&TILEMATRIXSET=WGS84G_6_14&TILEMATRIX=14&TILECOL=16592&TILEROW=3744",
+          "sourceSha256": "6a8e984a41aefbf901aa81dd9ec5d8c5c651b1fa809ec6b7c06f157ae26dda63"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES&STYLE=normal&FORMAT=image%2Fx-bil%3Bbits%3D32&TILEMATRIXSET=WGS84G_6_14&TILEMATRIX=14&TILECOL=16593&TILEROW=3744",
+          "sourceSha256": "55d98598fa9f719021a7c8446cb383e520ca70abc10c60a0b3174fb5235344e4"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES&STYLE=normal&FORMAT=image%2Fx-bil%3Bbits%3D32&TILEMATRIXSET=WGS84G_6_14&TILEMATRIX=14&TILECOL=16591&TILEROW=3745",
+          "sourceSha256": "afc545f9bea32d8d07c20c304f84eb18ab4308e1df9740be7bfca33ba09b8d94"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES&STYLE=normal&FORMAT=image%2Fx-bil%3Bbits%3D32&TILEMATRIXSET=WGS84G_6_14&TILEMATRIX=14&TILECOL=16592&TILEROW=3745",
+          "sourceSha256": "8e6dc71c6f805daec0159f5e53b40c204db8466ec811a99da22c65b3f79cc781"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES&STYLE=normal&FORMAT=image%2Fx-bil%3Bbits%3D32&TILEMATRIXSET=WGS84G_6_14&TILEMATRIX=14&TILECOL=16593&TILEROW=3745",
+          "sourceSha256": "0c70eccaf59d671897ef569d427939c85dfc1c50be057423422fce6281e90af0"
+        }
+      ],
+      "classification": "registered bare-earth heights",
+      "processing": "Geographic sample centres bilinearly reprojected from native IGN tiles.",
+      "waterSurface": {
+        "levelM": 26.36,
+        "coveredCells": 3855,
+        "geometrySource": {
+          "provider": "© OpenStreetMap contributors · OpenFreeMap 2026-11-01",
+          "license": "ODbL 1.0",
+          "sourceTiles": [
+            {
+              "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/8295/5636.pbf",
+              "sha256": "c38462b8e2eb7482b961073332d5248432e78cb6a6c7c435922be4c1ec3aad95"
+            },
+            {
+              "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/8296/5636.pbf",
+              "sha256": "850bd22e9f088f8860cd4f96bd99d1d191f25fd6f56d2cafe2081089f2b58f3f"
+            }
+          ]
+        },
+        "implementation": "Local DTM points inside the geographic water polygon constrained to one level. Coastal water uses nominal mean sea level; actual tide and lake stage are not simulated."
+      },
+      "outputSha256": "790d6267a96a058c1353f31ff16aa0dbbae0a37a12cea317f89f4b52f3a319dd"
+    },
+    "photo": {
+      "provider": "IGN · BD ORTHO",
+      "license": "Licence Ouverte / Open Licence 2.0",
+      "documentation": "https://geoservices.ign.fr/bdortho",
+      "licenseUrl": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+      "sourceTiles": [
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33182&TILEROW=22544",
+          "sourceSha256": "fbe8e5d89dfe491f7e3dad13b687aa8efd4764f3d8a9f49a89d70bf7602c8836"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33183&TILEROW=22544",
+          "sourceSha256": "03648f1ab0f407c2fcb016ea61535302d4edbec6f786884b3b2c63379e953aba"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33184&TILEROW=22544",
+          "sourceSha256": "fba46d0372ce6325ae4a63d03e1de5b3b0c787bc95342386274acea82d183f99"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33185&TILEROW=22544",
+          "sourceSha256": "4be8913fa69ca015d96b80c1443ee6b0b70b5652d76f235e125464e1c4b5d28b"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33186&TILEROW=22544",
+          "sourceSha256": "06b59f7aac3221b1e96b059bdcbda9953cc857a96eb3789ecace19743998125b"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33182&TILEROW=22545",
+          "sourceSha256": "e5cb28aebbcc1508aca042f5a1f651fcc195a231d458e54bba7fa12ab13d0893"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33183&TILEROW=22545",
+          "sourceSha256": "f621dbd11bd2731258d2655262c1b72f1440e3935c715a4f7952bf265bda6b39"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33184&TILEROW=22545",
+          "sourceSha256": "11b622faad895509f4591d1e9934e85be2eda2e5ac6ceb5486e7b7010a4c7ae6"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33185&TILEROW=22545",
+          "sourceSha256": "dcc1528a478cc99d744f2e21e49fdfe8db40d1c8933ec9a61c0c7924516b0169"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33186&TILEROW=22545",
+          "sourceSha256": "3718c1cd5bc7e50cb6d8de2556041488d15306f2eff65678291f5aa08edc87fd"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33182&TILEROW=22546",
+          "sourceSha256": "959f493713a29204cb51892b31633042b12f653a2a8d756572d26b975067c024"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33183&TILEROW=22546",
+          "sourceSha256": "255ecc4402952eb8de7dd5322128ffd6ce596129a84ccbf45f6e022dc33ce062"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33184&TILEROW=22546",
+          "sourceSha256": "de3e868405f1e53ba3e36888465f4f8c4488733a09831b25d1d8cb33471a2c98"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33185&TILEROW=22546",
+          "sourceSha256": "caa0da12e17eeab6233cb6569c8e91598b435fb12d9005a857316d691408d14f"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33186&TILEROW=22546",
+          "sourceSha256": "1f803c539bc7345d5b0dd45e62dc493ac5b043a9feea9277249e2d906efc7f17"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33182&TILEROW=22547",
+          "sourceSha256": "a8660018d6881d8d603f282ae5c10d4d63bc8af5346617d62db32c42825c0d90"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33183&TILEROW=22547",
+          "sourceSha256": "7d616eb0997d7eb11d1094e087d10ad2b401052b18dd86566c0a5b8e7e22d878"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33184&TILEROW=22547",
+          "sourceSha256": "3f883f85f1430a12738e095062f152c2cfa0a207c01908da5d598009b1cb7fcd"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33185&TILEROW=22547",
+          "sourceSha256": "6ed21f267c81298fb5856092953586b7a267c89771058d0c7a8c00dfa1d4f2f3"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33186&TILEROW=22547",
+          "sourceSha256": "bcbb0dffbaae6a42afd6fe5c3867fa24475d1f07a54cd4d10885e6d5eeabf17f"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33182&TILEROW=22548",
+          "sourceSha256": "25fd5159f92c4b7917f0c263caf91bd9cdb6a2993e0c9893a294891e627e430f"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33183&TILEROW=22548",
+          "sourceSha256": "dc8e178d06456ed1265e99106cfdafe02f92ba432229b60b38e56337dd908b72"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33184&TILEROW=22548",
+          "sourceSha256": "d3d626f4bd770547f0098f368cadad33779c7e02697f4fdc27c7403ec1495a01"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33185&TILEROW=22548",
+          "sourceSha256": "46103e2886cc7aa1dfbc340120153ab8942ad88a41e34d266f69002f85cc2bb7"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=16&TILECOL=33186&TILEROW=22548",
+          "sourceSha256": "bc3e9769262d446bbb3726584c31018f2646352bfd43706b2c62fc9bc4a8f5f7"
+        }
+      ],
+      "classification": "registered orthophotography",
+      "processing": "Geographic sample centres bilinearly reprojected from native IGN tiles.",
+      "outputSha256": "2668eb89c6daf0bff5befed9ec1bf8fb617c375506ed8dde56cc929d9d40779a"
+    },
+    "region": {
+      "provider": "Copernicus DEM GLO-30 · 1 arc-second global digital surface model",
+      "sourceWindows": [
+        {
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N48_00_E002_00_DEM/Copernicus_DSM_COG_10_N48_00_E002_00_DEM.tif",
+          "sampleWindowSha256": "ddbd7d8174382a2cc5a6debbd2e4fe8a84945791f2dfcc66f831e8bb17b4f4fd"
+        },
+        {
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N49_00_E002_00_DEM/Copernicus_DSM_COG_10_N49_00_E002_00_DEM.tif",
+          "sampleWindowSha256": "86e57659a950a8ca98d8db4b176a4522cd4f3910dfd67e370de2e2927b4de9f9"
+        }
+      ],
+      "credit": "Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. 依法或根据授权负责哥白尼计划的组织，对 Copernicus WorldDEM-30 的任何使用均不承担责任。",
+      "licenseUrl": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "documentation": "https://registry.opendata.aws/copernicus-dem/",
+      "datum": "EGM2008 orthometric height, metres",
+      "processing": "Bilinear reprojection; 0 m sea surface for coastal cells outside product coverage. The native DSM includes some vegetation and built forms.",
+      "outsideCoverageCells": 0,
+      "outputSha256": "a4e3f45c282b1a321ebac9ed4a7eeb69b415486b178db5c81ca9dd59ff9d447a"
+    },
+    "regionphoto": {
+      "provider": "NASA / USGS Global Web-Enabled Landsat Data (WELD), annual natural-colour composite, 2000-12-01",
+      "license": "NASA/USGS public data",
+      "documentation": "https://www.earthdata.nasa.gov/data/projects/weld",
+      "layer": "https://gibs.earthdata.nasa.gov/layer-metadata/v1.0/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual.json",
+      "classification": "registered satellite colour composite",
+      "sourceTiles": [
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/703/1035.jpg",
+          "sourceSha256": "91c977870beab897d87974cc51b4c67f009b23998bd0b2e8d26df27e5a9f0e02"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/703/1036.jpg",
+          "sourceSha256": "5b620d46b2a6dfb832fb3aa5243ce59936fd08621bd386be9d8122cca06a3669"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/703/1037.jpg",
+          "sourceSha256": "0e5cf95e788350c5f23266fc8cff491e3621dcba758c5098332496e0900c4fd9"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/703/1038.jpg",
+          "sourceSha256": "48c420c23954ef79ca5287cf67fb26e3eb91e10174b8a7c15babffe8f52e028e"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/704/1035.jpg",
+          "sourceSha256": "9b9d0f195cc6666ce9d04d7d40f0279036f1fadc16211696da749be5b0d02ac9"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/704/1036.jpg",
+          "sourceSha256": "32fa5e0b2356f537b11f705ef2055301c895aaba2b4f169f1abe1032341ffc4c"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/704/1037.jpg",
+          "sourceSha256": "f732970963f69033efe542cb2892d413915c5125b3ed0c92c4ba620a2526a307"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/704/1038.jpg",
+          "sourceSha256": "a3293dd100a298a76e8845a503a7d17067b0eb8c1db5940fdff2b22d450056ff"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/705/1035.jpg",
+          "sourceSha256": "dc5bfad0d82a0c8ec4a224ec84b31c8c0df21c1c311b8e4a8e178fbc9bfa9975"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/705/1036.jpg",
+          "sourceSha256": "592a8d90b5c453de2eb32c87ed498368399007617c0c243068733b7473a9d92d"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/705/1037.jpg",
+          "sourceSha256": "25e52243deba4bb0f20cecc46e05aaa79747d31e0174b520b238b67f454f209e"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/705/1038.jpg",
+          "sourceSha256": "a28ea18ce6766a389cca79ae8d9d0a23c2f32f3833a8bcc073bb97954bc2db8a"
+        }
+      ],
+      "processing": "2000 historical GIBS global RGB shown only in the regional context. North-up geographic crop and resampling.",
+      "outputSha256": "a069fc2ea6dc37bbcce34ee73d6d10e7ddf91f604a02a3bbbb6e84bfe4c112df"
+    },
+    "neighborhood": {
+      "provider": "IGN · BD ORTHO",
+      "license": "Licence Ouverte / Open Licence 2.0",
+      "documentation": "https://geoservices.ign.fr/bdortho",
+      "licenseUrl": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+      "sourceTiles": [
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=13&TILECOL=4146&TILEROW=2817",
+          "sourceSha256": "4e8d69a3d1f053122054cf08d23252d7785b325960c6c1a2190c1dff1effb3c9"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=13&TILECOL=4147&TILEROW=2817",
+          "sourceSha256": "8d4069714b2eaa62f76fc98beb50d8cda1db576590343649ae1e48f65b3bea26"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=13&TILECOL=4148&TILEROW=2817",
+          "sourceSha256": "2877eccc66a7c14069f81842b38586132a3c4df94bde65e42f0f762dfee78837"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=13&TILECOL=4149&TILEROW=2817",
+          "sourceSha256": "72b32f8269f8255fec432210c101ecf1ad6cc63d0de5526ab71686a22989df12"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=13&TILECOL=4146&TILEROW=2818",
+          "sourceSha256": "e403c7f402a8c7b729ac6387ea5f2f4d2ed6ba4a02eaea7b59427fcff56083cf"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=13&TILECOL=4147&TILEROW=2818",
+          "sourceSha256": "36bf561dd4b58a6f0ea63284d6a6219276ca43d66c0d493eb152dee7e07a4914"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=13&TILECOL=4148&TILEROW=2818",
+          "sourceSha256": "fc321d205c0458c1648c253680ccb6cee9f74dc3baf2274df254c0493b05c6b8"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=13&TILECOL=4149&TILEROW=2818",
+          "sourceSha256": "a4d11963a2b69ada6d98c7c2ad28ff4bf92cfd8d88534adc6701f44beb00b2fd"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=13&TILECOL=4146&TILEROW=2819",
+          "sourceSha256": "5f0b42ffe9b887e9500a838da262dba297f3ac381b9015e98f3b136d7c57ef85"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=13&TILECOL=4147&TILEROW=2819",
+          "sourceSha256": "bf6f686c1dfee56b5ecc4ba3464f61a11ffbe7a26e6b017e8ab430395a6092f1"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=13&TILECOL=4148&TILEROW=2819",
+          "sourceSha256": "9b1153e22c5423fc1409c957f7ad1d66e75da070d805231b7d0171a7c2ca1ffd"
+        },
+        {
+          "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_0_19&TILEMATRIX=13&TILECOL=4149&TILEROW=2819",
+          "sourceSha256": "4405dc66f0256f29c06e6c7b78bbbbf591604eaf38ef679a0a277dbaee944516"
+        }
+      ],
+      "classification": "registered orthophotography",
+      "processing": "Geographic sample centres bilinearly reprojected from native IGN tiles.",
+      "outputSha256": "3b8f9a28b0602cdeef1cb95e53def5073fd49c295c9e8bcb9f0ee266229bd8c5"
+    }
+  },
+  "routeMap": {
+    "file": "route-map.webp",
+    "extentLonLat": [
+      2.285701555300711,
+      48.85446905082143,
+      2.2896776046992886,
+      48.8570851190711
+    ],
+    "alignment": "North up. Complete walking section centred in a square, with 148 of 200 map units occupied by the longer axis."
+  },
+  "water": "Only land elevation and level water surface are represented; no underwater bathymetry.",
+  "limitations": "Map centreline and public elevation rasters resolve different scales. Site details and deck profiles are modelled separately from the geospatial inputs."
+}

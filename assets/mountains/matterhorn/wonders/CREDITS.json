@@ -1,0 +1,288 @@
+{
+  "mountainId": "matterhorn",
+  "generatedAt": "2026-12-06T13:39:59Z",
+  "count": 28,
+  "totalBytes": 1522936,
+  "photos": [
+    {
+      "id": "w-maria-zum-schnee",
+      "file": "w-maria-zum-schnee.webp",
+      "bytes": 51834,
+      "title": "File:Schwarzsee Schwarzsee Kapelle Maria zum Schnee 2016.jpg",
+      "author": "Whgler",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schwarzsee_Schwarzsee_Kapelle_Maria_zum_Schnee_2016.jpg",
+      "caption": "黑湖畔建于 1700 年的雪中圣母白石礼拜堂实景，背景为马特洪峰东壁"
+    },
+    {
+      "id": "w-wanderweg-post",
+      "file": "w-wanderweg-post.webp",
+      "bytes": 34708,
+      "title": "File:La Pendenta signpost.jpg",
+      "author": "Kecko",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Pendenta_signpost.jpg",
+      "caption": "瑞士联邦标准黄色徒步指路牌（Wanderweg），白红白箭尾代表高山技术路线"
+    },
+    {
+      "id": "w-schwarzsee-cows",
+      "file": "w-schwarzsee-cows.webp",
+      "bytes": 57702,
+      "title": "File:Alpabzug 2019 in Elm (GL, Switzerland).jpg",
+      "author": "Ben-Xi",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpabzug_2019_in_Elm_(GL,_Switzerland).jpg",
+      "caption": "阿尔卑斯高山牧场上戴着铜铃的瑞士褐牛（Braunvieh）"
+    },
+    {
+      "id": "w-alpine-marmots",
+      "file": "w-alpine-marmots.webp",
+      "bytes": 65766,
+      "title": "File:Curious Marmot (117055487).jpeg",
+      "author": "Andras Toth",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Curious_Marmot_(117055487).jpeg",
+      "caption": "在瓦莱州碎石坡上立身警戒的阿尔卑斯土拨鼠（Murmeltier）"
+    },
+    {
+      "id": "w-edelweiss-meadow",
+      "file": "w-edelweiss-meadow.webp",
+      "bytes": 95306,
+      "title": "File:Leontopodium alpinum - Edelweiss Emparis.jpg",
+      "author": "Florestan",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leontopodium_alpinum_-_Edelweiss_Emparis.jpg",
+      "caption": "阿尔卑斯亚高山草甸的象征——洁白绒毛雪绒花（Edelweiss）"
+    },
+    {
+      "id": "w-matterhorn-pyramid-reveal",
+      "file": "w-matterhorn-pyramid-reveal.webp",
+      "bytes": 58334,
+      "title": "File:Matterhorn Riffelsee Spiegelung.jpg",
+      "author": "Robertuswiki",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matterhorn_Riffelsee_Spiegelung.jpg",
+      "caption": "自黑湖走出落叶松林线仰望马特洪峰东壁与赫恩利山脊全貌"
+    },
+    {
+      "id": "w-hirli-moraine-wall",
+      "file": "w-hirli-moraine-wall.webp",
+      "bytes": 79422,
+      "title": "File:Glacier.zermatt.arp.750pix.jpg",
+      "author": "Adrian Pingstone",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glacier.zermatt.arp.750pix.jpg",
+      "caption": "小冰期古冰川退缩后留下的高耸侧碛岩堤"
+    },
+    {
+      "id": "w-alpine-ibex",
+      "file": "w-alpine-ibex.webp",
+      "bytes": 57374,
+      "title": "File:ALPINE IBEX On A Beautiful Autumn Day (Explored) - Flickr - DaPuglet.jpg",
+      "author": "DaPuglet",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ALPINE_IBEX_On_A_Beautiful_Autumn_Day_(Explored)_-_Flickr_-_DaPuglet.jpg",
+      "caption": "头顶弯月巨角的阿尔卑斯羱羊（Steinbock），能在近乎垂直的崖壁稳立"
+    },
+    {
+      "id": "w-furgg-rockfall-closure",
+      "file": "w-furgg-rockfall-closure.webp",
+      "bytes": 86878,
+      "title": "File:Gran tempesta versante nw.jpg",
+      "author": "F Ceragioli",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gran_tempesta_versante_nw.jpg",
+      "caption": "高山冻融落石区警示与崩落的新鲜片麻岩碎块"
+    },
+    {
+      "id": "w-mountain-goats",
+      "file": "w-mountain-goats.webp",
+      "bytes": 56032,
+      "title": "File:Walliser Schwarzhalsziege mit Glocke (Belalp, 2014).jpg",
+      "author": "JoachimKohler-HB",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walliser_Schwarzhalsziege_mit_Glocke_(Belalp,_2014).jpg",
+      "caption": "瓦莱州特有的黑颈高山山羊，常在冰碛岩棚间觅食"
+    },
+    {
+      "id": "w-monte-rosa-amphitheater",
+      "file": "w-monte-rosa-amphitheater.webp",
+      "bytes": 64426,
+      "title": "File:Gorner Glacier.jpg",
+      "author": "OlhaSolodenko",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gorner_Glacier.jpg",
+      "caption": "瑞士最高峰罗莎峰（4,634m）与戈尔纳冰川群峰剧场"
+    },
+    {
+      "id": "w-air-zermatt-helipad",
+      "file": "w-air-zermatt-helipad.webp",
+      "bytes": 30242,
+      "title": "File:Air Zermatt (104487093).jpeg",
+      "author": "Raphael Andres",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Zermatt_(104487093).jpeg",
+      "caption": "红白涂装的 Air Zermatt 高山救援直升机在马特洪峰上空执行补给与搜救"
+    },
+    {
+      "id": "w-hornli-hutte-sac",
+      "file": "w-hornli-hutte-sac.webp",
+      "bytes": 29550,
+      "title": "File:Hörnlihütte Rückseite Sommer.jpg",
+      "author": "Andres Passwirth",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%C3%B6rnlih%C3%BCtte_R%C3%BCckseite_Sommer.jpg",
+      "caption": "海拔 3,260 米的瑞士高山俱乐部赫恩利山屋（Hörnlihütte SAC）"
+    },
+    {
+      "id": "w-golden-eagle-thermal",
+      "file": "w-golden-eagle-thermal.webp",
+      "bytes": 19812,
+      "title": "File:Golden Eagle Soaring on Seedskadee NWR (12780167083).jpg",
+      "author": "USFWS Mountain-Prairie",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Eagle_Soaring_on_Seedskadee_NWR_(12780167083).jpg",
+      "caption": "借东壁上升热气流盘旋巡弋的阿尔卑斯金雕（Steinadler）"
+    },
+    {
+      "id": "w-hornli-first-fixseil",
+      "file": "w-hornli-first-fixseil.webp",
+      "bytes": 67562,
+      "title": "File:Matterhorn oberer Hörnligrat.jpg",
+      "author": "Whgler",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matterhorn_oberer_H%C3%B6rnligrat.jpg",
+      "caption": "赫恩利刃脊攀登起点与沿岩脊布设的高山固定保护绳"
+    },
+    {
+      "id": "w-dent-blanche-nappe",
+      "file": "w-dent-blanche-nappe.webp",
+      "bytes": 93038,
+      "title": "File:Metapelitic gneiss (GeoDIL number - 518).jpg",
+      "author": "Dexter Perkins",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metapelitic_gneiss_(GeoDIL_number_-_518).jpg",
+      "caption": "来自非洲板块推覆体（Dent Blanche Nappe）的带状变质片麻岩层"
+    },
+    {
+      "id": "w-moseley-slab",
+      "file": "w-moseley-slab.webp",
+      "bytes": 27232,
+      "title": "File:Matterhorn Hornli Ridge (27028931282).jpg",
+      "author": "Freesolo Adventures",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matterhorn_Hornli_Ridge_(27028931282).jpg",
+      "caption": "马特洪峰赫恩利山脊近 4,000 米处光滑陡峻的莫斯利岩板"
+    },
+    {
+      "id": "w-alpengluhen-glow",
+      "file": "w-alpengluhen-glow.webp",
+      "bytes": 34104,
+      "title": "File:Sunrise Matterhorn full Moon.jpg",
+      "author": "Nicojonesgodel",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_Matterhorn_full_Moon.jpg",
+      "caption": "破晓第一缕红晖点燃马特洪峰东壁——传奇的阿尔卑斯日照金山（Alpenglühen）"
+    },
+    {
+      "id": "w-solvay-hutte",
+      "file": "w-solvay-hutte.webp",
+      "bytes": 75428,
+      "title": "File:Solvay hut at Matterhorn seen from Hörnlihütte.jpg",
+      "author": "Whgler",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solvay_hut_at_Matterhorn_seen_from_H%C3%B6rnlih%C3%BCtte.jpg",
+      "caption": "悬挑在海拔 4,003 米悬崖绝壁上的索尔维紧急避难木棚（Solvayhütte）"
+    },
+    {
+      "id": "w-north-face-abyss",
+      "file": "w-north-face-abyss.webp",
+      "bytes": 46356,
+      "title": "File:Matterhorn - North face (2).jpg",
+      "author": "duo",
+      "license": "CC BY-SA 2.0 fr",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matterhorn_-_North_face_(2).jpg",
+      "caption": "阿尔卑斯三大北壁之一——落差超过 1,100 米的马特洪峰北壁绝渊"
+    },
+    {
+      "id": "w-map-lichen-4000m",
+      "file": "w-map-lichen-4000m.webp",
+      "bytes": 113890,
+      "title": "File:Yellow Lichen on Serpentine rock - Flickr - brewbooks.jpg",
+      "author": "brewbooks from near Seattle, USA",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yellow_Lichen_on_Serpentine_rock_-_Flickr_-_brewbooks.jpg",
+      "caption": "栖息在四千米岩壁上的亮黄绿色地图地衣（Rhizocarpon geographicum）"
+    },
+    {
+      "id": "w-alpine-start-rope-chain",
+      "file": "w-alpine-start-rope-chain.webp",
+      "bytes": 29222,
+      "title": "File:Sunrise Vordere Ölgrubenspitze Bliggspitze.JPG",
+      "author": "Kauk0r",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_Vordere_%C3%96lgrubenspitze_Bliggspitze.JPG",
+      "caption": "凌晨 04:15 沿赫恩利山脊启程的“阿尔卑斯黎明”头灯绳队"
+    },
+    {
+      "id": "w-zermatt-cervinia-lights",
+      "file": "w-zermatt-cervinia-lights.webp",
+      "bytes": 38014,
+      "title": "File:Milky way over the Stellisee and view of the Matterhorn.jpg",
+      "author": "Jean Schmitt",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milky_way_over_the_Stellisee_and_view_of_the_Matterhorn.jpg",
+      "caption": "暮色与星夜中闪烁在千米谷底的采尔马特暖黄木屋灯火"
+    },
+    {
+      "id": "w-whymper-1865-shoulder",
+      "file": "w-whymper-1865-shoulder.webp",
+      "bytes": 79030,
+      "title": "File:Gedenktafel Edward Whymper Hotel Monte Rosa.jpg",
+      "author": "Whgler",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Edward_Whymper_Hotel_Monte_Rosa.jpg",
+      "caption": "1865 年 7 月 14 日爱德华·温珀首登并遭遇断绳悲剧的肩脊陡段"
+    },
+    {
+      "id": "w-shoulder-ice-cornice",
+      "file": "w-shoulder-ice-cornice.webp",
+      "bytes": 8614,
+      "title": "File:Ridge cornice shuksan arm.jpg",
+      "author": "OrionGeo310",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ridge_cornice_shuksan_arm.jpg",
+      "caption": "受强西风塑形、向东壁凌空探出的危险雪檐（Wechte）"
+    },
+    {
+      "id": "w-das-dach-fixed-ropes",
+      "file": "w-das-dach-fixed-ropes.webp",
+      "bytes": 55626,
+      "title": "File:Summit Matterhorn.jpg",
+      "author": "Blueoceansky1234",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Summit_Matterhorn.jpg",
+      "caption": "海拔 4,400 米以上最陡峻的“屋顶”（Das Dach）固定粗麻绳绝壁段"
+    },
+    {
+      "id": "w-east-face-banner-cloud",
+      "file": "w-east-face-banner-cloud.webp",
+      "bytes": 46416,
+      "title": "File:Matterhorn, March 2019 (01).jpg",
+      "author": "Liridon",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matterhorn,_March_2019_(01).jpg",
+      "caption": "马特洪峰最著名的气象奇观——沿背风东壁水平拖曳的地形旗云（Banner Cloud）"
+    },
+    {
+      "id": "w-st-bernard-summit-cross",
+      "file": "w-st-bernard-summit-cross.webp",
+      "bytes": 21018,
+      "title": "File:Cervino-croce sulla vetta.Jpg",
+      "author": "Gac",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cervino-croce_sulla_vetta.Jpg",
+      "caption": "矗立在海拔 4,478 米瑞意国界刀锋顶峰的圣伯纳德青铜十字架"
+    }
+  ]
+}

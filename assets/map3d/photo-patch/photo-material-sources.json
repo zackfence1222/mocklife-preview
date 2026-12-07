@@ -1,0 +1,115 @@
+{
+  "tread": {
+    "photo": "ladder-crossing-2016.jpg",
+    "roi": [
+      300,
+      2700,
+      2800,
+      1150
+    ],
+    "quadOn1800pxPreview": [
+      [
+        198,
+        467
+      ],
+      [
+        265,
+        507
+      ],
+      [
+        260,
+        512
+      ],
+      [
+        194,
+        472
+      ]
+    ],
+    "size": [
+      512,
+      48
+    ],
+    "illumination": "Low frequency source shading normalized; fine photographed detail retained"
+  },
+  "rail": {
+    "photo": "ladder-crossing-2016.jpg",
+    "roi": [
+      300,
+      2700,
+      2800,
+      1150
+    ],
+    "quadOn1800pxPreview": [
+      [
+        200,
+        539
+      ],
+      [
+        1000,
+        307
+      ],
+      [
+        1000,
+        334
+      ],
+      [
+        200,
+        566
+      ]
+    ],
+    "size": [
+      1536,
+      96
+    ],
+    "illumination": "Low frequency source shading normalized; fine photographed detail retained"
+  },
+  "rope": {
+    "photo": "ladder-crossing-2026.jpg",
+    "roi": [
+      2600,
+      1900,
+      1900,
+      950
+    ],
+    "quadOn1800pxPreview": [
+      [
+        460,
+        282
+      ],
+      [
+        760,
+        394
+      ],
+      [
+        757,
+        403
+      ],
+      [
+        457,
+        291
+      ]
+    ],
+    "size": [
+      1024,
+      32
+    ],
+    "illumination": "Low frequency source shading normalized; fine photographed detail retained"
+  },
+  "sources": [
+    {
+      "file": "ladder-crossing-2016.jpg",
+      "author": "Malaymukherjee",
+      "url": "https://commons.wikimedia.org/wiki/File:LADDER_CROSSING.jpg",
+      "license": "CC BY-SA 4.0",
+      "sha256": "9fa1d1e7ffc0005c0c24c8d96f404e81bddce4812cc2735243d115e05449b81a"
+    },
+    {
+      "file": "ladder-crossing-2026.jpg",
+      "author": "AngeliSherpa",
+      "url": "https://commons.wikimedia.org/wiki/File:Climbers_crossing_ladders_in_the_Khumbu_Icefall.jpg",
+      "license": "CC BY-SA 4.0",
+      "sha256": "dcc2a09d7f5f7c02984e675a376f24a7fe64fe8219d27f7133caaf6e91856229"
+    }
+  ],
+  "method": "Perspective-rectified photographed texture samples on existing 3D hardware; not a scanned ladder or surveyed normals."
+}

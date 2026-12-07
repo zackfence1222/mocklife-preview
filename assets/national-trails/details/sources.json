@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "coordinateSystem": "East/up/south local metres in the corresponding route manifest. Tread positions use the NPS route centreline and the same sampled ground as the walker.",
+  "rainier": {
+    "place": "Final approach on the west side of the rocky Mount Fremont ridge, Mount Rainier National Park, to the surviving 1934 fire lookout.",
+    "trail": "https://www.nps.gov/mora/planyourvisit/mount-fremont-lookout.htm",
+    "buildingAndReferencePhotograph": "https://www.nps.gov/places/mount-fremont-fire-lookout.htm",
+    "buildingInventory": "https://npshistory.com/publications/mora/pi-mt-freemont-fl.pdf",
+    "buildingInventoryAuthor": "National Park Service, Pacific Northwest Region, Cultural Resources Division, historic property inventory, structure S-053.",
+    "buildingRegistration": "https://npgallery.nps.gov/AssetDetail/NRIS/91000193",
+    "roofLocationReference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-121.6764,46.93355,-121.675,46.93445&bboxSR=4326&imageSR=4326&size=400,400&format=jpg&f=json",
+    "roofLocationMethod": "Compared the end of the NPS line, the aerial roof/shadow in the registered 0.57 metre-per-pixel USGS NAIP foot image (see ../rainier/terrain-detail.json), and the historic inventory. Approximate model centre is 46.93408 N, 121.67567 W, about 11.1 m north-northwest of the route endpoint. Position, orientation, stair arrangement and reconstructed rock fill below the footprint are approximate. The bare-earth DEM does not measure the building platform.",
+    "buildingModel": "Original exterior geometry uses the documented two-storey 14-foot-square wood room, four glazed sides, hip roof, horizontal siding, concrete base, wraparound gallery and exterior wood steps. A public exterior photograph also shows low vegetation on the adjacent rocky shoulder. Siding rows, colours, stair rise and mullion spacing are illustrative.",
+    "nearGround": "The park describes subalpine and alpine meadowland and rocky crags. Local NAIP shows the last ridge is mostly open. Loose mixed talus, weathered rock, pockets of grass and a few wind-pruned conifers are fixed illustrative vegetation and landforms. Individual rocks and plants were not surveyed."
+  },
+  "anacapa": {
+    "place": "Final section of the NPS Inspiration Point spur on East Anacapa Island. The movement corridor stays on the island.",
+    "trail": "https://www.nps.gov/chis/planyourvisit/hiking-anacapa-island.htm",
+    "overlookAndBirds": "https://www.nps.gov/places/000/inspiration-point-3.htm",
+    "islandFlora": "https://www.nps.gov/chis/planyourvisit/anacapa.htm",
+    "seasonalHabit": "https://www.nps.gov/chis/planyourvisit/upload/Anacapa-Island-Trail-Guide-2020.pdf",
+    "nearGround": "Dry, ochre terrace grasses and low shrubs follow the general appearance of the local NAIP aerial. Forked bare stems suggest dry-season giant coreopsis. Grass stands, shrubs, embedded volcanic stones and individual gulls are modeled representatives, not surveyed occurrences or a current flock observation. terrace-grass.webp is an original illustrated fine-blade and seed-head swatch on three fixed, curved mesh fans, SHA-256 0c1aa3d220cbce1a1c4e44ee267866cab39c9580cb67fc670644338ff5dfdf6d.",
+    "wildlife": "NPS describes gulls soaring over the narrow strait below Inspiration Point and documents western gulls on East Anacapa. Four modeled gulls with silver wings and dark primaries glide on separate air paths by the seaward bluffs. Their motion uses active scene seconds."
+  },
+  "materials": [
+    {
+      "file": "ridge-tread.webp",
+      "author": "Amal Kumar",
+      "title": "Gravel Road",
+      "license": "CC0-1.0",
+      "source": "https://polyhaven.com/a/gravel_road",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_road/gravel_road_diff_1k.jpg",
+      "originalSha256": "bccbb077a825bdd0eb6f607939578a6ee549822824278fb3a828f6eed3d05d45",
+      "sha256": "ab92d3446ceac11c072ce488e51595761a7ddcffeced2d2ccc5bad36a279738e"
+    },
+    {
+      "file": "terrace-tread.webp",
+      "author": "Charlotte Baglioni",
+      "title": "Dirt",
+      "license": "CC0-1.0",
+      "source": "https://polyhaven.com/a/dirt",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dirt/dirt_diff_1k.jpg",
+      "originalSha256": "6ce6ca7e28ed046f7f93fa60dcb29f8cf42cd5a539adc5676675acccfa34efd3",
+      "sha256": "b201d9901cf189401b1e66714fb3255b10f714d5b3385de469b628e53b51d47d"
+    },
+    {
+      "file": "ridge-stone.webp",
+      "title": "Rock Boulder Dry",
+      "license": "CC0-1.0",
+      "source": "https://polyhaven.com/a/rock_boulder_dry",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_boulder_dry/rock_boulder_dry_diff_1k.jpg",
+      "repositorySource": "../../journey/alpine-rock-source.json",
+      "originalSha256": "20f653a42fb24f42aa40641663070d578678da49af18cc1049dbdd4ed8679f3c",
+      "sha256": "cc7d18b6f753b6399c38f91e649456bd2a01188fde1455c776fc03274116c850"
+    },
+    {
+      "files": [
+        "lookout-plank.webp",
+        "lookout-shingle.webp"
+      ],
+      "title": "Leaving Fremont Lookout",
+      "author": "brewbooks",
+      "dateTaken": "2015-06-12",
+      "source": "https://www.flickr.com/photos/brewbooks/18729662386/",
+      "publishedCopy": "https://commons.wikimedia.org/wiki/File:Leaving_Fremont_Lookout_-_Flickr_-_brewbooks.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "operation": "Adaptations under the same licence by MockLife. Cropped plain siding and cedar-shingle samples from the original 4128 x 3096 image at native pixel boxes [1961,1838,2077,1858] and [1913,1161,2077,1200]. Contrast and colour adjusted, reflected at tile edges, resampled and encoded as WebP for just the wall boards and roof courses. The geometry, window glare, static solar module and local lighting are authored.",
+      "sourceSha256": "d0c197372c2f7788a7aaf79cb74902aa65b901d4348a27c677d3888f684156dd",
+      "sha256": [
+        "92c9467439cfaa8ef5d7a4bbb4126f33f515b773f99d4b5d2a283ea55bef1092",
+        "d7edb41bcd99e5f1ddbab15200727c7ce7c83c92887db57ef0f356853bf99f78"
+      ]
+    }
+  ],
+  "materialProcessing": "The three CC0 ground surfaces are independently photographed samples from other places. Source RGB was centred and partially desaturated into a local-material colour palette, downsampled using Lanczos and encoded as 512-square WebP. The two lookout swatches use the actual site photograph and licence listed above. Building, vegetation, stone shapes and wildlife meshes are original.",
+  "chelseaMaterials": {
+    "photographer": "Daniel Prostak (Crocodiletiger~commonswiki)",
+    "source": "https://commons.wikimedia.org/wiki/File:New_York%27s_High_Line_in_March_2025_18_stairs_overlooking_the_intersection.jpg",
+    "license": "CC BY-SA 4.0, including the nine derived chelsea-*.webp material and avenue images",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "inputSHA256": "458f9271f2d9492a6451c368a4cdd3073af86e2c98a4863a7d3082338aac2cf8",
+    "capture": "2025-03-12",
+    "processing": "Perspective-rectified fragments of facades, steel and timber visible from the seating terrace, colour balanced and filtered. Timber strips are aligned to the board direction. The distant northward avenue backdrop is the actual long view cropped to its silhouette, used beyond the modelled blocks. Bronze, stone piers and bay layouts on two material sheets are simulations based on the architectural descriptions.",
+    "sourcePixelQuadrilaterals": {
+      "red": [
+        [
+          2459,
+          752
+        ],
+        [
+          2459,
+          1326
+        ],
+        [
+          2935,
+          1366
+        ],
+        [
+          2935,
+          844
+        ]
+      ],
+      "stone": [
+        [
+          3762,
+          304
+        ],
+        [
+          3762,
+          1320
+        ],
+        [
+          4721,
+          1257
+        ],
+        [
+          4721,
+          149
+        ]
+      ],
+      "ochre": [
+        [
+          3303,
+          878
+        ],
+        [
+          3303,
+          1423
+        ],
+        [
+          3710,
+          1441
+        ],
+        [
+          3710,
+          953
+        ]
+      ],
+      "casement": [
+        [
+          5536,
+          132
+        ],
+        [
+          5536,
+          872
+        ],
+        [
+          5863,
+          872
+        ],
+        [
+          5863,
+          132
+        ]
+      ],
+      "deck": [
+        [
+          5312,
+          2325
+        ],
+        [
+          4634,
+          3702
+        ],
+        [
+          5518,
+          3702
+        ],
+        [
+          5696,
+          2325
+        ]
+      ],
+      "steel": [
+        [
+          295,
+          1802
+        ],
+        [
+          295,
+          1969
+        ],
+        [
+          2866,
+          1865
+        ],
+        [
+          2866,
+          1739
+        ]
+      ]
+    },
+    "architecture": {
+      "Caledonia": "https://www.handelarchitects.com/project/the-caledonia",
+      "One High Line": "https://big.dk/projects/one-high-line-3358",
+      "One High Line structure and podium": "https://www.gmsllp.com/one-high-line/",
+      "Lantern House": "https://heatherwick.com/project/lantern-house/"
+    },
+    "scope": "The NYC plan and roof heights are registered to the original building survey. Nearby period finishes, window phasing, plantings in the 10th Avenue plaza, storefronts, and moving vehicles are reconstructed. No fitted photogrammetry or live street imagery."
+  }
+}

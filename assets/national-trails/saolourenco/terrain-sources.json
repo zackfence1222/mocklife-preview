@@ -1,0 +1,300 @@
+{
+  "id": "saolourenco",
+  "retrievedUTC": "2026-11-12",
+  "scope": "取 PR 8 从 Baía d’Abra 出发的前段，经台阶和小桥至第一处岬肩附近。",
+  "placeReference": "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-8-vereda-da-ponta-de-sao-lourenco/",
+  "route": {
+    "provider": "© OpenStreetMap contributors · OpenFreeMap / OpenMapTiles",
+    "url": "https://www.openstreetmap.org/copyright",
+    "license": "Open Database License 1.0",
+    "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "tilesets": [
+      {
+        "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/7431/6613.pbf",
+        "sha256": "f2188059a78a34f9545ae0a894b0ef526396fe5980d00d85ac5c4e44ee8cfe9a"
+      },
+      {
+        "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/7432/6613.pbf",
+        "sha256": "2312e19bea25d8cdedd17a0b7663c48831db06de37f98e514b26c306a2c3dd36"
+      }
+    ],
+    "method": "Selected a contiguous footpath from the fixed 2026-11-01 OpenFreeMap transportation vector tiles at zoom 14. Coordinates come from mapped path vertices. Section boundaries are projected onto those lines. This is a cartographic derivative, not a ground GPS survey.",
+    "registeredLonLat": [
+      [
+        -16.70103729,
+        32.74326157
+      ],
+      [
+        -16.70098901,
+        32.74331571
+      ],
+      [
+        -16.70097828,
+        32.74336534
+      ],
+      [
+        -16.70087636,
+        32.74345558
+      ],
+      [
+        -16.70084417,
+        32.74354582
+      ],
+      [
+        -16.70084139,
+        32.74355078
+      ],
+      [
+        -16.70075297,
+        32.74370826
+      ],
+      [
+        -16.7007637,
+        32.74378947
+      ],
+      [
+        -16.7008388,
+        32.74378947
+      ],
+      [
+        -16.70086026,
+        32.74380752
+      ],
+      [
+        -16.70087099,
+        32.74383008
+      ],
+      [
+        -16.70080125,
+        32.74383459
+      ],
+      [
+        -16.70074761,
+        32.74384813
+      ],
+      [
+        -16.70071542,
+        32.74386618
+      ],
+      [
+        -16.7006886,
+        32.7439113
+      ],
+      [
+        -16.70065641,
+        32.74401056
+      ],
+      [
+        -16.70063496,
+        32.74412787
+      ],
+      [
+        -16.70066714,
+        32.74444371
+      ],
+      [
+        -16.70067882,
+        32.74453016
+      ],
+      [
+        -16.70069396,
+        32.74464224
+      ],
+      [
+        -16.70069933,
+        32.7446648
+      ],
+      [
+        -16.70064569,
+        32.74484527
+      ],
+      [
+        -16.70060813,
+        32.74513404
+      ],
+      [
+        -16.70035253,
+        32.74545203
+      ],
+      [
+        -16.70035064,
+        32.74545438
+      ],
+      [
+        -16.70030236,
+        32.74555816
+      ],
+      [
+        -16.70021117,
+        32.7456484
+      ],
+      [
+        -16.69991612,
+        32.74585143
+      ],
+      [
+        -16.69959426,
+        32.74593716
+      ],
+      [
+        -16.69938505,
+        32.74600032
+      ],
+      [
+        -16.69945776,
+        32.74597808
+      ],
+      [
+        -16.69938505,
+        32.74600032
+      ],
+      [
+        -16.69925094,
+        32.74604996
+      ],
+      [
+        -16.69909537,
+        32.74614922
+      ],
+      [
+        -16.69889152,
+        32.74621238
+      ],
+      [
+        -16.69875741,
+        32.74627104
+      ],
+      [
+        -16.69866085,
+        32.74640639
+      ],
+      [
+        -16.69834435,
+        32.74666808
+      ],
+      [
+        -16.69830236,
+        32.7467057
+      ]
+    ],
+    "outputSha256": "673fb35d2a3b60577798c62ef731e1f685b1785ae1ea31d0a05ccdcb787ca841"
+  },
+  "axes": "WGS84, local spherical equirectangular east/up/south metres, horizontal station from the first point, 1:1 vertical and horizontal scale.",
+  "heightModel": "Bilinear sampling of the local geographic height grid; the walking renderer uses its actual support triangle.",
+  "rasters": {
+    "local": {
+      "provider": "Copernicus DEM GLO-30 · 1 arc-second global digital surface model",
+      "sourceWindows": [
+        {
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N32_00_W017_00_DEM/Copernicus_DSM_COG_10_N32_00_W017_00_DEM.tif",
+          "sampleWindowSha256": "b76a0face0a556fa46ffa94b06040599083d68e95ac1d6fed4a6c031b9c14542"
+        }
+      ],
+      "credit": "Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. 依法或根据授权负责哥白尼计划的组织，对 Copernicus WorldDEM-30 的任何使用均不承担责任。",
+      "licenseUrl": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "documentation": "https://registry.opendata.aws/copernicus-dem/",
+      "datum": "EGM2008 orthometric height, metres",
+      "processing": "Bilinear reprojection; 0 m sea surface for coastal cells outside product coverage. The native DSM includes some vegetation and built forms.",
+      "outsideCoverageCells": 0,
+      "waterSurface": {
+        "levelM": 0.0,
+        "coveredCells": 11269,
+        "geometrySource": {
+          "provider": "© OpenStreetMap contributors · OpenFreeMap 2026-11-01",
+          "license": "ODbL 1.0",
+          "sourceTiles": [
+            {
+              "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/7431/6613.pbf",
+              "sha256": "f2188059a78a34f9545ae0a894b0ef526396fe5980d00d85ac5c4e44ee8cfe9a"
+            },
+            {
+              "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/7432/6613.pbf",
+              "sha256": "2312e19bea25d8cdedd17a0b7663c48831db06de37f98e514b26c306a2c3dd36"
+            }
+          ]
+        },
+        "implementation": "Local DTM points inside the geographic water polygon constrained to one level. Coastal water uses nominal mean sea level; actual tide and lake stage are not simulated."
+      },
+      "outputSha256": "fd65b331761d4dcc5dba18a75b3c8e2c643c9c052c9234557e6ec906fd6cfd09"
+    },
+    "photo": {
+      "provider": "ESA WorldCover 2021 Sentinel-2 annual median L2A RGB composite, 10 m nominal",
+      "sourceWindows": [
+        {
+          "url": "https://esa-worldcover-s2.s3.eu-central-1.amazonaws.com/rgbnir/2021/N32/ESA_WorldCover_10m_2021_v200_N32W017_S2RGBNIR.tif",
+          "sampleWindowSha256": "10a9fe95e6bece9b4a6c2989449fc37a7a4ba453a4cef1475f72e71ae539b7e3"
+        }
+      ],
+      "credit": "ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "documentation": "https://esa-worldcover.org/en/data-access",
+      "classification": "registered satellite colour composite",
+      "processing": "Bands B04/B03/B02 (file bands 1/2/3), bilinear reprojection, reflectance ×1.85, display power 0.72. No-data pixels use a uniform blue-grey background outside the terrestrial image footprint.",
+      "outsideCoverageCells": 0,
+      "outputSha256": "81823452bed5fe2eee9275fa163e0bb7fc985edf607dca1f545d7f167680f984"
+    },
+    "region": {
+      "provider": "Copernicus DEM GLO-30 · 1 arc-second global digital surface model",
+      "sourceWindows": [
+        {
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N32_00_W017_00_DEM/Copernicus_DSM_COG_10_N32_00_W017_00_DEM.tif",
+          "sampleWindowSha256": "70204a6dd79676abe0203eb6608aff2073cee68b9c065391c3934a014885e5cb"
+        }
+      ],
+      "credit": "Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. 依法或根据授权负责哥白尼计划的组织，对 Copernicus WorldDEM-30 的任何使用均不承担责任。",
+      "licenseUrl": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "documentation": "https://registry.opendata.aws/copernicus-dem/",
+      "datum": "EGM2008 orthometric height, metres",
+      "processing": "Bilinear reprojection; 0 m sea surface for coastal cells outside product coverage. The native DSM includes some vegetation and built forms.",
+      "outsideCoverageCells": 0,
+      "outputSha256": "407ef06a9746494accbe7eda8014e364e576359aae2c85056ee7f10e0efdc6bb"
+    },
+    "regionphoto": {
+      "provider": "ESA WorldCover 2021 Sentinel-2 annual median L2A RGB composite, 10 m nominal",
+      "sourceWindows": [
+        {
+          "url": "https://esa-worldcover-s2.s3.eu-central-1.amazonaws.com/rgbnir/2021/N32/ESA_WorldCover_10m_2021_v200_N32W017_S2RGBNIR.tif",
+          "sampleWindowSha256": "f65efb7332a1b0aaf9206f915ff604829a6ffec3c9987cbe783aa2eba185ce8d"
+        }
+      ],
+      "credit": "ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "documentation": "https://esa-worldcover.org/en/data-access",
+      "classification": "registered satellite colour composite",
+      "processing": "Bands B04/B03/B02 (file bands 1/2/3), bilinear reprojection, reflectance ×1.85, display power 0.72. No-data pixels use a uniform blue-grey background outside the terrestrial image footprint.",
+      "outsideCoverageCells": 215775,
+      "outputSha256": "4f33d93361a48d3590f6d9c522eca4a4b49d98f8300ea4e44dd2ab1fe5764110"
+    },
+    "neighborhood": {
+      "provider": "ESA WorldCover 2021 Sentinel-2 annual median L2A RGB composite, 10 m nominal",
+      "sourceWindows": [
+        {
+          "url": "https://esa-worldcover-s2.s3.eu-central-1.amazonaws.com/rgbnir/2021/N32/ESA_WorldCover_10m_2021_v200_N32W017_S2RGBNIR.tif",
+          "sampleWindowSha256": "ebcefb6098cb88bb078f805a26bc830f6abca2721f30c0d0f5bb4906d02e699a"
+        }
+      ],
+      "credit": "ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "documentation": "https://esa-worldcover.org/en/data-access",
+      "classification": "registered satellite colour composite",
+      "processing": "Bands B04/B03/B02 (file bands 1/2/3), bilinear reprojection, reflectance ×1.85, display power 0.72. No-data pixels use a uniform blue-grey background outside the terrestrial image footprint.",
+      "outsideCoverageCells": 0,
+      "outputSha256": "141013f2b29b3edace7db35d641c1a00a7b2f47a1f376944e4f0476a48e164d6"
+    }
+  },
+  "routeMap": {
+    "file": "route-map.webp",
+    "extentLonLat": [
+      -16.702436621798874,
+      32.7426565201524,
+      -16.696903028893495,
+      32.74731074974012
+    ],
+    "alignment": "North up. Complete walking section centred in a square, with 148 of 200 map units occupied by the longer axis."
+  },
+  "water": "Only land elevation and level water surface are represented; no underwater bathymetry.",
+  "limitations": "Map centreline and public elevation rasters resolve different scales. Site details and deck profiles are modelled separately from the geospatial inputs."
+}

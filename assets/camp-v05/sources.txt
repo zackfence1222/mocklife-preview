@@ -1,0 +1,4 @@
+Everest South Base Camp. Adapted from lijinchen-0116/MockLife scene_asset af1d26a026d35ef29f4641105937d36fed76eccf.
+The original camp integrates a photographic angular atlas derived from basecamp2.mkv, monocular relative depth, authored terrain and instanced meshes. It is not a trained 3D Gaussian splat. Public demo use of the tents, photographic panorama and derived mountain appearance was confirmed by the project owner on 2026-11-17. The source movie is not distributed.
+The camp departure aisle is registered in metres to the journey's route. Its compass alignment and the connection to the regional surveyed terrain are approximate. Original rock placements, near surface, moraine grid and panoramic projection are used for local appearance. The avatar, route and astronomical clock belong to the host journey.
+Upstream PBR metadata identifies gravel_floor_02 and rock_face_03. Poly Haven: https://polyhaven.com/license

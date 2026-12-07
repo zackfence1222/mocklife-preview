@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "checkedDate": "2026-11-04",
+  "scope": "Four-place optional mountain media batch. No automatic runtime registration, no playable content, no catalog/heading mutation.",
+  "runtimeRegistered": false,
+  "metadataSnapshot": {
+    "path": "commons-metadata-snapshot.json",
+    "sha256": "1251fd2d6cbea71ed553d078daa0d7a5e109a391d205657987b41f9c8dcb9edd"
+  },
+  "authorAttributionInstructions": {
+    "url": "https://commons.wikimedia.org/wiki/User:Capricorn4049",
+    "checkedDate": "2026-11-04",
+    "terrestrialCredit": "Lino Schmid",
+    "note": "Author requests Lino Schmid for non-aerial photographs. Notification is appreciated, not a license condition; no message was sent."
+  },
+  "images": [
+    {
+      "id": "mont-blanc-summit-360-2020",
+      "kind": "panorama",
+      "subject": "勃朗峰峰顶区域 · 固定拍摄点",
+      "captureDate": "2020-08-09",
+      "captureDatePrecision": "day",
+      "author": "Lino Schmid (Capricorn4049)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "cameraLocation": {
+        "lat": 45.832639,
+        "lon": 6.864056,
+        "source": "Commons author-published camera coordinate",
+        "precision": "Published decimal coordinates; surveying accuracy not stated"
+      },
+      "projection": "equirectangular",
+      "horizontalFieldOfViewDegrees": 360,
+      "verticalFieldOfViewDegrees": 180,
+      "sphereEvidence": "Author describes a spherical panorama, supplies cubic projections and a 360 viewer, and identifies 125 stitched frames. Downloaded 2:1 image was visually checked; 2:1 alone is not the evidence.",
+      "coverage": "A fixed photographic viewpoint in the named Mont Blanc summit area in 2020; not guaranteed to be the highest terrain vertex. Not the Goûter route, a current snow model, surveyed heading or walking scene. The source EXIF height/direction are not registered as terrain height/texture bearing.",
+      "sourceProcessing": "125 frames stitched upstream using Microsoft ICE / GIMP. Existing nadir stitching and sun flare are retained.",
+      "changes": "Proportional 4096×2048 JPEG quality 84, plus 2048×1024 quality 82, using macOS sips. No crop, padding, new scenery or geometry.",
+      "placeId": "mont-blanc-gouter",
+      "sourceTitle": "Mont Blanc Spherical Panorama.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mont_Blanc_Spherical_Panorama.jpg",
+      "sourcePermalink": "https://commons.wikimedia.org/w/index.php?title=File:Mont_Blanc_Spherical_Panorama.jpg&oldid=1131224767",
+      "pageRevision": 1131224767,
+      "sourceFile": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Mont_Blanc_Spherical_Panorama.jpg",
+      "retrievedDate": "2026-11-04",
+      "originalDimensions": [
+        22016,
+        11008
+      ],
+      "originalSha1": "76e6ca69618686d30a6d96ea63b9d91157b865c4",
+      "originalSha256": "cf08caf1a89b6475c32b148dd658c3cde8c29aa59edf27dceab955af1babb134",
+      "originalBytes": 29687793,
+      "path": "mont-blanc-360.jpg",
+      "dimensions": [
+        4096,
+        2048
+      ],
+      "bytes": 2046487,
+      "sha256": "4bf622952ef997a2c67aca7e447f453ec9f8e74de863f4fbb71d1020f544618a",
+      "variants": [
+        {
+          "path": "mont-blanc-360-2048.jpg",
+          "dimensions": [
+            2048,
+            1024
+          ],
+          "bytes": 506653,
+          "sha256": "d8a01fbc90603627f0002a5038fdbfde36905e26c8680c5d78544124b4743a28"
+        }
+      ],
+      "heading": null,
+      "routeGeometry": null,
+      "extent": null
+    },
+    {
+      "id": "fuji-crater-photograph-2018",
+      "kind": "photograph",
+      "subject": "富士山火山口 · 两帧拼接宽幅照片",
+      "captureDate": "2018-08",
+      "captureDatePrecision": "month",
+      "author": "Sitao Xiang (Stormraiser)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "cameraLocation": {
+        "lat": 35.36005,
+        "lon": 138.73187,
+        "source": "Commons author-published camera coordinate",
+        "precision": "Published decimal coordinates; surveying accuracy not stated"
+      },
+      "dateConflict": {
+        "commonsDescription": "2018-08-31 05:29:09",
+        "exifDateTimeOriginal": "2018:08:30 12:29:12",
+        "resolution": "Only the common month 2018-08 is exposed; no time zone/day correction inferred."
+      },
+      "coverage": "Two-frame stitched wide photograph of the named Fuji crater. Not full 360×180; not a trailhead, a four-route model or current volcanic condition.",
+      "sourceProcessing": "Upstream author stitched two frames and reprocessed highlights.",
+      "changes": "Proportional resize to 2000×811, JPEG quality 84 using macOS sips; no scenery/geometry added.",
+      "placeId": "fuji",
+      "sourceTitle": "Mount Fuji crater.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_crater.jpg",
+      "sourcePermalink": "https://commons.wikimedia.org/w/index.php?title=File:Mount_Fuji_crater.jpg&oldid=1251925627",
+      "pageRevision": 1251925627,
+      "sourceFile": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Mount_Fuji_crater.jpg",
+      "retrievedDate": "2026-11-04",
+      "originalDimensions": [
+        8074,
+        3275
+      ],
+      "originalSha1": "b684f583a1db0732bc1ca523ff5e2e5c84c0cf44",
+      "originalSha256": "544776dad8c8734f92b8af14d7fe0f16bfae9de489b8f1608805b49d0d26d136",
+      "originalBytes": 11762987,
+      "path": "fuji-crater.jpg",
+      "dimensions": [
+        2000,
+        811
+      ],
+      "bytes": 698290,
+      "sha256": "5c6482382eeac4fa39c1d881bafe05b9500552d320ca7d230de23b1dbb913dbf",
+      "variants": [],
+      "heading": null,
+      "routeGeometry": null,
+      "extent": null
+    },
+    {
+      "id": "mckinnon-pass-track-photograph-2014",
+      "kind": "photograph",
+      "subject": "Omanui / McKinnon Pass附近 · 米尔福德步道",
+      "captureDate": "2014-12-13",
+      "captureDatePrecision": "day",
+      "author": "AlasdairW",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "cameraLocation": null,
+      "coverage": "Author describes a track near the summit of Mackinnon Pass. Exact camera position, elevation and bearing are not supplied in the retrieved file metadata. It does not document the entire Milford Track, current path condition or 360 coverage.",
+      "sourceProcessing": "Single historical camera photograph.",
+      "changes": "Proportional resize to 1800×1350, JPEG quality 84 using macOS sips; no scenery/geometry added.",
+      "placeId": "milford-track",
+      "sourceTitle": "Milford Track Mackinnon Pass Track 1.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Milford_Track_Mackinnon_Pass_Track_1.jpg",
+      "sourcePermalink": "https://commons.wikimedia.org/w/index.php?title=File:Milford_Track_Mackinnon_Pass_Track_1.jpg&oldid=1212998056",
+      "pageRevision": 1212998056,
+      "sourceFile": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Milford_Track_Mackinnon_Pass_Track_1.jpg",
+      "retrievedDate": "2026-11-04",
+      "originalDimensions": [
+        4608,
+        3456
+      ],
+      "originalSha1": "e216ababbbdf9da543da7ef8015d7e229b8eafb5",
+      "originalSha256": "a68a19f32dc29e70476f47d2ef096ab2b813dd6add6a5c99558d84c6dfdae58d",
+      "originalBytes": 6370651,
+      "path": "mckinnon-pass-track.jpg",
+      "dimensions": [
+        1800,
+        1350
+      ],
+      "bytes": 781541,
+      "sha256": "d8d7647d462c47f18b7680f4b73d5e561f44ce0f9c48dd83aef7b34097844465",
+      "variants": [],
+      "heading": null,
+      "routeGeometry": null,
+      "extent": null
+    },
+    {
+      "id": "lauberhorn-kleine-scheidegg-photograph-2005",
+      "kind": "photograph",
+      "subject": "劳伯霍恩周边 · 小沙伊德克冬季山势",
+      "captureDate": "2005-02-26",
+      "captureDatePrecision": "day",
+      "author": "David Haberthür",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "cameraLocation": null,
+      "coverage": "Historical winter view over Kleine Scheidegg, described with Lauberhorn and Tschuggen. Surroundings photograph; not the Lauberhorn summit camera location, complete race alignment, present snow or 360 sphere. Exact camera location and bearing not supplied.",
+      "sourceProcessing": "Single historical camera photograph originally shared by its author on Flickr; Commons records a reviewed CC BY 2.0 license.",
+      "changes": "JPEG quality 84 re-encoding at original 1632×1224 dimensions using macOS sips; no crop or scenery/geometry added.",
+      "placeId": "ski-lauberhorn",
+      "sourceTitle": "The view over the kleine scheidegg.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_view_over_the_kleine_scheidegg.jpg",
+      "sourcePermalink": "https://commons.wikimedia.org/w/index.php?title=File:The_view_over_the_kleine_scheidegg.jpg&oldid=1192789793",
+      "pageRevision": 1192789793,
+      "sourceFile": "https://upload.wikimedia.org/wikipedia/commons/c/cf/The_view_over_the_kleine_scheidegg.jpg",
+      "retrievedDate": "2026-11-04",
+      "originalDimensions": [
+        1632,
+        1224
+      ],
+      "originalSha1": "754375aeec63906a5ce834133556065aadf5fd9d",
+      "originalSha256": "787f921354ee8baad4735fd9ef0159ec4e9b6f5827747ac103a08b779c7988a0",
+      "originalBytes": 433205,
+      "path": "lauberhorn-kleine-scheidegg.jpg",
+      "dimensions": [
+        1632,
+        1224
+      ],
+      "bytes": 479957,
+      "sha256": "f518c448c3fe09e33fa9c68b3c0a5ec5fdb581ca7d59ce380f900a14d94bd047",
+      "variants": [],
+      "heading": null,
+      "routeGeometry": null,
+      "extent": null
+    }
+  ],
+  "referenceFacts": {
+    "path": "route-reference-facts.json",
+    "sha256": "c8b3f95e6f4f1d87457a1c6474aece0ddd8eaa237baa4b528d69a64fca4d97c4"
+  },
+  "terrainArchive": {
+    "path": "fuji-dem/manifest.json",
+    "sha256": "58d185495f98739f4d87b06da788dac93dd45aaa5738cd1348663f6aa1c734f4",
+    "runtimeRegistered": false
+  }
+}

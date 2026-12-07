@@ -1,0 +1,55 @@
+{
+  "scene": "登陆湾上层平台经北崖至灵感角",
+  "route": {
+    "authority": "National Park Service, Public Trails",
+    "features": [
+      22134,
+      19378,
+      15136,
+      18046,
+      22610,
+      22246
+    ],
+    "geometry": "原路径顶点。起点截在登岸梯顶，教堂湾支线单独登记展示。",
+    "unit": "metres",
+    "singleDirectionHorizontal": 1571.259,
+    "request": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/FeatureServer/0/query?geometry=-119.379%2C34.008%2C-119.353%2C34.021&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=UNITCODE%3D%27CHIS%27&outFields=TRLNAME%2CFEATUREID%2COBJECTID&returnGeometry=true&outSR=4326&f=geojson",
+    "inputSha256": "6f25e18313bc648475a17c9c6e7978967e158b9a733d569e1443d1169720caf5"
+  },
+  "terrain": {
+    "authority": "USGS 3DEP",
+    "extentWgs84": [
+      -119.3768,
+      34.0108,
+      -119.35845,
+      34.0186
+    ],
+    "sampleMetres": 2,
+    "raster": [
+      847,
+      435
+    ],
+    "request": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-119.37680%2C34.0108%2C-119.35845%2C34.0186&bboxSR=4326&imageSR=4326&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&f=image&size=847%2C435&format=bsq&pixelType=F32&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D",
+    "inputSha256": "503b50d87fdd365cde9359c6d6be8d520a3d6c0c913ece28ceca6c2a4923a29d",
+    "height": "米；源垂直基准未单独校核；海面近似零。走面中的 13–29 米区段因窄路与悬崖混合取样而补估，最大修正 6.18 米，以保留可过路床。"
+  },
+  "photography": {
+    "authority": "USDA NAIP, USGS National Map",
+    "sampleMetres": 0.69,
+    "raster": [
+      2450,
+      1240
+    ],
+    "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-119.37680%2C34.0108%2C-119.35845%2C34.0186&bboxSR=4326&imageSR=4326&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&f=image&size=2450%2C1240&format=jpg&pixelType=U8&bandIds=0%2C1%2C2",
+    "inputSha256": "2691f6897d56f8ca3b34f8d54e4ff01221ca7fcc62dab98a89ed5bbf49de7b85",
+    "role": "航片登记地表颜色、灯站屋顶、灯塔位置与植被色块。外立面、每株植被、波浪、细部岩体均为模拟。"
+  },
+  "regionalContext": "复用相邻 anacapa 包中的地形、航片、岸线与全球影像。",
+  "regionalSource": "../anacapa/terrain-sources.json",
+  "siteInformation": [
+    "https://www.nps.gov/places/000/anacapa-island-landing-dock.htm",
+    "https://www.nps.gov/chis/learn/historyculture/anacapalight.htm",
+    "https://www.nps.gov/places/000/cathedral-cove.htm",
+    "https://www.nps.gov/places/000/inspiration-point-3.htm"
+  ]
+}

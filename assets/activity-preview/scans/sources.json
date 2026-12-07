@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-11-05",
+  "upstreamRepository": "lijinchen-0116/MockLife",
+  "upstreamCommit": "037f7643f0ea1dda193898f49abf80848427afb8",
+  "upstreamPath": "Map3D/mysim-lake-coast",
+  "registration": "Approximate POI coordinates identify a hotel property or a reserve viewpoint. The author scans have no surveyed geographic camera pose.",
+  "images": [
+    {
+      "placeId": "rusall-terrace",
+      "title": "Hotel Rusall, Lake Como",
+      "author": "tosolini",
+      "kind": "author-rendered-preview-of-gaussian-scan",
+      "sourceUrl": "https://superspl.at/scene/a2d0eace",
+      "originalPreviewUrl": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/a2d0eace/v1/xl.webp",
+      "scanVersion": 1,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "captureDate": null,
+      "dimensions": [
+        960,
+        960
+      ],
+      "bytes": 133550,
+      "sha256": "23f6a2f0ecccd0d316410b13a3863f9a3f07ec9aec23a3349947f26da8bb354b",
+      "processing": "Local original cover is byte-identical. The small discovery thumbnail is resized and center-cropped. The full-size view supports viewport crop and pan.",
+      "upstreamWalkthrough": "https://mysim-randheli-water-villa.lijinchen0116.chatgpt.site/?scene=lake"
+    },
+    {
+      "placeId": "slufter-dunes",
+      "title": "Slufter Dune - Texel",
+      "author": "roelof",
+      "kind": "author-rendered-preview-of-gaussian-scan",
+      "sourceUrl": "https://superspl.at/scene/24cc6561",
+      "originalPreviewUrl": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/24cc6561/v1/xl.webp",
+      "scanVersion": 1,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "captureDate": null,
+      "dimensions": [
+        960,
+        960
+      ],
+      "bytes": 105442,
+      "sha256": "0b2bd9b20bc9c994ea5c958c566ddc58bd0c5e8f22ea3e3bf1ba5a1016259627",
+      "processing": "Local original cover is byte-identical. The small discovery thumbnail is resized and center-cropped. The full-size view supports viewport crop and pan.",
+      "upstreamWalkthrough": "https://mysim-randheli-water-villa.lijinchen0116.chatgpt.site/?scene=coast"
+    }
+  ]
+}

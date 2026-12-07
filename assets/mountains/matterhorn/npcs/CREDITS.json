@@ -1,0 +1,83 @@
+{
+  "generatedAt": "2026-12-06T01:11:06.589Z",
+  "assets": [
+    {
+      "file": "alpine_ibex.glb",
+      "role": "Valais Alpine Ibex / Steinbock perched on rocky Hörnli moraine outcrops",
+      "license": "CC0 1.0 Universal",
+      "sourceUrl": "https://mint.gg/free-3d-models/bighorn-sheep",
+      "triangles": 4784,
+      "bytes": 359536,
+      "extensionsUsed": [],
+      "rigged": false,
+      "animations": []
+    },
+    {
+      "file": "alpine_goat.glb",
+      "role": "High-altitude Valais Chamois / Mountain Goat navigating scree ledges near Hörnlihütte",
+      "license": "CC0 1.0 Universal",
+      "sourceUrl": "https://mint.gg/free-3d-models/mountain-goat",
+      "triangles": 4670,
+      "bytes": 382804,
+      "extensionsUsed": [],
+      "rigged": false,
+      "animations": []
+    },
+    {
+      "file": "alpine_marmot.glb",
+      "role": "Alpine Marmot (Murmeltier) sunning on boulders in Schwarzsee meadow",
+      "license": "CC0 1.0 Universal",
+      "sourceUrl": "https://mint.gg/free-3d-models/groundhog",
+      "triangles": 4690,
+      "bytes": 269672,
+      "extensionsUsed": [],
+      "rigged": false,
+      "animations": []
+    },
+    {
+      "file": "swiss_cow.glb",
+      "role": "Swiss Valais Alpine Pasture Cow grazing beside Schwarzsee Chapel",
+      "license": "CC0 1.0 Universal",
+      "sourceUrl": "https://mint.gg/free-3d-models/dairy-cow",
+      "triangles": 4524,
+      "bytes": 304168,
+      "extensionsUsed": [],
+      "rigged": false,
+      "animations": []
+    },
+    {
+      "file": "golden_eagle.glb",
+      "role": "Alpine Golden Eagle (Steinadler) soaring on thermal updrafts along the Hörnli arête",
+      "license": "CC0 1.0 Universal",
+      "sourceUrl": "https://mint.gg/free-3d-models/golden-eagle",
+      "triangles": 4358,
+      "bytes": 252284,
+      "extensionsUsed": [],
+      "rigged": false,
+      "animations": []
+    },
+    {
+      "file": "alpine_larch.glb",
+      "role": "European Alpine Larch (Larix decidua) framing Schwarzsee & lower Mattertal treeline",
+      "license": "CC0 1.0 Universal",
+      "sourceUrl": "https://mint.gg/free-3d-models/larch-tree",
+      "triangles": 1719,
+      "bytes": 79572,
+      "extensionsUsed": [],
+      "rigged": false,
+      "animations": []
+    },
+    {
+      "file": "swiss_pine.glb",
+      "role": "Swiss Stone Pine (Arve / Pinus cembra) wind-sculpted near alpine timberline",
+      "license": "CC0 1.0 Universal",
+      "sourceUrl": "https://mint.gg/free-3d-models/pine-tree",
+      "triangles": 1871,
+      "bytes": 79068,
+      "extensionsUsed": [],
+      "rigged": false,
+      "animations": []
+    }
+  ],
+  "totalBytes": 1727104
+}

@@ -1,0 +1,288 @@
+{
+  "mountainId": "fuji",
+  "generatedAt": "2026-12-06T13:40:05Z",
+  "count": 28,
+  "totalBytes": 1635360,
+  "photos": [
+    {
+      "id": "w-komitake-torii",
+      "file": "w-komitake-torii.webp",
+      "bytes": 68318,
+      "title": "File:Fujisan Komitake Jinja.JPG",
+      "author": "Abasaa",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fujisan_Komitake_Jinja.JPG",
+      "caption": "富士山吉田线五合目小御岳神社朱漆大鸟居实景"
+    },
+    {
+      "id": "w-pack-horses",
+      "file": "w-pack-horses.webp",
+      "bytes": 56544,
+      "title": "File:のんほいパーク - 木曽馬2.JPG",
+      "author": "Yanajin33",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E3%81%AE%E3%82%93%E3%81%BB%E3%81%84%E3%83%91%E3%83%BC%E3%82%AF_-_%E6%9C%A8%E6%9B%BD%E9%A6%AC2.JPG",
+      "caption": "五合目古道传统登山马队与日本本土木曾马"
+    },
+    {
+      "id": "w-sika-deer",
+      "file": "w-sika-deer.webp",
+      "bytes": 62374,
+      "title": "File:Sika Deer in Nara, Japan, 20240819 1539 4763.jpg",
+      "author": "Jakub Hałun",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sika_Deer_in_Nara,_Japan,_20240819_1539_4763.jpg",
+      "caption": "栖息于富士山五合目亚高山冷杉林缘的日本梅花鹿"
+    },
+    {
+      "id": "w-edo-fujiko-stele",
+      "file": "w-edo-fujiko-stele.webp",
+      "bytes": 88096,
+      "title": "File:Hitoana＿Sekihi.jpg",
+      "author": "Ennui",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hitoana%EF%BC%BFSekihi.jpg",
+      "caption": "江户时代“富士讲”朝圣结社沿古道立下的信仰石碑"
+    },
+    {
+      "id": "w-izumigataki-jizo",
+      "file": "w-izumigataki-jizo.webp",
+      "bytes": 101864,
+      "title": "File:Stone Jizo statues with red caps and bibs, Kochi, June 2016.jpg",
+      "author": "NevinThompson",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stone_Jizo_statues_with_red_caps_and_bibs,_Kochi,_June_2016.jpg",
+      "caption": "系着朱红围兜守护登山旅人的传统石造地藏像"
+    },
+    {
+      "id": "w-forest-exit-vista",
+      "file": "w-forest-exit-vista.webp",
+      "bytes": 22244,
+      "title": "File:20100728 Climbing Mt Fuji 6401.jpg",
+      "author": "Jakub Hałun",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20100728_Climbing_Mt_Fuji_6401.jpg",
+      "caption": "走出五合目冷杉林线后豁然显现的赤褐色富士山体"
+    },
+    {
+      "id": "w-6th-safety-center",
+      "file": "w-6th-safety-center.webp",
+      "bytes": 69134,
+      "title": "File:Mount Hoei from Kudari 6th Station.jpg",
+      "author": "Alpsdake",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Hoei_from_Kudari_6th_Station.jpg",
+      "caption": "吉田线六合目安全指导中心与林线分界处实景"
+    },
+    {
+      "id": "w-krummholz-pine",
+      "file": "w-krummholz-pine.webp",
+      "bytes": 130874,
+      "title": "File:Pinus pumila2.JPG",
+      "author": "KENPEI",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_pumila2.JPG",
+      "caption": "匍匐贴地抵御高寒强风的日本偃松与高山植被"
+    },
+    {
+      "id": "w-closed-shojinguchi",
+      "file": "w-closed-shojinguchi.webp",
+      "bytes": 98936,
+      "title": "File:Aokigahara Forest (10863169686).jpg",
+      "author": "Guilhem Vellut from Annecy, France",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aokigahara_Forest_(10863169686).jpg",
+      "caption": "富士北麓古熔岩流与青木原树海原生秘境实景"
+    },
+    {
+      "id": "w-hondo-red-fox",
+      "file": "w-hondo-red-fox.webp",
+      "bytes": 23692,
+      "title": "File:Vulpes vulpes laying in snow.jpg",
+      "author": "Shiretoko-Shari Tourist Association",
+      "license": "Attribution",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_laying_in_snow.jpg",
+      "caption": "出没在富士山熔岩砾原与林线之间的本州赤狐"
+    },
+    {
+      "id": "w-five-lakes-mirror",
+      "file": "w-five-lakes-mirror.webp",
+      "bytes": 51100,
+      "title": "File:Lake Kawaguchiko Sakura Mount Fuji 4.JPG",
+      "author": "Midori",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Kawaguchiko_Sakura_Mount_Fuji_4.JPG",
+      "caption": "自吉田线六合目以上回望如镜面般铺展的富士五湖"
+    },
+    {
+      "id": "w-rockfall-shelter",
+      "file": "w-rockfall-shelter.webp",
+      "bytes": 67494,
+      "title": "File:Mt. Fuji Yoshida Trail Jun 21 621am.jpg",
+      "author": "Photos of Japan",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mt._Fuji_Yoshida_Trail_Jun_21_621am.jpg",
+      "caption": "七合目沿途抵御落石与强风的火山岩阶与护链"
+    },
+    {
+      "id": "w-toriiso-gate",
+      "file": "w-toriiso-gate.webp",
+      "bytes": 43610,
+      "title": "File:Taishikan, Yoshida Trail, Mount Fuji (29232997087).jpg",
+      "author": "Fabio Achilli from Milano, Italy",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taishikan,_Yoshida_Trail,_Mount_Fuji_(29232997087).jpg",
+      "caption": "建在陡峭玄武熔岩台上的富士山七合目鸟居庄山小屋"
+    },
+    {
+      "id": "w-kongozue-branding",
+      "file": "w-kongozue-branding.webp",
+      "bytes": 74036,
+      "title": "File:Yoshida Trail, Mount Fuji (44170153201).jpg",
+      "author": "Fabio Achilli from Milano, Italy",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yoshida_Trail,_Mount_Fuji_(44170153201).jpg",
+      "caption": "吉田线山小屋檐下供登山者烙印八角金刚杖的传统驿站"
+    },
+    {
+      "id": "w-hoei-volcanic-bomb",
+      "file": "w-hoei-volcanic-bomb.webp",
+      "bytes": 84128,
+      "title": "File:Mount Hoei first crater.jpg",
+      "author": "Alpsdake",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Hoei_first_crater.jpg",
+      "caption": "1707 年宝永大喷火留下的壮观火山弹与玄武岩熔岩块"
+    },
+    {
+      "id": "w-thermal-hawk",
+      "file": "w-thermal-hawk.webp",
+      "bytes": 6496,
+      "title": "File:Milvus migrans Japan 14.jpg",
+      "author": "Jerry Gunner from Lincoln, UK",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milvus_migrans_Japan_14.jpg",
+      "caption": "借富士山坡上升热气流展翼盘旋的猛禽"
+    },
+    {
+      "id": "w-yamanaka-vista",
+      "file": "w-yamanaka-vista.webp",
+      "bytes": 35406,
+      "title": "File:Sea of clouds from Mount Fuji.jpg",
+      "author": "Alpsdake",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sea_of_clouds_from_Mount_Fuji.jpg",
+      "caption": "七合目以上俯瞰山中湖与翻涌云瀑的壮阔视野"
+    },
+    {
+      "id": "w-prewar-stone-steps",
+      "file": "w-prewar-stone-steps.webp",
+      "bytes": 41164,
+      "title": "File:Yoshida Trail, Mount Fuji (44170096761).jpg",
+      "author": "Fabio Achilli from Milano, Italy",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yoshida_Trail,_Mount_Fuji_(44170096761).jpg",
+      "caption": "徒手攀爬的干砌火山玄武岩古道石阶"
+    },
+    {
+      "id": "w-goraikokan-hut",
+      "file": "w-goraikokan-hut.webp",
+      "bytes": 33688,
+      "title": "File:Taishikan, Yoshida Trail, Mount Fuji (44122061672).jpg",
+      "author": "Fabio Achilli from Milano, Italy",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taishikan,_Yoshida_Trail,_Mount_Fuji_(44122061672).jpg",
+      "caption": "海拔 3,450 米八合五勺山小屋——登顶前最后的温暖驿站"
+    },
+    {
+      "id": "w-akafuji-vista",
+      "file": "w-akafuji-vista.webp",
+      "bytes": 19092,
+      "title": "File:Beni Fuji (107999465).jpeg",
+      "author": "Kumiko Nakashima",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beni_Fuji_(107999465).jpeg",
+      "caption": "如浮世绘名画般被晨夕红光点燃的“赤富士”火山绝壁"
+    },
+    {
+      "id": "w-high-wind-post",
+      "file": "w-high-wind-post.webp",
+      "bytes": 33796,
+      "title": "File:Mt. Fuji dawn.jpg",
+      "author": "Flittergreeze",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mt._Fuji_dawn.jpg",
+      "caption": "独立成峰的高空强横风脊段与木桩护绳"
+    },
+    {
+      "id": "w-volcanic-lichen",
+      "file": "w-volcanic-lichen.webp",
+      "bytes": 80524,
+      "title": "File:Acantilado en la Laguna Azul (Argentina).jpg",
+      "author": "Osarsan",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acantilado_en_la_Laguna_Azul_(Argentina).jpg",
+      "caption": "顽强生长在三千五百米高寒玄武岩上的黄金地衣"
+    },
+    {
+      "id": "w-mukae-kusushi-torii",
+      "file": "w-mukae-kusushi-torii.webp",
+      "bytes": 64958,
+      "title": "File:Komainu welcoming climbers to the top of Mt. Fuji (6156033148).jpg",
+      "author": "Maarten Heerlien from Voorschoten, The Netherlands",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Komainu_welcoming_climbers_to_the_top_of_Mt._Fuji_(6156033148).jpg",
+      "caption": "吉田线冲顶尽头的久须志神社朱漆鸟居"
+    },
+    {
+      "id": "w-headlamp-dragon-story",
+      "file": "w-headlamp-dragon-story.webp",
+      "bytes": 37896,
+      "title": "File:Sunrise with Mount Fuji - March 2025.jpg",
+      "author": "Romain Guy",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_with_Mount_Fuji_-_March_2025.jpg",
+      "caption": "凌晨冲顶迎接日本第一缕曙光“御来光”的震撼云海破晓"
+    },
+    {
+      "id": "w-osawa-warning",
+      "file": "w-osawa-warning.webp",
+      "bytes": 111088,
+      "title": "File:Osawa Kuzure Collapse Valley in Mt．Fuji.jpg",
+      "author": "国土交通省",
+      "license": "Attribution",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osawa_Kuzure_Collapse_Valley_in_Mt%EF%BC%8EFuji.jpg",
+      "caption": "富士山震撼的地质大崩塌——西麓大泽崩（大沢崩れ）"
+    },
+    {
+      "id": "w-summit-post-office",
+      "file": "w-summit-post-office.webp",
+      "bytes": 50130,
+      "title": "File:富士山頂郵便局 (3763835928).jpg",
+      "author": "Sig.",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%AF%8C%E5%A3%AB%E5%B1%B1%E9%A0%82%E9%83%B5%E4%BE%BF%E5%B1%80_(3763835928).jpg",
+      "caption": "日本海拔最高的富士顶上邮便局（3,715m），可盖专属登顶风景邮戳"
+    },
+    {
+      "id": "w-daionaiin-crater-vista",
+      "file": "w-daionaiin-crater-vista.webp",
+      "bytes": 51406,
+      "title": "File:Summit crater of Mount Fuji - July 2010.jpg",
+      "author": "Shift",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Summit_crater_of_Mount_Fuji_-_July_2010.jpg",
+      "caption": "直径约 780 米、深达 240 米的富士山大内院火山口巨碗"
+    },
+    {
+      "id": "w-kengamine-monument",
+      "file": "w-kengamine-monument.webp",
+      "bytes": 27272,
+      "title": "File:Kengamine.jpg",
+      "author": "しんかわな",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kengamine.jpg",
+      "caption": "日本最高点——剑峰 3,776 米石碑与原气象测候所实景"
+    }
+  ]
+}

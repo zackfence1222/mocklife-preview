@@ -1,0 +1,43 @@
+步道环境录音
+
+rail-bridge.m4a  天鹅岛铁路桥上的模拟列车使用异地电气客车过河桥的轮轨录音。声音随本局车身的距离和镜头朝向改变，班距与车型外观为模拟。
+作者 klankbeeld，Freesound，train over river bridge 01 150811_0727.wav（2015）。
+来源 https://freesound.org/people/klankbeeld/sounds/320331/
+许可 CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+处理 公开预览转单声道 24 kHz，截取 13–23 秒近处行车声，1 秒交叉淡接并编码 AAC。
+
+surf.flac  海岸浪声
+录音为 Luftrum 的 oceanwavescrushing.wav。2008 年 2 月在丹麦 Røsnæs 的卡伦堡峡湾岸边录制，浪涌过碎石后回退。用于东阿纳卡帕的异地海岸环境音。
+作者发布页  https://freesound.org/people/Luftrum/sounds/48412/
+文件与授权  https://commons.wikimedia.org/wiki/File:Oceanwavescrushing.ogg
+采用版本  https://upload.wikimedia.org/wikipedia/commons/f/f1/Oceanwavescrushing.ogg
+许可  Creative Commons Attribution 3.0 Unported（CC BY 3.0） https://creativecommons.org/licenses/by/3.0/
+处理  将立体声 Vorbis 混合为单声道并重采样，截取源 54.800–76.000 秒，去除直流并调整增益。开头 1.200 秒交叉淡接源 74.800–76.000 秒与 54.800–56.000 秒，再接原声 56.000–74.800 秒。
+循环  文件 0.000–20.000 秒，共 480000 个采样帧，PCM 16-bit、24000 Hz、单声道。
+源文件 SHA-256  2a56648817264b6caa30426baa2245a03041b1febe9faa7b9235d7cc539aa9ca
+本站 WAV SHA-256  b4d29bde2384238f276af937ce0a6cada2ef5d8e5bdac3dbfdcc40f55741ba1f
+
+traffic.flac  城市道路车流
+录音为 Fredrik Johansson 的 Brokindsleden – The sounds of traffic（Sounds of Changes）。实录位置是瑞典林雪平 Brokindsleden 大路旁的小公园。本录音为第十大道观景台提供异地车流背景。作者记载原录音环境还可听见鸟鸣和飞机经过。
+作者与馆藏  https://www.soundsofchanges.eu/sound/brokindsleden-the-sounds-of-traffic/
+采用发行版与授权  https://commons.wikimedia.org/wiki/File:Brokindsleden_-_The_sounds_of_traffic.webm
+采用版本  https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bf/Brokindsleden_-_The_sounds_of_traffic.webm/Brokindsleden_-_The_sounds_of_traffic.webm.240p.vp9.webm
+许可  视频发行版的 Creative Commons Attribution 3.0 Unported（CC BY 3.0） https://creativecommons.org/licenses/by/3.0/
+处理  从该版本提取立体声 Opus 音轨，混合为单声道并重采样。截取音轨 47.800–66.700 秒，去除直流并调整增益。开头 0.900 秒交叉淡接源 65.800–66.700 秒与 47.800–48.700 秒，再接原声 48.700–65.800 秒。
+循环  文件 0.000–18.000 秒，共 432000 个采样帧，PCM 16-bit、24000 Hz、单声道。
+源文件 SHA-256  2f096652d530c24f4e883579fd56f25d93d576f56285ef3c2f21a9b4e033fdf0
+本站 WAV SHA-256  a862d871ddfd0bcd55711bdfa27bb7a8d3a7c25c0031c82f34eb35b1f02cb7c4
+
+十条步道新增环境声
+creek.m4a — NPS / Natural Sounds and Night Skies Division, Stream (Muir Woods, California). 此处确在缪尔红杉林实录，不指称具体树或桥。官方音源属于公共领域。
+来源：https://www.nps.gov/subjects/sound/sounds-stream.htm　授权说明：https://www.nps.gov/subjects/sound/gallery.htm
+文件：https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-StreamMUWO.mp3
+处理：单声道、22.05 kHz；取 4.35 秒交叠水声，转 AAC 便于手机解码。
+
+falls.m4a — Benzband, Water fall (2011)，异地瀑布录音，用作下优胜美地瀑布的声音近似；并非优胜美地现场采音。
+https://commons.wikimedia.org/wiki/File:Water_fall.ogg　录音与此改编均为 CC BY-SA 3.0：https://creativecommons.org/licenses/by-sa/3.0/
+文件：https://upload.wikimedia.org/wikipedia/commons/5/5d/Water_fall.ogg
+处理：原始瀑布声缩混单声道，截取 4–18 秒，0.8 秒交叠循环，转为 AAC；经过林径接近瀑布时在场景中连续改变音量与高频。
+巴黎桥廊与克里西海岸分别使用本清单中已注明出处的异地车流、海浪；沙脊、木栈道、山地与峡湾的户外风声均为环境模拟。脚步按身体动作和地表材质触发。
+
+Western Gull (Larus occidentalis) — U.S. National Park Service, Sound Gallery, Golden Gate National Recreation Area, California. The clip plays as a simulated East Anacapa bird; it was recorded at Golden Gate. Public domain per https://www.nps.gov/subjects/sound/gallery.htm ; recording: https://www.nps.gov/subjects/sound/sounds-western-gull.htm . The original mono recording is preserved; playback selects short passages with fades, distance and direction.

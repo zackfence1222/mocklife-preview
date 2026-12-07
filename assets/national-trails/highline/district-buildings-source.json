@@ -1,0 +1,72 @@
+{
+  "source": "https://services2.arcgis.com/IsDCghZ73NgoYoz5/ArcGIS/rest/services/NYC_Building_Footprint/FeatureServer/0",
+  "metadata": "https://github.com/CityOfNewYork/nyc-geo-metadata/blob/main/Metadata/Metadata_BuildingFootprints.md",
+  "data": "NYC planimetric footprints, published roof height in feet converted to metres. WGS84 positions transformed in the same East/South local geographic frame as the trail. Individual far parcels use a progressively higher size cutoff, never synthetic towers.",
+  "encoding": "NYD1 little endian u32 count; u32 BIN, u16 half-metres roof height, u16 construction year, u16 ring count; u16 vertex count then i16 east/south metres per ring. Outer/inner rings preserved after geometric simplification.",
+  "count": 7056,
+  "maximumRadiusMetres": 4800,
+  "selectionAreasMetresAndMinimumFeet": [
+    [
+      -1550,
+      -1550,
+      1550,
+      1550,
+      7
+    ],
+    [
+      -4900,
+      -4900,
+      0,
+      0,
+      70
+    ],
+    [
+      0,
+      -4900,
+      4900,
+      0,
+      70
+    ],
+    [
+      -4900,
+      0,
+      0,
+      4900,
+      70
+    ],
+    [
+      0,
+      0,
+      4900,
+      4900,
+      70
+    ]
+  ],
+  "downloadedFileSHA256": {
+    "0-0.geojson": "b63959a1dd2be9c4459a0a8b1be7b3c127cd6927ec29df7c68b8ad87fc8b6bde",
+    "0-2000.geojson": "4ecc391bd3a3f2a88125ceb83420172101be99cf8f04e1e56e69bb128aae3f12",
+    "0-4000.geojson": "1ae9a269b8289a0ffb118283eac575d62381f7329047115a2f1544e9f1a275c6",
+    "0-6000.geojson": "cfeebb1fc79e8b109f8c3138d108b471b0d73a6aaaead27cbbee54361afee04d",
+    "1-0.geojson": "6c7ba30923e38d39bc6f410a423f20714c4cb45fa9e8d553f01454b58fb15720",
+    "2-0.geojson": "63bc31f904f6bb42b8cb00b9461e9286ec31d0cc8ab9d5f8e9752837d8267403",
+    "2-2000.geojson": "aea65f1f4f29f917b15e653113db4dd33f45441da68734e20685a875975c0de9",
+    "2-4000.geojson": "a79b1d4406e71b41e7b7803814814b7c81c49200a3b82248eb15f6275501d5e2",
+    "3-0.geojson": "2235f72256fbc18e3962786041c48157285e0f4ba2b366a69e883ebf6d4804fd",
+    "4-0.geojson": "5552c934788b204a4e03bef3135bd61334fb2078761b0acf14432dc124a1bc80",
+    "4-2000.geojson": "511e87a5d7d9dec9bce95a09ee51f3e7a6ae0eafdb49b49d1f5ffb1502aa0eea"
+  },
+  "outputSHA256": "892e779af85d833f036683e2a10dd363cf858413e87f1328bef3d5790aaded35",
+  "bytes": 181302,
+  "nearRoof": {
+    "file": "roof-photo.jpg",
+    "sourceRecord": "sources.json#routeImage",
+    "sourceType": "USGS / USDA NAIP original route-junction orthophoto resampled to 0.301 m per pixel. No new ground measurement.",
+    "originalSHA256": "531fe4bb15ba82da56a591144252fe190d070c1e71071f79b48a7f1ad5503d8e",
+    "extentLonLat": [
+      -74.00837799895,
+      40.74259504664,
+      -74.00472200105,
+      40.74536495336
+    ]
+  }
+}

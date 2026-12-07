@@ -1,0 +1,22 @@
+MockLife Everest production audio V3
+
+Metal ladder footsteps: Eelke, “fboots on aluminum ladder 01”.
+Original: https://freesound.org/people/Eelke/sounds/462598/
+License: Creative Commons Attribution 3.0
+https://creativecommons.org/licenses/by/3.0/
+Excerpts/mastering: congusbongus, “Footsteps on different surfaces”
+https://opengameart.org/content/footsteps-on-different-surfaces
+Game changes: silence trimming, level balancing and gentle EQ.
+
+Snow: Iwan “qubodup” Gabovitch, “4 dry snow steps”, CC0.
+https://opengameart.org/content/4-dry-snow-steps
+
+Rope/handling: ValentinPetiteau, Freesound 624488, CC0.
+https://freesound.org/people/ValentinPetiteau/sounds/624488/
+
+Wind: dwightsabeast, “windy mountain plains”, Freesound 321412, CC0.
+https://freesound.org/people/dwightsabeast/sounds/321412/
+Recorded in Utah, not Everest.
+
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+Detailed crop, processing and proxy notes: SOURCES.md in this folder.

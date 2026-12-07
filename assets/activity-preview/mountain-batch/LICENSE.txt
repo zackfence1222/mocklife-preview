@@ -1,0 +1,45 @@
+MockLife mountain preview asset batch — checked 2026-11-04
+
+mont-blanc-360.jpg and mont-blanc-360-2048.jpg
+“Mont Blanc Spherical Panorama.jpg” — Lino Schmid (Capricorn4049).
+CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Source: https://commons.wikimedia.org/w/index.php?title=File:Mont_Blanc_Spherical_Panorama.jpg&oldid=1131224767
+Author attribution instructions: https://commons.wikimedia.org/wiki/User:Capricorn4049
+Changes: proportional resize and JPEG quality 84 (4K) / 82 (2K) with macOS sips.
+Original 125-frame spherical stitching remains; no new scenery, crop or padding.
+These derivatives are distributed under CC BY-SA 4.0.
+
+fuji-crater.jpg
+“Mount Fuji crater.jpg” — Sitao Xiang (Stormraiser).
+CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Source: https://commons.wikimedia.org/w/index.php?title=File:Mount_Fuji_crater.jpg&oldid=1251925627
+Changes: proportional resize to 2000px maximum dimension; JPEG quality 84.
+The original is a two-frame stitched wide photograph, not a spherical panorama.
+This derivative is distributed under CC BY-SA 4.0.
+
+mckinnon-pass-track.jpg
+“Milford Track Mackinnon Pass Track 1.jpg” — AlasdairW.
+CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Source: https://commons.wikimedia.org/w/index.php?title=File:Milford_Track_Mackinnon_Pass_Track_1.jpg&oldid=1212998056
+Changes: proportional resize to 1800px maximum dimension; JPEG quality 84.
+This derivative is distributed under CC BY-SA 3.0.
+
+lauberhorn-kleine-scheidegg.jpg
+“The view over the kleine scheidegg.jpg” — David Haberthür.
+CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+Source: https://commons.wikimedia.org/w/index.php?title=File:The_view_over_the_kleine_scheidegg.jpg&oldid=1192789793
+Changes: JPEG re-encoding at original 1632×1224 pixels, quality 84.
+
+fuji-dem/*.png, in the separately indexed research archive
+出典：国土地理院 地理院タイル（標高タイル）
+https://maps.gsi.go.jp/development/ichiran.html
+Use terms: https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html
+GSI Contents Use Terms / Public Data License 1.0; tile list category 2.
+PNG bytes are unchanged. Archive manifest and decoded statistics were prepared
+by MockLife. No GSI endorsement, new survey, vertical accuracy, route, present
+snow surface or runtime terrain registration is claimed. See fuji-dem/manifest.json.
+
+The Commons metadata/descriptions retain their original authorship and terms;
+structured file metadata is available under CC0, textual descriptions under
+Commons' stated CC BY-SA terms. Reference facts link to their primary providers;
+official website photographs/maps are not copied under the fact records.

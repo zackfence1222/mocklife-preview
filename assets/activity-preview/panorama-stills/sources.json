@@ -1,0 +1,29 @@
+{
+  "method": "Rectilinear 1024 x 1024 crop of the named panorama; no inferred geometry.",
+  "stills": {
+    "mont-blanc-gouter": {
+      "path": "./assets/activity-preview/panorama-stills/mont-blanc-gouter.webp",
+      "sha256": "94fe6689550a8cc8e7bb73e0600d8a4657b1f0032054ae91268f194915143f2d",
+      "sourcePath": "./assets/activity-preview/mountain-batch/mont-blanc-360.jpg",
+      "sourceSHA256": "4bf622952ef997a2c67aca7e447f453ec9f8e74de863f4fbb71d1020f544618a",
+      "author": "Lino Schmid (Capricorn4049)",
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?title=File:Mont_Blanc_Spherical_Panorama.jpg&oldid=1131224767",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "yaw": 0,
+      "fieldOfView": 90
+    },
+    "paris": {
+      "path": "./assets/activity-preview/panorama-stills/paris.webp",
+      "sha256": "e2c789bd6a2425a86412271a6d4f665f8997eb002aa6594e903aa3b327b8f585",
+      "sourcePath": "./assets/activity-preview/bir-hakeim-360.jpg",
+      "sourceSHA256": "0e5d1e353d2ee62b762306d5a40d7bff55a8e295b527555628b4dad47e850b56",
+      "author": "Alexandre Duret-Lutz",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pont_de_Bir-Hakeim_December_2006.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "yaw": 90,
+      "fieldOfView": 90
+    }
+  }
+}

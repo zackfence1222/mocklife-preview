@@ -1,0 +1,177 @@
+{
+  "upstream": "https://github.com/lijinchen-0116/MockLife/pull/7",
+  "commit": "02a4e269f6af53daa3d474a59ac55c68a621d317",
+  "subtree": "Map3D/mysim-snow-trek/dist",
+  "runtimePackaging": {
+    "fullReferenceInSource": "sources/pr7-reference/climber-web.glb",
+    "packedAvatar": "assets/climber-web.glb",
+    "packedAvatarSha256": "bff5061745cce40eb88f36080de9b5432ebff04b80a5dd9369f3445c12e9b9e4",
+    "sharedGeometry": "../../map3d/assets/climber-web.glb (relative to packed avatar)",
+    "materialReferenceInSource": "sources/pr7-reference/climber-orm.png",
+    "materialOnScreen": "map3d/photo-patch/climber-orm.png under the site assets directory",
+    "rebuild": "python3 tools/package-pr7-avatar.py",
+    "note": "The upstream list below records the source archive. The snow trial keeps its original 2048px JPEG normal. The colour and roughness maps are bound by climber-finish.js before first render. All original geometry, skin and animation accessor bytes are verified against the shared mesh."
+  },
+  "adaptations": [
+    "three imports changed to local module URLs",
+    "asset fetches made relative to modules",
+    "legacy motion query disabled in integrated journey"
+  ],
+  "files": [
+    {
+      "path": "BVH-LICENSE.txt",
+      "bytes": 1072,
+      "sha256": "b106ef6198a9862ed2b5b873e944ecf3583c631a84a7462d400ecc1910ce7fee"
+    },
+    {
+      "path": "THREE-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    {
+      "path": "assets/CHARACTER-PROVENANCE.md",
+      "bytes": 4923,
+      "sha256": "fbe3bcbee32a0ecc544ff4294f5461b01ed2501cdb45133fd3f874ab8da80674"
+    },
+    {
+      "path": "assets/EQUIPMENT-PROVENANCE.md",
+      "bytes": 1717,
+      "sha256": "8d71375b4e7f1fd6c3c6d1994a7372b9f634f5019148cd1c5df16b088b391da0"
+    },
+    {
+      "path": "assets/GAME-MOTION-SOURCES.md",
+      "bytes": 3050,
+      "sha256": "0d54c762c06bfed0a9a5cd8fa930bfcf046b9385478ce8ff49e11037bf550e13"
+    },
+    {
+      "path": "assets/MOTION-CC0.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    {
+      "path": "assets/climber-web.glb",
+      "bytes": 10133312,
+      "sha256": "937f34cb6cb78ddd5d7e72762ceac12d533245736947086be73d8b820e45c8bc"
+    },
+    {
+      "path": "assets/cmu-walk-arms.json",
+      "bytes": 280605,
+      "sha256": "4b1c7fed37c886ace583a9f3a15adae8896eeeb1555e7d4570d8d2daef746bc7"
+    },
+    {
+      "path": "assets/cmu-walk.json",
+      "bytes": 279833,
+      "sha256": "e391d24f811ee1293ad2f0715faa9def59b42011448ef7993fd494251509bf98"
+    },
+    {
+      "path": "assets/retargeted-motion.json",
+      "bytes": 432705,
+      "sha256": "7191e1877812a8e708c87481a1dbc2aa58aad5dd313fb2aec3d549aaddf5457e"
+    },
+    {
+      "path": "photo-patch/climber-equipment.js",
+      "bytes": 11811,
+      "sha256": "8f4269bb140ff7a2e5082199362fe40a57f57545824404214573a4836591e158"
+    },
+    {
+      "path": "photo-patch/climber-finish.js",
+      "bytes": 5552,
+      "sha256": "61509f96eaa746bcfbe6ded171776ad70ddd4ddb7510aeb78dfaebdccc487db0"
+    },
+    {
+      "path": "photo-patch/climber-orm.png",
+      "bytes": 2051845,
+      "sha256": "219af5e858bbb2109b2ffd7d2a1eec8777ec9517b44d78cb4ffa9092ffe6c2a0"
+    },
+    {
+      "path": "photo-patch/climber-refined.webp",
+      "bytes": 528400,
+      "sha256": "fd1e882bc37ea60a2180371d5f06c71bb77003865984cb0312fe51503d3e1653"
+    },
+    {
+      "path": "photo-patch/game-locomotion.js",
+      "bytes": 13576,
+      "sha256": "b0457b715c131ff9c774bd76238a6ea4d4f7b56e232cc8c2156ae0c3bd5d4f25"
+    },
+    {
+      "path": "photo-patch/photo-lighting.js",
+      "bytes": 3224,
+      "sha256": "28f758c9205ebb359b4871358bff10ce3173f6b925c569e793a4184cde10e0de"
+    },
+    {
+      "path": "photo-patch/points-clean.f32",
+      "bytes": 5529600,
+      "sha256": "f41a81cf2c41de3a6e5c44e0beb35c4f8446a4b957ff839a2af49443a72def99"
+    },
+    {
+      "path": "photo-patch/provenance.json",
+      "bytes": 8395,
+      "sha256": "e0c350160261e8065972d8edce44578261c09c25237c87556213a4e104a5a753"
+    },
+    {
+      "path": "photo-patch/scene.json",
+      "bytes": 3162,
+      "sha256": "c4f712df7acfcc9c57ab98fc0beb3aa0f36e5ed61d999c8ae2bf8c53b111079e"
+    },
+    {
+      "path": "photo-patch/snow-footprints.js",
+      "bytes": 5340,
+      "sha256": "d6a23d816c60b4329767ab106fc9ca681d726defbe614d3325fa3d29e75018ec"
+    },
+    {
+      "path": "photo-patch/texture-clean.webp",
+      "bytes": 5289732,
+      "sha256": "de9e662dfc7d9c22296f9766bf24f89526c5fa104c55fd71657123ef6b135541"
+    },
+    {
+      "path": "photo-patch/trail-flag.js",
+      "bytes": 4299,
+      "sha256": "25f3b0953c3e5c6f471b567ff8a135d5d7e6697c8d642d2515464927b3781b3c"
+    },
+    {
+      "path": "photo-patch/trail-route.json",
+      "bytes": 8258,
+      "sha256": "178188bb776bb7fa81451b7c6bb5075b2152424065401f9d724aa81dc3974160"
+    },
+    {
+      "path": "photo-patch/trekking-arm-rig.js",
+      "bytes": 2971,
+      "sha256": "849c2f32e5c02bcc93082840619b2df8d83fd5145ad89b5eca4458e31d760372"
+    },
+    {
+      "path": "photo-patch/walk-lighting.js",
+      "bytes": 1413,
+      "sha256": "5906d8b3a85f94c916acf5cdf30af6c6aeb1044b2480b022bd420526632586d1"
+    },
+    {
+      "path": "photo-patch/wind-snow.js",
+      "bytes": 6791,
+      "sha256": "f5615b0a605e4f23582b2d5bfb4c5f791946748093a4834983b2d2d0aa2ed880"
+    },
+    {
+      "path": "vendor/loaders/GLTFLoader.js",
+      "bytes": 114752,
+      "sha256": "51e2849554dd3d9f27cfc8a87ab22a1a1a3917b128936db6b8bd584d19746857"
+    },
+    {
+      "path": "vendor/mesh-bvh.js",
+      "bytes": 200141,
+      "sha256": "fc20d9e18c13440d69c8d4646cab25906baf75dc2c26d434fd12b2a9f183a3dc"
+    },
+    {
+      "path": "vendor/three.core.js",
+      "bytes": 1403455,
+      "sha256": "eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20"
+    },
+    {
+      "path": "vendor/three.module.js",
+      "bytes": 603113,
+      "sha256": "c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a"
+    },
+    {
+      "path": "vendor/utils/BufferGeometryUtils.js",
+      "bytes": 35552,
+      "sha256": "7ce3f7739d1e459c3a093c89ef9833313a5bb3ef32cff195ef2cfa29a9ce66a9"
+    }
+  ]
+}

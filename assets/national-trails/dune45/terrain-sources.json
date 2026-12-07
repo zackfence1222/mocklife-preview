@@ -1,0 +1,189 @@
+{
+  "id": "dune45",
+  "retrievedUTC": "2026-11-12",
+  "scope": "沿北侧脊线，从离停车区约180米的下段走到地图标记的高点。",
+  "placeReference": "https://www.sossusvlei.org/attractions/dune-45/",
+  "route": {
+    "provider": "© OpenStreetMap contributors · OpenFreeMap / OpenMapTiles",
+    "url": "https://www.openstreetmap.org/copyright",
+    "license": "Open Database License 1.0",
+    "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "tilesets": [
+      {
+        "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/8895/9353.pbf",
+        "sha256": "6209b316ea99e6cb5440f60164af108f108f87911564e069032a60754f585b86"
+      },
+      {
+        "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/8895/9354.pbf",
+        "sha256": "1020b249ed22a19998696eff7956a01d66d0cb786a066006e9e1467032a58e20"
+      },
+      {
+        "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/8896/9353.pbf",
+        "sha256": "592005ab1a838e183f27c0cfd7a753d3e3a20542de415ffecd3441b003bc4591"
+      },
+      {
+        "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/8896/9354.pbf",
+        "sha256": "0f42ee024ffbbf3596f7977ec7540466cc2f303e1bd6729b81e42399023bbaab"
+      }
+    ],
+    "method": "Selected a contiguous footpath from the fixed 2026-11-01 OpenFreeMap transportation vector tiles at zoom 14. Coordinates come from mapped path vertices. Section boundaries are projected onto those lines. This is a cartographic derivative, not a ground GPS survey.",
+    "registeredLonLat": [
+      [
+        15.47113231,
+        -24.72516874
+      ],
+      [
+        15.47114548,
+        -24.72549898
+      ],
+      [
+        15.47114789,
+        -24.72555927
+      ],
+      [
+        15.47123909,
+        -24.72588574
+      ],
+      [
+        15.47140002,
+        -24.72639249
+      ],
+      [
+        15.47180325,
+        -24.727178
+      ],
+      [
+        15.47207057,
+        -24.72748394
+      ],
+      [
+        15.47232807,
+        -24.72786887
+      ],
+      [
+        15.47233098,
+        -24.72795867
+      ],
+      [
+        15.47233343,
+        -24.72803454
+      ],
+      [
+        15.47223687,
+        -24.72858513
+      ],
+      [
+        15.47204912,
+        -24.72902853
+      ],
+      [
+        15.47190428,
+        -24.7295109
+      ],
+      [
+        15.47192037,
+        -24.72951577
+      ]
+    ],
+    "outputSha256": "ef5a6ed5a4570db81c5eb947b0e08de67cbe07f11f2840aef085c3ca8625fd6a"
+  },
+  "axes": "WGS84, local spherical equirectangular east/up/south metres, horizontal station from the first point, 1:1 vertical and horizontal scale.",
+  "heightModel": "Bilinear sampling of the local geographic height grid; the walking renderer uses its actual support triangle.",
+  "rasters": {
+    "local": {
+      "provider": "Copernicus DEM GLO-30 · 1 arc-second global digital surface model",
+      "sourceWindows": [
+        {
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S25_00_E015_00_DEM/Copernicus_DSM_COG_10_S25_00_E015_00_DEM.tif",
+          "sampleWindowSha256": "b611f2aa48f65ac05e53260786d1e4f11a882cbf1e9e0e8cdb1b9e07855a7a4c"
+        }
+      ],
+      "credit": "Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. 依法或根据授权负责哥白尼计划的组织，对 Copernicus WorldDEM-30 的任何使用均不承担责任。",
+      "licenseUrl": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "documentation": "https://registry.opendata.aws/copernicus-dem/",
+      "datum": "EGM2008 orthometric height, metres",
+      "processing": "Bilinear reprojection; 0 m sea surface for coastal cells outside product coverage. The native DSM includes some vegetation and built forms.",
+      "outsideCoverageCells": 0,
+      "outputSha256": "b611f2aa48f65ac05e53260786d1e4f11a882cbf1e9e0e8cdb1b9e07855a7a4c"
+    },
+    "photo": {
+      "provider": "ESA WorldCover 2021 Sentinel-2 annual median L2A RGB composite, 10 m nominal",
+      "sourceWindows": [
+        {
+          "url": "https://esa-worldcover-s2.s3.eu-central-1.amazonaws.com/rgbnir/2021/S25/ESA_WorldCover_10m_2021_v200_S25E015_S2RGBNIR.tif",
+          "sampleWindowSha256": "1914acf24adb8ea7c22cf1ff2c1b04dce198834f2f2ff8b7c5d685f0c085af04"
+        }
+      ],
+      "credit": "ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "documentation": "https://esa-worldcover.org/en/data-access",
+      "classification": "registered satellite colour composite",
+      "processing": "Bands B04/B03/B02 (file bands 1/2/3), bilinear reprojection, reflectance ×1.85, display power 0.72. No-data pixels use a uniform blue-grey background outside the terrestrial image footprint.",
+      "outsideCoverageCells": 0,
+      "outputSha256": "aedd2f5904a21667c5a8e37db989df32e72f30c053e2e9ae5913f27820ed8939"
+    },
+    "region": {
+      "provider": "Copernicus DEM GLO-30 · 1 arc-second global digital surface model",
+      "sourceWindows": [
+        {
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S25_00_E015_00_DEM/Copernicus_DSM_COG_10_S25_00_E015_00_DEM.tif",
+          "sampleWindowSha256": "a0400d231c51df705c4d9e9485484773fe43237777611b51336421770c331e39"
+        }
+      ],
+      "credit": "Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. 依法或根据授权负责哥白尼计划的组织，对 Copernicus WorldDEM-30 的任何使用均不承担责任。",
+      "licenseUrl": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "documentation": "https://registry.opendata.aws/copernicus-dem/",
+      "datum": "EGM2008 orthometric height, metres",
+      "processing": "Bilinear reprojection; 0 m sea surface for coastal cells outside product coverage. The native DSM includes some vegetation and built forms.",
+      "outsideCoverageCells": 0,
+      "outputSha256": "a0400d231c51df705c4d9e9485484773fe43237777611b51336421770c331e39"
+    },
+    "regionphoto": {
+      "provider": "ESA WorldCover 2021 Sentinel-2 annual median L2A RGB composite, 10 m nominal",
+      "sourceWindows": [
+        {
+          "url": "https://esa-worldcover-s2.s3.eu-central-1.amazonaws.com/rgbnir/2021/S25/ESA_WorldCover_10m_2021_v200_S25E015_S2RGBNIR.tif",
+          "sampleWindowSha256": "52de5f94c5d8e2248898a45d4f00f908e78ab3a0c7091f9412d30a3f080c02cf"
+        }
+      ],
+      "credit": "ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "documentation": "https://esa-worldcover.org/en/data-access",
+      "classification": "registered satellite colour composite",
+      "processing": "Bands B04/B03/B02 (file bands 1/2/3), bilinear reprojection, reflectance ×1.85, display power 0.72. No-data pixels use a uniform blue-grey background outside the terrestrial image footprint.",
+      "outsideCoverageCells": 0,
+      "outputSha256": "ba4a6f52759ba0f1d1c745b5bda44af7de5ed900a715ef172dabb813b0bac536"
+    },
+    "neighborhood": {
+      "provider": "ESA WorldCover 2021 Sentinel-2 annual median L2A RGB composite, 10 m nominal",
+      "sourceWindows": [
+        {
+          "url": "https://esa-worldcover-s2.s3.eu-central-1.amazonaws.com/rgbnir/2021/S25/ESA_WorldCover_10m_2021_v200_S25E015_S2RGBNIR.tif",
+          "sampleWindowSha256": "d8fe5ae93a32f5b6dd8ebc90fbf2ce448c69fcdf975cc064841a56ef146d5568"
+        }
+      ],
+      "credit": "ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "documentation": "https://esa-worldcover.org/en/data-access",
+      "classification": "registered satellite colour composite",
+      "processing": "Bands B04/B03/B02 (file bands 1/2/3), bilinear reprojection, reflectance ×1.85, display power 0.72. No-data pixels use a uniform blue-grey background outside the terrestrial image footprint.",
+      "outsideCoverageCells": 0,
+      "outputSha256": "d1b887e948dafb15bdbce33e1e8a8ece0ec716cb6156ff8cc38a35f41b36b1e9"
+    }
+  },
+  "routeMap": {
+    "file": "route-map.webp",
+    "extentLonLat": [
+      15.468499187165683,
+      -24.73027943718461,
+      15.474966552834317,
+      -24.724405072922867
+    ],
+    "alignment": "North up. Complete walking section centred in a square, with 148 of 200 map units occupied by the longer axis."
+  },
+  "water": "Only land elevation and level water surface are represented; no underwater bathymetry.",
+  "limitations": "Map centreline and public elevation rasters resolve different scales. Site details and deck profiles are modelled separately from the geospatial inputs."
+}

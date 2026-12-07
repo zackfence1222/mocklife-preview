@@ -1,0 +1,166 @@
+{
+  "route": "Digitized centre path on the registered public USGS NAIP aerial image, cross-checked against Friends of the High Line floorplan. Not a surveyed pedestrian track.",
+  "districtFootprintsProvenance": "district-buildings-source.json",
+  "urbanAerialProvenance": "urban-aerial-source.json",
+  "routeImage": {
+    "service": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-74.00837799895%2C40.74259504664%2C-74.00472200105%2C40.74536495336&bboxSR=4326&imageSR=4326&size=1024%2C1024&adjustAspectRatio=false&pixelType=U8&format=jpg&interpolation=RSP_BilinearInterpolation&f=json&bandIds=0%2C1%2C2",
+    "extentLonLat": [
+      -74.00837799895,
+      40.74259504664,
+      -74.00472200105,
+      40.74536495336
+    ],
+    "width": 1024,
+    "height": 1024,
+    "file": "roof-photo.jpg",
+    "sha256": "531fe4bb15ba82da56a591144252fe190d070c1e71071f79b48a7f1ad5503d8e",
+    "bytes": 120928,
+    "retrievedUTC": "2026-11-12T06:07:08.084326+00:00"
+  },
+  "routePixels": [
+    [
+      407,
+      712
+    ],
+    [
+      408,
+      694
+    ],
+    [
+      405,
+      674
+    ],
+    [
+      401,
+      654
+    ],
+    [
+      398,
+      633
+    ],
+    [
+      397,
+      612
+    ],
+    [
+      397,
+      590
+    ],
+    [
+      398,
+      577
+    ],
+    [
+      400,
+      568
+    ],
+    [
+      402,
+      557
+    ],
+    [
+      406,
+      548
+    ],
+    [
+      410,
+      540
+    ],
+    [
+      416,
+      533
+    ],
+    [
+      421,
+      527
+    ],
+    [
+      427,
+      519
+    ],
+    [
+      432,
+      509
+    ],
+    [
+      435,
+      502
+    ]
+  ],
+  "plan": "https://files.thehighline.org.s3.amazonaws.com/pdf/High_Line_Venue_Rentals_Deck.pdf#page=68",
+  "ground": {
+    "service": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+    "request": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-74.01292857455%2C40.73910373800%2C-73.99987142545%2C40.74899626200&bboxSR=4326&imageSR=4326&size=129%2C129&adjustAspectRatio=false&pixelType=F32&format=bsq&interpolation=RSP_BilinearInterpolation&f=json&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D",
+    "extentLonLat": [
+      -74.01292857455,
+      40.739103738,
+      -73.99987142545,
+      40.748996262
+    ],
+    "width": 129,
+    "height": 129,
+    "dataRequest": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-74.01292857455%2C40.73910373800%2C-73.99987142545%2C40.74899626200&bboxSR=4326&imageSR=4326&size=129%2C129&adjustAspectRatio=false&pixelType=F32&format=bsq&interpolation=RSP_BilinearInterpolation&f=image&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D",
+    "encoding": "one band little-endian float32, then optional MSB-first contiguous validity bits",
+    "file": "local.bsq",
+    "sha256": "64846fce34492696c4000bd0f079608fae6344a24f40b4f004c8f37e2d072657",
+    "bytes": 68645,
+    "retrievedUTC": "2026-11-12T06:03:41.238021+00:00"
+  },
+  "region": {
+    "service": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+    "request": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-74.20088030063%2C40.59670535161%2C-73.81191969937%2C40.89139464839&bboxSR=4326&imageSR=4326&size=129%2C129&adjustAspectRatio=false&pixelType=F32&format=bsq&interpolation=RSP_BilinearInterpolation&f=json&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D",
+    "extentLonLat": [
+      -74.20088030063,
+      40.59670535161,
+      -73.81191969937,
+      40.89139464839
+    ],
+    "width": 129,
+    "height": 129,
+    "dataRequest": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-74.20088030063%2C40.59670535161%2C-73.81191969937%2C40.89139464839&bboxSR=4326&imageSR=4326&size=129%2C129&adjustAspectRatio=false&pixelType=F32&format=bsq&interpolation=RSP_BilinearInterpolation&f=image&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D",
+    "encoding": "one band little-endian float32, then optional MSB-first contiguous validity bits",
+    "file": "region.bsq",
+    "sha256": "4fa40d64f79a55c58ffb754feeeca714e4c240dd6a07b05db3da65c512ea3f9c",
+    "bytes": 68645,
+    "retrievedUTC": "2026-11-12T06:03:38.207544+00:00"
+  },
+  "localPhoto": {
+    "service": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-74.01292857455%2C40.73910373800%2C-73.99987142545%2C40.74899626200&bboxSR=4326&imageSR=4326&size=768%2C768&adjustAspectRatio=false&pixelType=U8&format=jpg&interpolation=RSP_BilinearInterpolation&f=json&bandIds=0%2C1%2C2",
+    "extentLonLat": [
+      -74.01292857455,
+      40.739103738,
+      -73.99987142545,
+      40.748996262
+    ],
+    "width": 768,
+    "height": 768,
+    "file": "photo.jpg",
+    "sha256": "a1cc39867f8c1c92cecb23e46e0c832bc47baa9e2838891d07562efa7259600f",
+    "bytes": 133203,
+    "retrievedUTC": "2026-11-12T06:03:49.677609+00:00"
+  },
+  "regionPhoto": {
+    "service": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-74.20088030063%2C40.59670535161%2C-73.81191969937%2C40.89139464839&bboxSR=4326&imageSR=4326&size=768%2C768&adjustAspectRatio=false&pixelType=U8&format=jpg&interpolation=RSP_BilinearInterpolation&f=json&bandIds=0%2C1%2C2",
+    "extentLonLat": [
+      -74.20088030063,
+      40.59670535161,
+      -73.81191969937,
+      40.89139464839
+    ],
+    "width": 768,
+    "height": 768,
+    "file": "regionphoto.jpg",
+    "sha256": "bcb5feed1b49921c142407207d3fc54a909efefc820d891abe3134ba6d207293",
+    "bytes": 128365,
+    "retrievedUTC": "2026-11-12T06:03:31.800463+00:00"
+  },
+  "buildings": "https://services2.arcgis.com/IsDCghZ73NgoYoz5/ArcGIS/rest/services/NYC_Building_Footprint/FeatureServer/0",
+  "buildingsMetadata": "https://github.com/CityOfNewYork/nyc-geo-metadata/blob/main/Metadata/Metadata_BuildingFootprints.md",
+  "buildingsSourceSha256": "247538c2d32934cce4c7a0c5ad14b0469a7c77effef840b4865319a7065f6c03",
+  "buildingCount": 553,
+  "publicGeographicData": "USGS 3DEP/NAIP and City of New York planimetric building data. Roof height feet converted to metres. Snapshot, not a contemporary streetscape survey.",
+  "reconstruction": "Deck top estimated 8.7m above sampled street, ~2m seating drop. Street furnishings, facade materials/windows, planting, passing vehicles are simulation. Lower road is scenery."
+}

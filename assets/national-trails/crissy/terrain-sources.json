@@ -1,0 +1,168 @@
+{
+  "id": "crissy",
+  "retrievedUTC": "2026-11-12",
+  "scope": "从西侧海湾步道走到鱼雷码头根部，未上码头。",
+  "placeReference": "https://www.nps.gov/thingstodo/crissy-field-restored-wetlands.htm",
+  "route": {
+    "provider": "U.S. National Park Service · National Trails public GIS",
+    "url": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/FeatureServer/0/query?objectIds=17331%2C15952%2C19593%2C18191&outFields=FEATUREID%2CTRLNAME%2CUNITCODE&outSR=4326&returnGeometry=true&f=pjson",
+    "objectIDs": [
+      17331,
+      15952,
+      19593,
+      18191
+    ],
+    "featureIDs": [
+      "{6019DD9C-6A26-474A-953E-5DDBC80459E0}",
+      "{6DC798C4-2845-4C55-9AEA-7CFFB7585E29}",
+      "{2D6351CD-FB14-433C-BA73-604B27592FF4}",
+      "{1F8A06DB-9A81-4D70-9593-75C10783B0DF}"
+    ],
+    "originalGeometrySha256": [
+      "522f3c5505e9c53f46c3c981df7687ee69aa7ebde19cb6bbf711097d32a4bd22",
+      "a53db08b070ed502aeb5b93405377025e60f3c9e786cc616e796b7866c3bbade",
+      "b3e0ca8216ab797dcbdb93520389bf68933738655568cf83c2d4a129aec6772b",
+      "5fc58a0000869550b92ba973213a2cdcfb092d4b06e19ad265213d2c4dd962dd"
+    ],
+    "method": "Connected NPS mapped lines joined in source order or reversed and clipped at the described section ends. NPS trail GIS positions are planning-scale, not a field survey of the walking surface.",
+    "registeredLonLat": [
+      [
+        -122.46743191,
+        37.8053616
+      ],
+      [
+        -122.46811281,
+        37.80580539
+      ],
+      [
+        -122.46841485,
+        37.80604002
+      ],
+      [
+        -122.46864952,
+        37.80625306
+      ],
+      [
+        -122.46875189,
+        37.80639515
+      ],
+      [
+        -122.46898763,
+        37.80688821
+      ],
+      [
+        -122.46900646,
+        37.80691835
+      ],
+      [
+        -122.46919358,
+        37.80721778
+      ],
+      [
+        -122.46932558,
+        37.80739722
+      ],
+      [
+        -122.46948944,
+        37.80757864
+      ],
+      [
+        -122.46959508,
+        37.80768844
+      ],
+      [
+        -122.46970206,
+        37.80779962
+      ],
+      [
+        -122.46992004,
+        37.80798267
+      ],
+      [
+        -122.47031875,
+        37.80826361
+      ],
+      [
+        -122.47064862,
+        37.80846749
+      ]
+    ],
+    "outputSha256": "923bbe3b865dc8452f9fb67fe4d84cb048e28d3daf0c6cc8b4ce055fdd8cacbd"
+  },
+  "axes": "WGS84, local spherical equirectangular east/up/south metres, horizontal station from the first point, 1:1 vertical and horizontal scale.",
+  "heightModel": "Bilinear sampling of the local geographic height grid; the walking renderer uses its actual support triangle.",
+  "rasters": {
+    "local": {
+      "provider": "USGS 3DEP / The National Map",
+      "documentation": "https://www.usgs.gov/3d-elevation-program",
+      "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?f=image&bbox=-122.47814636753%2C37.79971997709%2C-122.45993415247%2C37.81410910291&bboxSR=4326&imageSR=4326&size=161%2C161&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=F32&format=bsq&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D",
+      "sourceSha256": "2ba22c5a5bf784d6d8abb169bb97f5fa141680097e8667057b08c296d5ded515",
+      "license": "US federal public-domain dataset",
+      "encoding": "Float32 metres; north-to-south pixel rows",
+      "waterSurface": {
+        "levelM": 0.0,
+        "coveredCells": 11189,
+        "geometrySource": {
+          "provider": "© OpenStreetMap contributors · OpenFreeMap 2026-11-01",
+          "license": "ODbL 1.0",
+          "sourceTiles": [
+            {
+              "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/2618/6330.pbf",
+              "sha256": "c4bcdc397eb2ef4e364a05de2ddba88dc5fc8676dcff092095b24e3b14afd022"
+            }
+          ]
+        },
+        "implementation": "Local DTM points inside the geographic water polygon constrained to one level. Coastal water uses nominal mean sea level; actual tide and lake stage are not simulated."
+      },
+      "outputSha256": "4d80d0bcf773a22f3c2b6a2513b7594479a934275b87e65a6447651aace71163"
+    },
+    "photo": {
+      "provider": "USDA NAIP / USGS The National Map, natural color, RGB bands 1–3",
+      "documentation": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=image&bbox=-122.47814636753%2C37.79971997709%2C-122.45993415247%2C37.81410910291&bboxSR=4326&imageSR=4326&size=1024%2C1024&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=U8&format=jpg&bandIds=0%2C1%2C2",
+      "sourceSha256": "14e0fcddc6447fe0d96170d980d04fa69b10bf1b49c7965e3a8e616613a218a8",
+      "license": "US federal public-domain dataset",
+      "encoding": "Natural-color RGB",
+      "outputSha256": "f66e0e301cc7753e2b4c3a8a0ecb3f79a199f839bacbaccd362040ddd915b10b"
+    },
+    "region": {
+      "provider": "USGS 3DEP / The National Map",
+      "documentation": "https://www.usgs.gov/3d-elevation-program",
+      "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?f=image&bbox=-122.65553334225%2C37.65956989161%2C-122.28254717775%2C37.95425918839&bboxSR=4326&imageSR=4326&size=193%2C193&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=F32&format=bsq&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D",
+      "sourceSha256": "96011f45086b17bc57e2c5da2c22bade7fe3bd52b76f745655b33903053cfed7",
+      "license": "US federal public-domain dataset",
+      "encoding": "Float32 metres; north-to-south pixel rows",
+      "outputSha256": "2bc4a3c7ed2f98ad43d36a03257f8e82ec4d2749f7d1398bd18ad0e75a64b2ba"
+    },
+    "regionphoto": {
+      "provider": "USDA NAIP / USGS The National Map, natural color, RGB bands 1–3",
+      "documentation": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=image&bbox=-122.65553334225%2C37.65956989161%2C-122.28254717775%2C37.95425918839&bboxSR=4326&imageSR=4326&size=640%2C640&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=U8&format=jpg&bandIds=0%2C1%2C2",
+      "sourceSha256": "c500ef0643f51a686a2f064f95ba2e39fe4dee330614db810605630a7b9ea2ff",
+      "license": "US federal public-domain dataset",
+      "encoding": "Natural-color RGB",
+      "outputSha256": "0acc1bdfe6c07a062b572f92d26312dee55fc4f6cd66486914ba559698d5dab2"
+    },
+    "neighborhood": {
+      "provider": "USDA NAIP / USGS The National Map, natural color, RGB bands 1–3",
+      "documentation": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=image&bbox=-122.50983562174%2C37.77468289816%2C-122.42824489826%2C37.83914618184&bboxSR=4326&imageSR=4326&size=512%2C512&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=U8&format=jpg&bandIds=0%2C1%2C2",
+      "sourceSha256": "8527edba33d1919987415d34779f442663f8816d7c24fe175b89769d32cb3c6a",
+      "license": "US federal public-domain dataset",
+      "encoding": "Natural-color RGB",
+      "outputSha256": "abfb6a88b6d678c9d704745f288219ce213e2fbc6672082097e9165ee56ddea5"
+    }
+  },
+  "routeMap": {
+    "file": "route-map.webp",
+    "extentLonLat": [
+      -122.47169641593749,
+      37.80481597054748,
+      -122.46638411430688,
+      37.809013119345046
+    ],
+    "alignment": "North up. Complete walking section centred in a square, with 148 of 200 map units occupied by the longer axis."
+  },
+  "water": "Only land elevation and level water surface are represented; no underwater bathymetry.",
+  "limitations": "Map centreline and public elevation rasters resolve different scales. Site details and deck profiles are modelled separately from the geospatial inputs."
+}

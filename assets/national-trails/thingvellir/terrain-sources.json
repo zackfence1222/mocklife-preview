@@ -1,0 +1,351 @@
+{
+  "id": "thingvellir",
+  "retrievedUTC": "2026-11-12",
+  "scope": "从 Hakið 观景区沿裂谷主道前往 Lögberg 一侧的岔口。",
+  "placeReference": "https://www.thingvellir.is/en/things-to-do/",
+  "route": {
+    "provider": "© OpenStreetMap contributors · OpenFreeMap / OpenMapTiles",
+    "url": "https://www.openstreetmap.org/copyright",
+    "license": "Open Database License 1.0",
+    "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "tilesets": [
+      {
+        "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/7230/4341.pbf",
+        "sha256": "616c7bb5d6279cce6b8711a9428032f059f08e3a268a1a037778809eefa9bcaa"
+      },
+      {
+        "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/7230/4342.pbf",
+        "sha256": "73f4c4efab8e3a0b9b71deb0a8ee9103b47d5df48b0fe0ee153bfdbe6d339670"
+      },
+      {
+        "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/7230/4343.pbf",
+        "sha256": "406415146ed006ca60ee8a77df558ecd32a3b5b05feeaae15d38f0ce6c53bde5"
+      }
+    ],
+    "method": "Selected a contiguous footpath from the fixed 2026-11-01 OpenFreeMap transportation vector tiles at zoom 14. Coordinates come from mapped path vertices. Section boundaries are projected onto those lines. This is a cartographic derivative, not a ground GPS survey.",
+    "registeredLonLat": [
+      [
+        -21.12831391,
+        64.25563601
+      ],
+      [
+        -21.1283505,
+        64.25560423
+      ],
+      [
+        -21.12843096,
+        64.25556462
+      ],
+      [
+        -21.12845778,
+        64.25555763
+      ],
+      [
+        -21.12850606,
+        64.2555553
+      ],
+      [
+        -21.1285919,
+        64.25556462
+      ],
+      [
+        -21.12842023,
+        64.2556718
+      ],
+      [
+        -21.12829149,
+        64.25579296
+      ],
+      [
+        -21.1281842,
+        64.25590947
+      ],
+      [
+        -21.1280179,
+        64.25601199
+      ],
+      [
+        -21.12786233,
+        64.25616577
+      ],
+      [
+        -21.12785635,
+        64.25617278
+      ],
+      [
+        -21.1277014,
+        64.2563545
+      ],
+      [
+        -21.12746,
+        64.25660148
+      ],
+      [
+        -21.12733662,
+        64.256704
+      ],
+      [
+        -21.12702549,
+        64.2568671
+      ],
+      [
+        -21.12605453,
+        64.25748453
+      ],
+      [
+        -21.12550676,
+        64.25780895
+      ],
+      [
+        -21.12534642,
+        64.25790391
+      ],
+      [
+        -21.1248368,
+        64.25823475
+      ],
+      [
+        -21.12383902,
+        64.2588475
+      ],
+      [
+        -21.12363517,
+        64.25899195
+      ],
+      [
+        -21.12350106,
+        64.2591131
+      ],
+      [
+        -21.12347039,
+        64.25914641
+      ],
+      [
+        -21.12341523,
+        64.25920629
+      ],
+      [
+        -21.12335514,
+        64.25929039
+      ],
+      [
+        -21.12307727,
+        64.2593484
+      ],
+      [
+        -21.12296999,
+        64.2593484
+      ],
+      [
+        -21.12273395,
+        64.2593251
+      ],
+      [
+        -21.1226213,
+        64.25932277
+      ],
+      [
+        -21.12255279,
+        64.25934202
+      ]
+    ],
+    "outputSha256": "649f25b731d9c2c0014f85498f11e77c96a1393fac61aac0546082e29511963e"
+  },
+  "axes": "WGS84, local spherical equirectangular east/up/south metres, horizontal station from the first point, 1:1 vertical and horizontal scale.",
+  "heightModel": "Bilinear sampling of the local geographic height grid; the walking renderer uses its actual support triangle.",
+  "rasters": {
+    "local": {
+      "provider": "Copernicus DEM GLO-30 · 1 arc-second global digital surface model",
+      "sourceWindows": [
+        {
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N64_00_W022_00_DEM/Copernicus_DSM_COG_10_N64_00_W022_00_DEM.tif",
+          "sampleWindowSha256": "85b229c29d6b8c3449257a11137bb7963be5ae70a9b5f2bca96885c394385825"
+        }
+      ],
+      "credit": "Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. 依法或根据授权负责哥白尼计划的组织，对 Copernicus WorldDEM-30 的任何使用均不承担责任。",
+      "licenseUrl": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "documentation": "https://registry.opendata.aws/copernicus-dem/",
+      "datum": "EGM2008 orthometric height, metres",
+      "processing": "Bilinear reprojection; 0 m sea surface for coastal cells outside product coverage. The native DSM includes some vegetation and built forms.",
+      "outsideCoverageCells": 0,
+      "outputSha256": "85b229c29d6b8c3449257a11137bb7963be5ae70a9b5f2bca96885c394385825"
+    },
+    "photo": {
+      "provider": "ESA WorldCover 2021 Sentinel-2 annual median L2A RGB composite, 10 m nominal",
+      "sourceWindows": [
+        {
+          "url": "https://esa-worldcover-s2.s3.eu-central-1.amazonaws.com/rgbnir/2021/N64/ESA_WorldCover_10m_2021_v200_N64W022_S2RGBNIR.tif",
+          "sampleWindowSha256": "699c554128b1751c03325312b201d86d5e0a21778dec72fe4d6378382a9297cc"
+        }
+      ],
+      "credit": "ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "documentation": "https://esa-worldcover.org/en/data-access",
+      "classification": "registered satellite colour composite",
+      "processing": "Bands B04/B03/B02 (file bands 1/2/3), bilinear reprojection, reflectance ×1.85, display power 0.72. No-data pixels use a uniform blue-grey background outside the terrestrial image footprint.",
+      "outsideCoverageCells": 0,
+      "outputSha256": "4ba678c2196dc058bf8a02685e567cd5d6d631ffcbea7889201f927f50dcfe93"
+    },
+    "region": {
+      "provider": "Copernicus DEM GLO-30 · 1 arc-second global digital surface model",
+      "sourceWindows": [
+        {
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N64_00_W022_00_DEM/Copernicus_DSM_COG_10_N64_00_W022_00_DEM.tif",
+          "sampleWindowSha256": "2c9396332953e3ea3466c4d624f01a9fba06722340300aab1fa02b285413057e"
+        },
+        {
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N64_00_W021_00_DEM/Copernicus_DSM_COG_10_N64_00_W021_00_DEM.tif",
+          "sampleWindowSha256": "be327feaaf95f793844eaa85b6f0ed245883334b3237c52c20b2660881ce04e7"
+        }
+      ],
+      "credit": "Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. 依法或根据授权负责哥白尼计划的组织，对 Copernicus WorldDEM-30 的任何使用均不承担责任。",
+      "licenseUrl": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "documentation": "https://registry.opendata.aws/copernicus-dem/",
+      "datum": "EGM2008 orthometric height, metres",
+      "processing": "Bilinear reprojection; 0 m sea surface for coastal cells outside product coverage. The native DSM includes some vegetation and built forms.",
+      "outsideCoverageCells": 0,
+      "outputSha256": "07b7f63bad740706342345cda7b190966290fd279d425549cf8b0cfeaf8dfd3b"
+    },
+    "regionphoto": {
+      "provider": "NASA / USGS Global Web-Enabled Landsat Data (WELD), annual natural-colour composite, 2000-12-01",
+      "license": "NASA/USGS public data",
+      "documentation": "https://www.earthdata.nasa.gov/data/projects/weld",
+      "layer": "https://gibs.earthdata.nasa.gov/layer-metadata/v1.0/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual.json",
+      "classification": "registered satellite colour composite",
+      "sourceTiles": [
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/540/901.jpg",
+          "sourceSha256": "1008e31a7202065909528097da0abafc933693a26d79efd3ab410f5a8c4e1822"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/540/902.jpg",
+          "sourceSha256": "522d24cdcf802d7f033574c32ce762f49803a56e0a86dbdbc7e7184a53227f5f"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/540/903.jpg",
+          "sourceSha256": "7fdbf769e8fd54e639bc30334841eee26dd05ba17f4f27c3602b38296c7d6c65"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/540/904.jpg",
+          "sourceSha256": "48f50a124baf9d925c0b92a49ddbe3b6fc5781019b3d2e21617d101ac231678d"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/540/905.jpg",
+          "sourceSha256": "3176fba3a9f93a10d54282b2e6dfae5dee4ea19c024e6b61667b346ae59df4a9"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/541/901.jpg",
+          "sourceSha256": "6090b9da4b0a9652b5dec6c8d2eaa5a249e7379d8b1219cb495a72bb19c9c457"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/541/902.jpg",
+          "sourceSha256": "193782b064e509c7fdf693cc17718d7ed019d66a738149ea8c211372aba2bbaa"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/541/903.jpg",
+          "sourceSha256": "a038f58169111f47d5a9fbb7f0c0b4a7d17987166ae43a539faca2e71af90238"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/541/904.jpg",
+          "sourceSha256": "6f9f6dc8afa97c2a548d6594e07e64702155ce79ac0686b95826300df578d023"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/541/905.jpg",
+          "sourceSha256": "4a73b9fb6d3ebf6b64a084f51c1e8189d6b67c9780aacf7d1c802288d441e11c"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/542/901.jpg",
+          "sourceSha256": "3268a96b59a87be5c5be6b352180cb65111ee6e1ca552ce18a2c1f0752e877ad"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/542/902.jpg",
+          "sourceSha256": "92f887399f253d83d6db5c3363876e5516dd9ae1542a19c83562519d47b36ca9"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/542/903.jpg",
+          "sourceSha256": "5cdd8e790f9aeca556b6577f1c012c9d7b5fefba0286f9e0e4301719f19dbda4"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/542/904.jpg",
+          "sourceSha256": "15f101f7ac5e00ff99313cf2235d96ff4e2dfbd357bf2be519b1fe1bba9a6229"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/542/905.jpg",
+          "sourceSha256": "b6c86cf2e981e5e66e3f726dec8f9e7ae7c4282d0ac0c076d039b042276b6046"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/543/901.jpg",
+          "sourceSha256": "902123b3ce0b4035f7f638e42545af87ee4057205bbd3dc728194aeaf58d4052"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/543/902.jpg",
+          "sourceSha256": "23992349eb19a8c60faf51474d0713b2014b16b01476c17af421ca48ffa8adc6"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/543/903.jpg",
+          "sourceSha256": "02a756b809666f133f65d7998cb2d40df8cf6c209e82796afca5fe8d5d6bd586"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/543/904.jpg",
+          "sourceSha256": "0e96e5fc060ac3ca8930c33066b7d041f3c54a3fe82e42cf4c239f53d8ff1584"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/543/905.jpg",
+          "sourceSha256": "382e1bc3e98141c363df4f3b1557d388f31b0b367ab3c14509314d6d9fd5d508"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/544/901.jpg",
+          "sourceSha256": "0870fb4a6e744405e87ab1e2573445acead06ace847baa53c2f4eb10962cc70a"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/544/902.jpg",
+          "sourceSha256": "0551f8fc0984913a84530fbb4e84960eeb1f2f1fbc2f99374a2cfb87e9d992a0"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/544/903.jpg",
+          "sourceSha256": "e95ebc97d908136d9941dba3d542797415e147cf8459d594de0a707cab2ffce0"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/544/904.jpg",
+          "sourceSha256": "c9cf4efef04a5070dab6f0570cf9ac999e9e508bb8ba9f5ff97e19841a67cd7d"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/544/905.jpg",
+          "sourceSha256": "4d2657d57d5b2b4df4957b04c70b4acec42062b1bde5e80302f7aa8aa37961d1"
+        }
+      ],
+      "processing": "2000 historical GIBS global RGB shown only in the regional context. North-up geographic crop and resampling.",
+      "outputSha256": "ab4e9ee51e2f5ebe4a6c46e48ac0cc6c5690def3545507b93d5c8f220e69218c"
+    },
+    "neighborhood": {
+      "provider": "ESA WorldCover 2021 Sentinel-2 annual median L2A RGB composite, 10 m nominal",
+      "sourceWindows": [
+        {
+          "url": "https://esa-worldcover-s2.s3.eu-central-1.amazonaws.com/rgbnir/2021/N64/ESA_WorldCover_10m_2021_v200_N64W022_S2RGBNIR.tif",
+          "sampleWindowSha256": "d9ce91374aad7f4d153f6ebf666b724b5945fdfc82de1a614673f9162b8fcd1f"
+        }
+      ],
+      "credit": "ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "documentation": "https://esa-worldcover.org/en/data-access",
+      "classification": "registered satellite colour composite",
+      "processing": "Bands B04/B03/B02 (file bands 1/2/3), bilinear reprojection, reflectance ×1.85, display power 0.72. No-data pixels use a uniform blue-grey background outside the terrestrial image footprint.",
+      "outsideCoverageCells": 0,
+      "outputSha256": "0ca381f006b35618f12ccf2c0ca257a25004fddd0265893597bcf221c099c17d"
+    }
+  },
+  "routeMap": {
+    "file": "route-map.webp",
+    "extentLonLat": [
+      -21.131473194875927,
+      64.2548889449521,
+      -21.119671494771065,
+      64.26001475504789
+    ],
+    "alignment": "North up. Complete walking section centred in a square, with 148 of 200 map units occupied by the longer axis."
+  },
+  "water": "Only land elevation and level water surface are represented; no underwater bathymetry.",
+  "limitations": "Map centreline and public elevation rasters resolve different scales. Site details and deck profiles are modelled separately from the geospatial inputs."
+}

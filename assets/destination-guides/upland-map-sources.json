@@ -1,0 +1,135 @@
+{
+  "date": "2026-11-05",
+  "license": "Open Data Commons Open Database License 1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "licenseUrl": "https://www.openstreetmap.org/copyright",
+  "processing": "Published mapped routes (not surveys). Main branches only, no alternative appendices; EPSG:3857 converted to WGS84. Only coincident endpoints were stitched. Douglas–Peucker screen-scale reduction, with separate strokes for gaps. Everest reuses the existing archived LineString unchanged.",
+  "records": {
+    "angels-landing": {
+      "relation": 7387173,
+      "source": "https://hiking.waymarkedtrails.org/api/v1/details/relation/7387173",
+      "sourceSha256": "0c4a6487479d9c42e8865cc2436940bc69e99b2c24508cdd83e0fce25be573fe",
+      "strokes": 1,
+      "points": 74
+    },
+    "banff": {
+      "relation": 15985203,
+      "source": "https://hiking.waymarkedtrails.org/api/v1/details/relation/15985203",
+      "sourceSha256": "92533015b0b827cbd0f827a06ad4496fab93abc187116e4661f06db589a5c526",
+      "strokes": 1,
+      "points": 76
+    },
+    "fuji": {
+      "relation": 19354640,
+      "source": "https://hiking.waymarkedtrails.org/api/v1/details/relation/19354640",
+      "sourceSha256": "069f12b307966156464254c9c59378013e3120ea3dfbd2a0428b2d7ab443ccb5",
+      "strokes": 1,
+      "points": 93
+    },
+    "inca-trail-intipunku": {
+      "relation": 15703494,
+      "source": "https://hiking.waymarkedtrails.org/api/v1/details/relation/15703494",
+      "sourceSha256": "0c0f362fd3e4651ecb353fed69169e0b02271fa2498d9ebf188164a7c2b647ce",
+      "strokes": 1,
+      "points": 63
+    },
+    "kilimanjaro": {
+      "relation": 8737292,
+      "source": "https://hiking.waymarkedtrails.org/api/v1/details/relation/8737292",
+      "sourceSha256": "7e6163223ab1b9ac3eb9a9e189fff2f3a1afc6404eef4d8262f743239809b923",
+      "strokes": 1,
+      "points": 54
+    },
+    "laugavegur": {
+      "relation": 1225037,
+      "source": "https://hiking.waymarkedtrails.org/api/v1/details/relation/1225037",
+      "sourceSha256": "46110dd35e9f0a36d1c2737bf35b20e5b0daf1663082de80afcd1935c2cd026c",
+      "strokes": 7,
+      "points": 131
+    },
+    "milford-track": {
+      "relation": 1385121,
+      "source": "https://hiking.waymarkedtrails.org/api/v1/details/relation/1385121",
+      "sourceSha256": "d5c341c880060c83995f510a0713de86508cbd2199fc2a627f7b926084b7c8c8",
+      "strokes": 1,
+      "points": 87
+    },
+    "slufter-dunes": {
+      "relation": 19855661,
+      "source": "https://hiking.waymarkedtrails.org/api/v1/details/relation/19855661",
+      "sourceSha256": "6907784bee17588bf62de7416edd8036dc3b62a96485cb557de9406addc846ec",
+      "strokes": 1,
+      "points": 43
+    },
+    "tasmania-overland": {
+      "relation": 1673569,
+      "source": "https://hiking.waymarkedtrails.org/api/v1/details/relation/1673569",
+      "sourceSha256": "21ba76aac960d14c113466bb38eff50b166c4b09c5d0028c86727e99c9c58298",
+      "strokes": 2,
+      "points": 87
+    },
+    "tongariro-crossing": {
+      "relation": 104369,
+      "source": "https://hiking.waymarkedtrails.org/api/v1/details/relation/104369",
+      "sourceSha256": "c5e633369c9795cce09ff8f32dc3a2078253a2b4975e79b25685cc7026dc47a7",
+      "strokes": 1,
+      "points": 80
+    },
+    "tongariro": {
+      "relation": 17834361,
+      "source": "https://hiking.waymarkedtrails.org/api/v1/details/relation/17834361",
+      "sourceSha256": "f98e9aec5a8ea1b5a6cbe7632c263657b066bbc502f9640294e9171f51b6d611",
+      "strokes": 1,
+      "points": 70
+    },
+    "tour-du-mont-blanc": {
+      "relation": 124456,
+      "source": "https://hiking.waymarkedtrails.org/api/v1/details/relation/124456",
+      "sourceSha256": "834a716763d07e92c502abc2e4a483ec542db0551dad4b15d279d83e7f9cdc16",
+      "strokes": 1,
+      "points": 247
+    },
+    "uluru": {
+      "relation": 13434620,
+      "source": "https://hiking.waymarkedtrails.org/api/v1/details/relation/13434620",
+      "sourceSha256": "628f51179e447820a116463ff223a15cbbec5b6fd47c9b7c4b278bdc7d63aaf3",
+      "strokes": 1,
+      "points": 51
+    },
+    "west-coast-trail": {
+      "relation": 6955341,
+      "source": "https://hiking.waymarkedtrails.org/api/v1/details/relation/6955341",
+      "sourceSha256": "51f746e6ac65d61239bf16c52515e0a051c07585563dfe0918999c21b806b91d",
+      "strokes": 7,
+      "points": 100
+    },
+    "west-highland-way": {
+      "relation": 16287,
+      "source": "https://hiking.waymarkedtrails.org/api/v1/details/relation/16287",
+      "sourceSha256": "37ffb1a0ef93faff16362f7810ee50779e9000c792b0518a399890c22d8fbe67",
+      "strokes": 1,
+      "points": 217
+    },
+    "yosemite": {
+      "relation": 7157966,
+      "source": "https://hiking.waymarkedtrails.org/api/v1/details/relation/7157966",
+      "sourceSha256": "53ac0b5a184f41968f46027380cf9c1b19c71bccb3c04e13ef5a9d7d9712ab66",
+      "strokes": 8,
+      "points": 55
+    },
+    "zermatt": {
+      "relation": 19449262,
+      "source": "https://hiking.waymarkedtrails.org/api/v1/details/relation/19449262",
+      "sourceSha256": "405bee57c035cb4b03c3367970765eb47b2dbbe2af64cf9eef15185f46276a61",
+      "strokes": 3,
+      "points": 85
+    },
+    "everest": {
+      "relation": 17822898,
+      "source": "./../routes/everest-south-col.geojson",
+      "sourceSha256": "1857e573288725aa254b53d2bb08ebef95bfa3df2e37eefaf2779d1daf4f1e9b",
+      "strokes": 1,
+      "points": 383
+    }
+  }
+}

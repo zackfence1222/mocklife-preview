@@ -1,0 +1,361 @@
+{
+  "id": "lowerfalls",
+  "retrievedUTC": "2026-11-12",
+  "scope": "从西支路沿约塞米蒂溪接近下瀑布，到步行桥西南桥台。",
+  "placeReference": "https://www.nps.gov/yose/planyourvisit/lowerfalltrail.htm",
+  "route": {
+    "provider": "U.S. National Park Service · National Trails public GIS",
+    "url": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/FeatureServer/0/query?objectIds=17895%2C21702%2C15750%2C22649&outFields=FEATUREID%2CTRLNAME%2CUNITCODE&outSR=4326&returnGeometry=true&f=pjson",
+    "objectIDs": [
+      17895,
+      21702,
+      15750,
+      22649
+    ],
+    "featureIDs": [
+      "{25C2CDC4-DE9B-4C9E-B369-2ED1A1DBF6F9}",
+      "{64924E32-49A9-4F58-9A71-38306861C819}",
+      "{1A48DA7C-1AAF-47D4-95FE-24DE711D1B16}",
+      "{560A32A7-9FA8-4E11-9956-9151BC7D6145}"
+    ],
+    "originalGeometrySha256": [
+      "d5180854a9596c7a7929820d0d5ed75bc97e6aa2b64b98fb0a8ca1eab8bfc6a0",
+      "d05e2e7bcb973db9eada0a3037e8d0fccc99800579a02e407616b2254b83ff4c",
+      "57a4a733f8a08590f4fb5414710a3996f5c48b758536c50535d6b7ce5a716062",
+      "85e8147e4506409230a74a2b7ccf7c890aa782ea704bc18d64a223c9c5be7514"
+    ],
+    "method": "Connected NPS mapped lines joined in source order or reversed and clipped at the described section ends. NPS trail GIS positions are planning-scale, not a field survey of the walking surface.",
+    "registeredLonLat": [
+      [
+        -119.59617995,
+        37.7463845
+      ],
+      [
+        -119.5962431,
+        37.74651245
+      ],
+      [
+        -119.59624811,
+        37.74652338
+      ],
+      [
+        -119.59626878,
+        37.74656312
+      ],
+      [
+        -119.59628642,
+        37.74669254
+      ],
+      [
+        -119.59629091,
+        37.74672124
+      ],
+      [
+        -119.59629835,
+        37.74677397
+      ],
+      [
+        -119.59632248,
+        37.746951
+      ],
+      [
+        -119.59634231,
+        37.74709671
+      ],
+      [
+        -119.59636048,
+        37.74723018
+      ],
+      [
+        -119.59639201,
+        37.74746188
+      ],
+      [
+        -119.59639692,
+        37.74760723
+      ],
+      [
+        -119.59641203,
+        37.74763077
+      ],
+      [
+        -119.59643259,
+        37.74767011
+      ],
+      [
+        -119.59645155,
+        37.74772803
+      ],
+      [
+        -119.59647434,
+        37.74781933
+      ],
+      [
+        -119.5964964,
+        37.74795657
+      ],
+      [
+        -119.59649691,
+        37.74796258
+      ],
+      [
+        -119.59649771,
+        37.74798542
+      ],
+      [
+        -119.59649613,
+        37.74801007
+      ],
+      [
+        -119.59649199,
+        37.74803448
+      ],
+      [
+        -119.59648534,
+        37.74805854
+      ],
+      [
+        -119.5964762,
+        37.74808208
+      ],
+      [
+        -119.59646465,
+        37.74810493
+      ],
+      [
+        -119.59645075,
+        37.74812695
+      ],
+      [
+        -119.5964167,
+        37.7481603
+      ],
+      [
+        -119.59638038,
+        37.74818527
+      ],
+      [
+        -119.59637067,
+        37.74818981
+      ],
+      [
+        -119.59638949,
+        37.74823426
+      ],
+      [
+        -119.59641648,
+        37.74833291
+      ],
+      [
+        -119.59623271,
+        37.74868573
+      ],
+      [
+        -119.59622718,
+        37.74870294
+      ],
+      [
+        -119.5962165,
+        37.74873539
+      ],
+      [
+        -119.59620949,
+        37.7487515
+      ],
+      [
+        -119.59620242,
+        37.74878502
+      ],
+      [
+        -119.59618516,
+        37.7488382
+      ],
+      [
+        -119.59616905,
+        37.748895
+      ],
+      [
+        -119.59616005,
+        37.74892228
+      ],
+      [
+        -119.59614615,
+        37.7489567
+      ],
+      [
+        -119.59610532,
+        37.74904726
+      ],
+      [
+        -119.5960915,
+        37.74906425
+      ],
+      [
+        -119.59599346,
+        37.7491284
+      ],
+      [
+        -119.5958913,
+        37.74917568
+      ],
+      [
+        -119.59587229,
+        37.74918346
+      ],
+      [
+        -119.59584487,
+        37.74919358
+      ],
+      [
+        -119.59583164,
+        37.74920041
+      ],
+      [
+        -119.59583134,
+        37.74920084
+      ],
+      [
+        -119.59582456,
+        37.74921025
+      ],
+      [
+        -119.59582067,
+        37.74921565
+      ],
+      [
+        -119.59581826,
+        37.74922425
+      ],
+      [
+        -119.59581737,
+        37.74924551
+      ],
+      [
+        -119.59581619,
+        37.74927218
+      ],
+      [
+        -119.59582315,
+        37.74930118
+      ],
+      [
+        -119.59583273,
+        37.7493285
+      ],
+      [
+        -119.59585994,
+        37.74938086
+      ],
+      [
+        -119.59588607,
+        37.7494357
+      ],
+      [
+        -119.59590036,
+        37.74945611
+      ],
+      [
+        -119.59593865,
+        37.74950003
+      ],
+      [
+        -119.59597355,
+        37.74953756
+      ],
+      [
+        -119.59603225,
+        37.74959908
+      ],
+      [
+        -119.59605857,
+        37.74963585
+      ],
+      [
+        -119.59606503,
+        37.74965955
+      ],
+      [
+        -119.5960612,
+        37.74968944
+      ],
+      [
+        -119.59604737,
+        37.74971269
+      ],
+      [
+        -119.59600654,
+        37.74975271
+      ],
+      [
+        -119.59592838,
+        37.74979816
+      ],
+      [
+        -119.5958026,
+        37.74985866
+      ]
+    ],
+    "outputSha256": "ebb0fd53d1884f54852686af962d0a471c6d6e85092e1f7ab4720d90a93abf24"
+  },
+  "axes": "WGS84, local spherical equirectangular east/up/south metres, horizontal station from the first point, 1:1 vertical and horizontal scale.",
+  "heightModel": "Bilinear sampling of the local geographic height grid; the walking renderer uses its actual support triangle.",
+  "rasters": {
+    "local": {
+      "provider": "USGS 3DEP / The National Map",
+      "documentation": "https://www.usgs.gov/3d-elevation-program",
+      "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?f=image&bbox=-119.60524902829%2C37.74092701709%2C-119.58705129171%2C37.75531614291&bboxSR=4326&imageSR=4326&size=161%2C161&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=F32&format=bsq&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D",
+      "sourceSha256": "8faca0345913f11ac7c5de9e9f0928ed84d3af5e0b5ee101258af30b4c4d3ba5",
+      "license": "US federal public-domain dataset",
+      "encoding": "Float32 metres; north-to-south pixel rows",
+      "outputSha256": "7fa1f68e3b994fd05e22db4d5c046cda99d95b1101e8e2759d1b2793d5721827"
+    },
+    "photo": {
+      "provider": "USDA NAIP / USGS The National Map, natural color, RGB bands 1–3",
+      "documentation": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=image&bbox=-119.60524902829%2C37.74092701709%2C-119.58705129171%2C37.75531614291&bboxSR=4326&imageSR=4326&size=1024%2C1024&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=U8&format=jpg&bandIds=0%2C1%2C2",
+      "sourceSha256": "147c50fc4f101b9a596439d78cae0ad662fc8855f111c082dd30b54e20366e62",
+      "license": "US federal public-domain dataset",
+      "encoding": "Natural-color RGB",
+      "outputSha256": "633f6858bc0eac51c915229e3fe089c93ef74f4bbc998501d26e79fbaee4aff4"
+    },
+    "region": {
+      "provider": "USGS 3DEP / The National Map",
+      "documentation": "https://www.usgs.gov/3d-elevation-program",
+      "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?f=image&bbox=-119.78249498252%2C37.60077693161%2C-119.40980533748%2C37.89546622839&bboxSR=4326&imageSR=4326&size=193%2C193&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=F32&format=bsq&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D",
+      "sourceSha256": "db4d313f65ae40c4036f5b0bff3325366c5aa4301cfa3ef91bab27daed1e1bb7",
+      "license": "US federal public-domain dataset",
+      "encoding": "Float32 metres; north-to-south pixel rows",
+      "outputSha256": "3a0c748f3a58b4b08af2e7c99489d4589968302c5314cab413d294a47fe3a19f"
+    },
+    "regionphoto": {
+      "provider": "USDA NAIP / USGS The National Map, natural color, RGB bands 1–3",
+      "documentation": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=image&bbox=-119.78249498252%2C37.60077693161%2C-119.40980533748%2C37.89546622839&bboxSR=4326&imageSR=4326&size=640%2C640&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=U8&format=jpg&bandIds=0%2C1%2C2",
+      "sourceSha256": "a16a36b002b65b5dbb71c08831adeea642fe43f8631a0d2096c371d6e15139e1",
+      "license": "US federal public-domain dataset",
+      "encoding": "Natural-color RGB",
+      "outputSha256": "4a7029d21e3888fdac65dd924f6123b872d7ab4b45539b4d88aebdf5a9ea5b29"
+    },
+    "neighborhood": {
+      "provider": "USDA NAIP / USGS The National Map, natural color, RGB bands 1–3",
+      "documentation": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=image&bbox=-119.63691308993%2C37.71588993816%2C-119.55538723007%2C37.78035322184&bboxSR=4326&imageSR=4326&size=512%2C512&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=U8&format=jpg&bandIds=0%2C1%2C2",
+      "sourceSha256": "28ddb3954fdc87267c127a749a1c62db8c6e0f9e230a90d99a01e7254f528b5a",
+      "license": "US federal public-domain dataset",
+      "encoding": "Natural-color RGB",
+      "outputSha256": "499c13b528c85722c548faab5fdee312d869001f5bcef5465235429fe8f6615b"
+    }
+  },
+  "routeMap": {
+    "file": "route-map.webp",
+    "extentLonLat": [
+      -119.59911888659528,
+      37.74577417520191,
+      -119.59318142316847,
+      37.7504689847981
+    ],
+    "alignment": "North up. Complete walking section centred in a square, with 148 of 200 map units occupied by the longer axis."
+  },
+  "water": "Only land elevation and level water surface are represented; no underwater bathymetry.",
+  "limitations": "Map centreline and public elevation rasters resolve different scales. Site details and deck profiles are modelled separately from the geospatial inputs."
+}

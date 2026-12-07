@@ -1,0 +1,45 @@
+{
+  "albedoUrl": "everest-albedo-core.webp",
+  "width": 2400,
+  "height": 1600,
+  "bounds": {
+    "west": 86.85,
+    "east": 86.97,
+    "south": 27.94,
+    "north": 28.02
+  },
+  "orientation": "Image top is north; left is west. Local X east / Z south.",
+  "nominalPixelSpacingMetres": [
+    4.908971421497842,
+    5.559754011676528
+  ],
+  "bytes": 776056,
+  "sha256": "f807098263017a311d853e60e92c2e130fd1213d356e90edda57858b4fd93b6e",
+  "decodedRgbaBytes": 15360000,
+  "alpha": "Original source alpha retained exactly, including transparent no-data holes; no extra feather is baked in.",
+  "sources": [
+    {
+      "file": "../../../../work/repo_updates_20261103/everest/web/core/venus-source-rebuilt.png",
+      "sha256": "f0b28f21e68b7a0ae81aa84416d03d0c8bccbaa900cec2dfa76155cf42ebd2a0",
+      "name": "Venus / CNES / ISA",
+      "license": "CC BY-NC 4.0",
+      "bounds": {
+        "west": 86.85,
+        "east": 86.97,
+        "south": 27.94,
+        "north": 28.02
+      },
+      "width": 2400,
+      "height": 1600,
+      "nominalPixelSpacingMetres": [
+        4.908971421497842,
+        5.559754011676528
+      ]
+    }
+  ],
+  "license": "CC BY-NC 4.0",
+  "scope": "Historical imagery; no current snow/weather inference. Owner-private non-commercial demo; Venus imagery CC BY-NC 4.0.",
+  "loadPolicy": "Optional near-view texture; do not load with the default overview. Blend over the overview using its geographic bounds and source alpha.",
+  "method": "Original pixel dimensions retained; high-quality WebP RGB encoding with lossless alpha. No AI synthesis, spatial upsampling or invented surface detail.",
+  "limitation": "About 5m imagery pixels do not imply a 5m DEM, complete data coverage, measured accuracy or new terrain geometry."
+}

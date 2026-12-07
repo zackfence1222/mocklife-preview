@@ -1,0 +1,38 @@
+{
+ "bounds": [
+  2.271562533707032,
+  48.844905980799226,
+  2.2956174662929674,
+  48.86073401920078
+ ],
+ "grid": 321,
+ "unit": "decimetres, little endian signed int16",
+ "datum": "NGF-IGN69; no geoid correction in this flight",
+ "featherM": 105,
+ "source": {
+  "provider": "IGN · RGE ALTI",
+  "license": "Licence Ouverte / Open Licence 2.0",
+  "documentation": "https://geoservices.ign.fr/rgealti",
+  "licenseUrl": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+  "sourceTiles": [
+   {
+    "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES&STYLE=normal&FORMAT=image%2Fx-bil%3Bbits%3D32&TILEMATRIXSET=WGS84G_6_14&TILEMATRIX=13&TILECOL=8295&TILEROW=1872",
+    "sourceSha256": "f9140fc2a02b7e2d930489630c6e99df463b4f1bd9a48a0de746fd291b8c736e"
+   },
+   {
+    "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES&STYLE=normal&FORMAT=image%2Fx-bil%3Bbits%3D32&TILEMATRIXSET=WGS84G_6_14&TILEMATRIX=13&TILECOL=8296&TILEROW=1872",
+    "sourceSha256": "0be706cd446483f5bb504601ce3f725109385a3f257d78af80879ea415d58b1d"
+   },
+   {
+    "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES&STYLE=normal&FORMAT=image%2Fx-bil%3Bbits%3D32&TILEMATRIXSET=WGS84G_6_14&TILEMATRIX=13&TILECOL=8295&TILEROW=1873",
+    "sourceSha256": "1e875f6b643a0272d1a94bfaa0e14f6a1547889978071a5693ab078bc1a80277"
+   },
+   {
+    "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES&STYLE=normal&FORMAT=image%2Fx-bil%3Bbits%3D32&TILEMATRIXSET=WGS84G_6_14&TILEMATRIX=13&TILECOL=8296&TILEROW=1873",
+    "sourceSha256": "6c870bb2667edcddd96b693ca083dc00e155ed3107dec99549e26c7f2f0c07cb"
+   }
+  ],
+  "classification": "registered bare-earth heights",
+  "processing": "Geographic sample centres bilinearly reprojected from native IGN tiles."
+ }
+}

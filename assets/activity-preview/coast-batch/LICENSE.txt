@@ -1,0 +1,52 @@
+Coast preview photograph batch — attribution and reuse record
+Retrieved 2026-11-04. These are optional historical photographs, not live scenes, panoramas or walking assets.
+Each derivative retains the selected source CC license. Attribution must be accessible wherever the image is shown.
+No endorsement by the original authors is implied. Original bytes and Commons license snapshots are retained for reproduction.
+
+santorini-fira-coast.jpg
+Original title: Panoramic view of Fira coast line, Santorini island (Thira), Greece.jpg
+Subject: Fira海岸的火山崖与聚落 · 圣托里尼
+Author: Mstyslav Chernov
+License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Source: https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Fira_coast_line,_Santorini_island_(Thira),_Greece.jpg
+Fixed page revision: https://commons.wikimedia.org/w/index.php?title=File%3APanoramic+view+of+Fira+coast+line%2C+Santorini+island+%28Thira%29%2C+Greece.jpg&oldid=1158919801
+Source SHA-256: e381b0a5d2eb4fb6d23f6d45bd0887a3aac63118dbbb54a32528ea5510123019
+Derivative SHA-256: 75a8784fe48417aa75b1f3b270385d2a5a6a2bd42f2494e86a4761f49f7d25b9
+Changes: auto-orient EXIF, proportional fit inside 2048x2048 without enlargement, JPEG quality 86/mozjpeg; metadata omitted from derivative, original retained; no crop, generation, geometry or reprojection
+Limitation: 单张历史照片，仅可拖看和缩放；不是360全景或可自由行走场景。Fira岸崖不能代表全岛或目录锚点的精确机位。
+
+thistlegorm-motorbikes.jpg
+Original title: Motorbikes Thistlegorm.jpg
+Subject: 蒂斯特戈姆号沉船内的摩托车
+Author: Albert Kok2
+License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Source: https://commons.wikimedia.org/wiki/File:Motorbikes_Thistlegorm.jpg
+Fixed page revision: https://commons.wikimedia.org/w/index.php?title=File%3AMotorbikes+Thistlegorm.jpg&oldid=1162504015
+Source SHA-256: 6946281908b88fc2d51f5d4e7345088feb5961bd383c4dfb09e548509c164f1d
+Derivative SHA-256: 3e1fc284ebe03fcb0d2e897facf7649a812e2080d18618ae1c71d84bdb80bc7d
+Changes: auto-orient EXIF, proportional fit inside 2048x2048 without enlargement, JPEG quality 86/mozjpeg; metadata omitted from derivative, original retained; no crop, generation, geometry or reprojection
+Limitation: 单张黑白水下历史照片，仅可拖看和缩放；不是360全景、海底3D、当前能见度或可自由行走/下潜场景。
+
+snapper-rocks-coast.jpg
+Original title: Snapper Rocks, Coolangatta, Gold Coast, Queensland 01.jpg
+Subject: 斯纳珀岩的岩岸、海浪与冲浪者
+Author: Kgbo
+License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Source: https://commons.wikimedia.org/wiki/File:Snapper_Rocks,_Coolangatta,_Gold_Coast,_Queensland_01.jpg
+Fixed page revision: https://commons.wikimedia.org/w/index.php?title=File%3ASnapper+Rocks%2C+Coolangatta%2C+Gold+Coast%2C+Queensland+01.jpg&oldid=1031681176
+Source SHA-256: d4912b9375294a3bf310362ca93e035c8eec04fea578e4032154811f00afd565
+Derivative SHA-256: 9da594eabcfd80c31680cb28164eae3ccac54235578675b0cdae25258fe1a5fc
+Changes: auto-orient EXIF, proportional fit inside 2048x2048 without enlargement, JPEG quality 86/mozjpeg; metadata omitted from derivative, original retained; no crop, generation, geometry or reprojection
+Limitation: 单张历史照片，仅可拖看和缩放；不是360全景或可自由行走/冲浪场景，不代表当前浪况或安全起乘点。
+
+malibu-surfrider-pier.jpg
+Original title: The Malibu Pier from Surfrider Beach - panoramio.jpg
+Subject: 从Surfrider Beach望向马里布栈桥
+Author: Darin R. McClure
+License: CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/
+Source: https://commons.wikimedia.org/wiki/File:The_Malibu_Pier_from_Surfrider_Beach_-_panoramio.jpg
+Fixed page revision: https://commons.wikimedia.org/w/index.php?title=File%3AThe+Malibu+Pier+from+Surfrider+Beach+-+panoramio.jpg&oldid=756016350
+Source SHA-256: ce33e6f02c9ad5a12f7c9b4cd63d22af8ccfdea11f6c3ccfba2145ccccde86a9
+Derivative SHA-256: cc7c092c293b5dcd34a8d4241217f7c451022396fdbd434c91984a43ce6c6562
+Changes: auto-orient EXIF, proportional fit inside 2048x2048 without enlargement, JPEG quality 86/mozjpeg; metadata omitted from derivative, original retained; no crop, generation, geometry or reprojection
+Limitation: 单张历史照片，仅可拖看和缩放；不是360全景或可自由行走/冲浪场景，不代表当前浪况。

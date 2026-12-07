@@ -1,0 +1,41 @@
+{
+  "appliesTo": [
+    "saolourenco",
+    "riffelsee",
+    "thingvellir",
+    "birhakeim"
+  ],
+  "terrain": "按地点摄影、高程和路线生成。近景碎石、岩层纹理和建筑细部为代表性重建。",
+  "materials": [
+    {
+      "name": "Dirt",
+      "author": "Charlotte Baglioni",
+      "license": "CC0-1.0",
+      "url": "https://polyhaven.com/a/dirt"
+    },
+    {
+      "name": "Rock Boulder Dry",
+      "license": "CC0-1.0",
+      "url": "https://polyhaven.com/a/rock_boulder_dry"
+    }
+  ],
+  "bakes": [
+    "talus-ground.webp",
+    "basalt-ground.webp"
+  ],
+  "reconstruction": "在已登记的地形色彩上叠加上列采样和模拟的微小棱角碎石；近景纹理不主张在具体地点拍摄。",
+  "coast": {
+    "name": "Ponta de São Lourenço",
+    "feature": "实测地图水岸线附近模拟浪花",
+    "data": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0",
+    "url": "https://www.openstreetmap.org/copyright"
+  },
+  "paris": {
+    "treePositions": "Ville de Paris — Les arbres",
+    "license": "ODbL 1.0",
+    "url": "https://opendata.paris.fr/explore/dataset/les-arbres/",
+    "streetCenterlines": "© OpenStreetMap contributors, ODbL 1.0",
+    "details": "树冠、立面和扶手为重建。"
+  }
+}

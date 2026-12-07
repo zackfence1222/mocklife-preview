@@ -1,0 +1,13 @@
+{
+  "version": "everest-open-surface-poster-v6",
+  "method": "CPU perspective rasterization of the same source DEM, historical albedo and authored route; no skirt, no generated terrain extension. Supersampled to390x844.",
+  "source": "everest-preview.json + everest-heights.bin + everest-albedo.webp",
+  "view": {
+    "yaw": -0.42,
+    "pitch": 0.2,
+    "distance": 0.72,
+    "fov": 0.84
+  },
+  "sha256": "466fadff9648bb9b99b1481c6023bb18946dd4195b87df9219f5a47c2a082dab",
+  "bytes": 20384
+}

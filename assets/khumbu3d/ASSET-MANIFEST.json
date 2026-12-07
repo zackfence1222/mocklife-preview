@@ -1,0 +1,328 @@
+{
+  "retrievedAt": "2026-11-03 Asia/Shanghai",
+  "sourceDirectoryCommit": "1ac182417ac505664e67ae0bd834dc57066f0cae",
+  "sourceBranch": "codex/map-3d-everest-khumbu",
+  "method": "Authorized logged-in browser UI; Download raw for binaries; pageAssets export of visible original images. No credentials copied to shell.",
+  "runtimeDataFileCount": 29,
+  "runtimeDataBytes": 33125489,
+  "files": [
+    {
+      "path": "scene.json",
+      "bytes": 11023,
+      "sha256": "8d76fdc56698f89c881781b0d036fa1899c7d9f244e073f52c7b3dfa6e6d3eba",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/scene.json"
+    },
+    {
+      "path": "terrain.positions.bin",
+      "bytes": 547044,
+      "sha256": "362e089e72e7f23941bf01fdf29d90dceb962df749c06ad2688c50f3169ad345",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/terrain.positions.bin"
+    },
+    {
+      "path": "terrain.indices.bin",
+      "bytes": 1087524,
+      "sha256": "205c6fef02b1ca3a0135d5b458f09ea1e518db8b260d360b77438421250c37d0",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/terrain.indices.bin"
+    },
+    {
+      "path": "collider.offsets.bin",
+      "bytes": 10004,
+      "sha256": "06cf6ac909e0a2654c29980f138c53628f3bfbc9337c3d5404cc2652eb4cd2f7",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/collider.offsets.bin"
+    },
+    {
+      "path": "collider.faces.bin",
+      "bytes": 178804,
+      "sha256": "84dbff487fc1f7bc2f5763e74710de5b9216c703f13e55d9f4a8c35471c0d9fd",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/collider.faces.bin"
+    },
+    {
+      "path": "physical-r7/physical-scene.json",
+      "bytes": 32556,
+      "sha256": "d8a9105c63380f595ada88ce146f875d58c3d35ac650aff700cb3fc114a95b65",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/physical-r7/physical-scene.json"
+    },
+    {
+      "path": "physical-r7/physical-ice.positions.bin",
+      "bytes": 1323024,
+      "sha256": "14937af67a46cf3e5edaa942d209e4359a32ae8dc4f2dcdbee6a982a91dc3360",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/physical-r7/physical-ice.positions.bin"
+    },
+    {
+      "path": "physical-r7/physical-ice.indices.bin",
+      "bytes": 2087952,
+      "sha256": "2115ce09ab976ec7fd3bc4c33b240e8cdc27bd45637688a37686ab6c8811422f",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/physical-r7/physical-ice.indices.bin"
+    },
+    {
+      "path": "physical-r7/physical-ice.uv.bin",
+      "bytes": 882016,
+      "sha256": "547fa67f056e696f8f864814420047cf7c73aa4a685d50b2d35d23f790aaa448",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/physical-r7/physical-ice.uv.bin"
+    },
+    {
+      "path": "physical-r7/physical-ice.collider.positions.bin",
+      "bytes": 1049544,
+      "sha256": "0e74fea482781a3e5feb5523d7a722077d32db750da4d3d0f4208d62b04113bc",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/physical-r7/physical-ice.collider.positions.bin"
+    },
+    {
+      "path": "physical-r7/physical-ice.collider.indices.bin",
+      "bytes": 2087952,
+      "sha256": "2c6147667973a49ddbeae5b1b7cba993dadc073489565ef434b2cf779f96c03d",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/physical-r7/physical-ice.collider.indices.bin"
+    },
+    {
+      "path": "physical-r7/physical-snow.positions.bin",
+      "bytes": 1059948,
+      "sha256": "77ec7938d46272c7a5f8ccb565db01eca529fb26e0712e8d87f5d04f8eafaa3b",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/physical-r7/physical-snow.positions.bin"
+    },
+    {
+      "path": "physical-r7/physical-snow.indices.bin",
+      "bytes": 1491876,
+      "sha256": "0a43e3ce533e7c45f9c8c545d2af5b2c18ab76307918776bfce8b7f2fd2c2184",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/physical-r7/physical-snow.indices.bin"
+    },
+    {
+      "path": "physical-r7/physical-snow.uv.bin",
+      "bytes": 706632,
+      "sha256": "b684d695900d06404c098819ef4a15eb92bbab41344c469e6b3709ea7085eb18",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/physical-r7/physical-snow.uv.bin"
+    },
+    {
+      "path": "physical-r7/physical-ice-albedo.webp",
+      "bytes": 3047550,
+      "sha256": "7dcf057e3c6f076b48ebee5aa1e904eb76b91f486142d23796742a4650e6dc70",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/physical-r7/physical-ice-albedo.webp"
+    },
+    {
+      "path": "physical-r7/physical-ice-indirect.webp",
+      "bytes": 1016946,
+      "sha256": "e5bd5a10a54a2a16b50572a0b7ec6fdcd18262f2feabbf2c217f43d18dcff984",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/physical-r7/physical-ice-indirect.webp"
+    },
+    {
+      "path": "physical-r7/physical-snow-albedo.webp",
+      "bytes": 3212222,
+      "sha256": "8db85bd1036186cdc3e833d9623323c639f43b76b26bd717d5e39127e6704c9f",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/physical-r7/physical-snow-albedo.webp"
+    },
+    {
+      "path": "physical-r7/physical-snow-indirect.webp",
+      "bytes": 1016628,
+      "sha256": "9b5644d9417d8f1937591cf105fc6a0169a56f55dd576fa5d602132a40748482",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/physical-r7/physical-snow-indirect.webp"
+    },
+    {
+      "path": "snow-color.jpg",
+      "bytes": 325497,
+      "sha256": "523a4e69c90b96d787dd69b897f29a2b3761a017024405c60aa630d1e8e9009a",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/snow-color.jpg"
+    },
+    {
+      "path": "khumbu-seamless-ice.jpg",
+      "bytes": 241667,
+      "sha256": "ec63f578c42a66e338bac9708d94d2a3785c47099504fadbe03271d6588c1501",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/khumbu-seamless-ice.jpg"
+    },
+    {
+      "path": "comfyui-r8/ice-surface.webp",
+      "bytes": 160646,
+      "sha256": "272e488f8e223ef71f805c07d4d20068060d91bdca615995f7e9bf131f62db95",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/comfyui-r8/ice-surface.webp"
+    },
+    {
+      "path": "comfyui-r8/physical-ice.normals.bin",
+      "bytes": 1323024,
+      "sha256": "b7d5558c88f2538e9e6d2e5776fa6f067b2d43f637b18613fd2ad3837a589ebc",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/comfyui-r8/physical-ice.normals.bin"
+    },
+    {
+      "path": "alpine-light-web.hdr",
+      "bytes": 386230,
+      "sha256": "7803cbf340fdf3ce4f5291f4c22515150ae88125dea176bf920ab8e7500a3681",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/alpine-light-web.hdr"
+    },
+    {
+      "path": "context.positions.bin",
+      "bytes": 696972,
+      "sha256": "fd659be98303bfcfdbf1004cd2a612eb51d35f7af8bc99d18c652ada1791ad6f",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/context.positions.bin"
+    },
+    {
+      "path": "context.indices.bin",
+      "bytes": 1360800,
+      "sha256": "87076b47e362debf461eee1116aabf24df61ed4c087294b87ffb1d2340198a32",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/context.indices.bin"
+    },
+    {
+      "path": "mountains.positions.bin",
+      "bytes": 1732872,
+      "sha256": "1f8bada35bd6a4fe1268ef647f10ef772d9370b7e3291e61b6a26d74475cf8d5",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/mountains.positions.bin"
+    },
+    {
+      "path": "mountains.indices.bin",
+      "bytes": 3354192,
+      "sha256": "2442586c5dcaf13f0036ea6dcecaa376d5a1a53c173a01ef77fa32448eb9a09d",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/mountains.indices.bin"
+    },
+    {
+      "path": "mountains.uv.bin",
+      "bytes": 1155248,
+      "sha256": "8f51ff2a5372756724e3ba8e26d4af796b7ff887a2997d205f6ac387399c3784",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/mountains.uv.bin"
+    },
+    {
+      "path": "mountains.jpg",
+      "bytes": 1539096,
+      "sha256": "5ca6127a3c988df63f4f9731744e0141cdc1af4f38dfbd70c076beabd92830b1",
+      "source": "https://github.com/lijinchen-0116/MockLife/blob/codex/map-3d-everest-khumbu/Map3D/khumbu-walk-50m/dist/assets/mountains.jpg"
+    }
+  ],
+  "geometryChecks": [
+    {
+      "mesh": "terrain",
+      "vertices": 45587,
+      "triangles": 90627,
+      "maxIndex": 45586,
+      "bounds": [
+        [
+          -104.99649810791016,
+          104.92649841308594
+        ],
+        [
+          -89.59490966796875,
+          98.8930892944336
+        ],
+        [
+          -104.99774932861328,
+          104.99299621582031
+        ]
+      ]
+    },
+    {
+      "mesh": "physical-r7/physical-ice",
+      "vertices": 110252,
+      "triangles": 173996,
+      "maxIndex": 110251,
+      "bounds": [
+        [
+          -18.812467575073242,
+          22.088645935058594
+        ],
+        [
+          -5.603627681732178,
+          23.35514259338379
+        ],
+        [
+          3.0675175189971924,
+          24.633045196533203
+        ]
+      ]
+    },
+    {
+      "mesh": "physical-r7/physical-ice.collider",
+      "vertices": 87462,
+      "triangles": 173996,
+      "maxIndex": 87461,
+      "bounds": [
+        [
+          -18.812467575073242,
+          22.088645935058594
+        ],
+        [
+          -5.603627681732178,
+          23.35514259338379
+        ],
+        [
+          3.0675175189971924,
+          24.633045196533203
+        ]
+      ]
+    },
+    {
+      "mesh": "physical-r7/physical-snow",
+      "vertices": 88329,
+      "triangles": 124323,
+      "maxIndex": 88328,
+      "bounds": [
+        [
+          -32.206138610839844,
+          32.20878601074219
+        ],
+        [
+          -22.114538192749023,
+          41.349979400634766
+        ],
+        [
+          -32.22101974487305,
+          32.3139762878418
+        ]
+      ]
+    },
+    {
+      "mesh": "context",
+      "vertices": 58081,
+      "triangles": 113400,
+      "maxIndex": 58080,
+      "bounds": [
+        [
+          -720.0,
+          720.0
+        ],
+        [
+          -197.7550506591797,
+          795.1677856445312
+        ],
+        [
+          -720.0,
+          720.0
+        ]
+      ]
+    },
+    {
+      "mesh": "mountains",
+      "vertices": 144406,
+      "triangles": 279516,
+      "maxIndex": 144405,
+      "bounds": [
+        [
+          -26764.24609375,
+          32253.619140625
+        ],
+        [
+          -2883.801513671875,
+          3153.44140625
+        ],
+        [
+          -27541.486328125,
+          27806.994140625
+        ]
+      ]
+    }
+  ],
+  "checks": [
+    "Runtime bytes equal saved original source bytes",
+    "All binary geometry finite; indices in range; UV vertex count matches",
+    "Terrain and R7 counts match original metadata",
+    "Collider bucket offsets monotonic, complete and face indices in range",
+    "Comfy texture and normals SHA256 equal original provenance.json outputSha256",
+    "JPEG/WebP/HDR signatures verified; no LFS pointer or GitHub HTML in data"
+  ],
+  "sharedDependencies": [
+    "../map3d/assets/climber-web.glb",
+    "../map3d/vendor/three.module.js",
+    "../map3d/vendor/three.core.js",
+    "../map3d/vendor/loaders/GLTFLoader.js",
+    "../map3d/vendor/utils/BufferGeometryUtils.js"
+  ],
+  "loaderAdaptation": {
+    "path": "vendor/loaders/HDRLoader.js",
+    "bytes": 12488,
+    "change": "Single import: from 'three' -> from '../../../map3d/vendor/three.module.js'",
+    "originalBytes": 12456
+  },
+  "scope": "One 50m Khumbu 3D environment, 47.766672m verified source route. Not a complete Lhotse, ridge, camp or summit environment."
+}

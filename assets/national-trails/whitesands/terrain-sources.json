@@ -1,0 +1,292 @@
+{
+  "id": "whitesands",
+  "retrievedUTC": "2026-11-12",
+  "scope": "从停车区北侧沿栈道走到沙丘观察端台。NPS 游客指南将往返长度取整为0.4英里。",
+  "placeReference": "https://www.nps.gov/thingstodo/hiking-interdune-boardwalk.htm",
+  "route": {
+    "provider": "U.S. National Park Service · National Trails public GIS",
+    "url": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/FeatureServer/0/query?objectIds=2276&outFields=FEATUREID%2CTRLNAME%2CUNITCODE&outSR=4326&returnGeometry=true&f=pjson",
+    "objectIDs": [
+      2276
+    ],
+    "featureIDs": [
+      null
+    ],
+    "originalGeometrySha256": [
+      "a4014cfc90f9c042754d3c57bf5e25b1e67cf6f7e2d5bdd8c663de8cf078933d"
+    ],
+    "method": "Connected NPS mapped lines joined in source order or reversed and clipped at the described section ends. NPS trail GIS positions are planning-scale, not a field survey of the walking surface.",
+    "registeredLonLat": [
+      [
+        -106.23906824,
+        32.79392311
+      ],
+      [
+        -106.23904991,
+        32.79397145
+      ],
+      [
+        -106.23902991,
+        32.79401645
+      ],
+      [
+        -106.23900657,
+        32.79406145
+      ],
+      [
+        -106.23898657,
+        32.79410811
+      ],
+      [
+        -106.23898657,
+        32.79416145
+      ],
+      [
+        -106.23898491,
+        32.79421145
+      ],
+      [
+        -106.23898157,
+        32.79426645
+      ],
+      [
+        -106.23898157,
+        32.79431811
+      ],
+      [
+        -106.23897991,
+        32.79437311
+      ],
+      [
+        -106.23897991,
+        32.79442978
+      ],
+      [
+        -106.23899824,
+        32.79447311
+      ],
+      [
+        -106.23901491,
+        32.79451811
+      ],
+      [
+        -106.23902491,
+        32.79457145
+      ],
+      [
+        -106.23902657,
+        32.79462311
+      ],
+      [
+        -106.23902824,
+        32.79467478
+      ],
+      [
+        -106.23902324,
+        32.79472478
+      ],
+      [
+        -106.23902657,
+        32.79477145
+      ],
+      [
+        -106.23902491,
+        32.79482811
+      ],
+      [
+        -106.23901824,
+        32.79487978
+      ],
+      [
+        -106.23901824,
+        32.79493645
+      ],
+      [
+        -106.23901657,
+        32.79498311
+      ],
+      [
+        -106.23900491,
+        32.79503811
+      ],
+      [
+        -106.23898157,
+        32.79508311
+      ],
+      [
+        -106.23896157,
+        32.79512645
+      ],
+      [
+        -106.23894157,
+        32.79517645
+      ],
+      [
+        -106.23894157,
+        32.79523145
+      ],
+      [
+        -106.23891824,
+        32.79527645
+      ],
+      [
+        -106.23889824,
+        32.79532311
+      ],
+      [
+        -106.23883336,
+        32.79538272
+      ],
+      [
+        -106.23882813,
+        32.7953879
+      ],
+      [
+        -106.23882476,
+        32.79538936
+      ],
+      [
+        -106.23877157,
+        32.79544478
+      ],
+      [
+        -106.23872491,
+        32.79548145
+      ],
+      [
+        -106.23868991,
+        32.79551645
+      ],
+      [
+        -106.23866491,
+        32.79556311
+      ],
+      [
+        -106.23863991,
+        32.79561478
+      ],
+      [
+        -106.23864324,
+        32.79566311
+      ],
+      [
+        -106.23864491,
+        32.79570978
+      ],
+      [
+        -106.23864657,
+        32.79575978
+      ],
+      [
+        -106.23867157,
+        32.79580811
+      ],
+      [
+        -106.23866991,
+        32.79585478
+      ],
+      [
+        -106.23861491,
+        32.79587311
+      ],
+      [
+        -106.23856824,
+        32.79589645
+      ],
+      [
+        -106.23851491,
+        32.79591645
+      ],
+      [
+        -106.23846324,
+        32.79594145
+      ],
+      [
+        -106.23841324,
+        32.79596645
+      ],
+      [
+        -106.23836491,
+        32.79599145
+      ],
+      [
+        -106.23831491,
+        32.79601645
+      ],
+      [
+        -106.23825657,
+        32.79604145
+      ],
+      [
+        -106.23820491,
+        32.79606478
+      ],
+      [
+        -106.23815824,
+        32.79609978
+      ]
+    ],
+    "outputSha256": "18ede7dd74647325890aaed24380d42b9de2ac6c9ca5d9d3c8bb9556f04b85c3"
+  },
+  "axes": "WGS84, local spherical equirectangular east/up/south metres, horizontal station from the first point, 1:1 vertical and horizontal scale.",
+  "heightModel": "Modelled boardwalk deck: local 3DEP height averaged across 18 horizontal metres, plus 0.72 m. No deck survey.",
+  "rasters": {
+    "local": {
+      "provider": "USGS 3DEP / The National Map",
+      "documentation": "https://www.usgs.gov/3d-elevation-program",
+      "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?f=image&bbox=-106.24610210446%2C32.78871619745%2C-106.23112437554%2C32.80130668255&bboxSR=4326&imageSR=4326&size=161%2C161&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=F32&format=bsq&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D",
+      "sourceSha256": "dce7fb2e1256320b4937dbdf5974723939e6f4fa6cbe1cd2c9803da05f984e8a",
+      "license": "US federal public-domain dataset",
+      "encoding": "Float32 metres; north-to-south pixel rows",
+      "outputSha256": "be8436737b7da92a9d6a3ef6e3e5544b1553dac94c5da41da987f8d8034e9193"
+    },
+    "photo": {
+      "provider": "USDA NAIP / USGS The National Map, natural color, RGB bands 1–3",
+      "documentation": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=image&bbox=-106.24610210446%2C32.78871619745%2C-106.23112437554%2C32.80130668255&bboxSR=4326&imageSR=4326&size=1024%2C1024&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=U8&format=jpg&bandIds=0%2C1%2C2",
+      "sourceSha256": "f6ebbc195109ff41b2b1d40dc34f6c276654d0877410895952dd4019e834e6ed",
+      "license": "US federal public-domain dataset",
+      "encoding": "Natural-color RGB",
+      "outputSha256": "6be6b4a9ee5b1b2681b0e47557981992f495d30a43f3d3224581b05d75683ac1"
+    },
+    "region": {
+      "provider": "USGS 3DEP / The National Map",
+      "documentation": "https://www.usgs.gov/3d-elevation-program",
+      "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?f=image&bbox=-106.50153657264%2C32.57399446741%2C-105.97568990736%2C33.01602841259&bboxSR=4326&imageSR=4326&size=193%2C193&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=F32&format=bsq&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D",
+      "sourceSha256": "049d3dfc7f85d5b06d9cf311d9523a46769c598595a2b4969c3ed8c624941648",
+      "license": "US federal public-domain dataset",
+      "encoding": "Float32 metres; north-to-south pixel rows",
+      "outputSha256": "8accbbcd5239dabfadf3605d0103ed64dc0705fca32694eef7875b62274b95d3"
+    },
+    "regionphoto": {
+      "provider": "USDA NAIP / USGS The National Map, natural color, RGB bands 1–3",
+      "documentation": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=image&bbox=-106.50153657264%2C32.57399446741%2C-105.97568990736%2C33.01602841259&bboxSR=4326&imageSR=4326&size=640%2C640&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=U8&format=jpg&bandIds=0%2C1%2C2",
+      "sourceSha256": "c6c79d48846f29001448e89b888bb4a78eb0762e84036d0d34df110f23e0102f",
+      "license": "US federal public-domain dataset",
+      "encoding": "Natural-color RGB",
+      "outputSha256": "d770b6b43bceca3acc7950d3ebb23ca8508cf49b9d29375e9ca2e78575500b1b"
+    },
+    "neighborhood": {
+      "provider": "USDA NAIP / USGS The National Map, natural color, RGB bands 1–3",
+      "documentation": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=image&bbox=-106.27695622601%2C32.76277979816%2C-106.20027025399%2C32.82724308184&bboxSR=4326&imageSR=4326&size=512%2C512&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=U8&format=jpg&bandIds=0%2C1%2C2",
+      "sourceSha256": "5235097b0a46b7fd7f28d055ba4bb81e77a59407a57d7094f71551542ffb7604",
+      "license": "US federal public-domain dataset",
+      "encoding": "Natural-color RGB",
+      "outputSha256": "7334d8eb9b5717039b9570a2370755d2b95ba0a2f6c4d305a50148f6fdd9c7a3"
+    }
+  },
+  "routeMap": {
+    "file": "route-map.webp",
+    "extentLonLat": [
+      -106.24036282234404,
+      32.79354072239435,
+      -106.23686365765597,
+      32.79648216839751
+    ],
+    "alignment": "North up. Complete walking section centred in a square, with 148 of 200 map units occupied by the longer axis."
+  },
+  "water": "Only land elevation and level water surface are represented; no underwater bathymetry.",
+  "limitations": "Map centreline and public elevation rasters resolve different scales. Site details and deck profiles are modelled separately from the geospatial inputs."
+}

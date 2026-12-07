@@ -1,0 +1,181 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "https://www.w3.org/TR/html4/loose.dtd">
+<html lang="ja">
+<head><script src="../../../../field-pack/fetch.js"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta http-equiv="Content-Style-Type" content="text/css; charset=UTF-8">
+<meta http-equiv="Content-Script-Type" content="text/javascript; charset=UTF-8">
+
+<title>地理院地図｜標高タイルの詳細仕様</title>
+
+<script type="text/javascript" src="../help/js/jquery-1.5.1.min.js"></script>
+<script type="text/javascript" src="../help/js/common.js"></script>
+<script type="text/javascript" src="../help/js/jquery.cookie.js"></script>
+<link rel="stylesheet" href="../help/css/change_font_size.css" type="text/css">
+<link rel="stylesheet" href="../help/css/common.css" type="text/css">
+</head>
+
+
+<body>
+
+<!-- ヘッダ　開始 -->
+<noscript><p class="position_center">国土地理院ホームページではJavaScriptを使用しています。すべての機能をご利用いただくにはJavascriptを有効にしてください。</p></noscript>
+<div id="headerArea">
+<div class="logo" id="top">
+	<a href="https://www.gsi.go.jp/"><img src="../help/css/css_image/gsi_logo.gif" alt="国土交通省 国土地理院" width="530" height="85"></a>
+</div>
+
+<div class="header_navi">
+<div class="header_navi01">
+	<div class="header_skip">
+		<a href="#container">本文へ</a>
+	</div>
+	<div class="header_font">
+		<p>文字サイズ変更</p>
+		<ul>
+			<li id="fontDefault"><img src="../help/css/css_image/hyojun.png" alt="標準"></li>
+			<li id="fontLarge"><img src="../help/css/css_image/kakudai.png" alt="拡大"></li>
+		</ul>
+	</div>
+	<div class="header_language">
+		<a href="https://www.gsi.go.jp/ENGLISH/index.html">English</a>
+	</div>
+</div>
+
+<div class="header_navi02">
+	<div class="header_sitemap">
+		<a href="https://www.gsi.go.jp/SITEMAP-index.html">サイトマップ</a>
+	</div>
+</div>
+
+</div>
+</div>
+<!-- ヘッダ　終了 -->
+
+<!-- メニュー　開始 -->
+<div id="menuArea">
+	<table summary=""><tr>
+		<td><p class="navi1"><a href="https://www.gsi.go.jp/index.html" class="g_menu">地理院ホーム</a></p></td>
+		<td><p class="navi1"><a href="https://www.gsi.go.jp/syoukai.html" class="g_menu">国土地理院の紹介</a></p></td>
+		<td><p class="navi1"><a href="https://www.gsi.go.jp/sokuchi/index.html" class="g_menu">位置の基準・測量情報</a></p></td>
+		<td><p class="navi1"><a href="https://www.gsi.go.jp/tizu-kutyu.html" class="g_menu">地図・空中写真</a></p></td>
+		<td><p class="navi1"><a href="https://www.gsi.go.jp/bousai.html" class="g_menu">防災関連</a></p></td>
+		<td class="active"><p class="navi1"><a href="https://www.gsi.go.jp/gis.html" class="g_menu">GIS・国土の情報</a></p></td>
+		<td><p class="navi1"><a href="https://www.gsi.go.jp/sinsei.html" class="g_menu">申請・承認</a></p></td>
+	</tr></table>
+</div>
+<!-- メニュー　終了 -->
+
+<!-- パンくずリスト　開始 -->
+<div id="pankuzu">
+	<table summary=""><tr>
+		<td><a href="../help/index.html">地理院地図　ヘルプ</a>&nbsp;&gt;&nbsp;
+		<a href="../help/tech.html">技術情報 </a>&nbsp;&gt;&nbsp;
+		<a href="../help/howtouse.html">地理院地図で得られる値等について</a>&nbsp;&gt;&nbsp;
+		<a href="../development/hyokochi.html">標高タイルの作成方法と地理院地図で表示される標高値について</a>&nbsp;&gt;&nbsp;
+		標高タイルの詳細仕様</td>
+	</tr></table>
+</div>
+<!-- パンくずリスト　終了 -->
+
+<!-- コンテナ　開始-->
+<div id="container">
+<div class="h1_titleBox">
+	<h1 class="h1_normal"><span>標高タイルの詳細仕様</span></h1>
+</div>
+<div class="base_txt">
+	<p>このページでは、標高タイルの仕様について説明します。</p>
+</div>
+
+
+<div class="h2_titleBox">
+	<h2 class="h2_normal">地図タイルと標高タイルの関係について</h2>
+</div>
+<div class="base_txt">
+	<p>標高タイルは、地図タイルと同一のタイル座標とピクセル座標を用いてデータを整備しており、カンマ区切りのテキスト形式とPNG形式のファイルがあります。<br><br>
+	なお、標高タイルの作成方法と地理院地図で表示される標高値については、下記のページで詳細に説明しています。<br>
+	<a href="./hyokochi.html">標高タイルの作成方法と地理院地図で表示される標高値について</a><br><br>
+	標高タイルの特徴を地図タイルと比較すると、表1のようになります。</p><br>
+	<div align="center">
+		<table class="tb1" style="text-align:center" summary="地図タイルと標高タイルの比較">
+			<caption>表１　地図タイルと標高タイルの比較</caption>
+			<tr>
+				<th rowspan="2" scope="col">タイルの種類</th>
+				<th rowspan="2" scope="col">地図タイル</th>
+				<th colspan="2" scope="col">標高タイル</th>
+			</tr>
+			<tr>
+				<th scope="col">テキスト形式</th>
+				<th scope="col">PNG形式</th>
+			</tr>
+			<tr>
+				<td>画素に入っている情報</td>
+				<td>地図の色情報</td>
+				<td>標高値（カンマ区切りで格納）</td>
+				<td>標高値（RGB値で格納）</td>
+			</tr>
+			<tr>
+				<td>ファイル拡張子</td>
+				<td>png又はjpg</td>
+				<td>txt<br>(1タイル約450KB)</td>
+				<td>png<br>(1タイル約100KB)</td>
+			</tr>
+		</table>
+		<br>
+		<img src="../help/image/map-dem_tile.png" alt="地図タイルと標高タイルの例" width="1000px">
+	</div>
+</div>
+<br>
+
+<div class="h2_titleBox">
+	<h2 class="h2_normal">標高タイルのデータ仕様</h2>
+</div>
+<div class="base_txt">
+	<p>256ピクセル×256ピクセルの地図タイルと関連づけるために、標高タイルは以下のデータ仕様になっています。</p>
+</div>
+
+<div class="h3_titleBox">
+	<h3 class="h3_normal">テキスト形式の場合</h3>
+</div>
+<div class="base_txt">
+	<ul>
+		<li>1行にカンマ区切りで256個の標高値を表す数値データが格納されている。</li>
+		<li>1枚の標高タイルは256行からなる。</li>
+		<li>数値データは対応する地図タイルのピクセル座標における標高値を表す。座標系はタイル座標と同一である。つまり、東方向がX、南方向がYになっている。</li>
+		<li>標高値が存在しない画素には「e」の文字が格納されている。</li>
+		<li>標高データは小数点第二位までデータとして入っている（単位はm）。</li>
+	</ul>
+	<p>例えば、<span style="word-wrap: break-word;">https://cyberjapandata.gsi.go.jp/xyz/dem/14/14547/6463.txt</span>図1中央の標高タイル）を表示すると分かるように、 
+	図1左にある地図タイルの左上画素（0,0）の標高は5.28m、右上画素（255,0）の標高は0.96m、左下画素（0,255）の標高は2.35m、右下画素（255,255）の標高は「e」となります。</p>
+</div>
+
+<div class="h3_titleBox">
+	<h3 class="h3_normal">PNG形式の場合</h3>
+</div>
+<div class="base_txt">
+	<p>24ビットカラーのPNG形式で、一つのタイルの大きさは256ピクセル×256ピクセルです。テキスト形式の標高タイルより、データサイズが小さいという特徴があります。<br>
+	ピクセルの画素値（RGB値）から、当該ピクセル座標の標高値が算出できます。<br>
+	画素値（RGB値）から算出される標高値は、テキスト形式の標高タイルの標高値と同じになります。<br>
+	画素値（RGB値）から標高値h（m）の計算式は下記のとおりです。</p>
+	<ul>
+		<li>x = 2<sup>16</sup>R + 2<sup>8</sup>G + B</li>
+		<li>x &lt; 2<sup>23</sup>の場合　h = xu</li>
+		<li>x = 2<sup>23</sup>の場合　h = NA</li>
+		<li>x &gt; 2<sup>23</sup>の場合　h = (x-2<sup>24</sup>)u</li>
+	</ul>
+	<p>uは標高分解能（0.01m）を表します。また、無効値（標高タイル（テキスト形式）の「e」に該当する箇所）は(R, G, B)=(128, 0, 0)です。</p>
+	<br>
+	<p>※PNG形式の標高タイルについては、下記の論文を参考にさせていただきました。
+	<br>　　PNG標高タイル　－Web利用に適した標高ファイルフォーマットの考察と実装－（西岡芳晴・長津樹理、情報地質第26巻第4号、2015）
+    </p>
+</div>
+
+<div id="page_top_scroll">ページトップへ</div>
+</div>
+<!-- コンテナ　終了-->
+
+<!-- フッター　開始 -->
+<p id="copyright" class="small" lang="en">Copyright. Geospatial Information Authority of Japan. ALL RIGHTS RESERVED.</p>
+<!-- フッター　終了 -->
+
+</body>
+</html>

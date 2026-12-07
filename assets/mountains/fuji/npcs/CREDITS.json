@@ -1,0 +1,72 @@
+{
+  "generatedAt": "2026-12-04T19:26:25.450Z",
+  "assets": [
+    {
+      "file": "sika_deer.glb",
+      "role": "Subalpine Sika Deer grazing near Yoshida 5th Station conifers",
+      "license": "CC0 1.0 Universal",
+      "sourceUrl": "https://mint.gg/free-3d-models/white-tailed-deer-buck",
+      "triangles": 4716,
+      "bytes": 337888,
+      "extensionsUsed": [],
+      "rigged": false,
+      "animations": []
+    },
+    {
+      "file": "red_fox.glb",
+      "role": "Hondo Red Fox foraging along lava ridge",
+      "license": "CC0 1.0 Universal",
+      "sourceUrl": "https://mint.gg/free-3d-models/red-fox",
+      "triangles": 4732,
+      "bytes": 311216,
+      "extensionsUsed": [],
+      "rigged": false,
+      "animations": []
+    },
+    {
+      "file": "mountain_horse.glb",
+      "role": "Traditional Yoshida 5th-6th Station pack horse (登山馬)",
+      "license": "CC0 1.0 Universal",
+      "sourceUrl": "https://mint.gg/free-3d-models/brown-horse",
+      "triangles": 4562,
+      "bytes": 316420,
+      "extensionsUsed": [],
+      "rigged": false,
+      "animations": []
+    },
+    {
+      "file": "mountain_hawk.glb",
+      "role": "Soaring mountain hawk circling Fuji ridges and thermals",
+      "license": "CC0 1.0 Universal",
+      "sourceUrl": "https://mint.gg/free-3d-models/flying-red-tailed-hawk",
+      "triangles": 4164,
+      "bytes": 289772,
+      "extensionsUsed": [],
+      "rigged": false,
+      "animations": []
+    },
+    {
+      "file": "stone_lantern.glb",
+      "role": "Traditional Japanese stone lantern (石灯籠) flanking Fuji shrines and torii",
+      "license": "CC0 1.0 Universal",
+      "sourceUrl": "https://mint.gg/free-3d-models/stone-pagoda-lantern",
+      "triangles": 3860,
+      "bytes": 318144,
+      "extensionsUsed": [],
+      "rigged": false,
+      "animations": []
+    },
+    {
+      "file": "japanese_larch.glb",
+      "role": "100% Unified branching Fuji subalpine conifer forest (富士落叶松 / 亚高山针叶林) spanning hero trail, lower skirt & timberline krummholz",
+      "license": "CC0 1.0 Universal",
+      "sourceUrl": "https://mint.gg/free-3d-models/larch-tree",
+      "triangles": 1719,
+      "bytes": 79572,
+      "extensionsUsed": [],
+      "rigged": false,
+      "animations": []
+    }
+  ],
+  "totalBytes": 1653012
+}

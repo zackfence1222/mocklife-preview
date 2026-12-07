@@ -1,0 +1,166 @@
+{
+  "id": "muirwoods",
+  "retrievedUTC": "2026-11-12",
+  "scope": "沿红杉溪东岸主道经过第三桥分岔，抵达教堂林一带。",
+  "placeReference": "https://www.nps.gov/goga/planyourvisit/muir-woods-main-trail.htm",
+  "route": {
+    "provider": "U.S. National Park Service · National Trails public GIS",
+    "url": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/FeatureServer/0/query?objectIds=21841%2C18476%2C18360&outFields=FEATUREID%2CTRLNAME%2CUNITCODE&outSR=4326&returnGeometry=true&f=pjson",
+    "objectIDs": [
+      21841,
+      18476,
+      18360
+    ],
+    "featureIDs": [
+      "{45E9C0A9-FF6A-493C-9973-A53A3C39BDF6}",
+      "{E36000B3-5D1A-4AD9-B697-73F02D2F84A8}",
+      "{BA5A8154-EAA1-4006-BAA4-19A55CB47DDB}"
+    ],
+    "originalGeometrySha256": [
+      "853404e019fc8f771a4c5be668445eeb689b9319c6eb6fd5aa2567f3f6e7bfa8",
+      "d4f7da6ab2af83204c2de6644be5595a0026c4a6dce36488c37f053820f7470d",
+      "e5597955f49a5f4058a3ba000d4103dd156c76ffa7d55f058fbcd2ca9fb36552"
+    ],
+    "method": "Connected NPS mapped lines joined in source order or reversed and clipped at the described section ends. NPS trail GIS positions are planning-scale, not a field survey of the walking surface.",
+    "registeredLonLat": [
+      [
+        -122.5750082,
+        37.89518362
+      ],
+      [
+        -122.57501348,
+        37.89531704
+      ],
+      [
+        -122.57520583,
+        37.89577372
+      ],
+      [
+        -122.57519882,
+        37.89581654
+      ],
+      [
+        -122.57512305,
+        37.8961647
+      ],
+      [
+        -122.57503277,
+        37.89640216
+      ],
+      [
+        -122.57506641,
+        37.89655081
+      ],
+      [
+        -122.57506252,
+        37.89668363
+      ],
+      [
+        -122.57496938,
+        37.89695241
+      ],
+      [
+        -122.57484502,
+        37.89719772
+      ],
+      [
+        -122.57485326,
+        37.89736599
+      ],
+      [
+        -122.57496507,
+        37.89753694
+      ],
+      [
+        -122.57523557,
+        37.89776567
+      ],
+      [
+        -122.57532574,
+        37.89786452
+      ],
+      [
+        -122.57533643,
+        37.89793687
+      ],
+      [
+        -122.57538489,
+        37.89803307
+      ],
+      [
+        -122.57548198,
+        37.89812419
+      ],
+      [
+        -122.57562225,
+        37.89817346
+      ],
+      [
+        -122.57594158,
+        37.89840827
+      ]
+    ],
+    "outputSha256": "4f45fc5342580432d025e32549ce6b5b3f4bd48d778161493cba2f13884ea6e3"
+  },
+  "axes": "WGS84, local spherical equirectangular east/up/south metres, horizontal station from the first point, 1:1 vertical and horizontal scale.",
+  "heightModel": "Bilinear sampling of the local geographic height grid; the walking renderer uses its actual support triangle.",
+  "rasters": {
+    "local": {
+      "provider": "USGS 3DEP / The National Map",
+      "documentation": "https://www.usgs.gov/3d-elevation-program",
+      "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?f=image&bbox=-122.58337086365%2C37.89050069745%2C-122.56741573635%2C37.90309118255&bboxSR=4326&imageSR=4326&size=161%2C161&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=F32&format=bsq&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D",
+      "sourceSha256": "7ce99e914e8838014789f0252e2fea21ee53f1ee005243a663e912fb8abbe2b9",
+      "license": "US federal public-domain dataset",
+      "encoding": "Float32 metres; north-to-south pixel rows",
+      "outputSha256": "a48eb79a4a067f31d64eb1949c0433639a9e91d466a364e57b72a20a56552416"
+    },
+    "photo": {
+      "provider": "USDA NAIP / USGS The National Map, natural color, RGB bands 1–3",
+      "documentation": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=image&bbox=-122.58337086365%2C37.89050069745%2C-122.56741573635%2C37.90309118255&bboxSR=4326&imageSR=4326&size=1024%2C1024&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=U8&format=jpg&bandIds=0%2C1%2C2",
+      "sourceSha256": "0bbd574ada59bbf27fdd198929635c671d802853a5b33740f93c647b9c178bb9",
+      "license": "US federal public-domain dataset",
+      "encoding": "Natural-color RGB",
+      "outputSha256": "845b82b02c64aab7a4179e3b7f9839a447b13f24524cad05249878636475301d"
+    },
+    "region": {
+      "provider": "USGS 3DEP / The National Map",
+      "documentation": "https://www.usgs.gov/3d-elevation-program",
+      "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?f=image&bbox=-122.71543373164%2C37.78628745371%2C-122.43535286836%2C38.00730442629&bboxSR=4326&imageSR=4326&size=193%2C193&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=F32&format=bsq&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D",
+      "sourceSha256": "79a790d23d509e8fa760eaf7a2a33317076f27215761bfb43045ac13d825841e",
+      "license": "US federal public-domain dataset",
+      "encoding": "Float32 metres; north-to-south pixel rows",
+      "outputSha256": "0d1bbe2f0b02e2189b93488f3a3bd3af199f2256ba5adbe62e39f48c629622a8"
+    },
+    "regionphoto": {
+      "provider": "USDA NAIP / USGS The National Map, natural color, RGB bands 1–3",
+      "documentation": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=image&bbox=-122.71543373164%2C37.78628745371%2C-122.43535286836%2C38.00730442629&bboxSR=4326&imageSR=4326&size=640%2C640&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=U8&format=jpg&bandIds=0%2C1%2C2",
+      "sourceSha256": "3177ee43ee62ea4805b21ddd48a8d190d3e738a6af9734377c8317a5f86a9c52",
+      "license": "US federal public-domain dataset",
+      "encoding": "Natural-color RGB",
+      "outputSha256": "7c5337544ed1857f346d5fb0a3c62606ec3a09c3c93d362468e220c3c5b9b0a7"
+    },
+    "neighborhood": {
+      "provider": "USDA NAIP / USGS The National Map, natural color, RGB bands 1–3",
+      "documentation": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=image&bbox=-122.61623842590%2C37.86456429816%2C-122.53454817410%2C37.92902758184&bboxSR=4326&imageSR=4326&size=512%2C512&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=U8&format=jpg&bandIds=0%2C1%2C2",
+      "sourceSha256": "8cde06bbdd73e7df872857289f3f89f5095f2fc4a9fa9cfbf2630d2241db63a0",
+      "license": "US federal public-domain dataset",
+      "encoding": "Natural-color RGB",
+      "outputSha256": "f1b09d0f2d6c895e6fee16e8ba2bfbb7de0c3f7cede29b0a660f99dd4a5bca43"
+    }
+  },
+  "routeMap": {
+    "file": "route-map.webp",
+    "extentLonLat": [
+      -122.57815437867178,
+      37.89461712686508,
+      -122.57263222132822,
+      37.89897476302744
+    ],
+    "alignment": "North up. Complete walking section centred in a square, with 148 of 200 map units occupied by the longer axis."
+  },
+  "water": "Only land elevation and level water surface are represented; no underwater bathymetry.",
+  "limitations": "Map centreline and public elevation rasters resolve different scales. Site details and deck profiles are modelled separately from the geospatial inputs."
+}

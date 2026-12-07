@@ -1,0 +1,43 @@
+{
+  "retrieved": "2026-11-03",
+  "images": [
+    {
+      "id": "paris",
+      "path": "paris.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_from_the_Seine.JPG",
+      "author": "Eric T Gunther",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "original_dimensions": [
+        3000,
+        4000
+      ],
+      "dimensions": [
+        1050,
+        1400
+      ],
+      "changes": "Resized and encoded as WebP; UI may crop with object-fit. No generated geography or scenery.",
+      "sha256": "2973b49436e196e3494ab1d0bdbcddafc4c5d5e5379068bcef1625488667a412",
+      "bytes": 104108
+    },
+    {
+      "id": "praslin",
+      "path": "praslin.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Anse_Lazio_Praslin_2.jpg",
+      "author": "Radosław Botev / Fundacja Nomos",
+      "licence": "CC BY 3.0 PL",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+      "original_dimensions": [
+        4000,
+        3000
+      ],
+      "dimensions": [
+        1400,
+        1050
+      ],
+      "changes": "Resized and encoded as WebP; UI may crop with object-fit. No generated geography or scenery.",
+      "sha256": "53065ef27bf1643d818e48528e9812ae2f0fafd7ee8a17a02e9698ef8f069326",
+      "bytes": 116024
+    }
+  ]
+}

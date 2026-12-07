@@ -1,0 +1,340 @@
+{
+  "id": "milford",
+  "retrievedUTC": "2026-11-12",
+  "scope": "从入口说明牌沿海岸环线的西侧走到临水观察处。",
+  "placeReference": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-foreshore-walk/",
+  "route": {
+    "provider": "© OpenStreetMap contributors · OpenFreeMap / OpenMapTiles",
+    "url": "https://www.openstreetmap.org/copyright",
+    "license": "Open Database License 1.0",
+    "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "tilesets": [
+      {
+        "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/15834/10468.pbf",
+        "sha256": "706f514a9c707203c1f7f34d959fdafb6ff8dad067a1bce15ed4087c3889e84b"
+      },
+      {
+        "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/15834/10469.pbf",
+        "sha256": "34bc04a5da7ba798ef65545c28807595669a39e910c53a308456d309b7ea7832"
+      }
+    ],
+    "method": "Selected a contiguous footpath from the fixed 2026-11-01 OpenFreeMap transportation vector tiles at zoom 14. Coordinates come from mapped path vertices. Section boundaries are projected onto those lines. This is a cartographic derivative, not a ground GPS survey.",
+    "registeredLonLat": [
+      [
+        167.92510897,
+        -44.67152721
+      ],
+      [
+        167.92511344,
+        -44.67152556
+      ],
+      [
+        167.9248935,
+        -44.67146452
+      ],
+      [
+        167.92475939,
+        -44.67148741
+      ],
+      [
+        167.92467356,
+        -44.6715103
+      ],
+      [
+        167.92461991,
+        -44.67160949
+      ],
+      [
+        167.92455018,
+        -44.67164764
+      ],
+      [
+        167.92434633,
+        -44.67164764
+      ],
+      [
+        167.92402446,
+        -44.67153701
+      ],
+      [
+        167.92380452,
+        -44.67144164
+      ],
+      [
+        167.92364832,
+        -44.67140773
+      ],
+      [
+        167.9232949,
+        -44.671331
+      ],
+      [
+        167.92311788,
+        -44.67126996
+      ],
+      [
+        167.92306869,
+        -44.67125406
+      ],
+      [
+        167.92305887,
+        -44.67125089
+      ],
+      [
+        167.92283356,
+        -44.67126233
+      ],
+      [
+        167.92262435,
+        -44.67123945
+      ],
+      [
+        167.92225201,
+        -44.67111402
+      ],
+      [
+        167.92221665,
+        -44.67110211
+      ],
+      [
+        167.9219377,
+        -44.6707931
+      ],
+      [
+        167.92196453,
+        -44.67059472
+      ],
+      [
+        167.92195301,
+        -44.67058484
+      ],
+      [
+        167.92196453,
+        -44.67059472
+      ],
+      [
+        167.92235877,
+        -44.67039753
+      ]
+    ],
+    "outputSha256": "e2330f6f9164b83b97ca4d45f6e16ce054b3d85ffa38227b1a54fc06405397d1"
+  },
+  "axes": "WGS84, local spherical equirectangular east/up/south metres, horizontal station from the first point, 1:1 vertical and horizontal scale.",
+  "heightModel": "Bilinear sampling of the local geographic height grid; the walking renderer uses its actual support triangle.",
+  "rasters": {
+    "local": {
+      "provider": "Environment Southland · Southland LiDAR bare-earth DEM (1 m)",
+      "url": "https://maps.es.govt.nz/image/rest/services/LiDAR/Southland_2021_2023_NZVD2016_DEM/ImageServer/exportImage?f=image&bbox=167.91404113758%2C-44.67776748273%2C167.93301000242%2C-44.66427767727&bboxSR=4326&imageSR=4326&size=161%2C161&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=F32&format=bsq&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D",
+      "sourceSha256": "4e0d561727484e108611338080930d7011a99f53059496de75ef77e59aef92f7",
+      "datum": "NZVD2016, metres",
+      "documentation": "https://maps.es.govt.nz/image/rest/services/LiDAR/Southland_2021_2023_NZVD2016_DEM/ImageServer",
+      "license": "Creative Commons Attribution 4.0 International",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Derived from Southland LiDAR 1m DEM, copyright Environment Southland. Licensed by Environment Southland for reuse under CC BY 4.0.",
+      "attributionReference": "https://www.linz.govt.nz/products-services/data/licensing-and-using-data/attributing-elevation-or-aerial-imagery-data",
+      "waterSurface": {
+        "levelM": 0.0,
+        "coveredCells": 8588,
+        "geometrySource": {
+          "provider": "© OpenStreetMap contributors · OpenFreeMap 2026-11-01",
+          "license": "ODbL 1.0",
+          "sourceTiles": [
+            {
+              "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/15834/10468.pbf",
+              "sha256": "706f514a9c707203c1f7f34d959fdafb6ff8dad067a1bce15ed4087c3889e84b"
+            },
+            {
+              "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/15834/10469.pbf",
+              "sha256": "34bc04a5da7ba798ef65545c28807595669a39e910c53a308456d309b7ea7832"
+            }
+          ]
+        },
+        "implementation": "Local DTM points inside the geographic water polygon constrained to one level. Coastal water uses nominal mean sea level; actual tide and lake stage are not simulated."
+      },
+      "outputSha256": "c553367780d74ad3840e11e5fa956dabe8b39dc1497e617644ea46a277610b3f"
+    },
+    "photo": {
+      "provider": "Environment Southland · Southland 0.25 m Rural Aerial Photos (2023–2024)",
+      "url": "https://maps.es.govt.nz/image/rest/services/Imagery/Imagery_2023_SouthlandRural/ImageServer/exportImage?f=image&bbox=167.91404113758%2C-44.67776748273%2C167.93301000242%2C-44.66427767727&bboxSR=4326&imageSR=4326&size=1024%2C1024&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=U8&format=png32&bandIds=0%2C1%2C2",
+      "sourceSha256": "6781394f8842a356831a4b309b60d02ec5e92b01fb313cf0c06dcf63e0dc89ce",
+      "classification": "registered orthophotography",
+      "documentation": "https://maps.es.govt.nz/image/rest/services/Imagery/Imagery_2023_SouthlandRural/ImageServer",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Derived from Southland 0.25m Rural Aerial Photos (2023–2024), copyright Environment Southland.",
+      "attributionReference": "https://www.linz.govt.nz/products-services/data/licensing-and-using-data/attributing-elevation-or-aerial-imagery-data",
+      "outputSha256": "666e1d33b7705f84239edf5b0528cb14877df097bcadddb03d05c78b2ca90fdd"
+    },
+    "region": {
+      "provider": "Copernicus DEM GLO-30 · 1 arc-second global digital surface model",
+      "sourceWindows": [
+        {
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S45_00_E167_00_DEM/Copernicus_DSM_COG_10_S45_00_E167_00_DEM.tif",
+          "sampleWindowSha256": "5cebf6f9606cfcbfa2940f376c28c0d934c7c668da783125a65ba7a80d8fa5e7"
+        },
+        {
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S45_00_E168_00_DEM/Copernicus_DSM_COG_10_S45_00_E168_00_DEM.tif",
+          "sampleWindowSha256": "12c59386133891dd9529ff5c4253b58e2a10bf16d0a07692f3fd0830721fdd32"
+        }
+      ],
+      "credit": "Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. 依法或根据授权负责哥白尼计划的组织，对 Copernicus WorldDEM-30 的任何使用均不承担责任。",
+      "licenseUrl": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "documentation": "https://registry.opendata.aws/copernicus-dem/",
+      "datum": "EGM2008 orthometric height, metres",
+      "processing": "Bilinear reprojection; 0 m sea surface for coastal cells outside product coverage. The native DSM includes some vegetation and built forms.",
+      "outsideCoverageCells": 0,
+      "outputSha256": "c8049558f23b52e1a500f40e4b73f8c757e12ddb2982f25fc8d7438420ffe1bb"
+    },
+    "regionphoto": {
+      "provider": "NASA / USGS Global Web-Enabled Landsat Data (WELD), annual natural-colour composite, 2000-12-01",
+      "license": "NASA/USGS public data",
+      "documentation": "https://www.earthdata.nasa.gov/data/projects/weld",
+      "layer": "https://gibs.earthdata.nasa.gov/layer-metadata/v1.0/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual.json",
+      "classification": "registered satellite colour composite",
+      "sourceTiles": [
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/1307/1977.jpg",
+          "sourceSha256": "2044ba87be61902d36080adb397e8e75cdd8cc42828b6da55312e277fd20fcc3"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/1307/1978.jpg",
+          "sourceSha256": "b70af5dbdf187dffd2f3bec2ae2dfb8b7ce7bd2a7337174b41ee121bcbf6862d"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/1307/1979.jpg",
+          "sourceSha256": "d58ddc8845ae8f218f0d52d28c6cc11ed976b3cad981d81b3afaaa07ddc1c040"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/1307/1980.jpg",
+          "sourceSha256": "46d35e429e38899ed4e7efd94c937db131f5caf227baae44cf70d3e75e8ffad3"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/1308/1977.jpg",
+          "sourceSha256": "7bccc3d0cbe7ae746eda5ec4ee933f042844f4983efccbf0de2b449b241e8634"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/1308/1978.jpg",
+          "sourceSha256": "56695d1b53c104802d9d8410882e4b7c4e31b076c23fbb36f76f2987848160d1"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/1308/1979.jpg",
+          "sourceSha256": "842fbd3f520e7067a1e48a020a2591ac4086157562952d78f36f821afe338b1f"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/1308/1980.jpg",
+          "sourceSha256": "aa7263420bf5b0ce449e2607dfbb88527b8685ed382f2c05b3d2729849052c1f"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/1309/1977.jpg",
+          "sourceSha256": "fe7199feebeb9254d9d6ad06208b6218a4fc385ccefe62bbeb5f1dc1893c6c81"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/1309/1978.jpg",
+          "sourceSha256": "656d3a4e21bd26035ae644f57e3090cde2b0dcb03e2a9ab8ebd78f2f86082304"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/1309/1979.jpg",
+          "sourceSha256": "5fb704bda148817ffe15dfd74ef6a24450fc34c3d633bdb6143579207bbbac5d"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/1309/1980.jpg",
+          "sourceSha256": "20676f3f419aaaf172ef8bc7aeac6b16ffb3bdec3b1ac2a2be2e6b4b56f229eb"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/1310/1977.jpg",
+          "sourceSha256": "740ae74975f667960a760c9065ea4e590783f11a6a87ec74c2f3e17f528714e7"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/1310/1978.jpg",
+          "sourceSha256": "efe146f99dd2177ca6b30ba91661b6d34bcc3112595fb1d625744da64a52163e"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/1310/1979.jpg",
+          "sourceSha256": "bb8138a681762db7096a05171c84947a531c7f7548bb898b04462b52caaba9cf"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/1310/1980.jpg",
+          "sourceSha256": "c09c610de55c09c9d7b79fd2609c0f0a43b32c571affb74c605fb3342472c33e"
+        }
+      ],
+      "processing": "2000 historical GIBS global RGB shown only in the regional context. North-up geographic crop and resampling.",
+      "outputSha256": "c3861b205b1d848986c0ef4417e47d529e77a9a1994561b91bb5ce75e07d57e3"
+    },
+    "neighborhood": {
+      "provider": "Environment Southland · Southland 0.25 m Rural Aerial Photos (2023–2024)",
+      "url": "https://maps.es.govt.nz/image/rest/services/Imagery/Imagery_2023_SouthlandRural/ImageServer/exportImage?f=image&bbox=167.87820262896%2C-44.70325422184%2C167.96884851104%2C-44.63879093816&bboxSR=4326&imageSR=4326&size=512%2C512&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=U8&format=png32&bandIds=0%2C1%2C2",
+      "sourceSha256": "9e63abf22b9134425f19e008baa2da9baf4406976bd0a0f8af3c01fc66445251",
+      "classification": "registered orthophotography",
+      "documentation": "https://maps.es.govt.nz/image/rest/services/Imagery/Imagery_2023_SouthlandRural/ImageServer",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Derived from Southland 0.25m Rural Aerial Photos (2023–2024), copyright Environment Southland.",
+      "attributionReference": "https://www.linz.govt.nz/products-services/data/licensing-and-using-data/attributing-elevation-or-aerial-imagery-data",
+      "satelliteFill": {
+        "provider": "ESA WorldCover 2021 Sentinel-2 annual median L2A RGB composite, 10 m nominal",
+        "sourceWindows": [
+          {
+            "url": "https://esa-worldcover-s2.s3.eu-central-1.amazonaws.com/rgbnir/2021/S45/ESA_WorldCover_10m_2021_v200_S45E167_S2RGBNIR.tif",
+            "sampleWindowSha256": "a4bb43b8eb22de2dbe7b51075ead2d8eb15ece73d80836989d103e755077b0a0"
+          }
+        ],
+        "credit": "ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "documentation": "https://esa-worldcover.org/en/data-access",
+        "classification": "registered satellite colour composite",
+        "processing": "Bands B04/B03/B02 (file bands 1/2/3), bilinear reprojection, reflectance ×1.85, display power 0.72. No-data pixels use a uniform blue-grey background outside the terrestrial image footprint.",
+        "outsideCoverageCells": 915
+      },
+      "sourceTransparentCells": 14219,
+      "outputSha256": "74ca7f13ffe4a5774fec1b9cc95e4a93a702e35b66f8fe1154e4d806686bd040"
+    },
+    "peak": {
+      "provider": "Copernicus DEM GLO-30 · 1 arc-second global digital surface model",
+      "sourceWindows": [
+        {
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S45_00_E167_00_DEM/Copernicus_DSM_COG_10_S45_00_E167_00_DEM.tif",
+          "sampleWindowSha256": "b642906eb3caf7311ab80a5cfba1dcfce193ead634faa1c61a2fbacf8401ccda"
+        }
+      ],
+      "credit": "Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. 依法或根据授权负责哥白尼计划的组织，对 Copernicus WorldDEM-30 的任何使用均不承担责任。",
+      "licenseUrl": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "documentation": "https://registry.opendata.aws/copernicus-dem/",
+      "datum": "EGM2008 orthometric height, metres",
+      "processing": "Bilinear reprojection; 0 m sea surface for coastal cells outside product coverage. The native DSM includes some vegetation and built forms.",
+      "outsideCoverageCells": 0,
+      "subject": "Mitre Peak / Rahotu",
+      "reference": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-foreshore-walk/",
+      "outputSha256": "b642906eb3caf7311ab80a5cfba1dcfce193ead634faa1c61a2fbacf8401ccda"
+    },
+    "peakPhoto": {
+      "provider": "ESA WorldCover 2021 Sentinel-2 annual median L2A RGB composite, 10 m nominal",
+      "sourceWindows": [
+        {
+          "url": "https://esa-worldcover-s2.s3.eu-central-1.amazonaws.com/rgbnir/2021/S45/ESA_WorldCover_10m_2021_v200_S45E167_S2RGBNIR.tif",
+          "sampleWindowSha256": "e6d1ca1e33921e3e6102e0c85ab819da15cd6f942bcdf94bd4b1a23f1ece2fe1"
+        }
+      ],
+      "credit": "ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "documentation": "https://esa-worldcover.org/en/data-access",
+      "classification": "registered satellite colour composite",
+      "processing": "Bands B04/B03/B02 (file bands 1/2/3), bilinear reprojection, reflectance ×1.85, display power 0.72. No-data pixels use a uniform blue-grey background outside the terrestrial image footprint.",
+      "outsideCoverageCells": 16234,
+      "outputSha256": "03685c94232005b10092aee6c6fb973dd8d620cfa40af8f3420b1e54d38d49d2"
+    }
+  },
+  "routeMap": {
+    "file": "route-map.webp",
+    "extentLonLat": [
+      167.92137980004787,
+      -44.67254856024651,
+      167.92567133995215,
+      -44.66949660964601
+    ],
+    "alignment": "North up. Complete walking section centred in a square, with 148 of 200 map units occupied by the longer axis."
+  },
+  "water": "Only land elevation and level water surface are represented; no underwater bathymetry.",
+  "limitations": "Map centreline and public elevation rasters resolve different scales. Site details and deck profiles are modelled separately from the geospatial inputs."
+}

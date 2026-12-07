@@ -1,0 +1,267 @@
+{
+  "id": "anacapa",
+  "retrievedUTC": "2026-11-12",
+  "base": {
+    "trail": {
+      "service": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/FeatureServer/0",
+      "request": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/FeatureServer/0/query?where=UNITCODE%3D%27CHIS%27+AND+FEATUREID%3D%27%7BA58026C2-7631-478E-AE35-0BAA88427DE9%7D%27&outFields=TRLNAME%2CUNITCODE%2CFEATUREID&returnGeometry=true&outSR=4326&f=pjson",
+      "file": "trail.json",
+      "sha256": "c253896195381f6b96fb617bb4a56ed2184bbef12032c7d32dd752b3775db6ea",
+      "bytes": 8896,
+      "retrievedUTC": "2026-11-11T09:06:20.599360+00:00"
+    },
+    "local": {
+      "service": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+      "request": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-119.38310990211%2C34.00449095948%2C-119.36089009789%2C34.02290904052&bboxSR=4326&imageSR=4326&size=257%2C257&adjustAspectRatio=false&pixelType=F32&format=bsq&interpolation=RSP_BilinearInterpolation&f=json&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D",
+      "extentLonLat": [
+        -119.38310990211,
+        34.00449095948,
+        -119.36089009789,
+        34.02290904052
+      ],
+      "width": 257,
+      "height": 257,
+      "dataRequest": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-119.38310990211%2C34.00449095948%2C-119.36089009789%2C34.02290904052&bboxSR=4326&imageSR=4326&size=257%2C257&adjustAspectRatio=false&pixelType=F32&format=bsq&interpolation=RSP_BilinearInterpolation&f=image&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D",
+      "encoding": "one band little-endian float32, then optional MSB-first contiguous validity bits",
+      "file": "local.bsq",
+      "sha256": "50659dac568c18975144744da083c28d13fad38528a11a079439c634a42c0a79",
+      "bytes": 272453,
+      "retrievedUTC": "2026-11-11T09:10:50.886393+00:00"
+    },
+    "region": {
+      "service": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+      "request": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-119.54975843379%2C33.86635535161%2C-119.19424156621%2C34.16104464839&bboxSR=4326&imageSR=4326&size=129%2C129&adjustAspectRatio=false&pixelType=F32&format=bsq&interpolation=RSP_BilinearInterpolation&f=json&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D",
+      "extentLonLat": [
+        -119.54975843379,
+        33.86635535161,
+        -119.19424156621,
+        34.16104464839
+      ],
+      "width": 129,
+      "height": 129,
+      "dataRequest": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-119.54975843379%2C33.86635535161%2C-119.19424156621%2C34.16104464839&bboxSR=4326&imageSR=4326&size=129%2C129&adjustAspectRatio=false&pixelType=F32&format=bsq&interpolation=RSP_BilinearInterpolation&f=image&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D",
+      "encoding": "one band little-endian float32, then optional MSB-first contiguous validity bits",
+      "file": "region.bsq",
+      "sha256": "7c89cbad45a239bffe0d7bccf58b62069abd3bd18c3962d3d682d17cf77bd9ce",
+      "bytes": 68645,
+      "retrievedUTC": "2026-11-11T09:10:56.052982+00:00"
+    },
+    "photo": {
+      "service": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+      "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-119.38310990211%2C34.00449095948%2C-119.36089009789%2C34.02290904052&bboxSR=4326&imageSR=4326&size=768%2C768&adjustAspectRatio=false&pixelType=U8&format=jpg&interpolation=RSP_BilinearInterpolation&f=json&bandIds=0%2C1%2C2",
+      "extentLonLat": [
+        -119.38310990211,
+        34.00449095948,
+        -119.36089009789,
+        34.02290904052
+      ],
+      "width": 768,
+      "height": 768,
+      "file": "photo.jpg",
+      "sha256": "7fb86b4d96226c9de7d59f5762ce0fd77f0722c1629604676002c63e94628a62",
+      "bytes": 134941,
+      "retrievedUTC": "2026-11-11T09:06:38.546881+00:00"
+    },
+    "regionphoto": {
+      "service": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+      "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-119.54975843379%2C33.86635535161%2C-119.19424156621%2C34.16104464839&bboxSR=4326&imageSR=4326&size=768%2C768&adjustAspectRatio=false&pixelType=U8&format=jpg&interpolation=RSP_BilinearInterpolation&f=json&bandIds=0%2C1%2C2",
+      "extentLonLat": [
+        -119.54975843379,
+        33.86635535161,
+        -119.19424156621,
+        34.16104464839
+      ],
+      "width": 768,
+      "height": 768,
+      "file": "regionphoto.jpg",
+      "sha256": "48fef974ca94bb191e16f03589fcb1eaf4131b29af4b6436ed8cc050014edb2d",
+      "bytes": 21620,
+      "retrievedUTC": "2026-11-11T09:19:34.837947+00:00"
+    }
+  },
+  "supplemental": [
+    {
+      "tag": "horizon-height",
+      "request": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-120.41355332298%2C33.15035245082%2C-118.33044667702%2C34.87704754918&bboxSR=4326&imageSR=4326&size=257%2C257&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=F32&format=bsq&f=image&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D",
+      "width": 257,
+      "height": 257,
+      "extentLonLat": [
+        -120.4135533229844,
+        33.15035245082444,
+        -118.3304466770156,
+        34.87704754917556
+      ],
+      "extentMetres": [
+        -96000,
+        -96000,
+        96000,
+        96000
+      ],
+      "sha256": "53192cddd7f9efdfe27373d5e5dcdde00c620e92ea82ccbb1129e352edd0bd2e",
+      "bytes": 272453
+    },
+    {
+      "tag": "horizon-photo",
+      "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-120.41355332298%2C33.15035245082%2C-118.33044667702%2C34.87704754918&bboxSR=4326&imageSR=4326&size=1024%2C1024&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=U8&format=jpg&f=image&bandIds=0%2C1%2C2",
+      "width": 1024,
+      "height": 1024,
+      "extentLonLat": [
+        -120.4135533229844,
+        33.15035245082444,
+        -118.3304466770156,
+        34.87704754917556
+      ],
+      "extentMetres": [
+        -96000,
+        -96000,
+        96000,
+        96000
+      ],
+      "sha256": "95232299d7f85bcf625e869ade6b302a1e8f2623f59f0275604269263a709ab2",
+      "bytes": 100836
+    },
+    {
+      "tag": "vista-height",
+      "request": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-119.47832523505%2C33.99211631127%2C-119.34813106968%2C34.03258572764&bboxSR=4326&imageSR=4326&size=769%2C289&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=F32&format=bsq&f=image&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D",
+      "width": 769,
+      "height": 289,
+      "extentLonLat": [
+        -119.47832523505465,
+        33.992116311270614,
+        -119.34813106968161,
+        34.032585727638214
+      ],
+      "extentMetres": [
+        -9800,
+        -2100,
+        2200,
+        2400
+      ],
+      "sha256": "a0242ea608a8821b0b16cc7006a170b2f0f308f4f1951fc9ecdc4244908c074a",
+      "bytes": 916745
+    },
+    {
+      "tag": "vista-photo",
+      "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-119.47832523505%2C33.99211631127%2C-119.34813106968%2C34.03258572764&bboxSR=4326&imageSR=4326&size=1792%2C672&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=U8&format=jpg&f=json&bandIds=0%2C1%2C2",
+      "width": 1792,
+      "height": 672,
+      "extentLonLat": [
+        -119.47832523505465,
+        33.992116311270614,
+        -119.34813106968161,
+        34.032585727638214
+      ],
+      "extentMetres": [
+        -9800,
+        -2100,
+        2200,
+        2400
+      ],
+      "sha256": "67970d164ade020971c73117e2622b086c271c01a1c699a7a1f4fc89457d00d8",
+      "bytes": 163274,
+      "responseImage": "https://imagery.nationalmap.gov/arcgis/rest/directories/imagery_output/USGSNAIPImagery_ImageServer/_ags_87ec9b0c_adf8_4066_b03f_27e9eef16503.jpg",
+      "returnedExtentLonLat": [
+        -119.47832523505,
+        33.99211631127,
+        -119.34813106968,
+        34.03258572764
+      ]
+    },
+    {
+      "tag": "foot-height",
+      "request": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-119.37720776661%2C34.01109197095%2C-119.37113203890%2C34.01621809702&bboxSR=4326&imageSR=4326&size=257%2C257&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=F32&format=bsq&f=image&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D",
+      "width": 257,
+      "height": 257,
+      "extentLonLat": [
+        -119.37720776661492,
+        34.0110919709452,
+        -119.37113203889751,
+        34.01621809701843
+      ],
+      "extentMetres": [
+        -480,
+        -280,
+        80,
+        290
+      ],
+      "sha256": "45b917e1468bff19f98facb0bb41ad9575e944d3432e8dd51f4bb2464414e3b1",
+      "bytes": 272453
+    },
+    {
+      "tag": "foot-photo",
+      "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-119.37720776661%2C34.01109197095%2C-119.37113203890%2C34.01621809702&bboxSR=4326&imageSR=4326&size=1024%2C1024&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=U8&format=jpg&f=image&bandIds=0%2C1%2C2",
+      "width": 1024,
+      "height": 1024,
+      "extentLonLat": [
+        -119.37720776661492,
+        34.0110919709452,
+        -119.37113203889751,
+        34.01621809701843
+      ],
+      "extentMetres": [
+        -480,
+        -280,
+        80,
+        290
+      ],
+      "sha256": "6d01bb0f367fb664744c3ebb182a47c431a8501cd39accec6e3c0711a7763345",
+      "bytes": 194059
+    }
+  ],
+  "materials": [
+    {
+      "source": "https://polyhaven.com/a/sparse_grass",
+      "file": "surface-grain.webp",
+      "upstream": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sparse_grass/sparse_grass_diff_1k.jpg",
+      "originalSha256": "ae94f2b34597b9108eefd88217f55eccaec6d6b382e858a478ee92df90e66617",
+      "license": "CC0 1.0, https://polyhaven.com/license",
+      "use": "Independent tiling appearance sample for soil/stone or grass at shoe scale. No individual clump, stone or colour from this scan is a surveyed local object."
+    },
+    {
+      "file": "observed-rock.webp",
+      "use": "Observed oblique material sample on the measured rock slope. Cropped, illumination normalised, mirrored, tiled; individual rock features are not geographically registered.",
+      "source": "https://commons.wikimedia.org/wiki/File:Looking_west_from_East_Anacapa_Island.jpg",
+      "author": "Claire Fackler, CINMS, NOAA",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Looking_west_from_East_Anacapa_Island.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Looking_west_from_East_Anacapa_Island.jpg",
+      "originalSHA256": "4d49d24ffbdff41c7f73708ece4d11b6d5d600f7cc938e6cc17100095e888e8f",
+      "sourceCropPx": [
+        1218,
+        1134,
+        1450,
+        1358
+      ]
+    }
+  ],
+  "basis": [
+    "https://www.usgs.gov/3d-elevation-program/about-3dep-products-services",
+    "https://www.usgs.gov/programs/national-geospatial-program/supporting-themes",
+    "https://www.nps.gov/subjects/gisandmapping/data-sources-and-accuracy.htm"
+  ],
+  "derivation": "USGS F32 pixel centre samples and MSB-first validity masks in EPSG:4326, vertical metres. Bi-linear interpolation, 5.5% edge feather, no vertical exaggeration. Adaptive retained sample locations from relief error, shore transitions, crests and route. Planar Delaunay triangulation extends to a continuously curved WGS84-geographic, spherical-radius distant surface. Local coordinates match east/height/south metres in manifest. NASA July 2004 Blue Marble global base attribution in ../../world/sources.json. Coastal water mask applies only to measured Anacapa coastal terrain. Water appearance is simulated; no tide/bathymetry is inferred. NAIP acquisition times may differ. Secondary photographed surface grain is a material approximation.",
+  "outputs": {
+    "surface-tin.gz": "3cea62a4310dc7eff429c25271791ce882b977edefd6219cbf9521bd90f9a69c",
+    "terrain-detail.json": "91b351377908f583973cd2938c7d683b4e385a6bc4897270005d92d7508edfa0",
+    "surface-grain.webp": "3a14b036344ed1fdbd1575e9a9849463cf27c06c064de2e41c1eb4551a112356",
+    "horizon.webp": "d6598e1658c89c8b90ee69ac06ad0bc074679bb84dede738e287b96f5c410d22",
+    "vista.webp": "00ee3216735ef04ca02c59a1cb6b5fd3cef565f6d2dec5418184de67a830e200",
+    "foot.webp": "616d1d1d3c6f56be9b902e770d7e61a0a27d5bd5be54f5f03892e30bb609f310",
+    "shore-distance.png": "520b2a6175d5ace2d59a8ab918d26095a1a25d11104f4486cfc75f2ef46a8127",
+    "observed-rock.webp": "7d9644e3b03687ea7bf54db41ef2fb974c30cd7b56992263fbc3fcec4ea417ce",
+    "regional-atlas.webp": "88b74cfb9fb6b44947eae20368156b54839a8c83a5e36fedf44ea506908b1f23",
+    "regional-atlas-source.json": "27e4a01efb59def2329275589ae971ae2a1315a4401b919bd32ae750f9c4c321"
+  },
+  "coast": "Seaward-connected near-zero 3DEP flats within the regional island patch. Red stores capped distance from the land mask in metres / 165, green a connected-water sample. Bilinear interpolation; this is a display shoreline, not tide or navigational soundings. Independent source water planes reading approximately -0.71 and 0 m are aligned to the display datum only on cells connected to open coastal water; dry-land elevations are preserved.",
+  "originalKitManifestSHA256": "d19ec534de4fd890831b1e3d9b98a08c69187f5e2ed12ce29d7eee33dcd867ee",
+  "emergencyCoastalGrid": {
+    "source": "vista-height, USGS 3DEP",
+    "width": 257,
+    "height": 97,
+    "heightUnitM": 2,
+    "method": "Take every third pixel-centred sample from the official 769 by 289 island DEM, round dry-land elevation to the nearest two metres and store contiguous nonzero runs. Open water has height zero. Native manifest stores this 2236-character base64 field so the two straits retain their shapes when higher-resolution geometry and every image are unavailable. Local measured gates still take precedence.",
+    "encoding": "Little-endian uint16 start index and uint8 run length followed by unsigned byte elevations in units of two metres; row-major north first.",
+    "manifestSHA256": "55c5e49e02991381ec67a677e50849a0fd6d58b9e290ee7e0cda5b1d1c893623"
+  },
+  "regionalAtlas": "regional-atlas-source.json"
+}

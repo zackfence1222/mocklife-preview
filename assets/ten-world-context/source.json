@@ -1,0 +1,5 @@
+{
+  "source": "NASA Earth Observatory \u00b7 Blue Marble Next Generation, July 2004",
+  "atlas": "Two registered panels: 312 km and 1,264 km across, centred on the site, east/north orientation. Resampled from the bundled source, no invented satellite detail.",
+  "reference": "../world/regional-base/source.json"
+}

@@ -1,0 +1,71 @@
+{
+  "sites": {
+    "rainier": {
+      "inputSHA256": {
+        "manifest.json": "38f6f02ee4c1dbc9334ffffe9be57cb3dcedc90bc5e3351112a4cf14a4ff9e88",
+        "regionphoto.jpg": "11935c8f4f124ab5395c02e27db7e703b6381c2b17c4e6a9ddbe2f8f08d256b2",
+        "photo.jpg": "71972927904ea87b767c770632dd78d9343d9ba6e0ae6e18b3c7654579be3746",
+        "regional-atlas.webp": "813f66c53f0c349621dff3025389a9550e072ba4f5b2a91463063ce208152c18",
+        "region.f32": "81a26b61dd6a2d0749c50ea3027420a1cf71012a4bbba24e69cf51da86b8a6a1",
+        "local.f32": "189334432210a40c99764032a9d569fdcf47c409053288ebf7c1a3a2db8ff5ab"
+      },
+      "fieldSource": "../../../national-trails/rainier/terrain-sources.json",
+      "regionalSource": "../../../national-trails/rainier/regional-atlas-source.json"
+    },
+    "anacapa": {
+      "inputSHA256": {
+        "manifest.json": "55c5e49e02991381ec67a677e50849a0fd6d58b9e290ee7e0cda5b1d1c893623",
+        "regionphoto.jpg": "48fef974ca94bb191e16f03589fcb1eaf4131b29af4b6436ed8cc050014edb2d",
+        "photo.jpg": "7fb86b4d96226c9de7d59f5762ce0fd77f0722c1629604676002c63e94628a62",
+        "regional-atlas.webp": "956373d3a8bf0c383dfc2df4fdd076bb04daab83b3f83100636fff2d921ce8fc",
+        "region.f32": "0e45cad60decfed9ddb78babef3e50df4508774e1be2d6d0bf54d7b4a4377142",
+        "local.f32": "4803b917c8d894b2a61d58f149d3cb62d0b6a73c2eb98ae724eccdb110f2f0f1"
+      },
+      "fieldSource": "../../../national-trails/anacapa/terrain-sources.json",
+      "regionalSource": "../../../national-trails/anacapa/regional-atlas-source.json"
+    },
+    "highline": {
+      "inputSHA256": {
+        "manifest.json": "bffcb7457b2b0b0e64f86e5388c46e6834fc7cea69bff52fa7d63a5f1383c0d5",
+        "regionphoto.jpg": "bcb5feed1b49921c142407207d3fc54a909efefc820d891abe3134ba6d207293",
+        "photo.jpg": "a1cc39867f8c1c92cecb23e46e0c832bc47baa9e2838891d07562efa7259600f",
+        "regional-atlas.webp": "b691e583b3f3d776c03fbba3909613fa8536bd06776ef51e666944f91a666fb1",
+        "region.f32": "516128f1c9f2b12b6914782e56a164ebf5b6b04c7b17074c03a547c446b8207d",
+        "local.f32": "2e8104c74f15d2270ca8b34cfb8937cdcad9b713ddb80532f7dd4adfdc8b7fd2"
+      },
+      "fieldSource": "../../../national-trails/highline/sources.json",
+      "regionalSource": "../../../national-trails/highline/regional-atlas-source.json"
+    }
+  },
+  "addedTiles": [
+    "12/1204/1538.i16",
+    "12/1204/1539.i16",
+    "12/1204/1540.i16",
+    "12/1205/1538.i16",
+    "12/1205/1539.i16",
+    "12/1205/1540.i16",
+    "12/1206/1538.i16",
+    "12/1206/1539.i16",
+    "12/662/1440.i16",
+    "12/662/1441.i16",
+    "12/662/1442.i16",
+    "12/663/1440.i16",
+    "12/663/1441.i16",
+    "12/663/1442.i16",
+    "12/664/1440.i16",
+    "12/664/1441.i16",
+    "12/664/1442.i16",
+    "12/688/1635.i16",
+    "12/688/1636.i16",
+    "12/688/1637.i16",
+    "12/689/1635.i16",
+    "12/689/1636.i16",
+    "12/689/1637.i16",
+    "12/690/1635.i16",
+    "12/690/1636.i16",
+    "12/690/1637.i16",
+    "8/41/90.i16"
+  ],
+  "imagery": "North-up NASA regional imagery and USGS NAIP. The 64 km context is reprojected to Web Mercator, feathered at the exterior and missing offshore flight-strip data blended onto NASA. The closer, original 768 px orthophotos retain their geographic pixel edges.",
+  "elevation": "USGS 3DEP EPSG:4326 samples at pixel centres. Bilinearly resampled to the existing Mercator XYZ navigation grid at zooms 8 and 12. Missing cells and survey perimeter blend into existing Terrarium archive. Heights are rounded to metres in the globe archive format. The globe does not resolve pedestrian deck heights."
+}

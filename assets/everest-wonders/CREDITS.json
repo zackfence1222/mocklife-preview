@@ -1,0 +1,268 @@
+{
+  "mountainId": "everest",
+  "generatedAt": "2026-12-06T13:40:10Z",
+  "count": 26,
+  "totalBytes": 1397848,
+  "photos": [
+    {
+      "id": "wonder-yak-caravan",
+      "file": "wonder-yak-caravan.webp",
+      "bytes": 108540,
+      "title": "File:Nepal - Sagamartha Trek - 165 - Yak train to EBC (497677658).jpg",
+      "author": "McKay Savage from London, UK",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nepal_-_Sagamartha_Trek_-_165_-_Yak_train_to_EBC_(497677658).jpg",
+      "caption": "昆布冰川冰碛道上驮运氧气与补给的喜马拉雅牦牛队"
+    },
+    {
+      "id": "wonder-ebc-med-dome",
+      "file": "wonder-ebc-med-dome.webp",
+      "bytes": 90560,
+      "title": "File:Nepal 2018-04-01 (42106659362).jpg",
+      "author": "Guillaume Baviere from Uppsala, Sweden",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nepal_2018-04-01_(42106659362).jpg",
+      "caption": "海拔 5,364 米珠峰南坡大本营圆顶帐篷与医疗气象站"
+    },
+    {
+      "id": "wonder-1953-axe",
+      "file": "wonder-1953-axe.webp",
+      "bytes": 21716,
+      "title": "File:Piolets.jpg",
+      "author": "Lu Brito",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piolets.jpg",
+      "caption": "见证 1953 年首登时代的木柄冰镐与探险遗痕"
+    },
+    {
+      "id": "wonder-puja-overlook",
+      "file": "wonder-puja-overlook.webp",
+      "bytes": 77690,
+      "title": "File:Rongbuk, tibet, china, Mount Everest Base Camp, Tibet - panoramio.jpg",
+      "author": "Vinko Rajic",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rongbuk,_tibet,_china,_Mount_Everest_Base_Camp,_Tibet_-_panoramio.jpg",
+      "caption": "大本营煨桑祈福圣坛与五色经幡，背靠昆布冰瀑"
+    },
+    {
+      "id": "wonder-khumbu-memorial",
+      "file": "wonder-khumbu-memorial.webp",
+      "bytes": 106086,
+      "title": "File:Scott Fischer memorial.JPG",
+      "author": "Michelle Welsch",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scott_Fischer_memorial.JPG",
+      "caption": "昆布山谷为长眠雪山的攀登者与夏尔巴向导垒起的纪念玛尼塔"
+    },
+    {
+      "id": "wonder-ebc-kettle-blocked",
+      "file": "wonder-ebc-kettle-blocked.webp",
+      "bytes": 71822,
+      "title": "File:Khumbu Glacier, Khumbu Icefall, Nepal, Asia.jpg",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khumbu_Glacier,_Khumbu_Icefall,_Nepal,_Asia.jpg",
+      "caption": "活冰川消融形成的碧蓝冰川融湖与坍塌冰坡"
+    },
+    {
+      "id": "wonder-icefall-blocked-ladder",
+      "file": "wonder-icefall-blocked-ladder.webp",
+      "bytes": 40902,
+      "title": "File:Climbers crossing ladders in the Khumbu Icefall.jpg",
+      "author": "AngeliSherpa",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Climbers_crossing_ladders_in_the_Khumbu_Icefall.jpg",
+      "caption": "横跨昆布冰瀑幽蓝冰隙的铝合金梯桥与危险裂隙"
+    },
+    {
+      "id": "wonder-serac-collapse",
+      "file": "wonder-serac-collapse.webp",
+      "bytes": 69808,
+      "title": "File:Everest, Nuptse, Khumbu Glacier, Nepal, Himalayas.jpg",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Everest,_Nuptse,_Khumbu_Glacier,_Nepal,_Himalayas.jpg",
+      "caption": "昆布冰瀑高耸如林、随时崩解的巨型蓝冰冰塔（Serac）"
+    },
+    {
+      "id": "wonder-icefall-crampon",
+      "file": "wonder-icefall-crampon.webp",
+      "bytes": 40968,
+      "title": "File:Ice Climbing at Pictured Rocks (e1dceeca-9505-4331-bedf-bbf295f15ccb).JPG",
+      "author": "NPS",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ice_Climbing_at_Pictured_Rocks_(e1dceeca-9505-4331-bedf-bbf295f15ccb).JPG",
+      "caption": "冰川缓缓吐出的钢齿冰爪与冰棱遗物"
+    },
+    {
+      "id": "wonder-icefall-sherpa-shrine",
+      "file": "wonder-icefall-sherpa-shrine.webp",
+      "bytes": 46106,
+      "title": "File:Ama Dablam, Nepal.jpg",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ama_Dablam,_Nepal.jpg",
+      "caption": "凌晨为全山开路架梯的“冰瀑医生”与喜马拉雅雪山祈福高脊"
+    },
+    {
+      "id": "wonder-cwm-entry-wave",
+      "file": "wonder-cwm-entry-wave.webp",
+      "bytes": 38162,
+      "title": "File:ISS022-E-37302 - View of Earth - Mount Everest - Lhotse - Nuptse - Western Cwm - Everest West Shoulder (cropped).jpg",
+      "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ISS022-E-37302_-_View_of_Earth_-_Mount_Everest_-_Lhotse_-_Nuptse_-_Western_Cwm_-_Everest_West_Shoulder_(cropped).jpg",
+      "caption": "海拔 6,400 米三面绝壁环抱的“沉默之谷”——西冰斗"
+    },
+    {
+      "id": "wonder-cwm-blocked-bridge",
+      "file": "wonder-cwm-blocked-bridge.webp",
+      "bytes": 48282,
+      "title": "File:The Barns Glacier—a Crevasse with a Thin Snow Bridge.jpg",
+      "author": "Herbert Ponting",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Barns_Glacier%E2%80%94a_Crevasse_with_a_Thin_Snow_Bridge.jpg",
+      "caption": "西冰斗雪原下潜伏的暗裂隙与薄雪桥警示"
+    },
+    {
+      "id": "wonder-swiss-1952",
+      "file": "wonder-swiss-1952.webp",
+      "bytes": 65968,
+      "title": "File:ISS066-E-86225 - View of Earth - Mount Everest West shoulder - Western Cwm - Lhotse - Nuptse - upper Nuptse Glacier - Chukhung Tse (cropped).jpg",
+      "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ISS066-E-86225_-_View_of_Earth_-_Mount_Everest_West_shoulder_-_Western_Cwm_-_Lhotse_-_Nuptse_-_upper_Nuptse_Glacier_-_Chukhung_Tse_(cropped).jpg",
+      "caption": "1952 年瑞士探险队首次探入西冰斗并直抵南坳的历史雪坡"
+    },
+    {
+      "id": "wonder-c2-helipad",
+      "file": "wonder-c2-helipad.webp",
+      "bytes": 56234,
+      "title": "File:Everest North Face toward Base Camp Tibet Luca Galuzzi 2006.jpg",
+      "author": "Luca Galuzzi (Lucag)",
+      "license": "CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg",
+      "caption": "西冰斗尽头的珠峰二号营地（C2）与高海拔直升机起降坪"
+    },
+    {
+      "id": "wonder-cwm-1996-tent",
+      "file": "wonder-cwm-1996-tent.webp",
+      "bytes": 37728,
+      "title": "File:Green tent on a snow covered mountain (Unsplash).jpg",
+      "author": "Sam X samx",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_tent_on_a_snow_covered_mountain_(Unsplash).jpg",
+      "caption": "暴风雪中扎在西冰斗雪坡的高山营地探险帐篷"
+    },
+    {
+      "id": "wonder-nuptse-promontory",
+      "file": "wonder-nuptse-promontory.webp",
+      "bytes": 23206,
+      "title": "File:Nuptse Peak from Lobuche.jpg",
+      "author": "Rohit Sharma",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nuptse_Peak_from_Lobuche.jpg",
+      "caption": "如利刃般横亘西冰斗南侧的努子峰（7,861m）绝壁"
+    },
+    {
+      "id": "wonder-lhotse-bivy",
+      "file": "wonder-lhotse-bivy.webp",
+      "bytes": 25786,
+      "title": "File:Sunset Over Mount Lhotse, Nepal.jpg",
+      "author": "Rohit Sharma",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_Over_Mount_Lhotse,_Nepal.jpg",
+      "caption": "陡峭蓝冰垂壁——海拔七千米级的洛子峰与洛子壁固定绳路线"
+    },
+    {
+      "id": "wonder-lhotse-rockfall",
+      "file": "wonder-lhotse-rockfall.webp",
+      "bytes": 83302,
+      "title": "File:Mountains with snow and ice, Nuptse ice wall, Nepal, Himalayas.jpg",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mountains_with_snow_and_ice,_Nuptse_ice_wall,_Nepal,_Himalayas.jpg",
+      "caption": "洛子壁上方著名的“黄带”（Yellow Band）岩壁与落石区"
+    },
+    {
+      "id": "wonder-lhotse-balcony",
+      "file": "wonder-lhotse-balcony.webp",
+      "bytes": 41116,
+      "title": "File:ISS066-E-86246 - View of Earth - Mount Everest Kangshung Face - Kangshung Glacier - South Col - Lhotse - Lhotse Shar - Peak 38 shadow - Shartse II North side - Pethangtse (cropped).jpg",
+      "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ISS066-E-86246_-_View_of_Earth_-_Mount_Everest_Kangshung_Face_-_Kangshung_Glacier_-_South_Col_-_Lhotse_-_Lhotse_Shar_-_Peak_38_shadow_-_Shartse_II_North_side_-_Pethangtse_(cropped).jpg",
+      "caption": "回望整片西冰斗银盆与努子峰千丈绝壁的高空视角"
+    },
+    {
+      "id": "wonder-southcol-o2-graveyard",
+      "file": "wonder-southcol-o2-graveyard.webp",
+      "bytes": 12252,
+      "title": "File:Cloud inversion viewed from Everest Camp IV (South Col), Mount Everest.jpg",
+      "author": "AngeliSherpa",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cloud_inversion_viewed_from_Everest_Camp_IV_(South_Col),_Mount_Everest.jpg",
+      "caption": "海拔 7,906 米“死亡带”门户——珠峰南坳四号营地（C4）"
+    },
+    {
+      "id": "wonder-southcol-tribute",
+      "file": "wonder-southcol-tribute.webp",
+      "bytes": 77434,
+      "title": "File:Prayer Flags at Everest Base Camp.jpg",
+      "author": "Daniel Oberhaus",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prayer_Flags_at_Everest_Base_Camp.jpg",
+      "caption": "八千米雪岩间系着洁白哈达与五色经幡的静默纪念处"
+    },
+    {
+      "id": "wonder-southcol-geneva-lip",
+      "file": "wonder-southcol-geneva-lip.webp",
+      "bytes": 44978,
+      "title": "File:Sagarmatha National Park-Namche Bazar to Lukla 2013-05-09 01-01-07.jpg",
+      "author": "Thomas Fuhrmann",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sagarmatha_National_Park-Namche_Bazar_to_Lukla_2013-05-09_01-01-07.jpg",
+      "caption": "凌晨从南坳向阳台延伸的星夜冲顶头灯星河"
+    },
+    {
+      "id": "wonder-2019-aws",
+      "file": "wonder-2019-aws.webp",
+      "bytes": 29492,
+      "title": "File:Hillary Step near Everest top.jpg",
+      "author": "Debasish biswas kolkata",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hillary_Step_near_Everest_top.jpg",
+      "caption": "2019 年架设在海拔 8,430 米阳台的全球最高自动气象站"
+    },
+    {
+      "id": "wonder-kangshung-cornice",
+      "file": "wonder-kangshung-cornice.webp",
+      "bytes": 28064,
+      "title": "File:Everestfromspace.jpg",
+      "author": "Photograph: Dan Bursch, NASA Astronaut Re-processing by Image Science and Analys",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Everestfromspace.jpg",
+      "caption": "东南脊东侧直坠三千米的康雄冰壁与高空悬空雪檐"
+    },
+    {
+      "id": "wonder-ridge-tribute",
+      "file": "wonder-ridge-tribute.webp",
+      "bytes": 53044,
+      "title": "File:Mount Everest as seen from Drukair2 PLW edit.jpg",
+      "author": "Mount_Everest_as_seen_from_Drukair2.jpg: shrimpo1967 derivative work: Papa Lima ",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Everest_as_seen_from_Drukair2_PLW_edit.jpg",
+      "caption": "海拔八千八百米云端刃脊，向历代勇敢的攀登者致敬"
+    },
+    {
+      "id": "wonder-hillary-crest",
+      "file": "wonder-hillary-crest.webp",
+      "bytes": 58602,
+      "title": "File:Hillary Step near Everest top (retouched).jpg",
+      "author": "Debasish biswas kolkata Derivative work MagentaGreen",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hillary_Step_near_Everest_top_(retouched).jpg",
+      "caption": "海拔 8,848.86 米世界之巅——珠峰东南脊与峰顶祈福经幡"
+    }
+  ]
+}

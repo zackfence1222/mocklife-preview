@@ -1,0 +1,47 @@
+Monte Carlo court photograph
+Author: Nicolas Richoffer (Nikeush)
+Source: https://commons.wikimedia.org/w/index.php?title=File:Monte-Carlo_Masters.jpg&oldid=1098762236
+License: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The included JPEG is a proportional resize/re-encoding of the original photograph. This derivative is distributed under the same CC BY-SA 4.0 license. No endorsement is implied.
+
+Pont de Bir-Hakeim, Paris — 360 degree spherical photograph (2006-12-05)
+Author: Alexandre Duret-Lutz
+Source: https://commons.wikimedia.org/wiki/File:Pont_de_Bir-Hakeim_December_2006.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/c/c9/Pont_de_Bir-Hakeim_December_2006.jpg
+License: Creative Commons Attribution-ShareAlike 2.0 Generic
+https://creativecommons.org/licenses/by-sa/2.0/
+bir-hakeim-360.jpg and bir-hakeim-360-2048.jpg are proportional JPEG derivatives,
+distributed under CC BY-SA 2.0. No generated details, surveyed bearing,
+reconstructed geometry or free movement are implied by the panoramic viewer.
+
+SCUBA diver in Silfra, Iceland (2012-08-26)
+Author: Thomei08 at German Wikipedia
+Source: https://commons.wikimedia.org/wiki/File:SCUBA_Silfra.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/d/d1/SCUBA_Silfra.jpg
+Rights: Author released the work into the public domain (PD-user), as recorded
+on the source page and the saved Commons metadata. silfra-underwater.jpg is a
+proportional JPEG derivative; original EXIF orientation is retained.
+
+Ribeira d’Ilhas, Ericeira, Portugal (2019-05-11)
+Author: Henriquehsantos
+Source: https://commons.wikimedia.org/wiki/File:Ribeira_d%27Ilhas.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/0/05/Ribeira_d%27Ilhas.jpg
+License: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+ribeira-dilhas.jpg is a proportional JPEG derivative distributed under CC BY-SA
+4.0; original EXIF orientation is retained. Its exact EXIF location is ambiguous;
+no precise camera pose, present-day surf or 3D reconstruction is claimed.
+
+IGN BD ORTHO local orthophoto samples and live tile windows
+Source: Institut national de l’information géographique et forestière, France
+https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO
+License: Licence Ouverte / Open License as linked by the product metadata
+https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf
+Attribution: IGN — BD ORTHO — Licence Ouverte
+The two ign-*-z19-sample.jpg files are unchanged service tiles retrieved on
+2026-11-04. Live display tiles have only geographic edge alpha feathering and
+display colour adjustments, with no synthetic detail or new geometry. Acquisition
+dates per pixel are unverified; metadata revision is not capture date. Full
+coverage, parameters, metadata/license snapshots and hashes: imagery-sources.json.

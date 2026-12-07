@@ -1,0 +1,276 @@
+{
+  "id": "ign-bd-ortho",
+  "checkedDate": "2026-11-04",
+  "provider": "Institut national de l’information géographique et forestière (IGN), France",
+  "product": "BD ORTHO",
+  "license": "Licence Ouverte / Open License, per product CSW metadata",
+  "licenseUrl": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+  "metadataUrl": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO",
+  "metadataSnapshot": {
+    "path": "ign-bdortho-metadata-2026-11-04.xml",
+    "sha256": "eabba5dbcafb4ad4a2ae0f5e58dc26a2473b504382496010d290fa721d0ceb64"
+  },
+  "capabilitiesUrl": "https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetCapabilities",
+  "layerSnapshot": {
+    "path": "ign-orthophotos-capabilities-2026-11-04.xml",
+    "sha256": "bad1d822e3a2412da90269a3ae1827df545f7d5b294548e603d425c214e2519c"
+  },
+  "serviceDocumentation": "https://cartes.gouv.fr/aide/fr/guides-utilisateur/utiliser-les-services-de-la-geoplateforme/diffusion/wmts/",
+  "wmts": {
+    "baseUrl": "https://data.geopf.fr/wmts",
+    "layer": "ORTHOIMAGERY.ORTHOPHOTOS",
+    "tileMatrixSet": "PM_0_19",
+    "style": "normal",
+    "format": "image/jpeg",
+    "minimumLevel": 0,
+    "maximumLevel": 19,
+    "authentication": "No account/token parameter for tested public WMTS requests; license separately verified from product metadata."
+  },
+  "responseHeaders": {
+    "access-control-allow-origin": "*",
+    "cache-control": "private, max-age=1814400"
+  },
+  "attribution": "IGN – BD ORTHO – Licence Ouverte",
+  "processing": "Live visible tiles only, clipped to the two verified 3x3 z16 windows, alpha feather across the geographic outer 0.22 z16 tile (~90 m), range fade, base imagery retained. No geometry or invented detail. Sample JPEGs unchanged. Terrain render levels 15–19 are enabled only in the two windows; geometry samples the same level-14 elevation bilinearly, never higher-source DEM. This permits Cesium imagery LOD without claiming new height precision.",
+  "captureDate": "Per-pixel acquisition date not verified; CSW revision is metadata revision, not acquisition date. Historical imagery, no current-date claim.",
+  "coverage": "Only listed windows enabled. France-wide service bounds do not establish coverage or quality at 129 destinations. Some source imagery may be intentionally blurred.",
+  "windows": [
+    {
+      "placeId": "paris",
+      "boundsWGS84": [
+        2.2796630859375,
+        48.850258199721495,
+        2.296142578125,
+        48.861101012692735
+      ],
+      "tileWindowZ16": [
+        33183,
+        22545,
+        33186,
+        22548
+      ],
+      "verificationTiles": [
+        {
+          "z": 16,
+          "x": 33183,
+          "y": 22545,
+          "bytes": 22748,
+          "sha256": "f621dbd11bd2731258d2655262c1b72f1440e3935c715a4f7952bf265bda6b39",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "visuallyChecked": true
+        },
+        {
+          "z": 16,
+          "x": 33184,
+          "y": 22545,
+          "bytes": 18332,
+          "sha256": "11b622faad895509f4591d1e9934e85be2eda2e5ac6ceb5486e7b7010a4c7ae6",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "visuallyChecked": true
+        },
+        {
+          "z": 16,
+          "x": 33185,
+          "y": 22545,
+          "bytes": 15633,
+          "sha256": "dcc1528a478cc99d744f2e21e49fdfe8db40d1c8933ec9a61c0c7924516b0169",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "visuallyChecked": true
+        },
+        {
+          "z": 16,
+          "x": 33183,
+          "y": 22546,
+          "bytes": 20108,
+          "sha256": "255ecc4402952eb8de7dd5322128ffd6ce596129a84ccbf45f6e022dc33ce062",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "visuallyChecked": true
+        },
+        {
+          "z": 16,
+          "x": 33184,
+          "y": 22546,
+          "bytes": 14065,
+          "sha256": "de3e868405f1e53ba3e36888465f4f8c4488733a09831b25d1d8cb33471a2c98",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "visuallyChecked": true
+        },
+        {
+          "z": 16,
+          "x": 33185,
+          "y": 22546,
+          "bytes": 18714,
+          "sha256": "caa0da12e17eeab6233cb6569c8e91598b435fb12d9005a857316d691408d14f",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "visuallyChecked": true
+        },
+        {
+          "z": 16,
+          "x": 33183,
+          "y": 22547,
+          "bytes": 13861,
+          "sha256": "7d616eb0997d7eb11d1094e087d10ad2b401052b18dd86566c0a5b8e7e22d878",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "visuallyChecked": true
+        },
+        {
+          "z": 16,
+          "x": 33184,
+          "y": 22547,
+          "bytes": 19429,
+          "sha256": "3f883f85f1430a12738e095062f152c2cfa0a207c01908da5d598009b1cb7fcd",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "visuallyChecked": true
+        },
+        {
+          "z": 16,
+          "x": 33185,
+          "y": 22547,
+          "bytes": 20815,
+          "sha256": "6ed21f267c81298fb5856092953586b7a267c89771058d0c7a8c00dfa1d4f2f3",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "visuallyChecked": true
+        }
+      ],
+      "detailSample": {
+        "path": "ign-paris-z19-sample.jpg",
+        "z": 19,
+        "x": 265475,
+        "y": 180372,
+        "sha256": "2f17cf9edad00aa21ee40c3b01fa0f6142b3a0e48ded50fc317d02e3f1c51efc",
+        "bytes": 10880,
+        "visuallyChecked": true
+      }
+    },
+    {
+      "placeId": "monte-carlo-country-club",
+      "boundsWGS84": [
+        7.4322509765625,
+        43.74728909225907,
+        7.44873046875,
+        43.759192638860114
+      ],
+      "tileWindowZ16": [
+        34121,
+        23891,
+        34124,
+        23894
+      ],
+      "verificationTiles": [
+        {
+          "z": 16,
+          "x": 34121,
+          "y": 23891,
+          "bytes": 13772,
+          "sha256": "9486d4035c566148dd3ff638b7226c2551c7b21d39adf35f6797b965a2cf045f",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "visuallyChecked": true
+        },
+        {
+          "z": 16,
+          "x": 34122,
+          "y": 23891,
+          "bytes": 15595,
+          "sha256": "6fa6953c3281ab95d0b31c8ac148c731fcc08ab3b96261104eda3e0975f81e10",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "visuallyChecked": true
+        },
+        {
+          "z": 16,
+          "x": 34123,
+          "y": 23891,
+          "bytes": 18281,
+          "sha256": "fcab1590a9627e59a45f9c87aef7b74690d2fc7ab0efe2ae288fe5ccdeaebb3b",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "visuallyChecked": true
+        },
+        {
+          "z": 16,
+          "x": 34121,
+          "y": 23892,
+          "bytes": 19629,
+          "sha256": "4b1a83ef1e860e1613989315e55111aef7fae06beb9b9fbc5d0a9eebe243ed96",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "visuallyChecked": true
+        },
+        {
+          "z": 16,
+          "x": 34122,
+          "y": 23892,
+          "bytes": 20232,
+          "sha256": "df0062a653d5cbd51c018f529c70f14f3c9665a7fb84f8551c073aab833e6aeb",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "visuallyChecked": true
+        },
+        {
+          "z": 16,
+          "x": 34123,
+          "y": 23892,
+          "bytes": 19282,
+          "sha256": "6090f884af7568694f440be8bba2f9fd16b8e12c89c90354aca719ad2ad5a0e5",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "visuallyChecked": true
+        },
+        {
+          "z": 16,
+          "x": 34121,
+          "y": 23893,
+          "bytes": 23816,
+          "sha256": "e5b18e169effdf571f0bcf66988291375f772f8fd3686ee73044b80ef4f26c07",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "visuallyChecked": true
+        },
+        {
+          "z": 16,
+          "x": 34122,
+          "y": 23893,
+          "bytes": 17404,
+          "sha256": "0a9d69765264e9df950b5c72d229a4dfad312882fb834e34ee7edc38b7ba0493",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "visuallyChecked": true
+        },
+        {
+          "z": 16,
+          "x": 34123,
+          "y": 23893,
+          "bytes": 14470,
+          "sha256": "29b6f1227b5e7a079135a984724fc2a917a59ec3eb481164dc7ea962cd776c07",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "visuallyChecked": true
+        }
+      ],
+      "detailSample": {
+        "path": "ign-monte-carlo-z19-sample.jpg",
+        "z": 19,
+        "x": 272980,
+        "y": 191143,
+        "sha256": "b44528fc7a8c5277600af0cd55d236d3ed793476f88367ec427a210e85abfd48",
+        "bytes": 12287,
+        "visuallyChecked": true
+      }
+    }
+  ],
+  "licenseSnapshot": {
+    "path": "ign-open-license.pdf",
+    "sha256": "2ca11865de9902a03d38c771c8b25d544f54b0255dc2d97deb508f51ed5b8f4f",
+    "bytes": 99941
+  }
+}

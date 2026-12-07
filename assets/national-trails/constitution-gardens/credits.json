@@ -1,0 +1,16 @@
+{
+  "constitution-gardens": {
+    "author": "Victoria Stauffenberg / National Park Service",
+    "license": "Public domain (Full Granting Rights)",
+    "sourceUrl": "https://npgallery.nps.gov/AssetDetail/673ac0ac-cb92-4585-a0b7-d71e1d3cbdec",
+    "licenseUrl": "https://npgallery.nps.gov/AssetDetail/673ac0ac-cb92-4585-a0b7-d71e1d3cbdec",
+    "originalUrl": "https://npgallery.nps.gov/GetAsset/673ac0ac-cb92-4585-a0b7-d71e1d3cbdec/original.jpg",
+    "photographed": "2016-11-03",
+    "inputSha256": "350c84712d05fccbd0516e1e503283d50bf542780074fe7b127075e6a322ef78",
+    "inputSize": [
+      3206,
+      2405
+    ],
+    "changes": "按原始 3206 × 2405 像素，详情取 [275,470,2835,2130]，缩至 1440 × 934；卡片取 [350,560,2910,2170]，缩至 464 × 292；转 WebP。"
+  }
+}

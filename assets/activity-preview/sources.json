@@ -1,0 +1,141 @@
+{
+  "images": [
+    {
+      "id": "monte-carlo-court-2008",
+      "placeId": "monte-carlo-country-club",
+      "kind": "photograph",
+      "path": "monte-carlo-court.jpg",
+      "subject": "Rainier III court at the Monte Carlo Country Club during the 2008 tournament",
+      "captureDate": "2008-04-21",
+      "retrievedDate": "2026-11-04",
+      "sourcePage": "https://commons.wikimedia.org/w/index.php?title=File:Monte-Carlo_Masters.jpg&oldid=1098762236",
+      "sourceFile": "https://upload.wikimedia.org/wikipedia/commons/5/56/Monte-Carlo_Masters.jpg",
+      "author": "Nicolas Richoffer (Nikeush)",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:Nikeush",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalDimensions": [
+        2464,
+        1632
+      ],
+      "originalSha256": "01ea70adb439dfaf1b4a01ddacbe7978146fdde05c8d08b1aa7ad414035cb86e",
+      "dimensions": [
+        1800,
+        1192
+      ],
+      "sha256": "a1b5a4e4d484890ed5437f5b9f193a7f7e97850451ed95b1498e2cae9bbd33c9",
+      "bytes": 830887,
+      "changes": "Proportionally resized to 1800px maximum dimension and re-encoded as JPEG quality 84 with macOS sips. No invented scenery or geometry. UI crops/pans/zooms the same photograph. Derivative distributed under CC BY-SA 4.0.",
+      "coverage": "One historic photograph of this named venue, not a 360 panorama, current configuration, 3D model or playable tennis scene.",
+      "exifOrientation": 1
+    },
+    {
+      "id": "bir-hakeim-panorama-2006",
+      "placeId": "paris",
+      "kind": "panorama",
+      "path": "bir-hakeim-360.jpg",
+      "subject": "Pont de Bir-Hakeim December 2006.jpg",
+      "captureDate": "2006-12-05",
+      "retrievedDate": "2026-11-04",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Pont_de_Bir-Hakeim_December_2006.jpg",
+      "sourceFile": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Pont_de_Bir-Hakeim_December_2006.jpg",
+      "author": "Alexandre Duret-Lutz",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "originalDimensions": [
+        7500,
+        3750
+      ],
+      "originalSha256": "fea8d2fa0cf1aec6005a627d23dcee0f710f99fea1b75cd39ba19e4c2a0afe4e",
+      "originalCommonsSha1": "23969ad1cb41ba28d24117abc92bffb31aa3c4e4",
+      "dimensions": [
+        4096,
+        2048
+      ],
+      "sha256": "0e5d1e353d2ee62b762306d5a40d7bff55a8e295b527555628b4dad47e850b56",
+      "bytes": 2558739,
+      "changes": "Proportionally resized with macOS sips, JPEG quality 86. No generated details or geometry. Derivative released under CC BY-SA 2.0.",
+      "coverage": "A complete spherical photograph at Pont de Bir-Hakeim, Paris. Fixed photographic viewpoint; not current, georegistered heading, reconstructed 3D or walking.",
+      "projection": "equirectangular 360 by 180 degrees",
+      "variants": [
+        {
+          "path": "bir-hakeim-360-2048.jpg",
+          "dimensions": [
+            2048,
+            1024
+          ],
+          "bytes": 689135,
+          "sha256": "dc015cd629987ef987291773b47c277bfbe887980861799c54e3f44eb5ee770d",
+          "changes": "Proportional 2048 by 1024 derivative, JPEG quality 84. CC BY-SA 2.0."
+        }
+      ],
+      "exifOrientation": 1
+    },
+    {
+      "id": "silfra-underwater-2012",
+      "placeId": "silfra",
+      "kind": "photograph",
+      "path": "silfra-underwater.jpg",
+      "subject": "SCUBA Silfra.jpg",
+      "captureDate": "2012-08-26",
+      "retrievedDate": "2026-11-04",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:SCUBA_Silfra.jpg",
+      "sourceFile": "https://upload.wikimedia.org/wikipedia/commons/d/d1/SCUBA_Silfra.jpg",
+      "author": "Thomei08",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+      "originalDimensions": [
+        2448,
+        3264
+      ],
+      "originalSha256": "76e8ea1ccf823457957b1895739efc3329019ae50f739b6d4395a28e1396abaa",
+      "originalCommonsSha1": "10b0001874bc71068b99e6df0b3158f996f63ce2",
+      "dimensions": [
+        1350,
+        1800
+      ],
+      "sha256": "23d3aa45dd4e4e1d82d6153e11e97137d02a5d07d0fba340701bd1a5b9f10e81",
+      "bytes": 621567,
+      "changes": "Proportionally resized with macOS sips, JPEG quality 84. No generated details or geometry. Public domain status retained. Original EXIF orientation retained; dimensions are displayed dimensions, storedPixelDimensions records the JPEG raster.",
+      "coverage": "A photograph of a diver in the named Silfra fissure; not a bathymetric model, diving route, live visibility or freely navigable underwater scene.",
+      "exifOrientation": 6,
+      "storedPixelDimensions": [
+        1800,
+        1350
+      ]
+    },
+    {
+      "id": "ribeira-dilhas-2019",
+      "placeId": "surf-ericeira",
+      "kind": "photograph",
+      "path": "ribeira-dilhas.jpg",
+      "subject": "Ribeira d'Ilhas.jpg",
+      "captureDate": "2019-05-11",
+      "retrievedDate": "2026-11-04",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ribeira_d%27Ilhas.jpg",
+      "sourceFile": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ribeira_d%27Ilhas.jpg",
+      "author": "Henriquehsantos",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalDimensions": [
+        3096,
+        4128
+      ],
+      "originalSha256": "33be329a72813a53fd20c6ffbe2bc4380adc0604f9eec89ed6c77b0da94753c4",
+      "originalCommonsSha1": "49f181dac41c7b1367227d073558b175abd8ede2",
+      "dimensions": [
+        1350,
+        1800
+      ],
+      "sha256": "c37208888eb09fc781101aca1688d35d1f98338cb8b0b3e43bf811df83f116ac",
+      "bytes": 836375,
+      "changes": "Proportionally resized with macOS sips, JPEG quality 84. No generated details or geometry. Derivative released under CC BY-SA 4.0. Original EXIF orientation retained; dimensions are displayed dimensions, storedPixelDimensions records the JPEG raster.",
+      "coverage": "A photograph labelled Ribeira d’Ilhas beach / Ericeira by its author. Commons flags ambiguous EXIF location: no precise camera registration or heading is inferred. Not live surf or a reconstructed 3D coast.",
+      "exifOrientation": 6,
+      "storedPixelDimensions": [
+        1800,
+        1350
+      ]
+    }
+  ]
+}

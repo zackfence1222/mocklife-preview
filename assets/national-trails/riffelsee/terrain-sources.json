@@ -1,0 +1,557 @@
+{
+  "id": "riffelsee",
+  "retrievedUTC": "2026-11-12",
+  "scope": "从 Rotenboden 站南侧下行，沿保护区步道来到湖东岸，向西南偏西远望马特洪峰。",
+  "placeReference": "https://zermatt.swiss/en/p/riffelsee-01tVj000005DnxqIAC",
+  "route": {
+    "provider": "© OpenStreetMap contributors · OpenFreeMap / OpenMapTiles",
+    "url": "https://www.openstreetmap.org/copyright",
+    "license": "Open Database License 1.0",
+    "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "tilesets": [
+      {
+        "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/8544/5829.pbf",
+        "sha256": "2570d216fdc462c88411a6e0ccf959dff2d8d9960521c167b1ed60ca3ba3ca67"
+      },
+      {
+        "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/8544/5830.pbf",
+        "sha256": "50ccd037ad507e0ccf3fefcf3a8ee00b9d3f54922999e62b247e09590a245a83"
+      },
+      {
+        "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/8545/5829.pbf",
+        "sha256": "8d3d0ac2bc7575b9120a59d04cee4957f396d2c1b1faeadf191d5c06d36f8ce5"
+      },
+      {
+        "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/8545/5830.pbf",
+        "sha256": "ecb8ba6ef3a347e62c49d4fde44ce9c09e8284f29e7bd0fac2b81a5d21bd8b42"
+      }
+    ],
+    "method": "Selected a contiguous footpath from the fixed 2026-11-01 OpenFreeMap transportation vector tiles at zoom 14. Coordinates come from mapped path vertices. Section boundaries are projected onto those lines. This is a cartographic derivative, not a ground GPS survey.",
+    "registeredLonLat": [
+      [
+        7.76532463,
+        45.9843972
+      ],
+      [
+        7.76526868,
+        45.98430449
+      ],
+      [
+        7.76520967,
+        45.98414048
+      ],
+      [
+        7.7652204,
+        45.98410694
+      ],
+      [
+        7.76532769,
+        45.98405475
+      ],
+      [
+        7.76526332,
+        45.98403611
+      ],
+      [
+        7.76525701,
+        45.98403344
+      ],
+      [
+        7.76492,
+        45.98389074
+      ],
+      [
+        7.7649039,
+        45.98385346
+      ],
+      [
+        7.76490927,
+        45.98381246
+      ],
+      [
+        7.76487172,
+        45.98378264
+      ],
+      [
+        7.76474833,
+        45.983764
+      ],
+      [
+        7.76471615,
+        45.98373418
+      ],
+      [
+        7.76462495,
+        45.98369318
+      ],
+      [
+        7.76454449,
+        45.98362981
+      ],
+      [
+        7.76438355,
+        45.98358881
+      ],
+      [
+        7.76432991,
+        45.98356644
+      ],
+      [
+        7.76421726,
+        45.98358881
+      ],
+      [
+        7.76362717,
+        45.98385346
+      ],
+      [
+        7.76356816,
+        45.9838721
+      ],
+      [
+        7.76347697,
+        45.98387956
+      ],
+      [
+        7.76356816,
+        45.98380873
+      ],
+      [
+        7.76362717,
+        45.98372673
+      ],
+      [
+        7.76367009,
+        45.98365218
+      ],
+      [
+        7.76366891,
+        45.98364767
+      ],
+      [
+        7.76365936,
+        45.98361117
+      ],
+      [
+        7.76349843,
+        45.98348817
+      ],
+      [
+        7.7633965,
+        45.98345835
+      ],
+      [
+        7.76319802,
+        45.98349189
+      ],
+      [
+        7.76310682,
+        45.98349562
+      ],
+      [
+        7.76300498,
+        45.98348456
+      ],
+      [
+        7.76293516,
+        45.98347698
+      ],
+      [
+        7.7628386,
+        45.98347326
+      ],
+      [
+        7.76283273,
+        45.9834557
+      ],
+      [
+        7.76277363,
+        45.98327879
+      ]
+    ],
+    "outputSha256": "777cf99939b5f1b14f9a372da40a43bc068a6add08077ec8b01bbc2dd0de3745"
+  },
+  "axes": "WGS84, local spherical equirectangular east/up/south metres, horizontal station from the first point, 1:1 vertical and horizontal scale.",
+  "heightModel": "Bilinear sampling of the local geographic height grid; the walking renderer uses its actual support triangle.",
+  "rasters": {
+    "local": {
+      "provider": "© swisstopo · swissALTI3D (2 m bare-earth DTM)",
+      "sourceWindows": [
+        {
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2624-1091/swissalti3d_2024_2624-1091_2_2056_5728.tif",
+          "sampleWindowSha256": "33d0576953c59cb9eedeb442405d5300fb632d4c134164c7448ff477b3bd1492"
+        },
+        {
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2624-1092/swissalti3d_2024_2624-1092_2_2056_5728.tif",
+          "sampleWindowSha256": "fde710134721f95961705c99055be974cefff0821212ed131b47362c74fed889"
+        },
+        {
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2624-1093/swissalti3d_2024_2624-1093_2_2056_5728.tif",
+          "sampleWindowSha256": "a28445271d6e94dfda41485e1119a622e72f471f55dc354b15f7009679c70297"
+        },
+        {
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2625-1091/swissalti3d_2024_2625-1091_2_2056_5728.tif",
+          "sampleWindowSha256": "33b1eea82c4577fbdf6d2629292a1ab1d08bf1ffccf258f38565888095222983"
+        },
+        {
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2625-1092/swissalti3d_2024_2625-1092_2_2056_5728.tif",
+          "sampleWindowSha256": "1ed6d9af8517b6ac95f4730c2ff3247ba0f5c6df0ee6f5632cb4f25f7cde3e87"
+        },
+        {
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2625-1093/swissalti3d_2024_2625-1093_2_2056_5728.tif",
+          "sampleWindowSha256": "5abac873a6cb320f11a1c94c506f8384cfec0feb5d19aaf2f390034b0ea13e62"
+        },
+        {
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2626-1091/swissalti3d_2024_2626-1091_2_2056_5728.tif",
+          "sampleWindowSha256": "ddcc96a4c8937f273fccc0f3bc5540e405b909c08acbd054d1e9d89491d153fe"
+        },
+        {
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2626-1092/swissalti3d_2024_2626-1092_2_2056_5728.tif",
+          "sampleWindowSha256": "b7c49687cc763970abd18ae35a40ca107582069cea427f52b6be1387dedfd346"
+        },
+        {
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2626-1093/swissalti3d_2024_2626-1093_2_2056_5728.tif",
+          "sampleWindowSha256": "cce94ef9b5fee1913983517aaa39f4d47d250c7ce87df9007b0df4abbf313c35"
+        }
+      ],
+      "datum": "LN02 / LN02 heights in metres (EPSG:5728)",
+      "catalogue": "https://data.geo.admin.ch/api/stac/v1/collections/ch.swisstopo.swissalti3d/items?bbox=7.7530495817%2C45.9761937769%2C7.7750517383%2C45.9914822231&limit=100",
+      "documentation": "https://www.swisstopo.admin.ch/en/height-model-swissalti3d",
+      "license": "Swiss OGD, free reuse with attribution",
+      "licenseUrl": "https://www.swisstopo.admin.ch/en/conditions-geodata",
+      "waterSurface": {
+        "levelM": 2757.0,
+        "coveredCells": 36,
+        "geometrySource": {
+          "provider": "© OpenStreetMap contributors · OpenFreeMap 2026-11-01",
+          "license": "ODbL 1.0",
+          "sourceTiles": [
+            {
+              "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/8544/5829.pbf",
+              "sha256": "2570d216fdc462c88411a6e0ccf959dff2d8d9960521c167b1ed60ca3ba3ca67"
+            },
+            {
+              "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/8544/5830.pbf",
+              "sha256": "50ccd037ad507e0ccf3fefcf3a8ee00b9d3f54922999e62b247e09590a245a83"
+            },
+            {
+              "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/8545/5829.pbf",
+              "sha256": "8d3d0ac2bc7575b9120a59d04cee4957f396d2c1b1faeadf191d5c06d36f8ce5"
+            },
+            {
+              "url": "https://tiles.openfreemap.org/planet/20261101_080013_pt/14/8545/5830.pbf",
+              "sha256": "ecb8ba6ef3a347e62c49d4fde44ce9c09e8284f29e7bd0fac2b81a5d21bd8b42"
+            }
+          ]
+        },
+        "implementation": "Local DTM points inside the geographic water polygon constrained to one level. Coastal water uses nominal mean sea level; actual tide and lake stage are not simulated."
+      },
+      "outputSha256": "715d77aa8b6f5e5697494b2b0a62902d96eb5af88ddf864162235548d9df3b8d"
+    },
+    "photo": {
+      "provider": "© swisstopo · SWISSIMAGE",
+      "license": "Swiss OGD, free reuse with attribution",
+      "documentation": "https://www.swisstopo.admin.ch/en/conditions-geodata",
+      "url": "https://wms.geo.admin.ch/?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=ch.swisstopo.swissimage&STYLES=&FORMAT=image%2Fjpeg&SRS=EPSG%3A4326&WIDTH=1024&HEIGHT=1024&BBOX=7.75304958166%2C45.97619377691%2C7.77505173834%2C45.99148222309",
+      "sourceSha256": "e60a57f9d56ac0f92bb2536fd80e4d61ea652877657fd883cc050434b1a4b282",
+      "classification": "registered orthophotography",
+      "processing": "Cropped to the geographic DEM extent; compressed to WebP.",
+      "outputSha256": "03f5283cf65396907e31a1fa7110546c9decd95981730c915b04dd3be7fa580e"
+    },
+    "region": {
+      "provider": "Copernicus DEM GLO-30 · 1 arc-second global digital surface model",
+      "sourceWindows": [
+        {
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_E007_00_DEM/Copernicus_DSM_COG_10_N45_00_E007_00_DEM.tif",
+          "sampleWindowSha256": "e8b54429ff10af92993bb14580ee4c1b556fd657693fb9cfcc0aef369e17ce4e"
+        },
+        {
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_E008_00_DEM/Copernicus_DSM_COG_10_N45_00_E008_00_DEM.tif",
+          "sampleWindowSha256": "24c2dea183baba83284bf6da9c07e07296a068f208cb163fe47ad301583978c9"
+        },
+        {
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N46_00_E007_00_DEM/Copernicus_DSM_COG_10_N46_00_E007_00_DEM.tif",
+          "sampleWindowSha256": "ef83d660ee31a197e2d7c418970fef5a0b4d6628d0d4e5b1adf94b872577df17"
+        },
+        {
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N46_00_E008_00_DEM/Copernicus_DSM_COG_10_N46_00_E008_00_DEM.tif",
+          "sampleWindowSha256": "cb6e3670458a533dd80cadfe808ccb9d280039be588a43492a9e46dac2ddcdb9"
+        }
+      ],
+      "credit": "Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. 依法或根据授权负责哥白尼计划的组织，对 Copernicus WorldDEM-30 的任何使用均不承担责任。",
+      "licenseUrl": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "documentation": "https://registry.opendata.aws/copernicus-dem/",
+      "datum": "EGM2008 orthometric height, metres",
+      "processing": "Bilinear reprojection; 0 m sea surface for coastal cells outside product coverage. The native DSM includes some vegetation and built forms.",
+      "outsideCoverageCells": 0,
+      "outputSha256": "6cda78075a4112ad7c4918dffeaef01503f71674f2466de51b14379f2b8a5dfe"
+    },
+    "regionphoto": {
+      "provider": "NASA / USGS Global Web-Enabled Landsat Data (WELD), annual natural-colour composite, 2000-12-01",
+      "license": "NASA/USGS public data",
+      "documentation": "https://www.earthdata.nasa.gov/data/projects/weld",
+      "layer": "https://gibs.earthdata.nasa.gov/layer-metadata/v1.0/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual.json",
+      "classification": "registered satellite colour composite",
+      "sourceTiles": [
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/727/1066.jpg",
+          "sourceSha256": "7cac3d4b37ecd1f42076d988e4a296dfcf302cd059eef54df0cac259e23314bd"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/727/1067.jpg",
+          "sourceSha256": "5ac1390437d8f81de49076d44a8dbd61d90f930d27d16d2a49fa566e181d076b"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/727/1068.jpg",
+          "sourceSha256": "9d5c2cc11ccac9fdf1b10396e0d3188c34880a49ddb491f0b0274dc2569ead2f"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/727/1069.jpg",
+          "sourceSha256": "2a85646d8b058188c13bfe1594ca08615979c0acc1ca745fdfc95f196623137b"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/728/1066.jpg",
+          "sourceSha256": "ca2bcb6a6ded4c8bd15fe7b804e7624baf0b0704c0f26e99664b42b74887d0c7"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/728/1067.jpg",
+          "sourceSha256": "29a658a2385869b890f96890964d66877031772cd592db36008c9c48878632e2"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/728/1068.jpg",
+          "sourceSha256": "198aebee52d1b03aaab3bdb7185ef8979392a25a06f271d9a23b092c1cf145ca"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/728/1069.jpg",
+          "sourceSha256": "397657e5c7e5b0bb2f3def11887723b6340c91f06c2455a09e1c94dbb2ed0693"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/729/1066.jpg",
+          "sourceSha256": "12e649932f071c80f48e3aa40e0da1457cfe840f49db0e38cfafb79cf8d65f7a"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/729/1067.jpg",
+          "sourceSha256": "d845b4bc968915cafc3067e019d3003eac7716487810ba113f98828d6867c54d"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/729/1068.jpg",
+          "sourceSha256": "46274464f03d163eb7a18d06d024b387655aad74daed7c4aaec7f41b91bdd30b"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/729/1069.jpg",
+          "sourceSha256": "31e08893f6ec440db93e612543f6740230a62bb3c91e94ca7085b656eb29acba"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/730/1066.jpg",
+          "sourceSha256": "422cc89cdb4e9913fa5ea0a954570db13a068c77ead4b85214fa7f84acbc5850"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/730/1067.jpg",
+          "sourceSha256": "3fe75b60ca517f06cfae3d97b3e77173a126eb1d75a56bd60591cd667ee420da"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/730/1068.jpg",
+          "sourceSha256": "5f82174597dcb08b58852a4efe614d9ad22379ac77bbdad07f780a57f13e1e96"
+        },
+        {
+          "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual/default/2000-12-01/GoogleMapsCompatible_Level12/11/730/1069.jpg",
+          "sourceSha256": "fa1b1b43d9b8f0697b5a9a749b64391837e7a2321d1335f2b393f0fa2baa9287"
+        }
+      ],
+      "processing": "2000 historical GIBS global RGB shown only in the regional context. North-up geographic crop and resampling.",
+      "outputSha256": "08bf1b29baad83f25c084a815405afd2b01e3aa5138b189f6a2d1c97910cc0eb"
+    },
+    "neighborhood": {
+      "provider": "© swisstopo · SWISSIMAGE",
+      "license": "Swiss OGD, free reuse with attribution",
+      "documentation": "https://www.swisstopo.admin.ch/en/conditions-geodata",
+      "url": "https://wms.geo.admin.ch/?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=ch.swisstopo.swissimage&STYLES=&FORMAT=image%2Fjpeg&SRS=EPSG%3A4326&WIDTH=512&HEIGHT=512&BBOX=7.71766493675%2C45.95160635816%2C7.81043638325%2C46.01606964184",
+      "sourceSha256": "1423d964f6ab6fe4e3fa5e4a1fd2ea164fc1bee218ca3c5275c0c0798987922a",
+      "classification": "registered orthophotography",
+      "processing": "Cropped to the geographic DEM extent; compressed to WebP.",
+      "outputSha256": "63ae4ba2963e7af97ec7e60ac2e0cdd1acf015b5f492a1d17dd8c4a89b7fef11"
+    },
+    "peak": {
+      "primary": {
+        "provider": "© swisstopo · swissALTI3D (2 m bare-earth DTM)",
+        "sourceWindows": [
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2614-1090/swissalti3d_2024_2614-1090_2_2056_5728.tif",
+            "sampleWindowSha256": "f2c4ddae47c9e17bf2b080f348b2f5c211359f55b8648e01a7a8d719b65db396"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2614-1091/swissalti3d_2024_2614-1091_2_2056_5728.tif",
+            "sampleWindowSha256": "47e96a47d72d6de610b7609ad8f390a320dda4974b58b1649cd0d913a91b198f"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2614-1092/swissalti3d_2024_2614-1092_2_2056_5728.tif",
+            "sampleWindowSha256": "a3e658418a6a225c678239e30df21bb393a5a95648c73e9e0a2f4430336ee34f"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2614-1093/swissalti3d_2024_2614-1093_2_2056_5728.tif",
+            "sampleWindowSha256": "ec7250c9ec2f0bb85acddc05e1cb1dc6bbf25dfed9af411710a9dbf2a267b15e"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2614-1094/swissalti3d_2024_2614-1094_2_2056_5728.tif",
+            "sampleWindowSha256": "1ed59bb49b33d8cc8bc8bfb255f81e52c67f0d2f29c87e73997166de597e1850"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2615-1090/swissalti3d_2024_2615-1090_2_2056_5728.tif",
+            "sampleWindowSha256": "e437fb60ccd6cd3fe688de02567e194bfa3ddf322a960cea0eaed6bbc9e85c36"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2615-1091/swissalti3d_2024_2615-1091_2_2056_5728.tif",
+            "sampleWindowSha256": "e4aa2a16a5b05375187ce39ac004fe40c16a9c36e0f5f62e4fd1abd76596052c"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2615-1092/swissalti3d_2024_2615-1092_2_2056_5728.tif",
+            "sampleWindowSha256": "b58d945bc42578e5a05397756711856d2211d51f717b5445d3e658d4185dab7b"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2615-1093/swissalti3d_2024_2615-1093_2_2056_5728.tif",
+            "sampleWindowSha256": "144d579713c64a87ebc5fdeb66c33db037934db0b1cea5aa8cef4ded0638f20b"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2615-1094/swissalti3d_2024_2615-1094_2_2056_5728.tif",
+            "sampleWindowSha256": "e2eec16087d0ac7b594c4ce32047572cfb42ca1e97e9a6060667e2e208d981d1"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2616-1091/swissalti3d_2024_2616-1091_2_2056_5728.tif",
+            "sampleWindowSha256": "e2a098763cd2560574920ac1f45e232e87a03a2b476ad7649cb1958082c0492d"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2616-1092/swissalti3d_2024_2616-1092_2_2056_5728.tif",
+            "sampleWindowSha256": "fda49ef8477fca6ea7cd3bdd3d390c90d63ec8edbe5af9a81fa30140c1cc430f"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2616-1093/swissalti3d_2024_2616-1093_2_2056_5728.tif",
+            "sampleWindowSha256": "363f5ce18ecbce5341940b815cfa623187c82453043971cb75fc087aa5f061d1"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2616-1094/swissalti3d_2024_2616-1094_2_2056_5728.tif",
+            "sampleWindowSha256": "5d59f347dad6b5eeab87f04e6db6b638faead91b5eb9756657f764bab1520b82"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2617-1090/swissalti3d_2024_2617-1090_2_2056_5728.tif",
+            "sampleWindowSha256": "2ffca78e5d91ed5baa0b8aab5fd42a925661e986dabca6c207d5f96d314a3a7c"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2617-1091/swissalti3d_2024_2617-1091_2_2056_5728.tif",
+            "sampleWindowSha256": "d041b8ffedc78227b1e2e64272560bce139e7f447e08c703f153ff32eec2cfb5"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2617-1092/swissalti3d_2024_2617-1092_2_2056_5728.tif",
+            "sampleWindowSha256": "ec7647185ceec6eeaec435fb988a4065321c0ca0ed55e7f7407e7cd5c53cf49a"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2617-1093/swissalti3d_2024_2617-1093_2_2056_5728.tif",
+            "sampleWindowSha256": "05e6594f23d5ecd45c1a01d4c6d93e5b8a837d0a969726112db272c26d2a4671"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2617-1094/swissalti3d_2024_2617-1094_2_2056_5728.tif",
+            "sampleWindowSha256": "45e3878f5b99f4bc5431de8416e9a40b6c48005fad42d82997ce38558cebfe61"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2618-1089/swissalti3d_2024_2618-1089_2_2056_5728.tif",
+            "sampleWindowSha256": "45794b0634cdac1a95ef595be38d4a71d115372328103e8b9390c6123462dad4"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2618-1090/swissalti3d_2024_2618-1090_2_2056_5728.tif",
+            "sampleWindowSha256": "a320561bf099f086efbfcd62bffb95b4b0582de0b826e43dfc9a05082628570b"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2618-1091/swissalti3d_2024_2618-1091_2_2056_5728.tif",
+            "sampleWindowSha256": "97d8d562653a2a39ea750275043590e7ccc981359d1dc9ea7f081b5b5b7ac0f7"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2618-1092/swissalti3d_2024_2618-1092_2_2056_5728.tif",
+            "sampleWindowSha256": "f3826a25c659474f4828372f681507a18fbc72bbb9cb5f88661eb13d0d225310"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2618-1093/swissalti3d_2024_2618-1093_2_2056_5728.tif",
+            "sampleWindowSha256": "5bb474800f2ded9a6322b5ad24374be9ce3eb9b35f7fd028dde7efddc60d44e0"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2618-1094/swissalti3d_2024_2618-1094_2_2056_5728.tif",
+            "sampleWindowSha256": "7b875bee5cc317f6f0564965447d9240869e251f027ccaa3fc45dc89dbf9fa01"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2619-1089/swissalti3d_2024_2619-1089_2_2056_5728.tif",
+            "sampleWindowSha256": "cc5843b1a831e6f7fb3fc885be361d6b8e4d573d40afcade4922ead60ffab6e2"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2619-1090/swissalti3d_2024_2619-1090_2_2056_5728.tif",
+            "sampleWindowSha256": "c216705a5535fddc537ac799e137c5726f76599ada9868e3fe0e6b48924c80eb"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2619-1091/swissalti3d_2024_2619-1091_2_2056_5728.tif",
+            "sampleWindowSha256": "4b0798f7b2ec9feaac70480d75dfaae5bef6f98bb1e7a32c006758d5b4f48823"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2619-1092/swissalti3d_2024_2619-1092_2_2056_5728.tif",
+            "sampleWindowSha256": "312903ff1eed1efde459f61c4e2b82f6165d3d14fa72d1529912253b16638e44"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2619-1093/swissalti3d_2024_2619-1093_2_2056_5728.tif",
+            "sampleWindowSha256": "141aaf0214a5b21b1384749ff01a67b67a67392734c6f4d5eb8dc2c71d51cc84"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2619-1094/swissalti3d_2024_2619-1094_2_2056_5728.tif",
+            "sampleWindowSha256": "a6b0c9f42e246ab444191056da041006ccf21d931587fc466aaf2106ed931e9c"
+          },
+          {
+            "url": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2616-1090/swissalti3d_2024_2616-1090_2_2056_5728.tif",
+            "sampleWindowSha256": "44256b9e646d8c44321805dc3bde4e7966434df9659ec4aaf5f9f58148c49783"
+          }
+        ],
+        "datum": "LN02 / LN02 heights in metres (EPSG:5728)",
+        "catalogue": "https://data.geo.admin.ch/api/stac/v1/collections/ch.swisstopo.swissalti3d/items?bbox=7.6262482336%2C45.9539169909%2C7.6909517664%2C45.9988830091&limit=100",
+        "documentation": "https://www.swisstopo.admin.ch/en/height-model-swissalti3d",
+        "license": "Swiss OGD, free reuse with attribution",
+        "licenseUrl": "https://www.swisstopo.admin.ch/en/conditions-geodata"
+      },
+      "coveredCells": 25313,
+      "secondary": {
+        "provider": "Copernicus DEM GLO-30 · 1 arc-second global digital surface model",
+        "sourceWindows": [
+          {
+            "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_E007_00_DEM/Copernicus_DSM_COG_10_N45_00_E007_00_DEM.tif",
+            "sampleWindowSha256": "f5efde08c5093b38336332052a82fb05393b158246912e74529697c8859ca971"
+          }
+        ],
+        "credit": "Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. 依法或根据授权负责哥白尼计划的组织，对 Copernicus WorldDEM-30 的任何使用均不承担责任。",
+        "licenseUrl": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+        "documentation": "https://registry.opendata.aws/copernicus-dem/",
+        "datum": "EGM2008 orthometric height, metres",
+        "processing": "Bilinear reprojection; 0 m sea surface for coastal cells outside product coverage. The native DSM includes some vegetation and built forms.",
+        "outsideCoverageCells": 0
+      },
+      "processing": "High-resolution national ground survey wherever available; Copernicus GLO-30 elsewhere. The published grid is sampled at about 30 m; it is not a peak-height measurement.",
+      "subject": "Matterhorn",
+      "reference": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/monte-cervino-1138/alpinism/",
+      "outputSha256": "2ed20b7719ab54f0fb7d6b90ca1a3947768281f2efc2b22ac5ab3039c675ffa4"
+    },
+    "peakPhoto": {
+      "provider": "© swisstopo · SWISSIMAGE",
+      "license": "Swiss OGD, free reuse with attribution",
+      "documentation": "https://www.swisstopo.admin.ch/en/conditions-geodata",
+      "url": "https://wms.geo.admin.ch/?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=ch.swisstopo.swissimage&STYLES=&FORMAT=image%2Fjpeg&SRS=EPSG%3A4326&WIDTH=768&HEIGHT=768&BBOX=7.62624823357%2C45.95391699091%2C7.69095176643%2C45.99888300909",
+      "sourceSha256": "5b79ee15efdd6c0d8174e4b088877f165aca9288eabda708396384196dc7a761",
+      "classification": "registered orthophotography",
+      "processing": "Cropped to the geographic DEM extent; compressed to WebP.",
+      "outputSha256": "702ab2013ef9c7b8454e25dbc6644f94b850235c5d1addf89480b32b91c16585"
+    }
+  },
+  "routeMap": {
+    "file": "route-map.webp",
+    "extentLonLat": [
+      7.762324944102682,
+      45.982638861940806,
+      7.7657763758973175,
+      45.98503712816667
+    ],
+    "alignment": "North up. Complete walking section centred in a square, with 148 of 200 map units occupied by the longer axis."
+  },
+  "water": "Only land elevation and level water surface are represented; no underwater bathymetry.",
+  "limitations": "Map centreline and public elevation rasters resolve different scales. Site details and deck profiles are modelled separately from the geospatial inputs."
+}

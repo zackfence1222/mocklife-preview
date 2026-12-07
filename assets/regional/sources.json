@@ -1,0 +1,78 @@
+{
+  "checked": "2026-11-03",
+  "maplibre": {
+    "version": "6.16.0",
+    "registry": "https://registry.npmjs.org/maplibre-gl/latest",
+    "package": "https://registry.npmjs.org/maplibre-gl/-/maplibre-gl-6.16.0.tgz",
+    "packageSHA1": "ace29d707f7338e3a8631057c734019e9a73ce8c",
+    "license": "BSD-3-Clause and notices in vendor/LICENSE.txt",
+    "docs": "https://maplibre.org/maplibre-gl-js/docs/",
+    "assets": [
+      {
+        "file": "vendor/LICENSE.txt",
+        "bytes": 5984,
+        "sha256": "ee5fc05a0677eaf69601d2c7db0d9ecd6cc27c3abc1d0733bc9ed34707cf8ef2"
+      },
+      {
+        "file": "vendor/maplibre-gl-worker.mjs",
+        "bytes": 519372,
+        "sha256": "0bf06492bdb7ba3d4132b78e435621bfba60d5250967991c02b1a73affea8cd5"
+      },
+      {
+        "file": "vendor/maplibre-gl.css",
+        "bytes": 71596,
+        "sha256": "a90798a1953017790e590f7e1bd35ff103a8a4263972cb47290b78adf86f8c20"
+      },
+      {
+        "file": "vendor/maplibre-gl.mjs",
+        "bytes": 1108049,
+        "sha256": "fbbdf8ddd9a48e49059a4be6795a4f214a711314bb5809f72d3730b48e7897e3"
+      }
+    ]
+  },
+  "vector": {
+    "provider": "OpenFreeMap",
+    "tilejson": "https://tiles.openfreemap.org/planet",
+    "styleMetadata": "https://tiles.openfreemap.org/styles/liberty",
+    "docs": "https://openfreemap.org/quick_start/",
+    "attribution": "© OpenStreetMap contributors · OpenFreeMap · OpenMapTiles",
+    "behavior": "TileJSON fetched at runtime; dated tile paths are never pinned. Source maximum zoom 14, vector geometry rendered to zoom 19. OSM completeness and source building height vary; no fabricated 3D building heights.",
+    "localVerification": "Python urllib met Cloudflare 1010 browser-signature block; root agent's real in-app browser read the current TileJSON successfully. No proxy or bypass implemented."
+  },
+  "satellite": {
+    "provider": "EOX IT Services GmbH",
+    "vintage": 2016,
+    "capabilities": "https://tiles.maps.eox.at/wmts/1.0.0/WMTSCapabilities.xml",
+    "layer": "s2cloudless_3857",
+    "tileTemplate": "https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg",
+    "license": "CC BY 4.0",
+    "terms": "https://cloudless.eox.at/documentation/faq",
+    "attribution": "EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016)",
+    "verification": "Capabilities retrieved successfully; named 2016 layer declares CC BY 4.0 and g tile matrix. HTTPS sample tile g/4/6/11.jpg returned 200, 24580 bytes, CORS *.",
+    "detail": "Approximately 10 m Sentinel-2 source detail. Ordinary regional views fade the raster out from z11-14 to vector surfaces. When a selected mountain is within 50 km of the current center, preserve raster opacity 0.8 and cap zoom at 13.2 for overhead views or 12.4 when pitch exceeds 10 degrees. Mountain perspective is limited to 40 degrees. Selecting a different mountain resets pitch/bearing to zero. Higher-detail mountain exploration opens the separate authored 3D scene. No claim of street-level photography or live imagery."
+  },
+  "terrain": {
+    "defaultEnabled": false,
+    "provider": "Mapzen / Tilezen Terrain Tiles on AWS",
+    "registry": "https://registry.opendata.aws/terrain-tiles/",
+    "attribution": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+    "tileTemplate": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png",
+    "verification": "HTTPS sample 4/11/6.png returned 200, 93266 bytes. Optional Terrarium source limited to z12; disabled by default to avoid adding a global elevation resource before real-device performance QA.",
+    "verticalExaggeration": 1
+  },
+  "resourcePolicy": {
+    "lazyVendor": true,
+    "maxParallelRequests": 4,
+    "rawCacheEntries": 96,
+    "rawCacheBytes": 25165824,
+    "rendererTileCacheSize": 64,
+    "workerCount": 2,
+    "offlinePrefetch": false,
+    "selectionZoom": "Selecting a different city/island/diving POI resets to z15; a different mountain/other POI resets to z11. Recentering the same POI may retain current detail, subject to its current data-detail cap."
+  },
+  "accessPresentation": {
+    "withoutPassport": "No generic vector place-name/glyph layer. Camera maxBounds follows one discovered custom POI window, not a claimed national boundary; generic windows +/-0.18 degrees. Everest uses this demo’s authored 86.81–87 / 27.945–28.065 bounds. Initial no-selection entry uses the nearest eligible POI as a window anchor. Further zoom-out at the window floor exits to Earth.",
+    "withPassport": "Free geographic roaming; only discovered game POIs get custom markers. OSM place labels may be enabled.",
+    "pause": "Keep the current rendered style and frame, stop interaction and cancel active/queued fetches. Resume resets style and repopulates tiles from bounded raw cache."
+  }
+}

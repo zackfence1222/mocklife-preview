@@ -1,0 +1,26 @@
+Location-matched footstep materials, from https://opengameart.org/sites/default/files/footsteps_0.zip. Decoded into mono PCM for mobile playback. Materials and wind are proxies, not recordings made at the featured sites.
+
+scree
+Derived from Pack: Gravel Footsteps by Ali_6868
+https://freesound.org/people/Ali_6868/packs/21608/
+
+https://creativecommons.org/publicdomain/zero/1.0/
+
+soil
+Derived from footstep-grass.wav by swuing
+https://freesound.org/people/swuing/sounds/38874/
+
+http://creativecommons.org/licenses/by/3.0/
+
+paving
+Derived from footstep-concrete.wav by swuing
+http://www.freesound.org/people/swuing/sounds/38873/
+
+http://creativecommons.org/licenses/by/3.0/
+
+timber
+Derived from footstep-wood.wav by swuing
+https://freesound.org/people/swuing/sounds/38876/
+
+http://creativecommons.org/licenses/by/3.0/
+Wind: dwightsabeast, CC0, https://freesound.org/people/dwightsabeast/sounds/321412/ . See ../../audio/SOURCES.md.

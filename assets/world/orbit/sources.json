@@ -1,0 +1,171 @@
+{
+  "levels": [
+    0,
+    1,
+    2
+  ],
+  "imagery": {
+    "urls": {
+      "eox": "https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg",
+      "fiji": "https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2024_3857/default/g/{z}/{y}/{x}.jpg"
+    },
+    "method": "Original JPEG bytes. Archive path uses z/x/y. Fiji 2024 is clipped to the original regional rectangles.",
+    "credit": "EOxCloudless / EOX, modified Copernicus Sentinel data 2016 (CC BY 4.0) and 2024 (CC BY-NC-SA 4.0)."
+  },
+  "terrain": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png",
+    "method": "Per level, each 256px PNG contributes source pixels at step 4. Row-major RGB triples, 64*2^level columns and 64*2^level+1 rows. At the south edge the extra row retains original pixel row 255. At the east edge x wraps. The rendered 65x65 tile meshes use identical vertices to runtime decoding. The global pack is never used as a fine source/collision sample.",
+    "credit": "Mapzen Terrain Tiles / USGS / NASA / NOAA and regional contributors. https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+    "inputSha256": {
+      "terrarium/0/0/0.png": "0ac97eb7a98aa4e225cad6495523ea1f9851695df0f414e05ad981f652e8c042",
+      "terrarium/1/0/0.png": "4dc6acd89555ef0dbd711d632e55edbbd31589fea21c2039bbdd3b4ad98dd316",
+      "terrarium/1/0/1.png": "709d4dc611353c47432a607ec42433c6eb6e3779298e464021a31eaebbc5a254",
+      "terrarium/1/1/0.png": "120b705b9e33e829c49475e2238471efdc5cc00f08fb2b3f7057b7868ef0e619",
+      "terrarium/1/1/1.png": "1bbbf0045ef8633042b7a251a35fd51a40ba7bef00acf834087fb8b56928e231",
+      "terrarium/2/0/0.png": "fd30cc25bfc59c9dc466685032bcb250b438f23f45a017991eee6e729788c99f",
+      "terrarium/2/0/1.png": "a1ebf41b05a8057630cfcc50af6b37ca885a3c95b8af4cbc86b0ffe16cd2d894",
+      "terrarium/2/0/2.png": "d7cf7d5ca9c1f755e8695f7d337a32908f60142535df96b35f54ef5cca268a98",
+      "terrarium/2/0/3.png": "65160606ef2a352988d7b4e05841d32f8286ccbb0ee76ee3b38b59b4cf9d230c",
+      "terrarium/2/1/0.png": "940569f27283af21dd5d7e8674dba389af524404cbdf7f42e2cf2d2886b08521",
+      "terrarium/2/1/1.png": "44311e0b7a7375c4ee081052b845193a75a267e86719b9ebc28437420fbd6738",
+      "terrarium/2/1/2.png": "fd1fc16d94109d4c359cf272d61204b6dcc5a968add049d18d7f73c209e6882f",
+      "terrarium/2/1/3.png": "8e53a42a4137d05caa2760de8858f07700e2d5127c8998e37100a9e55fa75427",
+      "terrarium/2/2/0.png": "e243c4658f5a8f631c0b140650904d7d7b552f4165f906dd40c27a15e0c7e455",
+      "terrarium/2/2/1.png": "1fb09e3db4228dcd3e07752c30bdca870245a63c4941d136dc815fabe7957224",
+      "terrarium/2/2/2.png": "e3c9502292cefde2e5c1ac27c3ac3d296af567f39d23100bfe467e004e41362e",
+      "terrarium/2/2/3.png": "90ee84660becef9101fbc76cf41b6a37088bea478bdc6e502f3c0fbf617c3e7a",
+      "terrarium/2/3/0.png": "c51d910af72c105230ac38ab57bae42e16e5497f5b6bb889f07965a782a2ac78",
+      "terrarium/2/3/1.png": "254aba02738c986c577996cfb3a5169723c76f6749e46418bec3a38b24800658",
+      "terrarium/2/3/2.png": "4bcbe10c0202e2c3ed4e63deb904e87482b4d52e8a76432368ad4cc796989f84",
+      "terrarium/2/3/3.png": "134a98c45a73e33138483f99422578a9f6016ab9209c6e3a26f7a62f3533e1d6"
+    }
+  },
+  "files": {
+    "eox/0/0/0.jpg": {
+      "bytes": 15002,
+      "sha256": "6c00984627301c566d8650b30c77cb875490595d9354f947313a4ec39b3fef0b"
+    },
+    "eox/1/0/0.jpg": {
+      "bytes": 15562,
+      "sha256": "cfa89e96f0773ad486ee341396973fa10a4f106703fb1e6dfe09fbb3f04136e6"
+    },
+    "eox/1/0/1.jpg": {
+      "bytes": 9406,
+      "sha256": "67b258f2e01ab80d7adfb0e8936cec6f379738861865ca50c3aea3c04a6cfea9"
+    },
+    "eox/1/1/0.jpg": {
+      "bytes": 15475,
+      "sha256": "0583850dfd7d0e6bf7c225de93a307003ae7b2c68d828dddbed9bfd4b4fac972"
+    },
+    "eox/1/1/1.jpg": {
+      "bytes": 7822,
+      "sha256": "9a09c9142c8c263d00cd4495d1852182483a0596452b0c04d26036d46dc2cb5e"
+    },
+    "eox/2/0/0.jpg": {
+      "bytes": 10718,
+      "sha256": "d246c11c8c5fc51fdfbe1d6253c1640f3b50e0984a26a4f846decae613dbd152"
+    },
+    "eox/2/0/1.jpg": {
+      "bytes": 11310,
+      "sha256": "3fc371688b74daaf8004346ec08681b52f31e4eddfa08defeee62ca2fed63bc5"
+    },
+    "eox/2/0/2.jpg": {
+      "bytes": 3309,
+      "sha256": "31f404b799597d81ec01e03e6b33fb202ed609756c68dcc3c9e3a6c8f0b815eb"
+    },
+    "eox/2/0/3.jpg": {
+      "bytes": 7120,
+      "sha256": "4c5279fd9dce834dcfd1950f0350d8cb65a72bdf2afda3fa500fc054dca8ab57"
+    },
+    "eox/2/1/0.jpg": {
+      "bytes": 16190,
+      "sha256": "550f6444e8858173e81045f36c801a3d9af73ad1f53ff6eea0e688d0feb90250"
+    },
+    "eox/2/1/1.jpg": {
+      "bytes": 11577,
+      "sha256": "3074bc9280b90c7f754cb32cf0be6e2cf742971c038b6a8db2c9bc70f58dff8d"
+    },
+    "eox/2/1/2.jpg": {
+      "bytes": 8247,
+      "sha256": "a446a79dd5a2e26f6fb96c8c0d18a6344de5d7f9e65795d699c8be5626538252"
+    },
+    "eox/2/1/3.jpg": {
+      "bytes": 9322,
+      "sha256": "99a65f0f51ed8c617f25458805f834be2331259484b0beba77cf5118f9d904f1"
+    },
+    "eox/2/2/0.jpg": {
+      "bytes": 8652,
+      "sha256": "6556b2be35257f9e554b2b57ca29690d78bdfb95e3c8b3fb52ecb7f325018aee"
+    },
+    "eox/2/2/1.jpg": {
+      "bytes": 19266,
+      "sha256": "e72766e172cf44a2f3e3991277e409cdba7730f6b6882d9ea7337eac2af2e1d8"
+    },
+    "eox/2/2/2.jpg": {
+      "bytes": 6594,
+      "sha256": "eebe0ac668488221874313ec8860b7853a633f5fcbc0b456d67863d575db52c0"
+    },
+    "eox/2/2/3.jpg": {
+      "bytes": 3954,
+      "sha256": "ab3f4c0846e958a1a78ce04311972a1d18460f2d81480fb7f4867268b59b9eb5"
+    },
+    "eox/2/3/0.jpg": {
+      "bytes": 8346,
+      "sha256": "18a96de1fba14f3f141aa63634d4de6eef7a8cf59189092b176dd3f9936ec4d7"
+    },
+    "eox/2/3/1.jpg": {
+      "bytes": 13873,
+      "sha256": "7cca18e1e10696991f2aa696af6676792d615b3e3c2195b026290eee44b3c29e"
+    },
+    "eox/2/3/2.jpg": {
+      "bytes": 8505,
+      "sha256": "9bb5a0fe2ddf7f6e1ee3969ea8d4a7f8408fd1fe9733ae139f270fcbed2fa8c8"
+    },
+    "eox/2/3/3.jpg": {
+      "bytes": 4938,
+      "sha256": "acd69c6cba85ab56c7a2ba8c9163ed6b87d6b48c19da9633ea4271d0f2498c00"
+    },
+    "everest-feather.webp": {
+      "bytes": 584098,
+      "sha256": "f96d2d7c0b5e7d99ed06f5a6a34c79341997ddfd94c790db67f800c7ad4b1c67"
+    },
+    "fiji/0/0/0.jpg": {
+      "bytes": 13476,
+      "sha256": "d01a42906e5d9eb238991e9c1cdec56c047bc22f2b79d27ce1704533a38e63f5"
+    },
+    "fiji/1/0/1.jpg": {
+      "bytes": 7645,
+      "sha256": "9b1bc4bcc8702c82db0d77ec15d4455cba0439fe92476a62aa6d59faf805c7cd"
+    },
+    "fiji/1/1/1.jpg": {
+      "bytes": 6247,
+      "sha256": "e33312e0600662ee30de8e3739f37b35982be82d0c36f35d8ba918272f92b760"
+    },
+    "fiji/2/0/2.jpg": {
+      "bytes": 1392,
+      "sha256": "9ec2ff6d06a71b7a2cb98e8ed865b6434bc49c2d759769e528766274006d0e9e"
+    },
+    "fiji/2/3/2.jpg": {
+      "bytes": 6542,
+      "sha256": "4c3f2dcd1d7ede56356321733d622f3175784a533f4b19ca317bac3647cf18af"
+    },
+    "terrain-0.rgb": {
+      "bytes": 12480,
+      "sha256": "4f11ed001475b69f13cfd892ae696075c2f3eccd8b458ff334557920e0aa2fd9"
+    },
+    "terrain-1.rgb": {
+      "bytes": 49536,
+      "sha256": "b6ae675cd575f92e63b4cf1be014fa99c9ce332b87e46ad576b212d61c0aef96"
+    },
+    "terrain-2.rgb": {
+      "bytes": 197376,
+      "sha256": "a3a3285472de2ea8de32c66941be7d276789a99486d5258ddacab1cd40c2d91a"
+    }
+  },
+  "everest": {
+    "input": "../../everest-albedo-v8.webp",
+    "sourceRecord": "../../everest-albedo-source.json",
+    "inputSha256": "954802a97e225137eb56ba3304964c82dd5ef24cf2d069fc483bc84d12949c7c",
+    "method": "The original lossy VP8 color chunk is copied byte for byte. A lossless WebP ALPH plane applies the original smoothstep across the outer 1800m. RGB verified identical after decoding. Bounds and image orientation unchanged."
+  }
+}

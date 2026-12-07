@@ -1,0 +1,160 @@
+{
+  "file": "urban-aerial.webp",
+  "bytes": 1288614,
+  "sha256": "bbff52930596c32b961d6da459b98954feff379c2ce4ea63be8134b246689e4f",
+  "credit": "USGS National Agriculture Imagery Program orthoimagery and USGS National Hydrography Dataset Plus High Resolution. US public-domain geographic data.",
+  "service": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+  "hydrographyService": "https://hydro.nationalmap.gov/arcgis/rest/services/NHDPlus_HR/MapServer",
+  "hydrography": [
+    {
+      "request": "https://hydro.nationalmap.gov/arcgis/rest/services/NHDPlus_HR/MapServer/8/query?where=ftype+IN+%28312%2C445%2C460%29&geometry=-74.273%2C40.538%2C-73.738%2C40.951&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=GNIS_Name%2CFType&spatialRel=esriSpatialRelIntersects&returnGeometry=true&maxAllowableOffset=0.000025&geometryPrecision=6&f=geojson",
+      "sha256": "5c7b25ebc81ff5b2e8ad8b2781cce9ba91cf0af3dafe032e0659c8e2a7e21e45",
+      "features": 117
+    },
+    {
+      "request": "https://hydro.nationalmap.gov/arcgis/rest/services/NHDPlus_HR/MapServer/9/query?where=ftype+IN+%28493%29&geometry=-74.273%2C40.538%2C-73.738%2C40.951&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=GNIS_Name%2CFType&spatialRel=esriSpatialRelIntersects&returnGeometry=true&maxAllowableOffset=0.000025&geometryPrecision=6&f=geojson",
+      "sha256": "39eb2911d53341f3d68069e3d8e83e70cca2e6ca9366a3c2f7c2ce1b33d9c506",
+      "features": 10
+    }
+  ],
+  "waterColourSample": {
+    "lonLat": [
+      -74.016,
+      40.741
+    ],
+    "source": "river",
+    "sourcePixelXY": [
+      685,
+      984
+    ],
+    "median9x9SRGB": [
+      68.0,
+      90.0,
+      82.0
+    ]
+  },
+  "originLonLat": [
+    -74.0064,
+    40.74405
+  ],
+  "horizontalFrame": "East and south in metres on a local geographic frame using spherical radius 6371008.8 m. North-up EPSG:4326 exports with pixel-edge bounds. Shipping image 2 x 2 north-up panels.",
+  "method": "Lanczos downsample public georeferenced exports at four scales. Within registered river and estuary polygons normalise dark water exposure against a sampled Hudson colour while retaining small-scale measured variation. Bright boats, structures, and land retain airborne RGB. Different source acquisition dates and shoreline structures can differ.",
+  "panels": [
+    {
+      "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-74.02159377349%2C40.73253869934%2C-73.99120622651%2C40.75556130066&bboxSR=4326&imageSR=4326&size=1792%2C1792&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=U8&format=jpg&f=json&bandIds=0%2C1%2C2&compressionQuality=93",
+      "result": {
+        "href": "https://imagery.nationalmap.gov/arcgis/rest/directories/imagery_output/USGSNAIPImagery_ImageServer/_ags_a7cb3c30_23d7_4689_bc1a_59b5ded1eb94.jpg",
+        "width": 1792,
+        "height": 1792,
+        "extent": {
+          "xmin": -74.02159377349,
+          "ymin": 40.73253869934,
+          "xmax": -73.99120622651,
+          "ymax": 40.75556130066,
+          "spatialReference": {
+            "wkid": 4326,
+            "latestWkid": 4326
+          }
+        },
+        "scale": 0
+      },
+      "inputSHA256": "1c342d7a056d6b5ca9fdc852ca42059fec960c32abd733544b15a8793472359e",
+      "halfMetres": 1280,
+      "sourcePixelM": 1.4285714285714286,
+      "bytes": 1243797,
+      "retrievedUTC": "2026-11-12",
+      "outputMetresPerTexel": 2.5,
+      "targetPositionTopLeft": [
+        0,
+        0
+      ]
+    },
+    {
+      "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-74.04735196760%2C40.71302344745%2C-73.96544803240%2C40.77507655255&bboxSR=4326&imageSR=4326&size=1792%2C1792&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=U8&format=jpg&f=json&bandIds=0%2C1%2C2&compressionQuality=93",
+      "result": {
+        "href": "https://imagery.nationalmap.gov/arcgis/rest/directories/imagery_output/USGSNAIPImagery_ImageServer/_ags_180d647a_e629_46f2_8826_83e16a7d48ab.jpg",
+        "width": 1792,
+        "height": 1792,
+        "extent": {
+          "xmin": -74.0473519676,
+          "ymin": 40.71302344745,
+          "xmax": -73.9654480324,
+          "ymax": 40.77507655255,
+          "spatialReference": {
+            "wkid": 4326,
+            "latestWkid": 4326
+          }
+        },
+        "scale": 0
+      },
+      "inputSHA256": "faf960575b30cf2363a6b4c4f08022efb53c3f1e2109c8ec2da7e86f327f452b",
+      "halfMetres": 3450,
+      "sourcePixelM": 3.8504464285714284,
+      "bytes": 1676947,
+      "retrievedUTC": "2026-11-12",
+      "outputMetresPerTexel": 6.738281,
+      "targetPositionTopLeft": [
+        1,
+        0
+      ]
+    },
+    {
+      "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-74.10967017917%2C40.66580912836%2C-73.90312982083%2C40.82229087164&bboxSR=4326&imageSR=4326&size=1792%2C1792&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=U8&format=jpg&f=json&bandIds=0%2C1%2C2&compressionQuality=93",
+      "result": {
+        "href": "https://imagery.nationalmap.gov/arcgis/rest/directories/imagery_output/USGSNAIPImagery_ImageServer/_ags_51a41941_94a6_4b3f_8ea1_e3d66ac17430.jpg",
+        "width": 1792,
+        "height": 1792,
+        "extent": {
+          "xmin": -74.10967017917,
+          "ymin": 40.66580912836,
+          "xmax": -73.90312982083,
+          "ymax": 40.82229087164,
+          "spatialReference": {
+            "wkid": 4326,
+            "latestWkid": 4326
+          }
+        },
+        "scale": 0
+      },
+      "inputSHA256": "3031edaec6ff990d1dad527d1117208d4cf3dfb9cd0d73a659d3befabd42a742",
+      "halfMetres": 8700,
+      "sourcePixelM": 9.709821428571429,
+      "bytes": 1471720,
+      "retrievedUTC": "2026-11-12",
+      "outputMetresPerTexel": 16.992188,
+      "targetPositionTopLeft": [
+        0,
+        1
+      ]
+    },
+    {
+      "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-74.26991700891%2C40.54440087925%2C-73.74288299109%2C40.94369912075&bboxSR=4326&imageSR=4326&size=1328%2C1328&adjustAspectRatio=false&interpolation=RSP_BilinearInterpolation&pixelType=U8&format=jpg&f=json&bandIds=0%2C1%2C2&compressionQuality=93",
+      "result": {
+        "href": "https://imagery.nationalmap.gov/arcgis/rest/directories/imagery_output/USGSNAIPImagery_ImageServer/_ags_902ab383_e70b_43b3_a39d_695936de75a8.jpg",
+        "width": 1328,
+        "height": 1328,
+        "extent": {
+          "xmin": -74.26991700891,
+          "ymin": 40.54440087925,
+          "xmax": -73.74288299109,
+          "ymax": 40.94369912075,
+          "spatialReference": {
+            "wkid": 4326,
+            "latestWkid": 4326
+          }
+        },
+        "scale": 0
+      },
+      "inputSHA256": "e966139b1398a2d24c4fd443ecfbcc9091331b6cff36579c9e3e69c65415c873",
+      "halfMetres": 22200,
+      "sourcePixelM": 33.433734939759034,
+      "bytes": 704548,
+      "retrievedUTC": "2026-11-12",
+      "outputMetresPerTexel": 43.359375,
+      "targetPositionTopLeft": [
+        1,
+        1
+      ]
+    }
+  ]
+}

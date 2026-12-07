@@ -1,0 +1,49 @@
+{
+  "license": "NASA Earth Observatory Blue Marble Next Generation; NASA imagery reuse https://science.nasa.gov/earth/faq/. USGS NAIP orthoimagery in the public domain. Natural Earth public domain https://www.naturalearthdata.com/about/terms-of-use/.",
+  "nasaWMTS": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/BlueMarble_NextGeneration/default/GoogleMapsCompatible_Level8/{z}/{y}/{x}.jpeg",
+  "sourceNASA": "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/",
+  "landSource": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_land.geojson",
+  "landSHA256": "1ac90796408bc6ad6911d69448485d3c4dbf2190370080368a09976e1c9f7416",
+  "tiles": {
+    "GIBS": {
+      "8-101-41": "dd57b66ee9d3bcea71e26079fe556b77d2fd7c9462c3c13a96f39e13ae636e81",
+      "8-101-42": "8a0cd3f9c764ea67e141a8a9e571cd41c2f9df6848b2783d8b84ef40e11c71a7",
+      "8-101-43": "f236339c2ed577da9925f4cbf1d9053df724630c9ef0d256a5c477b644948455",
+      "8-101-44": "bf91ca4d92b3d4a170667edcb433c10d494c9735c125c929df950329977ac67e",
+      "8-102-41": "37d17ad4358bbe72d2e570e37fc96f6f0fc4bfd80e289a084f4d632a13893f70",
+      "8-102-42": "92042e2ea1d5ef5c64b76016bb4cc66008c210b66522b7741a3732ce91956d77",
+      "8-102-43": "978ad32dbaa93517e9abda92f11728aa6dcbb7696829bc90740aa24dc72526a3",
+      "8-102-44": "9acf4736a67ec117ef19775d347f4de4cf6ec379b58b0906abfdd99658e78345",
+      "8-103-41": "37d17ad4358bbe72d2e570e37fc96f6f0fc4bfd80e289a084f4d632a13893f70",
+      "8-103-42": "233a71774650d63b36e50a5b8d31ff986a418cee4b94e96b17cd7c5a62258425",
+      "8-103-43": "3a9e71896cdbb887307ff9825c33ac24625a525fe68e5df268e8f89c7f036b1c",
+      "8-103-44": "174f526d46695279d836f23620ef714a5a6ea68f3030f09ec86222575a6a03af",
+      "6-24-9": "adde168679089239187d34a924065df96d74f3ad22631cc5e6f2ee93ea00de52",
+      "6-24-10": "8942ca346041231b12f2d3232a9ec125d9cf4a5a86744773cc51218cfb066b22",
+      "6-24-11": "58c48c121233a7904c4e66ba6b3037f4a4b2d21a59ccd53716912a2def86f415",
+      "6-25-9": "07384e1e069c7caf47b8a77dcdddd8f7e999fbf7ebcd4e189edd2cd790b36797",
+      "6-25-10": "344dd30f7b44e202d69d143297b44100cf647832c49e3f90634b4c31fa774834",
+      "6-25-11": "52d53ae7cb5844353363297830c70b1474b93aa94c106cfe7cd6446f4e63d49b",
+      "6-26-9": "37d17ad4358bbe72d2e570e37fc96f6f0fc4bfd80e289a084f4d632a13893f70",
+      "6-26-10": "ab45781b4bfca0cc88bd5e5e43d226616f85e97e892fe78222128a0cdc713de1",
+      "6-26-11": "b6b79e7bde6532c2ab5d8560b8b766b67999426d80fde6297381494716db57cc"
+    },
+    "projectNASA": {
+      "5/5/12.webp": "6610b3ecd8c668290b07fda132dfc530c9c42d4740721a490c2680c93237200f",
+      "5/4/12.webp": "a456008701883aa928c27d08198021d028497c768b29dc33426d04574d5333ca",
+      "5/4/13.webp": "2951616719b88d2a66f9f15eac805df32f2f084bb76982010c78eaf32f993407",
+      "5/5/13.webp": "1e943825ec4ace973e07bddd533137365278434e79305576154d1eed72880eae"
+    }
+  },
+  "geometry": "Two 1024 pixel north-up panels with pixel-edge extents centred on the route datum. Left ±156 km (NASA GIBS z8, NAIP land-only spatial high frequencies); right ±632 km (NASA GIBS z6). Both use project archived NASA z5 in the overlap. Alpha encodes 0.5 plus half the Natural Earth 1:10m land fraction. Scene-scale USGS 3DEP seaboundary remains authoritative close to the islands. Ocean brightness follows Blue Marble with one common display transform. No navigation or tide information.",
+  "panelsHalfExtentM": [
+    156000.0,
+    632000.0
+  ],
+  "file": "regional-atlas.webp",
+  "sha256": "88b74cfb9fb6b44947eae20368156b54839a8c83a5e36fedf44ea506908b1f23",
+  "bytes": 152762,
+  "retrievedUTC": "2026-11-12",
+  "globalWaterMask": "Eight unused 132 by 132 panel-corner alpha blocks include two-pixel gutters and store a 512 by 256 Natural Earth fractional land mask in equirectangular geography. Used to match display tone across open global ocean. NASA global RGB still supplies land, shelf, and global ocean variation.",
+  "wideNAIP": "95232299d7f85bcf625e869ade6b302a1e8f2623f59f0275604269263a709ab2"
+}

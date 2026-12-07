@@ -1,0 +1,486 @@
+{
+  "assetType": "photograph",
+  "method": "本册封面与列表图均取自各自署名的现场照片。按内嵌方向与色彩描述转为 sRGB，各自裁切、等比缩放、转码为 WebP。每项许可同样适用于本站的两个图幅。",
+  "cropCoordinates": "largeCropPx、thumbCropPx 是按方向显示后的原图像素 [左, 上, 右, 下]，右、下边界不含。position 为 CSS object-position。",
+  "covers": [
+    {
+      "id": "birhakeim",
+      "subject": "比尔哈凯姆桥上成排的铁柱和跨过塞纳河的桥拱",
+      "coverage": "从桥侧望向塞纳河岸，拱下为水面，上层高架下可见双层铁桥的立柱和桥面。",
+      "title": "Pont de Bir-Hakeim, Paris October 19, 2008",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pont_de_Bir-Hakeim,_Paris_October_19,_2008.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Pont_de_Bir-Hakeim%2C_Paris_October_19%2C_2008.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "dateTaken": "2008-10-19",
+      "author": "Jerome Bon",
+      "attribution": "Pont de Bir-Hakeim, Paris October 19, 2008 — Jerome Bon / CC BY 2.0 · 裁切、缩放、WebP 转码。",
+      "position": "81% 50%",
+      "inputWidth": 2592,
+      "inputHeight": 1944,
+      "inputSHA256": "63975503025097415978c3f043fefee2862d6c209aa1a41a7ea3ee64673fcbcb",
+      "largeCropPx": [
+        0,
+        58,
+        2592,
+        1944
+      ],
+      "thumbCropPx": [
+        311,
+        58,
+        2592,
+        1866
+      ],
+      "encodeWidth": 1100,
+      "thumbEncodeWidth": 464,
+      "large": {
+        "path": "./assets/national-trails/covers/birhakeim.webp",
+        "width": 1100,
+        "height": 800,
+        "quality": 76,
+        "bytes": 98296,
+        "sha256": "1f30dd4a18cfde23948d8ea01d5cdcc0493c1e503efcf0238b3cd91fb5e37589"
+      },
+      "thumb": {
+        "path": "./assets/national-trails/covers/birhakeim-thumb.webp",
+        "width": 464,
+        "height": 368,
+        "quality": 75,
+        "bytes": 23642,
+        "sha256": "20d801f8a1138418049bfcc8b0381d950721d2487b747940caf33092cc32ff53"
+      }
+    },
+    {
+      "id": "crissy",
+      "subject": "鱼雷码头背后的金门大桥桥塔",
+      "coverage": "旧金山湾鱼雷码头与金门大桥，从岸边看伸入海湾的码头。",
+      "title": "A Bridge, Tunnel, and Pier Meet in the San Francisco Bay",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Bridge,_Tunnel,_and_Pier_Meet_in_the_San_Francisco_Bay.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/A_Bridge%2C_Tunnel%2C_and_Pier_Meet_in_the_San_Francisco_Bay.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "dateTaken": "2016-01-01",
+      "author": "Ryan Flores",
+      "attribution": "A Bridge, Tunnel, and Pier Meet in the San Francisco Bay — Ryan Flores / CC BY-SA 4.0 · 裁切、缩放、WebP 转码。",
+      "position": "33% 52%",
+      "inputWidth": 3218,
+      "inputHeight": 1752,
+      "inputSHA256": "cc72cce11f517466fded89ff87075e854a1645dddeafed4bd84395d3544a37bc",
+      "largeCropPx": [
+        0,
+        0,
+        3218,
+        1752
+      ],
+      "thumbCropPx": [
+        0,
+        0,
+        3218,
+        1752
+      ],
+      "encodeWidth": 1230,
+      "large": {
+        "path": "./assets/national-trails/covers/crissy.webp",
+        "width": 1230,
+        "height": 670,
+        "quality": 76,
+        "bytes": 91672,
+        "sha256": "dc043c49e991511a8077e8053ed5b0a4b34251e5edce52120cb11bcc36193c3f"
+      },
+      "thumb": {
+        "path": "./assets/national-trails/covers/crissy-thumb.webp",
+        "width": 464,
+        "height": 253,
+        "quality": 81,
+        "bytes": 18564,
+        "sha256": "4599ab30d0920619a1db7abe4710661adc9d9367a7cbb72897be84b6b62d27c5"
+      }
+    },
+    {
+      "id": "lowerfalls",
+      "subject": "从步行桥近看下优胜美地瀑布和花岗岩溪床",
+      "coverage": "2022 年 5 月从下瀑布步行桥望向崖壁，水量对应当时的季节。",
+      "title": "Lower Yosemite Fall as viewed from the bridge 20220523 170443 HDR",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lower_Yosemite_Fall_as_viewed_from_the_bridge_20220523_170443_HDR.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Lower_Yosemite_Fall_as_viewed_from_the_bridge_20220523_170443_HDR.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "dateTaken": "2022-05-23",
+      "author": "Steveshelokhonov",
+      "attribution": "Lower Yosemite Fall as viewed from the bridge 20220523 170443 HDR — Steveshelokhonov / CC BY-SA 4.0 · 裁切、缩放、WebP 转码。",
+      "position": "50% 38%",
+      "inputWidth": 3000,
+      "inputHeight": 3778,
+      "inputSHA256": "57b479f6e76f2a8d61330925c00ff88d93dbaf9764324e081d96b4afcfb43c6a",
+      "largeCropPx": [
+        0,
+        0,
+        3000,
+        3778
+      ],
+      "thumbCropPx": [
+        0,
+        302,
+        3000,
+        2645
+      ],
+      "encodeWidth": 585,
+      "thumbEncodeWidth": 360,
+      "large": {
+        "path": "./assets/national-trails/covers/lowerfalls.webp",
+        "width": 585,
+        "height": 737,
+        "quality": 67,
+        "bytes": 100894,
+        "sha256": "ad3bc63af434d768899b915032eb38be52e88752d95d7636692509e6234d5510"
+      },
+      "thumb": {
+        "path": "./assets/national-trails/covers/lowerfalls-thumb.webp",
+        "width": 360,
+        "height": 281,
+        "quality": 72,
+        "bytes": 25374,
+        "sha256": "f18a5052ecbf3c86f907892420179af0425a3ea429b74cdf8958afcaabe1af10"
+      }
+    },
+    {
+      "id": "muirwoods",
+      "subject": "缪尔森林大教堂林地的步道和海岸红杉",
+      "coverage": "缪尔森林大教堂林地，有木栏的林间步道通向高大的红杉。",
+      "title": "Cathedral grove",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cathedral_grove.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Cathedral_grove.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "dateTaken": "2023-06-20",
+      "creatorPublicationUrl": "https://www.flickr.com/photos/64924693@N00/53029788430/",
+      "author": "Nagarjun",
+      "attribution": "Cathedral grove — Nagarjun / CC BY 2.0 · 裁切、缩放、WebP 转码。",
+      "position": "34% 60%",
+      "inputWidth": 3099,
+      "inputHeight": 4649,
+      "inputSHA256": "1c761f05a511e0700c18e321ca3cbe92c8c3e8924610b2b1c492b879eec17d4b",
+      "largeCropPx": [
+        186,
+        1720,
+        2665,
+        4649
+      ],
+      "thumbCropPx": [
+        0,
+        1348,
+        3099,
+        4231
+      ],
+      "encodeWidth": 555,
+      "thumbEncodeWidth": 310,
+      "large": {
+        "path": "./assets/national-trails/covers/muirwoods.webp",
+        "width": 555,
+        "height": 656,
+        "quality": 64,
+        "bytes": 100342,
+        "sha256": "79e32e816cb000a7e5fe76fa2f6d4455df642655189f831ec3ec40abf48b81eb"
+      },
+      "thumb": {
+        "path": "./assets/national-trails/covers/muirwoods-thumb.webp",
+        "width": 310,
+        "height": 288,
+        "quality": 57,
+        "bytes": 25586,
+        "sha256": "31eee6a0cad07b75ca2c8ae333a1d22076d19cecc4cb2be6284fd82403f1ce73"
+      }
+    },
+    {
+      "id": "dune45",
+      "subject": "晨光下 45 号沙丘弯曲的主脊",
+      "coverage": "纳米布沙海 45 号沙丘日出时的景色，主脊将亮面与阴影分开。",
+      "title": "006 Dune 45 in Sossusvlei at sunrise Photo by Giles Laurent",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:006_Dune_45_in_Sossusvlei_at_sunrise_Photo_by_Giles_Laurent.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/006_Dune_45_in_Sossusvlei_at_sunrise_Photo_by_Giles_Laurent.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "dateTaken": "2025-07-24",
+      "author": "Giles Laurent",
+      "attribution": "006 Dune 45 in Sossusvlei at sunrise Photo by Giles Laurent — Giles Laurent / CC BY-SA 4.0 · 裁切、缩放、WebP 转码。",
+      "position": "51% 42%",
+      "inputWidth": 5385,
+      "inputHeight": 3590,
+      "inputSHA256": "a29676904ca8d54a9e2f3985b86ee9e9f5bfb18bb545ada8b740b1c1efdf520a",
+      "largeCropPx": [
+        0,
+        72,
+        5385,
+        3590
+      ],
+      "thumbCropPx": [
+        0,
+        144,
+        5385,
+        3446
+      ],
+      "encodeWidth": 1344,
+      "large": {
+        "path": "./assets/national-trails/covers/dune45.webp",
+        "width": 1344,
+        "height": 878,
+        "quality": 82,
+        "bytes": 101502,
+        "sha256": "898347716b6c835af8621760cfa165c038c5ba3db30265ecddea38e879cc2225"
+      },
+      "thumb": {
+        "path": "./assets/national-trails/covers/dune45-thumb.webp",
+        "width": 464,
+        "height": 285,
+        "quality": 81,
+        "bytes": 10198,
+        "sha256": "d75571252cc9087701c7492df6661ed142dfdaa0b810a6c63a47619858a0760a"
+      }
+    },
+    {
+      "id": "whitesands",
+      "subject": "白沙国家公园石膏沙丘间的架空栈道",
+      "coverage": "新墨西哥州白沙的 Interdune Boardwalk，护栏和栈道穿过丘间低地。",
+      "title": "Boardwalk Through the Dunes",
+      "sourceUrl": "https://www.nps.gov/npgallery/AssetDetail/20e3c7da-c96a-4162-a576-040f991400d4",
+      "originalUrl": "https://npgallery.nps.gov/GetAsset/20e3c7da-c96a-4162-a576-040f991400d4/original",
+      "license": "Public domain",
+      "licenseUrl": "https://www.nps.gov/npgallery/AssetDetail/20e3c7da-c96a-4162-a576-040f991400d4",
+      "rightsStatement": "Public domain:Full Granting Rights",
+      "dateTaken": "2023-08-19",
+      "author": "Dana Robbins / NPS",
+      "attribution": "Boardwalk Through the Dunes — Dana Robbins / NPS / Public domain · 裁切、缩放、WebP 转码。",
+      "position": "50% 46%",
+      "inputWidth": 3000,
+      "inputHeight": 4000,
+      "inputSHA256": "9550f18a1e7119eb8035af63491f2ed092232d728da4c5229edff31e89717f66",
+      "largeCropPx": [
+        60,
+        720,
+        2940,
+        4000
+      ],
+      "thumbCropPx": [
+        0,
+        1040,
+        3000,
+        3240
+      ],
+      "encodeWidth": 900,
+      "large": {
+        "path": "./assets/national-trails/covers/whitesands.webp",
+        "width": 900,
+        "height": 1025,
+        "quality": 79,
+        "bytes": 95926,
+        "sha256": "46e1a677fb565ca2818f499614a32d4b75a6fde67cd3768050195f989442dca0"
+      },
+      "thumb": {
+        "path": "./assets/national-trails/covers/whitesands-thumb.webp",
+        "width": 464,
+        "height": 340,
+        "quality": 78,
+        "bytes": 23190,
+        "sha256": "12b49cea1838cb6ff42e7204a26c6797030408562764b14db70d783943cab226"
+      }
+    },
+    {
+      "id": "thingvellir",
+      "subject": "阿尔曼纳峡谷里的步道和两侧熔岩崖壁",
+      "coverage": "辛格韦德利国家公园阿尔曼纳峡谷，阴天沿裂谷看伸入崖壁间的步道。",
+      "title": "Almannagjá rainy",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Almannagj%C3%A1_rainy.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Almannagj%C3%A1_rainy.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "dateTaken": "2011-08-01",
+      "author": "Mickaël Delcey (Silverkey)",
+      "attribution": "Almannagjá rainy — Mickaël Delcey (Silverkey) / CC BY-SA 4.0 · 裁切、缩放、WebP 转码。",
+      "position": "48% 54%",
+      "inputWidth": 3888,
+      "inputHeight": 2592,
+      "inputSHA256": "e6d52634668ef2099c17361e48709c43bbbe2104aca18525105944734718d9c5",
+      "largeCropPx": [
+        78,
+        648,
+        3694,
+        2592
+      ],
+      "thumbCropPx": [
+        0,
+        78,
+        3888,
+        2566
+      ],
+      "encodeWidth": 1030,
+      "large": {
+        "path": "./assets/national-trails/covers/thingvellir.webp",
+        "width": 1030,
+        "height": 554,
+        "quality": 79,
+        "bytes": 88574,
+        "sha256": "eb41778cd2eb9fc8c2a5acce0ef3216374fdc9bee22231c46f72870d0455a59a"
+      },
+      "thumb": {
+        "path": "./assets/national-trails/covers/thingvellir-thumb.webp",
+        "width": 464,
+        "height": 297,
+        "quality": 81,
+        "bytes": 24286,
+        "sha256": "d96a111c566958c359770c80f2e50390eb22416f4afa76a0c5566b7ad3a7e8a1"
+      }
+    },
+    {
+      "id": "saolourenco",
+      "subject": "从阿布拉湾步道望向圣洛伦索海岬",
+      "coverage": "马德拉岛阿布拉湾，拍摄点靠近 PR 8 的西段入口，可见海岬、海湾和前景的岩坡。",
+      "title": "Ponta de São Lourenço at Baia da Abra in Machico, Madeira, Portugal, 2023 May",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ponta_de_S%C3%A3o_Louren%C3%A7o_at_Baia_da_Abra_in_Machico,_Madeira,_Portugal,_2023_May.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Ponta_de_S%C3%A3o_Louren%C3%A7o_at_Baia_da_Abra_in_Machico%2C_Madeira%2C_Portugal%2C_2023_May.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "dateTaken": "2023-05-15",
+      "photographLatLon": [
+        32.745224,
+        -16.700549
+      ],
+      "author": "Simo Räsänen",
+      "attribution": "Ponta de São Lourenço at Baia da Abra in Machico, Madeira, Portugal, 2023 May — Simo Räsänen / CC BY-SA 4.0 · 裁切、缩放、WebP 转码。",
+      "position": "44% 55%",
+      "inputWidth": 5000,
+      "inputHeight": 3333,
+      "inputSHA256": "5fafd914c0b64a20b06aa6db3b1da894ed4b1f633b21bc661de9499d56d944c8",
+      "largeCropPx": [
+        0,
+        400,
+        5000,
+        3333
+      ],
+      "thumbCropPx": [
+        0,
+        67,
+        5000,
+        3200
+      ],
+      "encodeWidth": 1030,
+      "thumbEncodeWidth": 464,
+      "large": {
+        "path": "./assets/national-trails/covers/saolourenco.webp",
+        "width": 1030,
+        "height": 604,
+        "quality": 70,
+        "bytes": 100802,
+        "sha256": "1850e66c4e8c68f8363012e24edb2f2c3a5c51b01fa51be87ab5148a274b041c"
+      },
+      "thumb": {
+        "path": "./assets/national-trails/covers/saolourenco-thumb.webp",
+        "width": 464,
+        "height": 291,
+        "quality": 78,
+        "bytes": 25348,
+        "sha256": "0084d848f0921d0a731ff69778b092018afd034e0e2c62fec323057208b0cee5"
+      }
+    },
+    {
+      "id": "riffelsee",
+      "subject": "里费尔湖面映出的马特洪峰",
+      "coverage": "从里费尔湖东岸拍摄，湖水映着马特洪峰的东面。",
+      "title": "Matterhorn Riffelsee 2005-06-11",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matterhorn_Riffelsee_2005-06-11.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Matterhorn_Riffelsee_2005-06-11.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "dateTaken": "2005-06-11",
+      "photographLatLon": [
+        45.983417,
+        7.762778
+      ],
+      "author": "Dirk Beyer",
+      "attribution": "Matterhorn Riffelsee 2005-06-11 — Dirk Beyer / CC BY-SA 3.0 · 裁切、缩放、WebP 转码。",
+      "position": "50% 51%",
+      "inputWidth": 1352,
+      "inputHeight": 2048,
+      "inputSHA256": "48e5eff1308456b4f5c12eb82ad2239c8db7f6f1620c0e86d568aa9dce6f66ca",
+      "largeCropPx": [
+        0,
+        174,
+        1352,
+        1946
+      ],
+      "thumbCropPx": [
+        0,
+        532,
+        1352,
+        1556
+      ],
+      "encodeWidth": 860,
+      "large": {
+        "path": "./assets/national-trails/covers/riffelsee.webp",
+        "width": 860,
+        "height": 1127,
+        "quality": 79,
+        "bytes": 91340,
+        "sha256": "334d1a5f88240aefa6d55d1c86d6ced34c8c7d27264eae3bf989aeb8d226bc16"
+      },
+      "thumb": {
+        "path": "./assets/national-trails/covers/riffelsee-thumb.webp",
+        "width": 464,
+        "height": 351,
+        "quality": 75,
+        "bytes": 23768,
+        "sha256": "0e9e6ce2f5a4aff2c008e61158e78f1d3635d3126e3c82430b633b4237d6677c"
+      }
+    },
+    {
+      "id": "milford",
+      "subject": "从潮岸望向麦特峰和米尔福德峡湾",
+      "coverage": "从峡湾内端的米尔福德海岸拍摄，眼前是潮岸漂木和海水，山壁后方是麦特峰。",
+      "title": "Milford Sound - Mitre Peak - panoramio",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milford_Sound_-_Mitre_Peak_-_panoramio.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Milford_Sound_-_Mitre_Peak_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "dateTaken": "2005-05-02",
+      "photographLatLon": [
+        -44.67045,
+        167.921959
+      ],
+      "author": "Pavel Špindler",
+      "attribution": "Milford Sound - Mitre Peak - panoramio — Pavel Špindler / CC BY 3.0 · 裁切、缩放、WebP 转码。",
+      "position": "52% 46%",
+      "inputWidth": 2551,
+      "inputHeight": 1922,
+      "inputSHA256": "964f0bd7c41cece5370267d3aca140f2bf1bc14a70ca3215301c2472141e89e6",
+      "largeCropPx": [
+        306,
+        250,
+        2474,
+        1922
+      ],
+      "thumbCropPx": [
+        0,
+        0,
+        2551,
+        1922
+      ],
+      "encodeWidth": 855,
+      "large": {
+        "path": "./assets/national-trails/covers/milford.webp",
+        "width": 855,
+        "height": 659,
+        "quality": 73,
+        "bytes": 99240,
+        "sha256": "9c6853298e50c693d7c6fe85fd9b0fdd578d2eb8c693e63cfab536c17ffaeb30"
+      },
+      "thumb": {
+        "path": "./assets/national-trails/covers/milford-thumb.webp",
+        "width": 410,
+        "height": 309,
+        "quality": 81,
+        "bytes": 25302,
+        "sha256": "f27dc2e1f7cfcd2573e3912107b9b243030933c8833d33b4390e233e4c7aa2df"
+      },
+      "thumbEncodeWidth": 410
+    }
+  ]
+}
