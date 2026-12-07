@@ -1,0 +1,20 @@
+:root{font:15px/1.45 'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;color:#fff7e5;background:#293d3a;color-scheme:light}
+*{box-sizing:border-box}html,body,main,#view{display:block;width:100%;height:100%;margin:0;overflow:hidden}#view{touch-action:none;outline:0;cursor:grab}#view:active{cursor:grabbing}[hidden]{display:none!important}
+#loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:12px;background:#273e38;color:#f1eddb}
+#loading span{border:2px solid #769087;border-top-color:#e7d7a4;border-radius:50%;width:20px;height:20px;animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+header{position:absolute;left:max(24px,env(safe-area-inset-left));top:max(20px,env(safe-area-inset-top));pointer-events:none;text-shadow:0 1px 9px #182e2b}
+header small{letter-spacing:.17em;font-size:12px}h1{font:400 clamp(22px,3vw,32px)/1.2 Georgia,'Songti SC','SimSun',serif;margin:4px 0}
+.bottom{position:absolute;right:max(24px,env(safe-area-inset-right));bottom:max(22px,env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px}
+.hint{font-size:12px;color:#fff;text-shadow:0 1px 5px #102a25;background:#162b256e;border-radius:16px;padding:5px 10px}
+button{border:0;font:inherit;cursor:pointer;color:inherit}button:focus-visible,input:focus-visible+span{outline:3px solid #88cabc;outline-offset:3px}
+#station,.confirm{padding:10px 19px;border-radius:24px;background:#f2e8c8;color:#234534;font-weight:600;box-shadow:0 3px 12px #142e2638}
+#station:hover,.confirm:hover{background:#fff5da}#marker{position:absolute;left:0;top:0;display:flex;align-items:center;gap:6px;pointer-events:none;background:#1d3831cc;padding:4px 9px;border:1px solid #e2e4cb7f;border-radius:18px;font-size:12px;white-space:nowrap;color:#fbf5dd}
+#marker i{width:7px;height:7px;border-radius:50%;background:#e6cf86;box-shadow:0 0 0 3px #e4d49e24}
+dialog{width:min(345px,calc(100vw - 32px));border:1px solid #b9ccbb;border-radius:17px;background:#f7f5ed;color:#243830;padding:21px 21px 18px;box-shadow:0 14px 66px #102c2f55}
+dialog::backdrop{background:#10272a70}.heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.heading h2{font:500 23px Georgia,'Songti SC',serif;margin:0}.heading button{height:29px;width:29px;border-radius:50%;color:#536963;background:transparent;font-size:24px;line-height:20px}
+fieldset{padding:0;border:0;margin:14px 0;display:flex;gap:7px}legend{font-size:12px;color:#51665d;margin-bottom:5px}fieldset label{flex:1;cursor:pointer;position:relative}fieldset input{position:absolute;opacity:0}
+fieldset span{display:block;text-align:center;border:1px solid #cbd7c9;border-radius:8px;padding:8px;color:#56685c}fieldset input:checked+span{border-color:#2c6551;background:#dce9dc;color:#224d3d}
+.camera-choice{display:flex;align-items:center;gap:7px;cursor:pointer;margin:17px 0 20px}.camera-choice input{accent-color:#316955;width:17px;height:17px}.confirm{width:100%;background:#294e3d;color:#fff}.confirm:hover{background:#345e48}.confirm b{margin-left:5px}
+#hud{position:absolute;inset:0;z-index:8;pointer-events:none}#hud button,#hud #stick{pointer-events:auto}
+#stick{display:none;position:absolute;left:17px;bottom:20px;width:82px;height:82px;border-radius:50%;border:1px solid #ffffff7a;background:#17372f4d;touch-action:none;opacity:.82;transition:opacity .7s ease}#stick.is-faded{opacity:.16}#stick.is-active,#stick:active{opacity:1;transition:opacity .12s ease}#stick b{position:absolute;top:27px;left:27px;width:26px;height:26px;background:#f0eddaaa;border-radius:50%}
+@media(pointer:coarse){#stick{display:block}.hint{display:none}.bottom{right:15px;bottom:24px}header{top:14px;left:17px}}

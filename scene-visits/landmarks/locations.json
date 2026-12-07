@@ -1,0 +1,6 @@
+{
+  "rome": { "title": "罗马斗兽场", "url": "./scene.json", "radius": 1.1 },
+  "berlin": { "title": "勃兰登堡门", "url": "./scenes/berlin/scene.json", "radius": 1.15, "credits": "./scenes/berlin/credits.html" },
+  "osaka": { "title": "大阪四天王寺", "url": "./scenes/osaka/scene.json", "radius": 0.9 },
+  "petra": { "title": "佩特拉 · 卡兹尼神殿", "url": "./scenes/petra/scene.json", "radius": 0.65 }
+}

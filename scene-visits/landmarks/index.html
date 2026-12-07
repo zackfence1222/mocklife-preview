@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MockLife · 实景漫游</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+  <main>
+    <canvas id="scene" aria-label="实时三维场景" tabindex="0"></canvas>
+    <header>
+      <nav aria-label="切换地点" id="locations">
+        <button data-site="rome">罗马</button>
+        <button data-site="berlin">柏林</button>
+        <button data-site="osaka">大阪</button>
+        <button data-site="petra">佩特拉</button>
+      </nav>
+      <h1 id="location-title">罗马斗兽场</h1>
+      <p id="location-subtitle">竞技场侧廊</p>
+    </header>
+    <p id="loading" role="status">正在加载场景</p>
+    <div class="touch-walk" aria-label="行走方向">
+      <button data-walk="KeyW" aria-label="向前走">↑</button>
+      <button data-walk="KeyA" aria-label="向左走">←</button>
+      <button data-walk="KeyS" aria-label="向后走">↓</button>
+      <button data-walk="KeyD" aria-label="向右走">→</button>
+    </div>
+    <section aria-label="漫游控制" class="controls">
+      <button id="play" disabled>沿路线走</button>
+      <input id="progress" type="range" min="0" max="1" step="0.001" value="0" aria-label="路线位置" disabled>
+      <button id="reset" disabled>回到起点</button>
+      <button id="occlusion" title="切换环境遮蔽和接触阴影" aria-pressed="true">AO</button>
+      <label for="quality">画质</label>
+      <select id="quality"><option value="balanced">平衡</option><option value="detail">高清</option></select>
+      <p class="instructions"><span class="keyboard-help">WASD 行走</span><span class="touch-help">长按方向键行走</span> · 拖动转头</p>
+    </section>
+    <aside><a href="./credits.html" target="_blank" rel="noopener">素材来源</a></aside>
+  </main>
+  <script type="module" src="./viewer.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0c0f"><title>Tabuhan · 自由潜生态寻访</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="./reef.css"><script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/loaders/GLTFLoader.js":"./vendor/loaders/GLTFLoader.js"}}</script>
+</head><body><main id="dive" aria-label="Tabuhan 珊瑚礁三维场景">
+  <canvas id="ocean"></canvas><canvas id="reef"></canvas><canvas id="fauna"></canvas><div id="look" aria-label="拖动环视" tabindex="0"></div>
+  <div id="mask-filter" hidden></div>
+  <div id="breath-vignette" hidden></div>
+  <header><div class="brand"><div class="place">印度尼西亚 · 巴厘海</div><h1>Tabuhan <i>Reef</i></h1></div>
+  <div class="instrument"><span>水深</span><strong id="depth">—</strong><small>m</small><div class="instrument-line"></div><span>距礁</span><strong id="clearance">—</strong><small>m</small></div></header>
+  <div id="status" role="status">正在载入礁区…</div>
+  <div id="swim-reticle" aria-hidden="true" hidden></div>
+  <section id="ecology-panel" class="ecology-hud" aria-label="自由潜生态寻访进度" hidden>
+    <h2 id="ecology-title">自由潜生态寻访</h2>
+    <output id="ecology-progress" aria-live="polite">0 / 6 生态位已记录</output>
+    <div class="breath-meter" aria-label="呼吸节律">
+      <div class="breath-track"><div id="breath-bar"></div></div>
+      <span id="breath-cadence">静谧滑翔</span>
+      <span id="breath-label">气息充裕 100%</span>
+      <button id="equalize-btn" type="button" hidden>平衡耳压 (E)</button>
+    </div>
+  </section>
+  <div id="ecology-marker" class="ecology-marker" aria-hidden="true" hidden>
+    <span id="ecology-pointer">↑</span><span id="ecology-range"></span>
+  </div>
+  <section id="ecology-finish" class="ecology-finish" aria-labelledby="ecology-finish-heading" hidden>
+    <h2 id="ecology-finish-heading">珊瑚生态寻访完成</h2>
+    <p id="ecology-result" role="status"></p>
+    <div><button id="ecology-retry">重新寻访</button><button id="ecology-exit">自由潜游</button><button id="ecology-return" hidden>返回水屋</button></div>
+  </section>
+  <aside class="map" aria-label="当前位置和方向"><canvas id="chart" width="248" height="248"></canvas><b>N</b><span>10 m</span></aside>
+  <div id="stick" aria-label="游动摇杆"><div></div></div><div id="vertical"><button id="rise" aria-label="上浮">↑</button><button id="sink" aria-label="下潜">↓</button></div>
+  <button id="photo" hidden>快门留影</button>
+  <nav aria-label="漫游设置">
+    <button id="ecology-toggle" aria-pressed="true"><b aria-hidden="true">✦</b><span>寻访中</span></button>
+    <button id="route" aria-pressed="false"><b class="route-icon">▷</b><span>沿线潜游</span></button>
+    <button id="view" aria-pressed="true"><b>◎</b><span>第三人称</span></button>
+    <button id="selfie" aria-pressed="false"><b>⌖</b><span>合影构图</span></button>
+    <button id="light" aria-pressed="true"><b>☼</b><span>焦散</span></button>
+    <button id="help" aria-expanded="false" aria-controls="instructions" aria-label="操作说明">?</button>
+  </nav>
+  <dialog id="instructions" aria-labelledby="instructions-heading">
+    <h2 id="instructions-heading">潜游已暂停</h2>
+    <div class="touch-note">
+      <p>拖动画面环视珊瑚群落，轻滑左侧隐形摇杆前游。</p>
+      <p>按 ↑ 上浮换气、↓ 下潜，下潜过 2.5m 时轻点平衡耳压。</p>
+    </div>
+    <details id="keyboard-guide">
+      <summary>键盘与鼠标操作</summary>
+      <p><kbd>W / S</kbd>沿视线前游 / 后退</p>
+      <p><kbd>A / D</kbd>向左 / 向右横移</p>
+      <p><kbd>拖动 / 方向键</kbd>转头和抬头低头</p>
+      <p><kbd>空格 / C</kbd>上浮换气 / 下潜</p>
+      <p><kbd>E</kbd>平衡耳压 / 记录当前生态位</p>
+      <p><kbd>V / F / R</kbd>切换视角 / 自拍合影 / 重来</p>
+    </details>
+    <details class="reef-credits">
+      <summary>场景资料</summary>
+      <p>礁区摄影 · Wildflow / Sweet Corals (CC BY 4.0)<br>潜水员 · Meshy 生成，项目绑定及动画</p>
+      <p><a href="./credits.html" target="_blank" rel="noopener">素材来源与许可 ↗</a></p>
+      <p><a href="./journey/index.html" target="_blank" rel="noopener">从水屋出发 ↗</a> · <a href="./index.html?view=diver" target="_blank" rel="noopener">第三人称出海 ↗</a></p>
+    </details>
+    <form method="dialog"><button id="resume-dive" autofocus>继续潜游</button></form>
+  </dialog>
+</main><script type="module" src="./app.js"></script></body></html>

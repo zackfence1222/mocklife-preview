@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#17372f"><title>水屋整备 · 珊瑚旅程</title><link rel="icon" href="data:,"><link rel="stylesheet" href="./villa.css">
+<script type="importmap">{"imports":{"three":"./runtime/vendor/three.module.js"}}</script></head>
+<body><main id="world" aria-label="可步行的马尔代夫 R03 水屋"><canvas id="view" tabindex="0" aria-label="水屋视角，拖动环顾，按 WASD 行走"></canvas>
+<div id="loading" role="status"><span></span>正在打开水屋…</div>
+<div id="hud" hidden><header><small>努努环礁</small><h1>水屋整备</h1></header>
+<div id="marker" aria-hidden="true"><i></i><span>装备台</span></div>
+<div class="bottom"><div class="hint" id="hint">WASD 行走 · 拖动环顾</div><button id="station" type="button">前往装备台</button></div>
+<div id="stick" aria-label="触摸摇杆"><b></b></div></div></main>
+<dialog id="equipment"><form id="kit"><div class="heading"><h2>潜水装备</h2><button type="button" id="close" aria-label="收起装备台">×</button></div>
+<fieldset><legend>面镜</legend><label><input type="radio" name="mask" value="clear" checked><span>透明镜片</span></label><label><input type="radio" name="mask" value="tinted"><span>有色镜片</span></label></fieldset>
+<fieldset><legend>脚蹼</legend><label><input type="radio" name="fins" value="cruise" checked><span>巡航脚蹼</span></label><label><input type="radio" name="fins" value="agile"><span>灵活脚蹼</span></label></fieldset>
+<label class="camera-choice"><input name="camera" type="checkbox" checked><span>带上水下相机</span></label>
+<button class="confirm" type="submit">确认装备，准备出发 <b aria-hidden="true">→</b></button></form></dialog>
+<script type="module" src="./villa.js"></script></body></html>

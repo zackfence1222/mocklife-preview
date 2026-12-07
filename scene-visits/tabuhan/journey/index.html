@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0f282a">
+  <title>潮汐假日 · 从水屋到珊瑚礁</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./journey.css">
+</head>
+<body>
+  <main id="journey">
+    <div id="scene"></div>
+    <ol id="chapters" aria-label="旅程进度">
+      <li>抵达</li><li>水屋</li><li>出海</li><li>珊瑚礁</li><li>日落</li>
+    </ol>
+    <section id="cinema" data-stage="welcome" aria-label="旅程过场">
+      <video id="film" playsinline preload="metadata" hidden></video>
+      <div class="shade"></div>
+      <header class="mast">
+        <a class="identity" href="./index.html" aria-label="潮汐假日首页">潮汐假日 <i>Tidal Escape</i></a>
+      </header>
+      <section id="welcome" class="welcome">
+        <p class="location">从水屋到珊瑚礁</p>
+        <h1>潮汐假日</h1>
+        <p class="intro">推开水屋的门，选好潜水装备。<br>随船驶向珊瑚礁，在日落前回到海上露台。</p>
+        <button id="start" class="primary">开始旅程 <span aria-hidden="true">→</span></button>
+        <p class="credits">马尔代夫 R03 水屋与印尼 Tabuhan 珊瑚礁组成的虚拟旅程 · <a href="./credits.html" target="_blank" rel="noopener">素材来源</a></p>
+      </section>
+      <div id="film-caption" class="film-caption" hidden>
+        <div><p class="location" id="film-place"></p><h2 id="film-title"></h2></div>
+        <button id="skip" class="quiet">跳过过场 <span aria-hidden="true">→</span></button>
+      </div>
+      <div id="waiting" class="notice" role="status" hidden>
+        <span id="wait-message"></span><button id="retry" class="quiet" hidden>重新加载</button>
+      </div>
+      <section id="closing" class="welcome closing" hidden>
+        <p class="location">日落 · 水屋露台</p>
+        <h2>回到水屋</h2>
+        <p class="intro" id="finish-summary"></p>
+        <button id="restart" class="primary">再走一遍 <span aria-hidden="true">↻</span></button>
+      </section>
+    </section>
+  </main>
+  <script type="module" src="./journey.js"></script>
+</body>
+</html>

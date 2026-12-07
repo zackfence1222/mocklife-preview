@@ -1,0 +1,132 @@
+{
+  "irradianceScale": 0.4572178098559382,
+  "direction": "linear indirect irradiance RGB, contact AO alpha",
+  "dimensions": [
+    640,
+    320
+  ],
+  "aoMedian": 0.9873046875,
+  "aoMin": 0.0,
+  "indirectP50": 0.13888061046600342,
+  "daylight": "exterior-only",
+  "envelope": {
+    "file": "r03-envelope.png",
+    "irradianceScale": 0.7024776453971864,
+    "dimensions": [
+      1536,
+      1536
+    ],
+    "coverage": 0.12084113226996528,
+    "indirectP50": 0.014074617065489292
+  },
+  "furniture": {
+    "file": "r03-furniture-light.png",
+    "irradianceScale": 0.6238215589523313,
+    "dimensions": [
+      1536,
+      1536
+    ],
+    "coverage": 0.39189571804470485,
+    "indirectP50": 0.09385911375284195
+  },
+  "waterProbe": {
+    "file": "r03-water-reflection.jpg",
+    "position": [
+      -41.233499517331175,
+      0.12,
+      74.40902599322376
+    ],
+    "gain": 4,
+    "radius": 38
+  },
+  "roomProbe": {
+    "file": "r03-room-reflection.jpg",
+    "position": [
+      -39.80472585683045,
+      2.85,
+      58.20500698199192
+    ],
+    "gain": 4,
+    "radius": null
+  },
+  "poolProbe": {
+    "file": "r03-pool-reflection.jpg",
+    "position": [
+      -40.24628768841279,
+      1.365,
+      64.62578419842207
+    ],
+    "gain": 4,
+    "radius": 10
+  },
+  "loungeTableProbe": {
+    "file": "r03-lounge-table-reflection.jpg",
+    "position": [
+      -42.955778571613195,
+      1.588,
+      56.377902097309445
+    ],
+    "gain": 4,
+    "radius": null
+  },
+  "poolStairProbe": {
+    "file": "r03-poolStair-reflection.png",
+    "position": [
+      -44.989113196488226,
+      1.3920000000000001,
+      61.966097959417745
+    ],
+    "gain": 4,
+    "radius": null
+  },
+  "poolBedroomProbe": {
+    "file": "r03-poolBedroom-reflection.png",
+    "position": [
+      -35.46123194211623,
+      1.3920000000000001,
+      67.20872171118427
+    ],
+    "gain": 4,
+    "radius": null
+  },
+  "vanityMirrorProbe": {
+    "file": "r03-vanityMirror-reflection.jpg",
+    "position": [
+      -28.44219013561164,
+      3.1399999999999997,
+      64.97450466520579
+    ],
+    "gain": 4,
+    "radius": 3.8
+  },
+  "dressingMirrorProbe": {
+    "file": "r03-dressingMirror-reflection.jpg",
+    "position": [
+      -29.975467194896286,
+      3.05,
+      53.738505089757616
+    ],
+    "gain": 4,
+    "radius": 3.8
+  },
+  "glazingRoomProbe": {
+    "file": "r03-glazing-room-reflection.jpg",
+    "position": [
+      -43.708200931653934,
+      3.136,
+      57.41345054721931
+    ],
+    "gain": 4,
+    "radius": null
+  },
+  "terraceGlassProbe": {
+    "file": "r03-terrace-glass-reflection.jpg",
+    "position": [
+      -43.814639344104904,
+      3.136,
+      62.04598450439167
+    ],
+    "gain": 4,
+    "radius": null
+  }
+}

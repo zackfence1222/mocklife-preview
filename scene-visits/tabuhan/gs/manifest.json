@@ -1,0 +1,304 @@
+{
+  "source": "Wildflow Sweet Corals, Indonesia Tabuhan P1, 2025-02-10, CC BY 4.0",
+  "nativeCount": 83788320,
+  "waterBaked": true,
+  "detailManifest": null,
+  "totalBytes": 50755218,
+  "tiles": [
+    {
+      "id": "tile_-2_-1",
+      "url": "../../v3/tabuhan-dive/gs/tiles/tile_-2_-1.spz",
+      "upAxis": "Y",
+      "paged": false,
+      "entryBlock": true,
+      "bounds": [
+        -10,
+        -5,
+        -5,
+        0
+      ],
+      "zBounds": [
+        -7.4,
+        -3.3
+      ],
+      "enterDistM": 13.6,
+      "exitDistM": 16.0,
+      "bytes": 3970325,
+      "splatCount": 240000
+    },
+    {
+      "id": "tile_-2_0",
+      "url": "../../v3/tabuhan-dive/gs/tiles/tile_-2_0.spz",
+      "upAxis": "Y",
+      "paged": false,
+      "entryBlock": true,
+      "bounds": [
+        -10,
+        0,
+        -5,
+        5
+      ],
+      "zBounds": [
+        -7.4,
+        -3.3
+      ],
+      "enterDistM": 13.6,
+      "exitDistM": 16.0,
+      "bytes": 3948886,
+      "splatCount": 240000
+    },
+    {
+      "id": "tile_-1_-1",
+      "url": "../../v3/tabuhan-dive/gs/tiles/tile_-1_-1.spz",
+      "upAxis": "Y",
+      "paged": false,
+      "entryBlock": true,
+      "bounds": [
+        -5,
+        -5,
+        0,
+        0
+      ],
+      "zBounds": [
+        -7.4,
+        -3.3
+      ],
+      "enterDistM": 13.6,
+      "exitDistM": 16.0,
+      "bytes": 4001433,
+      "splatCount": 240000
+    },
+    {
+      "id": "tile_-1_0",
+      "url": "../../v3/tabuhan-dive/gs/tiles/tile_-1_0.spz",
+      "upAxis": "Y",
+      "paged": false,
+      "entryBlock": true,
+      "bounds": [
+        -5,
+        0,
+        0,
+        5
+      ],
+      "zBounds": [
+        -7.4,
+        -3.3
+      ],
+      "enterDistM": 13.6,
+      "exitDistM": 16.0,
+      "bytes": 3929541,
+      "splatCount": 240000
+    },
+    {
+      "id": "tile_-2_1",
+      "url": "../../v3/tabuhan-dive/gs/tiles/tile_-2_1.spz",
+      "upAxis": "Y",
+      "paged": false,
+      "entryBlock": false,
+      "bounds": [
+        -10,
+        5,
+        -5,
+        10
+      ],
+      "zBounds": [
+        -7.4,
+        -3.3
+      ],
+      "enterDistM": 8.92,
+      "exitDistM": 10.5,
+      "bytes": 3345664,
+      "splatCount": 205000
+    },
+    {
+      "id": "tile_-2_2",
+      "url": "../../v3/tabuhan-dive/gs/tiles/tile_-2_2.spz",
+      "upAxis": "Y",
+      "paged": false,
+      "entryBlock": false,
+      "bounds": [
+        -10,
+        10,
+        -5,
+        15
+      ],
+      "zBounds": [
+        -7.4,
+        -3.3
+      ],
+      "enterDistM": 8.92,
+      "exitDistM": 10.5,
+      "bytes": 3383662,
+      "splatCount": 205000
+    },
+    {
+      "id": "tile_-1_1",
+      "url": "../../v3/tabuhan-dive/gs/tiles/tile_-1_1.spz",
+      "upAxis": "Y",
+      "paged": false,
+      "entryBlock": false,
+      "bounds": [
+        -5,
+        5,
+        0,
+        10
+      ],
+      "zBounds": [
+        -6.182,
+        -5.09
+      ],
+      "enterDistM": 8.92,
+      "exitDistM": 10.5,
+      "bytes": 3366118,
+      "splatCount": 205000
+    },
+    {
+      "id": "tile_-1_2",
+      "url": "../../v3/tabuhan-dive/gs/tiles/tile_-1_2.spz",
+      "upAxis": "Y",
+      "paged": false,
+      "entryBlock": false,
+      "bounds": [
+        -5,
+        10,
+        0,
+        15
+      ],
+      "zBounds": [
+        -6.209,
+        -5.106
+      ],
+      "enterDistM": 8.92,
+      "exitDistM": 10.5,
+      "bytes": 3403588,
+      "splatCount": 205000
+    },
+    {
+      "id": "tile_0_-1",
+      "url": "../../v3/tabuhan-dive/gs/tiles/tile_0_-1.spz",
+      "upAxis": "Y",
+      "paged": false,
+      "entryBlock": false,
+      "bounds": [
+        0,
+        -5,
+        5,
+        0
+      ],
+      "zBounds": [
+        -5.822,
+        -4.674
+      ],
+      "enterDistM": 8.92,
+      "exitDistM": 10.5,
+      "bytes": 3383061,
+      "splatCount": 205000
+    },
+    {
+      "id": "tile_0_0",
+      "url": "../../v3/tabuhan-dive/gs/tiles/tile_0_0.spz",
+      "upAxis": "Y",
+      "paged": false,
+      "entryBlock": false,
+      "bounds": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "zBounds": [
+        -5.734,
+        -4.594
+      ],
+      "enterDistM": 8.92,
+      "exitDistM": 10.5,
+      "bytes": 3381918,
+      "splatCount": 205000
+    },
+    {
+      "id": "tile_0_1",
+      "url": "../../v3/tabuhan-dive/gs/tiles/tile_0_1.spz",
+      "upAxis": "Y",
+      "paged": false,
+      "entryBlock": false,
+      "bounds": [
+        0,
+        5,
+        5,
+        10
+      ],
+      "zBounds": [
+        -5.626,
+        -4.534
+      ],
+      "enterDistM": 8.92,
+      "exitDistM": 10.5,
+      "bytes": 3392090,
+      "splatCount": 205000
+    },
+    {
+      "id": "tile_0_2",
+      "url": "../../v3/tabuhan-dive/gs/tiles/tile_0_2.spz",
+      "upAxis": "Y",
+      "paged": false,
+      "entryBlock": false,
+      "bounds": [
+        0,
+        10,
+        5,
+        15
+      ],
+      "zBounds": [
+        -5.588,
+        -4.445
+      ],
+      "enterDistM": 8.92,
+      "exitDistM": 10.5,
+      "bytes": 3408033,
+      "splatCount": 205000
+    },
+    {
+      "id": "tile_-3_0",
+      "url": "../../v3/tabuhan-dive/gs/tiles/tile_-3_0.spz",
+      "upAxis": "Y",
+      "paged": false,
+      "entryBlock": false,
+      "bounds": [
+        -15,
+        0,
+        -10,
+        5
+      ],
+      "zBounds": [
+        -7.198,
+        -6.327
+      ],
+      "enterDistM": 8.92,
+      "exitDistM": 10.5,
+      "bytes": 3380048,
+      "splatCount": 205000
+    },
+    {
+      "id": "tile_-3_1",
+      "url": "../../v3/tabuhan-dive/gs/tiles/tile_-3_1.spz",
+      "upAxis": "Y",
+      "paged": false,
+      "entryBlock": false,
+      "bounds": [
+        -15,
+        5,
+        -10,
+        10
+      ],
+      "zBounds": [
+        -7.239,
+        -6.184
+      ],
+      "enterDistM": 8.92,
+      "exitDistM": 10.5,
+      "bytes": 3384206,
+      "splatCount": 205000
+    }
+  ],
+  "complete": true
+}
