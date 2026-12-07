@@ -1,0 +1,93 @@
+{
+  "title": "NASA Blue Marble: Next Generation — July 2004",
+  "credit": "NASA Earth Observatory",
+  "sourcePage": "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/",
+  "sourceImage": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/july/world.200407.3x5400x2700.jpg",
+  "usageGuidelines": "https://science.nasa.gov/earth/faq/",
+  "usageNote": "NASA original Earth imagery is available for republication and reuse where no third-party copyright is indicated; credit NASA Earth Observatory. No NASA insignia used. This historical monthly composite is not live weather or a street-level global dataset.",
+  "original": {
+    "width": 5400,
+    "height": 2700,
+    "bytes": 1617810,
+    "sha256": "f55226d46d27e05511f2118dc6aa24f5dbf9b6b2cddc87cc6e0e7dd067c00b11"
+  },
+  "derivation": "Nonsemantic resize from 5400x2700 RGB JPEG to 2048x1024 / 4096x2048 WebP; no generated or redrawn geography.",
+  "assets": [
+    {
+      "file": "earth-blue-marble-2048.webp",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 172924,
+      "sha256": "bf1cc5d05c5501494368a6ee5a8a3d1a188cbccfd85d7072c907c920c4e14bf4"
+    },
+    {
+      "file": "earth-blue-marble-4096.webp",
+      "width": 4096,
+      "height": 2048,
+      "bytes": 566958,
+      "sha256": "0d543059f30485c1cf20fa62a506987e7eb5a5e7a43cf929f911cd4fb2eaf9dc"
+    },
+    {
+      "file": "earth-home-cn-2048.webp",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 80294,
+      "derivation": "Country-mask grayscale/cool overlay on the same NASA historical Earth image; used only when 3D is unavailable and passport is not present."
+    }
+  ],
+  "explorationMask": {
+    "file": "home-cn-mask.webp",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson",
+    "terms": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "credit": "Natural Earth — public domain",
+    "sourceSHA256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+    "scale": "1:110 million; simplified display mask, not a navigation boundary",
+    "derivation": "Rasterize CHN and TWN source polygon records to a unified home-region display mask in equirectangular UV space at 1024x512, feather 0.5px. The mask is presentation only; challenge access is evaluated from explicit point country metadata. No location is inferred from mask pixels.",
+    "width": 1024,
+    "height": 512,
+    "bytes": 2238
+  },
+  "orbitalLayers": {
+    "clouds": {
+      "sourcePage": "https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/",
+      "originalSource": "https://eoimages.gsfc.nasa.gov/images/imagerecords/57000/57747/cloud_combined_2048.jpg",
+      "retrievedFrom": "https://phys23p.sl.psu.edu/phys_anim/astro/parallax/cloud_combined_2048.jpg",
+      "retrievalNote": "NASA legacy image host timed out. The same named NASA cloud composite was obtained from the Penn State physics teaching mirror; provenance preserves both URLs.",
+      "credit": "NASA Goddard Space Flight Center; Reto Stöckli, enhancements Robert Simmon",
+      "derivation": "Nonsemantic downsample/luminance WebP for alpha compositing; observed historical cloud patterns retained. Not current weather."
+    },
+    "night": {
+      "sourcePage": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/",
+      "sourceImage": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/144000/144898/BlackMarble_2016_01deg.jpg",
+      "credit": "NASA Earth Observatory; Joshua Stevens, Suomi NPP VIIRS data from Miguel Román, NASA Goddard Space Flight Center",
+      "derivation": "Nonsemantic resize from 3600x1800 to 2048x1024 WebP. Night emission follows an authored, static light direction, not live time."
+    },
+    "assets": [
+      {
+        "file": "earth-clouds-2048.webp",
+        "width": 2048,
+        "height": 1024,
+        "bytes": 509262,
+        "sha256": "96160b9a7c11318a444692e6e9d07d0cf5b61d202007e5690385bdcbadb3d7e9",
+        "sourceDimensions": [
+          2048,
+          1024
+        ],
+        "sourceSHA256": "6480a5c2a404ddd95a9a34c1a3694d6cbdb30ebf1385a71bdf5b39a2798360e4"
+      },
+      {
+        "file": "earth-night-2048.webp",
+        "width": 2048,
+        "height": 1024,
+        "bytes": 95302,
+        "sha256": "3a9f940e8b147a52e469e1ef943e4ee0193005b917570485929ff4e5b97ae02e",
+        "sourceDimensions": [
+          3600,
+          1800
+        ],
+        "sourceSHA256": "d87de751a264e4f8ff69c68de5dab9606daee87a6f15ae743c93200743bd7ec1"
+      }
+    ],
+    "usage": "Historical NASA texture composites and a university mirror of the NASA cloud file. All source credit retained; no agency insignia or endorsement implied."
+  }
+}

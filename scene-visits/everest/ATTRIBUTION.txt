@@ -1,0 +1,87 @@
+EVEREST LEVELS — MockLife local prototype
+
+Ice Towers: 2019 Mount Everest airborne LiDAR, Alexander Tait / National Geographic / Rolex.
+https://datadryad.org/dataset/doi:10.5061/dryad.73n5tb2vx
+Terrain sample processing and artist-made ice features from the original Khumbu 50 m project.
+The snow and ice projections use material sampled from Megaurab09's 2026 image listed below.
+See trail/assets/physical-r7/PROVENANCE.md and trail/sources.html for ancillary sources.
+
+Crevasse Crossing: outdoor photograph by Megaurab09, May 1, 2026.
+https://commons.wikimedia.org/wiki/File:Two_Mountaineers_Navigating_Giant_Dangerous_Khumbu_Icefall.jpg
+Image and photo-derived assets: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Changes include resizing, local masking/editing, monocular depth inference, mesh construction
+and UV projection. The scale and hidden regions are inferred. Ladder, ropes and character
+are authored gameplay assets. See bridge/photo-patch/provenance.json for material credits,
+and https://www.texturecan.com/ for the CC0 aluminium maps.
+
+The existing team character is bundled for the local MockLife prototype.
+Three.js, three-mesh-bvh and Rapier notices ship with the corresponding source.
+
+Ice Towers, photo-driven sector: Megaurab09, Looking At Mount Pumori From Khumbu Icefall (2026), CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Looking_At_Mount_Pumori_From_Khumbu_Icefall.jpg
+Modifications include traced crop, estimated geometry, and mapping onto a closed playable wall. Unseen faces are authored.
+Archived Base Camp (camp/legacy.html only): 2019 National Geographic/Rolex Everest Expedition (Alexander Tait), CC0 airborne LiDAR.
+https://doi.org/10.5061/dryad.73n5tb2vx
+Terrain extracted, centered, interpolated and selectively blended into Copernicus GLO-30 DEM / Sentinel-2 context.
+Includes photo-derived rock texture from Alpalfour (CC BY-SA 3.0, crop, seamless tile and normal derivation).
+https://commons.wikimedia.org/wiki/File:South_Everest_Base_Camp_sleeping_platform.jpg
+Includes an authored nylon texture informed by Giåm's photo (CC BY-SA 2.0, crop, grayscale and tile derivation).
+https://commons.wikimedia.org/wiki/File:Nepal_2018-04-01_(42106659362).jpg
+Camp arrangement and tentative tent models were authored from field photo references.
+
+Crevasse Crossing orbit extension: two nearby icefall reference images by Megaurab09 (CC BY-SA 4.0).
+See bridge/photo-patch/extension/provenance.json for exact source roles.
+Side and rear scenery is modeled infill with photo-derived texture, and the outer terrain is a LiDAR proxy.
+Ice Towers authored sector: facet profiles and matched collision updated in 13 towers.
+See trail/assets/physical-r7/facet-revision.json.
+Base Camp shelter: the new flysheet uses a processed fabric sample from the credited Giåm photograph.
+
+Ice Towers wall material, preview revision: photographed ice from
+Megaurab09's Looking At Mount Pumori From Khumbu Icefall (CC BY-SA 4.0).
+The crop was rotated, light-normalized and edge-blended into an albedo
+and shallow relief map. It is sampled on the modeled sides in world
+coordinates. The already photographed face retains its own original projection.
+
+Crevasse rear relief revision: the local 2019 LiDAR proxy was filtered in
+world units to reduce stair-step profiles. Modeled fractures, a cavity mask
+and a photo-derived ice surface were added outside the photographed
+footprint. The ice-face texture uses the same Megaurab09 source and CC
+BY-SA 4.0 attribution as the Ice Towers wall material above.
+
+Base Camp terrain extension: 2,590,916 returns were cropped across six
+May 2019 LiDAR files from the already credited Dryad dataset. The preview
+mesh uses local return distance to choose where to fuse the survey, and
+scales down the survey weight near sparse coverage. The broader 2019
+LiDAR/Copernicus context is vertically aligned over the overlap.
+Contains modified Copernicus Sentinel-2 Level-2A data (2024), central
+RGB layer converted and blended across geographic bounds. The 2019
+terrain and 2024 imagery are distinct captures.
+https://documentation.dataspace.copernicus.eu/Data/SentinelMissions/Sentinel2.html
+
+Ice Towers photo wall relief revision: its visible photo was used to derive small-scale surface displacement, bounded to 0.12 m and faded at the perimeter. The displacement is an artistic inference; corresponding collision vertices were updated. Source and license are in trail/assets/hero-ice/provenance.json.
+
+Ice Towers silhouette revision: art-directed geometric fracture variation, maximum 0.326 m per vertex, faded near the route and base. Collision vertices were updated. This is inferred visual detail.
+
+Base Camp ground refinement: small-scale surface variation was estimated from the credited 2019 LiDAR returns and faded at sparse or outer boundaries. Walk height follows the updated surface. Grid spacing remains 0.5 m and does not imply measurement accuracy.
+
+Base Camp pavilion revision: the two large tents are modeled as straight-sided,
+pitched-roof expedition shelters, guided by the already credited Giåm photograph.
+They are authored models and not a photogrammetric reconstruction of the tents.
+
+Current Base Camp final local version (2026-11-17): user-provided basecamp2.mkv at ~38s.
+Original panorama and four previously AI-edited views form a complete 8K photographic far field.
+A periodic-longitude Poisson solve and narrow-band detail filtering smooth the color joins.
+No mountain alpha cutout or independent synthetic sky is active in the final version.
+Near terrain, rocks, tents and props remain 3D. Rock detail: Poly Haven rock_face_03, CC0.
+Existing Meshy tent assets reused; no new API requests in this export. See local asset-sources.json.
+User video and generated asset rights are not relicensed by this prototype; no redistribution permission is inferred.
+
+Summit massif update (2026-11-25): contains modified Copernicus Sentinel data 2024.
+Sentinel-2A Level-2A tiles 45RVM and 45RVL, captured 2024-11-07, supplied
+the 22.4 km orthophoto. Summit terrain geometry retains its previous sources.
+https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45RVM_20241107_0_L2A
+https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45RVL_20241107_0_L2A
+The small-scale rock and ice material adapts the Khumbu photograph by
+Megaurab09 under CC BY-SA 4.0. The four revised films and the realtime
+scene use procedural wind with the existing contact effects.
+https://commons.wikimedia.org/wiki/File:Two_Mountaineers_Navigating_Giant_Dangerous_Khumbu_Icefall.jpg

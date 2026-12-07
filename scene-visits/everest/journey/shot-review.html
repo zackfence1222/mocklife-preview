@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>远征镜头参考</title>
+  <style>
+    body {
+      margin: 0;
+      background: #091720;
+      color: #edf5fa;
+      font:
+        15px system-ui,
+        sans-serif;
+    }
+    section {
+      padding: 12px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    iframe {
+      display: block;
+      width: min(100%, 1280px);
+      aspect-ratio: 16/9;
+      border: 0;
+    }
+    button,
+    select {
+      background: #1b3a4a;
+      color: inherit;
+      padding: 6px 8px;
+      border: 1px solid #9fc3d4;
+      border-radius: 5px;
+    }
+  </style>
+  <section>
+    <label
+      >镜头
+      <select id="shot"></select
+    ></label>
+    <label
+      >进度
+      <input id="position" type="range" min="0" max="1" value=".44" step=".005"
+    /></label>
+    <button id="capture" disabled>保存当前参考帧</button>
+    <button id="record" disabled>导出 1080p 镜头</button>
+    <span id="state" role="status">正在载入场景…</span>
+  </section>
+  <div id="stage"></div>
+  <script type="module" src="./shot-review.js"></script>
+</html>

@@ -1,0 +1,25 @@
+{
+  "replacedPiece": 12,
+  "replacedVisualTriangles": 4918,
+  "replacedCollisionTriangles": 4918,
+  "newFrontTriangles": 26496,
+  "newShellTriangles": 27440,
+  "worldBounds": [
+    [
+      -7.2633256912231445,
+      3.725589771270752,
+      22.91061678764142
+    ],
+    [
+      -1.314772129058838,
+      10.797274959361145,
+      24.62
+    ]
+  ],
+  "basis": "photo samples and source UVs fitted to a continuous front height field, closed authored rear, exact rendered faces used by the physical collider",
+  "photoRelief": {
+    "method": "photo brightness-derived visual displacement, faded at the boundary, collision vertices updated to match",
+    "maxDisplacementMeters": 0.11999999731779099,
+    "measured": false
+  }
+}

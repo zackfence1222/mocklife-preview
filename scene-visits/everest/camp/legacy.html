@@ -1,0 +1,16 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>大本营出发</title>
+<script type="importmap">{"imports":{"three":"../trail/vendor/three.module.js"}}</script>
+<link rel="stylesheet" href="camp.css">
+</head><body>
+<canvas id="scene" aria-label="珠峰南坡大本营营地步行场景"></canvas>
+<header><h1>大本营出发</h1><p id="objective" aria-live="polite">走到橙色营帐旁</p></header>
+<div id="direction" aria-label="朝向">0°</div>
+<div class="top-actions"><button id="reset">复位</button><button id="about">素材</button></div>
+<div id="loading" role="status">正在载入营地</div>
+<div id="stick" aria-label="移动摇杆"><div></div></div>
+<div class="bottom"><button id="guide" disabled>沿路线行进</button><p>拖动环视 · 摇杆或方向键行走</p></div>
+<dialog id="credits"><button id="close">关闭</button><h2>营地与地貌</h2><p>营地和周围中景来自 2019 年机载 LiDAR 的局部采样。场景按照点云覆盖密度过渡到远处高程图。帐篷及摆位为根据南坡营地照片制作的场景资产，近处碎石取自开放许可实拍。</p>
+<ul><li><a href="https://doi.org/10.5061/dryad.73n5tb2vx">Alexander Tait / National Geographic and Rolex Perpetual Planet Everest Expedition · CC0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:South_Everest_Base_Camp_sleeping_platform.jpg">Alpalfour 地面照片 · CC BY-SA 3.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Nepal_2018-04-01_(42106659362).jpg">Giåm 帐篷照片 · CC BY-SA 2.0</a></li></ul><p>改动包含裁切、颜色调整、生成法线及材质复用。远处地形融合 Copernicus DEM，颜色来自 Sentinel-2。卫星影像与地形来自不同年份。此关是近地可步行样片。</p></dialog>
+<script type="module" src="camp-legacy.js"></script></body></html>

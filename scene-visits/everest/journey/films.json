@@ -1,0 +1,12 @@
+{
+  "everest-aerial": {"src": "media/everest-aerial-new.mp4", "credit": "MockLife 珠峰地形 · 原生渲染", "audio": {"codec": "aac"}},
+  "camp-portrait": {"src": "media/camp-arrival-new.mp4", "credit": "MockLife 大本营 · 原生渲染", "audio": {"codec": "aac"}},
+  "camp-aerial": {"src": "media/camp-aerial-1080-h3.mp4", "credit": "MiniMax H3 · 本地生成"},
+  "ice-valley": {"src": "media/ice-valley-1080-h3.mp4", "credit": "MiniMax H3 · 本地生成"},
+  "fissure": {"src": "media/bridge-entry.mp4", "credit": "MockLife · 梯桥交接"},
+  "lower-face": {"src": "media/lower-face-1080-h3.mp4", "credit": "MiniMax H3 · 本地生成"},
+  "ridge-wind": {"src": "media/ridge-wind-1080-h3.mp4", "credit": "MiniMax H3 · 本地生成"},
+  "fixed-line": {"src": "media/fixed-line-1080-h3.mp4", "credit": "MiniMax H3 · 本地生成"},
+  "summit-portrait": {"src": "media/summit-steps-new.mp4", "credit": "MockLife 峰顶 · 原生渲染", "audio": {"codec": "aac"}},
+  "summit-outlook": {"src": "media/summit-reveal-new.mp4", "credit": "MockLife 峰顶 · 原生渲染", "audio": {"codec": "aac"}}
+}

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>峰顶 · 场景依据</title>
+    <style>
+      body {
+        font: 16px/1.8 system-ui;
+        color: #1c3341;
+        background: #eff4f6;
+        margin: 32px auto;
+        padding: 0 22px;
+        max-width: 700px;
+      }
+      h1 {
+        font-size: 28px;
+      }
+      h2 {
+        font-size: 20px;
+      }
+      a {
+        color: #175572;
+      }
+    </style>
+  </head>
+  <body>
+    <a href="./index.html">← 返回峰顶</a>
+    <h1>峰顶的结构和来路</h1>
+    <p>
+      本场景采用尼泊尔南侧路线。从南坳上东南脊，经南峰，沿刃脊通过希拉里台阶所在的岩段，再沿最后的雪脊抵达主峰。南峰和主峰是两个高点，中间有起伏，不是一整段均匀的上坡。
+    </p>
+    <p>
+      仓库 OSM 地标中，南峰在主峰以南约 337 米（水平直线），比主峰低约 100
+      米。橙线取自同仓库的南侧
+      GPX，按地表高度绘制。它表达路线走向，不能定位当季固定绳、雪檐或落脚点。
+    </p>
+    <h2>影像参照</h2>
+    <ul>
+      <li>
+        <b>top.mkv 1:55</b
+        >：近处雪坡、绳线、人物尺度和回望方向。<b>2:23–2:25</b>：主峰与洛子峰同框，以及日出时两侧的反差。
+      </li>
+      <li>
+        <b>top2.mkv 17:35</b
+        >：沿脊航拍。将可见坡面转换为积雪与裸岩的覆盖比例，不直接投影带阴影的原彩帧。
+      </li>
+      <li>
+        <b>top3.mkv 1:57</b
+        >：顶端略圆的雪冠、踩实的窄径、侧面露岩和陡雪壁。雪面局部高频纹理用于估计法线。画面的航拍高度不作地面高程。
+      </li>
+    </ul>
+    <p>
+      登顶者的交叉参照：<a
+        href="https://project-himalaya.com/2010-2000/gallery-everest-summit.html"
+        >Project Himalaya 峰顶照片与方向说明</a
+      >；<a href="https://www.pbs.org/wgbh/nova/everest/climb/summitstill.html"
+        >PBS NOVA 峰顶环景的分方向静帧</a
+      >；<a
+        href="https://www.alpineascents.com/climbs/mount-everest/myths-and-faqs/"
+        >Alpine Ascents 对南峰至主峰岩段的说明</a
+      >。外部照片仅作参照。
+    </p>
+    <h2>尺度和建模范围</h2>
+    <p>
+      模型用米，东为 +X，南为 +Z，主峰 8848.86
+      米处为局部零点。主体使用仓库已有的 12 级地形瓦片；外围至 82 公里使用同源 9
+      级地形并计入地球曲率。地形来源：<a
+        href="https://registry.opendata.aws/terrain-tiles/"
+        >Terrain Tiles on AWS / Mapzen</a
+      >；路线和地标：©
+      <a href="https://www.openstreetmap.org/copyright"
+        >OpenStreetMap contributors，ODbL</a
+      >。
+    </p>
+    <p>
+      最后几十米的雪冠、足印、雪沟、登顶绳按影像和人物尺度重建，非逐点测绘。山体与峰顶是独立网格；太阳方向、天光和云海由网页控制。下载的
+      GLB 包含几何和材质，可在 Blender 中重新布光。
+    </p>
+    <h2>实拍远景</h2>
+    <p>
+      登顶者使用本项目的攀登者模型，按 1.78
+      米归一化，双靴按实际雪面三角网调整。人物为网页场景实例，单独下载的地形 GLB
+      不含人物。场景支持十一档光照；实拍远山随条件调整色温与亮度，照片中已有的投影方向固定。
+    </p>
+    <p>
+      较低清晰度的方向按四个重叠分区修复。以原照片定位峰体，以高清侧实拍匹配雪色、岩面和阴影；内部纹理含生成重建，再配准回原环景。天空和山体剪影使用原透明度。细部不是实地测量。
+    </p>
+    <p>
+      默认视图叠加 Tim Mosedale 高清图层：从交互原作的多级图像取样，覆盖约
+      198°，沿水平方向保留 12,288
+      个采样点。原作以外的方向仍受视频和历史底图清晰度限制。
+    </p>
+    <p>
+      默认整圈使用
+      <a
+        href="https://science.nasa.gov/image-article/apod-2003-august-31-the-view-from-everest/"
+        >Roddy Mackenzie 的珠峰顶全景</a
+      >，马卡鲁峰与洛子峰方向保留 top.mkv 约 2:12
+      的峰顶视野，按马卡鲁峰与洛子峰的相对位置近似定向。「峰顶摄影」使用
+      <a href="https://timmosedale.co.uk/interactive-mountain-panoramas-2/"
+        >Tim Mosedale 摄于珠峰顶的横幅</a
+      >，可前往<a
+        href="https://www.mountainpanoramas.com/___p/___p.html?panoid=2021_M1"
+        >作者的高清交互原作</a
+      >查看。横幅是 198° 局部视野，这里使用作者网页的 2100
+      像素预览。默认远景覆盖整圈，天空独立绘制。局部横幅以外仍为三维地形。照片中的光影固定。
+    </p>
+  </body>
+</html>

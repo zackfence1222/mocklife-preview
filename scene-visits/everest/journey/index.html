@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#08141c" />
+    <title>珠峰远征 | MockLife</title>
+    <link rel="stylesheet" href="./journey.css?v=expedition-arrival-20261125" />
+    <link rel="stylesheet" href="./gear.css?v=field-fit-1" />
+    <script type="importmap">
+      { "imports": { "three": "../trail/vendor/three.module.js" } }
+    </script>
+  </head>
+  <body>
+    <main>
+      <div id="views" aria-label="珠峰场景">
+        <div id="globe"></div>
+      </div>
+      <header class="top">
+        <a class="brand" href="./index.html" aria-label="MockLife 远征首页">MockLife</a>
+        <ol id="route" aria-label="远征进度">
+          <li data-stop="camp">大本营</li>
+          <li data-stop="trail">冰瀑路口</li>
+          <li data-stop="branch">挑战</li>
+          <li data-stop="summit">珠峰峰顶</li>
+        </ol>
+        <button id="journey-menu" type="button" aria-label="暂停旅程">旅程菜单</button>
+      </header>
+      <section id="arrival" class="arrival">
+        <div class="arrival-copy">
+          <p class="eyebrow">喜马拉雅山脉 · 尼泊尔</p>
+          <h1>从大本营<br />到世界之巅</h1>
+          <p class="intro">在营地选好装备，走过昆布冰瀑，然后登上珠峰。</p>
+          <button id="resume" class="primary" type="button" hidden>
+            继续旅程
+          </button>
+          <button id="enter" class="primary" type="button">
+            进入珠峰大本营
+          </button>
+        </div>
+        <p class="imagery-credit">地球影像 · NASA Earth Observatory</p>
+      </section>
+      <aside id="gear" hidden aria-label="装备选择"></aside>
+      <div id="status-card" role="status" aria-live="polite" hidden></div>
+      <section id="scene-actions" class="action-card" aria-live="polite" hidden>
+        <h2 id="stage-title"></h2>
+        <p id="stage-copy"></p>
+        <div id="stage-buttons" class="button-row"></div>
+      </section>
+      <section
+        id="junction"
+        class="junction"
+        aria-labelledby="junction-title"
+        hidden
+      >
+        <div class="junction-content">
+          <header class="junction-heading">
+            <p class="eyebrow">昆布冰瀑</p>
+            <h2 id="junction-title">选择穿越路线</h2>
+          </header>
+          <div class="junction-options">
+            <button id="choose-bridge" class="junction-option" type="button">
+              <img src="./routes/bridge.webp" alt="" width="1100" height="619" />
+              <span class="junction-option-info">
+                <strong>横越梯桥</strong>
+                <span class="junction-skill">过梯考验核心稳定性</span>
+                <span class="junction-arrow" aria-hidden="true">→</span>
+              </span>
+            </button>
+            <button id="choose-climb" class="junction-option" type="button">
+              <img src="./routes/climb.webp" alt="" width="1100" height="619" />
+              <span class="junction-option-info">
+                <strong>攀登冰壁</strong>
+                <span class="junction-skill">攀登考验四肢力量</span>
+                <span class="junction-arrow" aria-hidden="true">↗</span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section id="cinema" aria-label="登山过场" hidden>
+        <canvas id="cinema-hold" aria-hidden="true" hidden></canvas>
+        <video id="shot-video" class="shot-player" preload="auto" playsinline muted aria-hidden="true"></video>
+        <video id="shot-video-next" class="shot-player" preload="auto" playsinline muted aria-hidden="true"></video>
+        <div class="cinema-copy">
+          <p id="shot-chapter" class="eyebrow"></p>
+          <h2 id="shot-title"></h2>
+        </div>
+        <button id="cinema-play" type="button" hidden>播放过场</button>
+        <button id="skip" type="button">跳过过场</button>
+        <div class="cinema-track" aria-hidden="true"><i></i></div>
+      </section>
+      <dialog id="menu">
+        <form method="dialog">
+          <h2>珠峰远征</h2>
+          <p>退出时会保留装备和已到达的阶段。</p>
+          <button value="close" class="primary">继续体验</button>
+          <button id="sound-toggle" type="button" role="switch" aria-checked="true">声音</button>
+          <button id="return-world" value="world">返回地球</button>
+        </form>
+      </dialog>
+    </main>
+    <script type="module" src="./journey.js?v=expedition-arrival-20261125"></script>
+  </body>
+</html>

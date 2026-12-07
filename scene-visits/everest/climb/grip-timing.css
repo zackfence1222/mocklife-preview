@@ -1,0 +1,18 @@
+#grip-timing { margin: 14px 3px 16px; }
+.completed #grip-timing { display: none; }
+.grip-track { position: relative; height: 10px; border: 1px solid #aec4c977; border-radius: 3px; background: #637a84a6; }
+.grip-window { position: absolute; top: -2px; bottom: -2px; left: var(--begin,36%); width: var(--span,28%); border: 1px solid #c4f7dd; border-radius: 2px; background: #79bc99; }
+.grip-pointer { position: absolute; top: -5px; bottom: -5px; left: var(--position,0%); width: 3px; background: white; border-radius: 2px; box-shadow: 0 0 0 1px #25383e, 0 0 5px #16303d; transform: translateX(-50%); }
+#grip-timing[data-state=busy] { opacity: .45; }
+#grip-timing[data-state=retry] .grip-pointer { background: #ffc588; }
+#grip-timing[data-state=hit] .grip-pointer { background: #a5ffcc; }
+#pad .directions { gap: 8px; }
+#pad .directions button { display: flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; width: 90px; padding: 4px 10px; }
+#pad .directions b { font-size: 18px; }
+#pad .directions small { font-size: 11px; }
+#pad .directions button.active { background: #e3af75; border-color: #f9d5a6; }
+#pad #feedback { margin: 8px 0 0; min-height: 15px; font-size: 11px; line-height: 1.35; color: #fae2c7; }
+@media(max-width:600px) {
+  #grip-timing { margin-top: 12px; margin-bottom: 13px; }
+  #pad .directions button { min-height: 44px; width: 82px; }
+}

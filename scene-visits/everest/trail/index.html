@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#183445"><title>冰塔绕行 · 珠峰关卡</title><link rel="stylesheet" href="style.css?v=play-release-1"><link rel="stylesheet" href="../shared/journey-scene.css?v=play-release-1"><script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script></head>
+<body>
+<canvas id="scene" tabindex="0" aria-label="昆布冰瀑三维步行场景，拖动观察，WASD移动"></canvas>
+<header><h1>冰塔绕行</h1><div class="subtitle">50 × 50 米 · 南坡冰塔样区</div></header>
+<div class="appearance" role="group" aria-label="重建层对照"><button data-appearance="white" aria-pressed="false">白模</button><button data-appearance="depth" aria-pressed="false">深度</button><button data-appearance="projected" class="active" aria-pressed="true">实拍铺图</button><button data-appearance="original" aria-pressed="false">旧材质</button></div>
+<div class="stops"><div id="goal" aria-live="polite">沿路标前往高处</div><button id="reset">重来</button></div>
+<div id="depth-legend" hidden><div class="depth-scale"></div><div>0.1 米 <span>50 米</span></div>从当前相机计算的深度</div>
+<div class="compass" aria-label="视角方向"><span id="bearing">N</span><div>╵ · · · ╵ · · · ╵</div></div>
+<nav aria-label="场景控制"><button id="follow" class="active">跟随人物</button><button id="overview">俯瞰</button><button id="info" aria-label="场景信息">i</button></nav>
+<div id="loading"><div class="load-label">昆布冰瀑</div><p id="load-detail">正在准备地形…</p><div class="load-track"><i id="load-fill"></i></div></div>
+<div id="notice" role="status" aria-live="polite"></div>
+<div class="bottom-center"><button id="auto"><span>▷</span> 沿路线行进</button><div id="instructions">WASD / 方向键行走　·　拖动观察　·　滚轮缩放</div><div class="walk-readout"><span id="walk-state">正在加载</span><span class="sep">·</span><span id="distance">已走 0.0 米</span></div></div>
+<div id="joystick" role="group" aria-label="移动摇杆"><div class="joy-ring"><span class="joy-n">↑</span><span class="joy-w">←</span><span class="joy-e">→</span><span class="joy-s">↓</span><div id="stick"></div></div><small>移动</small></div>
+<div class="look-hint">右侧拖动 · 转动视角</div>
+<aside class="map"><div class="map-title">探索范围 <span>50 m</span></div><canvas id="minimap" width="300" height="300" aria-label="50米热区位置图"></canvas><div class="map-foot"><span><i></i> 人物位置</span><span>N ↑</span></div></aside>
+<dialog id="about">
+<button id="close-info" aria-label="关闭">×</button><h2>场景与素材</h2>
+<p>底层地形来自 2019 年机载 LiDAR。局部冰塔、雪唇和冰缝保留已有的美术补面，使用真实米制地形与 Rapier 碰撞。</p>
+<p>左、右斜向与顶部各渲一张深度图。相机只能把照片纹理铺到各自可见、朝向相符的表面。照片裁片做了去光照与边缘处理，保留原作者许可。旧材质可在同一机位对照。</p>
+<p>照片与测绘地点未完成逐像素配准。本场景用于虚拟步行体验，梯桥挑战仍在独立小样。</p>
+<a href="https://datadryad.org/dataset/doi:10.5061/dryad.73n5tb2vx" target="_blank" rel="noopener">2019 点云 · Alexander Tait / National Geographic / Rolex</a><br>
+<a href="https://commons.wikimedia.org/wiki/File:Two_Mountaineers_Navigating_Giant_Dangerous_Khumbu_Icefall.jpg" target="_blank" rel="noopener">冰雪纹理原片 · Megaurab09</a>
+<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>
+<p>冰壁侧坡的局部几何与贴图取自同一张昆布实拍。背面按可见轮廓补全。</p>
+<a href="https://commons.wikimedia.org/wiki/File:Looking_At_Mount_Pumori_From_Khumbu_Icefall.jpg">Megaurab09 冰壁原片 · CC BY-SA 4.0</a>
+</dialog>
+<script type="module" src="app.js?v=play-release-1"></script></body></html>

@@ -1,0 +1,215 @@
+{
+  "title": "Khumbu photo-derived local scene with crevasse ladder challenge",
+  "source": {
+    "author": "Megaurab09",
+    "url": "https://commons.wikimedia.org/wiki/File:Two_Mountaineers_Navigating_Giant_Dangerous_Khumbu_Icefall.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "originalPixels": [
+      13600,
+      9792
+    ],
+    "originalSha256": "dc6446d1a4794d150437bfcf8188c743356e9f148d8a59dd79a8749872801339"
+  },
+  "method": {
+    "model": "Ruicheng/moge-2-vitl-normal",
+    "license": "MIT",
+    "device": "Apple M5 / MPS",
+    "elapsed_s": 3.599799871444702,
+    "image_size": [
+      1600,
+      1152
+    ],
+    "intrinsics": [
+      [
+        0.4351142644882202,
+        0.0,
+        0.5
+      ],
+      [
+        0.0,
+        0.6043253540992737,
+        0.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "depth_percentiles": [
+      7.96830415725708,
+      9.165918636322022,
+      10.855474710464478,
+      25.728854179382324,
+      60.0166015625,
+      121.6294769287108,
+      231.62420654296875
+    ],
+    "kind": "Monocular inferred geometry; not surveyed photogrammetry. Metric scale is inferred and unverified."
+  },
+  "changes": [
+    "Image downsampling and viewpoint crops",
+    "Monocular point-map inference with MoGe-2",
+    "Visible-surface mesh triangulation",
+    "Interactive nearby camera and original project climber",
+    "Two central source-photo people/shadows removed with a built-in image edit, composited only in local masks",
+    "Small people-shaped depth protrusions interpolated in their matching masks",
+    "Reused project climber material atlases and calibrated ground gait",
+    "Reused previous ladder tread/rail profiles and foot/palm IK gait, fitted to photo crevasse",
+    "R11 estimated source-photo sun direction, snow/sky colors and blue shadow tint",
+    "R11 photo-derived partial environment reflections, with inferred unseen directions and synthetic sun disc",
+    "R11 real Khumbu ladder/rope image textures and white bearing lashings",
+    "R11 follow-up: fitted ladder cross-slope and height to four inferred bearing points",
+    "R11 follow-up: boots tilted to tread plane and contacts measured on actual rung footprints",
+    "R11 follow-up: solar elevation refined from source EXIF time/location; shadows shortened accordingly",
+    "R11 final: individually grounded rope anchors and visible ice-screw eyes",
+    "R11 final: boot clearance on inclined actual rung bearing vertices"
+  ],
+  "limitations": [
+    "Single view, not multiview photogrammetry",
+    "Depth, scale, floor plane and hidden regions not surveyed",
+    "Camera and walking bounded to supported visible surfaces",
+    "No centimetric geometry or metric accuracy claim",
+    "Two central static people removed; source photo comparison intentionally retains original people",
+    "Ladder is an authored gameplay addition, not an object present in the original photograph",
+    "Foot/hand contacts are animation and IK, not force simulation or mocap",
+    "Lighting/reflectance estimated from LDR photographs; not measured HDR or a material scan"
+  ],
+  "cost": {
+    "paidExternalApiCalls": 0,
+    "assetPurchases": 0,
+    "builtInImageEdits": 1,
+    "builtInToolReportedCredits": null
+  },
+  "photoDerivedAssetLicense": "CC BY-SA 4.0",
+  "qa": {
+    "iPhone15PhysicalDevice": false,
+    "browserManualWalk": true,
+    "browserAutoWalk": true,
+    "browserDragAndZoom": true,
+    "viewport393x852": true,
+    "browserFullCrossing": true,
+    "browserManualCrossing": true,
+    "centralPhotoPeopleRemoved": 2,
+    "recording": "Actual canvas capture; see repository evidence/photo-patch-r10/crossing.mp4"
+  },
+  "materialSources": {
+    "rail": {
+      "photo": "ladder-crossing-2016.jpg",
+      "roi": [
+        300,
+        2700,
+        2800,
+        1150
+      ],
+      "quadOn1800pxPreview": [
+        [
+          200,
+          539
+        ],
+        [
+          700,
+          394
+        ],
+        [
+          700,
+          421
+        ],
+        [
+          200,
+          566
+        ]
+      ],
+      "size": [
+        1024,
+        96
+      ],
+      "illumination": "Low frequency source shading normalized; fine photographed detail retained"
+    },
+    "rope": {
+      "photo": "ladder-crossing-2026.jpg",
+      "roi": [
+        2600,
+        1900,
+        1900,
+        950
+      ],
+      "quadOn1800pxPreview": [
+        [
+          460,
+          282
+        ],
+        [
+          760,
+          394
+        ],
+        [
+          757,
+          403
+        ],
+        [
+          457,
+          291
+        ]
+      ],
+      "size": [
+        1024,
+        32
+      ],
+      "illumination": "Low frequency source shading normalized; fine photographed detail retained"
+    },
+    "sources": [
+      {
+        "file": "ladder-crossing-2016.jpg",
+        "author": "Malaymukherjee",
+        "url": "https://commons.wikimedia.org/wiki/File:LADDER_CROSSING.jpg",
+        "license": "CC BY-SA 4.0",
+        "sha256": "9fa1d1e7ffc0005c0c24c8d96f404e81bddce4812cc2735243d115e05449b81a"
+      },
+      {
+        "file": "ladder-crossing-2026.jpg",
+        "author": "AngeliSherpa",
+        "url": "https://commons.wikimedia.org/wiki/File:Climbers_crossing_ladders_in_the_Khumbu_Icefall.jpg",
+        "license": "CC BY-SA 4.0",
+        "sha256": "dcc2a09d7f5f7c02984e675a376f24a7fe64fe8219d27f7133caaf6e91856229"
+      }
+    ],
+    "method": "Perspective-rectified photographed texture samples on existing 3D hardware; not a scanned ladder or surveyed normals."
+  },
+  "lightingSourceClock": {
+    "value": "2026-05-01 10:04:10",
+    "interpretation": "Assume Nepal local time; EXIF offset fields are not fully consistent",
+    "estimatedSolarElevationDegrees": 61.23
+  },
+  "r13": {
+    "hardware": "Real Khumbu field photographs rectified onto authored rails, flanges and treads; CC BY-SA 4.0, see photo-material-sources.json",
+    "motion": "Original walk-clip upper-body blend plus procedural foot/palm IK; not new mocap",
+    "ropes": "Gravity-driven position-based dynamics with sliding kinematic palm pins; no force feedback to body",
+    "device": "Desktop browser verified; iPhone 15 physical device unverified"
+  },
+  "r14": {
+    "hardware": "22 actual bevelled through-slots, formed rail returns, hollow D treads, crimped sockets, rivets and small off-path frost deposits. Authored field-reference geometry, not a scan.",
+    "materials": "Photographic colour variation from the already licensed CC BY-SA 4.0 Khumbu reference. Authored brushed anisotropy, roughness, normal and wear. See aluminium-r14-provenance.json.",
+    "display": "ACES highlight rolloff only on hardware at exposure 0.70; existing photo, character and rope retain previous display response.",
+    "contacts": "Original rung pitch and IK support surface preserved; hardware triangle raycasts recorded separately.",
+    "qaBaseline": "?qa&challenge=1&hardware=previous is a QA-only historical renderer; normal routes always show R14."
+  },
+  "currentHardware": "r16",
+  "r15": {
+    "base": "R13 photographic aluminium appearance and original authored hardware",
+    "finish": "Photo-derived rail detail with authored gray-white oxide, handling marks, joint grime, old photographed label and 11 unique tread wear patches. Not a measured scan.",
+    "display": "R13 NoToneMapping composite restored; no uniformly polished R14 hardware pass",
+    "contacts": "R13 tread support and dimensions unchanged",
+    "license": "CC BY-SA 4.0 for photo-derived maps; see aged-ladder-r15-provenance.json"
+  },
+  "r16": {
+    "front": "TextureCan CC0 Metal0014 oxide base and Metal0071 scratch detail, native 2K PBR maps attached to actual visible rung and frame geometry",
+    "fix": "Removed buried tread decal planes. Previous gray rung geometry was 0.8 mm above the photo decal and hid it. Before/after raycast test verifies 0/22 versus 22/22 visible textured contacts.",
+    "side": "R15 approved side panels retain exact geometry and material parameters",
+    "sourceType": "Procedural library PBR materials, not a real-ladder or Khumbu scan",
+    "contacts": "Actual bearing mesh geometry and support heights unchanged",
+    "sources": "front-material-r16-provenance.json"
+  },
+  "qaBaseline": "?qa&challenge=1&hardware=previous loads the historical R15 material/geometry for QA only"
+}

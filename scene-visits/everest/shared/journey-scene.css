@@ -1,0 +1,92 @@
+body.journey-cinema > :not(canvas):not(script):not(style) {
+  display: none;
+}
+
+.journey-scene .appearance,
+.journey-scene .compass,
+.journey-scene .stops #reset[hidden],
+.journey-scene #auto[hidden],
+.journey-scene #direction,
+.journey-scene [data-preview] {
+  display: none;
+}
+
+.journey-scene > header,
+.journey-scene .top-actions,
+.journey-scene > nav:not(.views) {
+  top: 66px;
+}
+
+.journey-scene #refs {
+  top: 66px;
+}
+
+.journey-scene #snapshot {
+  top: 100px !important;
+}
+
+#crown-controls {
+  position: absolute;
+  left: 16px;
+  bottom: max(24px, env(safe-area-inset-bottom));
+  display: grid;
+  gap: 7px;
+  justify-items: center;
+  z-index: 1;
+}
+
+#crown-controls[hidden],
+[data-view="follow"][hidden],
+.journey-scene .views[hidden],
+#crown-controls [hidden],
+.journey-scene [data-view][hidden] {
+  display: none;
+}
+
+#crown-controls button {
+  padding: 6px 9px;
+  font-size: 12px;
+}
+
+#crown-controls button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+#crown-progress {
+  padding: 4px 8px;
+  border-radius: 5px;
+  background: #19374bcf;
+}
+
+.crown-pulls {
+  display: flex;
+  gap: 7px;
+}
+
+#crown-stick {
+  width: 76px;
+  height: 76px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #f2f9ffad;
+  border-radius: 50%;
+  background: #2034459c;
+  touch-action: none;
+  user-select: none;
+}
+
+#crown-stick span {
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  border: 1px solid #ffffff99;
+  background: #f0f9ff87;
+  pointer-events: none;
+}
+
+@media (max-width: 620px) {
+  #crown-controls {
+    bottom: max(92px, env(safe-area-inset-bottom));
+  }
+}

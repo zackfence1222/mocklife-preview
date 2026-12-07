@@ -1,0 +1,13 @@
+{
+  "version": "R4",
+  "kind": "generated visual ice spalling, not surveyed detail",
+  "vertices": 181836,
+  "triangles": 362508,
+  "max_abs_displacement_m": 0.1170023803038158,
+  "mean_abs_displacement_m": 0.00759309260654582,
+  "snow_floor_max_displacement_m": 0.0029718677860201223,
+  "ambient_occlusion": "12-direction measured-height horizon estimate; visual lighting only",
+  "collider": "original LiDAR triangles unchanged",
+  "photo_reference": "Megaurab09 Khumbu 2026, CC BY-SA 4.0; Rob Marshall DVIDS 5704064/5704059",
+  "limitation": "Photo-informed art detail; not calibrated photogrammetry or centimetre survey"
+}

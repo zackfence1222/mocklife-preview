@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "binaryFiles": 45,
+  "terrainVerticesIncludingSky": 1923905,
+  "terrainTriangles": 3818986,
+  "coreHeightGridMatchesAllChunks": true,
+  "coreChunkSeamsExact": true,
+  "allMeshVerticesUsed": true,
+  "normalQuantizationWithinTolerance": true,
+  "models": {
+    "dome": {
+      "bytes": 11684444,
+      "meshes": 1,
+      "images": 3
+    },
+    "mess": {
+      "bytes": 10262780,
+      "meshes": 1,
+      "images": 3
+    },
+    "props": {
+      "bytes": 830840,
+      "meshes": 1,
+      "images": 0
+    }
+  },
+  "artificialGroundsheetMaterialAbsent": true,
+  "visualAndIPhoneVerification": "Not covered by this structural asset validation."
+}

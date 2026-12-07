@@ -1,0 +1,151 @@
+{
+  "sourceBlendBytes": 1045919422,
+  "terrainBudgetVertices": 2000000,
+  "sourceTerrainVertices": 19039501,
+  "sourceTotalUniqueMeshVertices": 19270188,
+  "heightErrors": {
+    "rmseMeters": 0.0037504753704021084,
+    "maxMeters": 0.10910533368587494,
+    "approxP95Meters": 0.007101719453930859,
+    "scope": "Core terrain resampled at 5cm, compared to all source height samples; visual difference still needs review."
+  },
+  "exportTerrainVertices": 1923905,
+  "exportTerrainTriangles": 3818986,
+  "compressedBlendBytes": 247648999,
+  "compressedBlendFile": "output/complete-v05/Basecamp_Complete_v05_2M.blend",
+  "terrainChunkCount": 20,
+  "tentInstances": 29,
+  "rockInstances": 4188,
+  "exportSeconds": 12.8,
+  "coordinateTransform": "Blender X,Y,Z -> Three X,Z,-Y",
+  "notes": [
+    "Budget counts visible terrain including the sky shell; excludes tents, props, rocks.",
+    "Core position/normal/attribute data are resampled; source v04 remains unchanged.",
+    "Normals are int16 normalized in web chunks; Blender retains full float shading normals.",
+    "Mesh/image compression statistics are completed by the WebP repacker."
+  ],
+  "modelCompression": {
+    "dome": {
+      "file": "dome.glb",
+      "rawGlbBytes": 56410496,
+      "webGlbBytes": 11684444,
+      "sha256": "05f24aef9656b3a61b84395bc4df197d29318b8f01c7588d14fbfee278290599",
+      "geometryBufferViewsPreserved": 4,
+      "images": [
+        {
+          "image": 0,
+          "role": "normal",
+          "sourceSize": [
+            4096,
+            4096
+          ],
+          "webSize": [
+            2048,
+            2048
+          ],
+          "sourceBytes": 14622014,
+          "webBytes": 3993056,
+          "encoding": "WebP lossless"
+        },
+        {
+          "image": 1,
+          "role": "color",
+          "sourceSize": [
+            8192,
+            8192
+          ],
+          "webSize": [
+            4096,
+            4096
+          ],
+          "sourceBytes": 31802044,
+          "webBytes": 2336748,
+          "encoding": "WebP Q94"
+        },
+        {
+          "image": 2,
+          "role": "data",
+          "sourceSize": [
+            4096,
+            4096
+          ],
+          "webSize": [
+            2048,
+            2048
+          ],
+          "sourceBytes": 5399739,
+          "webBytes": 767760,
+          "encoding": "WebP lossless"
+        }
+      ]
+    },
+    "mess": {
+      "file": "mess.glb",
+      "rawGlbBytes": 44667784,
+      "webGlbBytes": 10262780,
+      "sha256": "b2c18ee516a7c4742eab4c29a01bd7c3d1bb8b525499f7f2d5348326c91e6fcc",
+      "geometryBufferViewsPreserved": 4,
+      "images": [
+        {
+          "image": 0,
+          "role": "normal",
+          "sourceSize": [
+            4096,
+            4096
+          ],
+          "webSize": [
+            2048,
+            2048
+          ],
+          "sourceBytes": 10290367,
+          "webBytes": 3168562,
+          "encoding": "WebP lossless"
+        },
+        {
+          "image": 1,
+          "role": "color",
+          "sourceSize": [
+            8192,
+            8192
+          ],
+          "webSize": [
+            4096,
+            4096
+          ],
+          "sourceBytes": 24998882,
+          "webBytes": 1903070,
+          "encoding": "WebP Q94"
+        },
+        {
+          "image": 2,
+          "role": "data",
+          "sourceSize": [
+            4096,
+            4096
+          ],
+          "webSize": [
+            2048,
+            2048
+          ],
+          "sourceBytes": 4889336,
+          "webBytes": 701762,
+          "encoding": "WebP lossless"
+        }
+      ]
+    }
+  },
+  "exportedAssetBytesWithoutMaterials": 67772604,
+  "validation": "asset-validation.json",
+  "sourceMetadata": "asset-sources.json",
+  "groundsheetRemoval": {
+    "removedGroundsheetObjects": 29,
+    "removedGlbPrimitives": 1,
+    "remainingPropPrimitives": 8,
+    "tentGlbSha256Unchanged": {
+      "dome": "05f24aef9656b3a61b84395bc4df197d29318b8f01c7588d14fbfee278290599",
+      "mess": "b2c18ee516a7c4742eab4c29a01bd7c3d1bb8b525499f7f2d5348326c91e6fcc"
+    },
+    "sourceV04Unchanged": true,
+    "realTentGeometryAndShadowsRetained": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "source": "../bridge/photo-patch/texture-clean.webp",
+  "sourcePixels": [
+    6144,
+    4424
+  ],
+  "sourceRecord": "../bridge/photo-patch/provenance.json",
+  "author": "Megaurab09",
+  "license": "CC BY-SA 4.0",
+  "sourceURL": "https://commons.wikimedia.org/wiki/File:Two_Mountaineers_Navigating_Giant_Dangerous_Khumbu_Icefall.jpg",
+  "method": "Distinct non-mirrored photographic rectangles projected once onto each large surface. Normal-weighted side projection prevents grazing-angle stretching. Ground and wall toe use the same continuous snow projection. Shared small images contribute only stochastic fine grain.",
+  "regions": "photo-projection.mjs",
+  "limits": "Appearance mapping to authored geometry; not surveyed shape or newly measured PBR. No generative upscale or GPU bake in this update."
+}

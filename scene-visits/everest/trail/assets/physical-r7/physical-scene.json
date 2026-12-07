@@ -1,0 +1,1456 @@
+{
+  "version": "R7",
+  "engine": "Blender Cycles 4.5.7 Metal",
+  "method": "photo-referenced fracture field plus relightable PBR albedo, object normals, indirect light, roughness and AO",
+  "photoBackground": false,
+  "generatedGeometryNotSurvey": true,
+  "runtimeToneMapping": "linear PBR passes, one ACES display transform in runtime",
+  "originalTerrainDisplacement": "Navigation ground retained; inaccessible cliff-only artistic weathering",
+  "ice": {
+    "name": "physical-ice",
+    "vertices": 110252,
+    "triangles": 173996,
+    "colliderVertices": 87462,
+    "colliderTriangles": 173996,
+    "pieces": [
+      {
+        "vertexStart": 0,
+        "vertexCount": 4447,
+        "indexStart": 0,
+        "indexCount": 22416
+      },
+      {
+        "vertexStart": 4447,
+        "vertexCount": 5193,
+        "indexStart": 22416,
+        "indexCount": 27066
+      },
+      {
+        "vertexStart": 9640,
+        "vertexCount": 3902,
+        "indexStart": 49482,
+        "indexCount": 20478
+      },
+      {
+        "vertexStart": 13542,
+        "vertexCount": 3258,
+        "indexStart": 69960,
+        "indexCount": 16764
+      },
+      {
+        "vertexStart": 16800,
+        "vertexCount": 3622,
+        "indexStart": 86724,
+        "indexCount": 18276
+      },
+      {
+        "vertexStart": 20422,
+        "vertexCount": 3282,
+        "indexStart": 105000,
+        "indexCount": 16650
+      },
+      {
+        "vertexStart": 23704,
+        "vertexCount": 3662,
+        "indexStart": 121650,
+        "indexCount": 18738
+      },
+      {
+        "vertexStart": 27366,
+        "vertexCount": 4871,
+        "indexStart": 140388,
+        "indexCount": 25242
+      },
+      {
+        "vertexStart": 32237,
+        "vertexCount": 6644,
+        "indexStart": 165630,
+        "indexCount": 34392
+      },
+      {
+        "vertexStart": 38881,
+        "vertexCount": 3506,
+        "indexStart": 200022,
+        "indexCount": 17412
+      },
+      {
+        "vertexStart": 42387,
+        "vertexCount": 3601,
+        "indexStart": 217434,
+        "indexCount": 19062
+      },
+      {
+        "vertexStart": 45988,
+        "vertexCount": 4212,
+        "indexStart": 236496,
+        "indexCount": 21228
+      },
+      {
+        "vertexStart": 50200,
+        "vertexCount": 2897,
+        "indexStart": 257724,
+        "indexCount": 14754
+      },
+      {
+        "vertexStart": 53097,
+        "vertexCount": 2744,
+        "indexStart": 272478,
+        "indexCount": 14016
+      },
+      {
+        "vertexStart": 55841,
+        "vertexCount": 213,
+        "indexStart": 286494,
+        "indexCount": 774
+      },
+      {
+        "vertexStart": 56054,
+        "vertexCount": 269,
+        "indexStart": 287268,
+        "indexCount": 1080
+      },
+      {
+        "vertexStart": 56323,
+        "vertexCount": 253,
+        "indexStart": 288348,
+        "indexCount": 1140
+      },
+      {
+        "vertexStart": 56576,
+        "vertexCount": 158,
+        "indexStart": 289488,
+        "indexCount": 606
+      },
+      {
+        "vertexStart": 56734,
+        "vertexCount": 190,
+        "indexStart": 290094,
+        "indexCount": 804
+      },
+      {
+        "vertexStart": 56924,
+        "vertexCount": 239,
+        "indexStart": 290898,
+        "indexCount": 1008
+      },
+      {
+        "vertexStart": 57163,
+        "vertexCount": 297,
+        "indexStart": 291906,
+        "indexCount": 1326
+      },
+      {
+        "vertexStart": 57460,
+        "vertexCount": 351,
+        "indexStart": 293232,
+        "indexCount": 1446
+      },
+      {
+        "vertexStart": 57811,
+        "vertexCount": 287,
+        "indexStart": 294678,
+        "indexCount": 1206
+      },
+      {
+        "vertexStart": 58098,
+        "vertexCount": 199,
+        "indexStart": 295884,
+        "indexCount": 834
+      },
+      {
+        "vertexStart": 58297,
+        "vertexCount": 180,
+        "indexStart": 296718,
+        "indexCount": 750
+      },
+      {
+        "vertexStart": 58477,
+        "vertexCount": 357,
+        "indexStart": 297468,
+        "indexCount": 1692
+      },
+      {
+        "vertexStart": 58834,
+        "vertexCount": 252,
+        "indexStart": 299160,
+        "indexCount": 996
+      },
+      {
+        "vertexStart": 59086,
+        "vertexCount": 268,
+        "indexStart": 300156,
+        "indexCount": 1224
+      },
+      {
+        "vertexStart": 59354,
+        "vertexCount": 273,
+        "indexStart": 301380,
+        "indexCount": 1152
+      },
+      {
+        "vertexStart": 59627,
+        "vertexCount": 222,
+        "indexStart": 302532,
+        "indexCount": 918
+      },
+      {
+        "vertexStart": 59849,
+        "vertexCount": 221,
+        "indexStart": 303450,
+        "indexCount": 972
+      },
+      {
+        "vertexStart": 60070,
+        "vertexCount": 364,
+        "indexStart": 304422,
+        "indexCount": 1716
+      },
+      {
+        "vertexStart": 60434,
+        "vertexCount": 148,
+        "indexStart": 306138,
+        "indexCount": 564
+      },
+      {
+        "vertexStart": 60582,
+        "vertexCount": 253,
+        "indexStart": 306702,
+        "indexCount": 1128
+      },
+      {
+        "vertexStart": 60835,
+        "vertexCount": 265,
+        "indexStart": 307830,
+        "indexCount": 1182
+      },
+      {
+        "vertexStart": 61100,
+        "vertexCount": 266,
+        "indexStart": 309012,
+        "indexCount": 1170
+      },
+      {
+        "vertexStart": 61366,
+        "vertexCount": 317,
+        "indexStart": 310182,
+        "indexCount": 1254
+      },
+      {
+        "vertexStart": 61683,
+        "vertexCount": 276,
+        "indexStart": 311436,
+        "indexCount": 1218
+      },
+      {
+        "vertexStart": 61959,
+        "vertexCount": 268,
+        "indexStart": 312654,
+        "indexCount": 1182
+      },
+      {
+        "vertexStart": 62227,
+        "vertexCount": 143,
+        "indexStart": 313836,
+        "indexCount": 546
+      },
+      {
+        "vertexStart": 62370,
+        "vertexCount": 255,
+        "indexStart": 314382,
+        "indexCount": 1104
+      },
+      {
+        "vertexStart": 62625,
+        "vertexCount": 330,
+        "indexStart": 315486,
+        "indexCount": 1512
+      },
+      {
+        "vertexStart": 62955,
+        "vertexCount": 294,
+        "indexStart": 316998,
+        "indexCount": 1326
+      },
+      {
+        "vertexStart": 63249,
+        "vertexCount": 375,
+        "indexStart": 318324,
+        "indexCount": 1752
+      },
+      {
+        "vertexStart": 63624,
+        "vertexCount": 295,
+        "indexStart": 320076,
+        "indexCount": 1170
+      },
+      {
+        "vertexStart": 63919,
+        "vertexCount": 210,
+        "indexStart": 321246,
+        "indexCount": 780
+      },
+      {
+        "vertexStart": 64129,
+        "vertexCount": 276,
+        "indexStart": 322026,
+        "indexCount": 1254
+      },
+      {
+        "vertexStart": 64405,
+        "vertexCount": 189,
+        "indexStart": 323280,
+        "indexCount": 744
+      },
+      {
+        "vertexStart": 64594,
+        "vertexCount": 254,
+        "indexStart": 324024,
+        "indexCount": 1110
+      },
+      {
+        "vertexStart": 64848,
+        "vertexCount": 206,
+        "indexStart": 325134,
+        "indexCount": 906
+      },
+      {
+        "vertexStart": 65054,
+        "vertexCount": 337,
+        "indexStart": 326040,
+        "indexCount": 1536
+      },
+      {
+        "vertexStart": 65391,
+        "vertexCount": 151,
+        "indexStart": 327576,
+        "indexCount": 582
+      },
+      {
+        "vertexStart": 65542,
+        "vertexCount": 217,
+        "indexStart": 328158,
+        "indexCount": 984
+      },
+      {
+        "vertexStart": 65759,
+        "vertexCount": 174,
+        "indexStart": 329142,
+        "indexCount": 696
+      },
+      {
+        "vertexStart": 65933,
+        "vertexCount": 255,
+        "indexStart": 329838,
+        "indexCount": 1128
+      },
+      {
+        "vertexStart": 66188,
+        "vertexCount": 247,
+        "indexStart": 330966,
+        "indexCount": 1032
+      },
+      {
+        "vertexStart": 66435,
+        "vertexCount": 220,
+        "indexStart": 331998,
+        "indexCount": 960
+      },
+      {
+        "vertexStart": 66655,
+        "vertexCount": 263,
+        "indexStart": 332958,
+        "indexCount": 1170
+      },
+      {
+        "vertexStart": 66918,
+        "vertexCount": 215,
+        "indexStart": 334128,
+        "indexCount": 858
+      },
+      {
+        "vertexStart": 67133,
+        "vertexCount": 205,
+        "indexStart": 334986,
+        "indexCount": 786
+      },
+      {
+        "vertexStart": 67338,
+        "vertexCount": 207,
+        "indexStart": 335772,
+        "indexCount": 858
+      },
+      {
+        "vertexStart": 67545,
+        "vertexCount": 220,
+        "indexStart": 336630,
+        "indexCount": 930
+      },
+      {
+        "vertexStart": 67765,
+        "vertexCount": 285,
+        "indexStart": 337560,
+        "indexCount": 1206
+      },
+      {
+        "vertexStart": 68050,
+        "vertexCount": 272,
+        "indexStart": 338766,
+        "indexCount": 1218
+      },
+      {
+        "vertexStart": 68322,
+        "vertexCount": 175,
+        "indexStart": 339984,
+        "indexCount": 726
+      },
+      {
+        "vertexStart": 68497,
+        "vertexCount": 247,
+        "indexStart": 340710,
+        "indexCount": 1134
+      },
+      {
+        "vertexStart": 68744,
+        "vertexCount": 215,
+        "indexStart": 341844,
+        "indexCount": 918
+      },
+      {
+        "vertexStart": 68959,
+        "vertexCount": 359,
+        "indexStart": 342762,
+        "indexCount": 1662
+      },
+      {
+        "vertexStart": 69318,
+        "vertexCount": 223,
+        "indexStart": 344424,
+        "indexCount": 996
+      },
+      {
+        "vertexStart": 69541,
+        "vertexCount": 184,
+        "indexStart": 345420,
+        "indexCount": 780
+      },
+      {
+        "vertexStart": 69725,
+        "vertexCount": 195,
+        "indexStart": 346200,
+        "indexCount": 834
+      },
+      {
+        "vertexStart": 69920,
+        "vertexCount": 302,
+        "indexStart": 347034,
+        "indexCount": 1320
+      },
+      {
+        "vertexStart": 70222,
+        "vertexCount": 211,
+        "indexStart": 348354,
+        "indexCount": 888
+      },
+      {
+        "vertexStart": 70433,
+        "vertexCount": 274,
+        "indexStart": 349242,
+        "indexCount": 1218
+      },
+      {
+        "vertexStart": 70707,
+        "vertexCount": 163,
+        "indexStart": 350460,
+        "indexCount": 612
+      },
+      {
+        "vertexStart": 70870,
+        "vertexCount": 232,
+        "indexStart": 351072,
+        "indexCount": 1044
+      },
+      {
+        "vertexStart": 71102,
+        "vertexCount": 256,
+        "indexStart": 352116,
+        "indexCount": 1152
+      },
+      {
+        "vertexStart": 71358,
+        "vertexCount": 148,
+        "indexStart": 353268,
+        "indexCount": 600
+      },
+      {
+        "vertexStart": 71506,
+        "vertexCount": 236,
+        "indexStart": 353868,
+        "indexCount": 1086
+      },
+      {
+        "vertexStart": 71742,
+        "vertexCount": 355,
+        "indexStart": 354954,
+        "indexCount": 1686
+      },
+      {
+        "vertexStart": 72097,
+        "vertexCount": 271,
+        "indexStart": 356640,
+        "indexCount": 1212
+      },
+      {
+        "vertexStart": 72368,
+        "vertexCount": 255,
+        "indexStart": 357852,
+        "indexCount": 1110
+      },
+      {
+        "vertexStart": 72623,
+        "vertexCount": 206,
+        "indexStart": 358962,
+        "indexCount": 888
+      },
+      {
+        "vertexStart": 72829,
+        "vertexCount": 374,
+        "indexStart": 359850,
+        "indexCount": 1620
+      },
+      {
+        "vertexStart": 73203,
+        "vertexCount": 353,
+        "indexStart": 361470,
+        "indexCount": 1560
+      },
+      {
+        "vertexStart": 73556,
+        "vertexCount": 214,
+        "indexStart": 363030,
+        "indexCount": 906
+      },
+      {
+        "vertexStart": 73770,
+        "vertexCount": 231,
+        "indexStart": 363936,
+        "indexCount": 1032
+      },
+      {
+        "vertexStart": 74001,
+        "vertexCount": 181,
+        "indexStart": 364968,
+        "indexCount": 792
+      },
+      {
+        "vertexStart": 74182,
+        "vertexCount": 241,
+        "indexStart": 365760,
+        "indexCount": 1026
+      },
+      {
+        "vertexStart": 74423,
+        "vertexCount": 341,
+        "indexStart": 366786,
+        "indexCount": 1548
+      },
+      {
+        "vertexStart": 74764,
+        "vertexCount": 307,
+        "indexStart": 368334,
+        "indexCount": 1404
+      },
+      {
+        "vertexStart": 75071,
+        "vertexCount": 229,
+        "indexStart": 369738,
+        "indexCount": 948
+      },
+      {
+        "vertexStart": 75300,
+        "vertexCount": 231,
+        "indexStart": 370686,
+        "indexCount": 984
+      },
+      {
+        "vertexStart": 75531,
+        "vertexCount": 199,
+        "indexStart": 371670,
+        "indexCount": 816
+      },
+      {
+        "vertexStart": 75730,
+        "vertexCount": 277,
+        "indexStart": 372486,
+        "indexCount": 1188
+      },
+      {
+        "vertexStart": 76007,
+        "vertexCount": 386,
+        "indexStart": 373674,
+        "indexCount": 1746
+      },
+      {
+        "vertexStart": 76393,
+        "vertexCount": 163,
+        "indexStart": 375420,
+        "indexCount": 618
+      },
+      {
+        "vertexStart": 76556,
+        "vertexCount": 193,
+        "indexStart": 376038,
+        "indexCount": 840
+      },
+      {
+        "vertexStart": 76749,
+        "vertexCount": 233,
+        "indexStart": 376878,
+        "indexCount": 1032
+      },
+      {
+        "vertexStart": 76982,
+        "vertexCount": 377,
+        "indexStart": 377910,
+        "indexCount": 1764
+      },
+      {
+        "vertexStart": 77359,
+        "vertexCount": 262,
+        "indexStart": 379674,
+        "indexCount": 1044
+      },
+      {
+        "vertexStart": 77621,
+        "vertexCount": 213,
+        "indexStart": 380718,
+        "indexCount": 942
+      },
+      {
+        "vertexStart": 77834,
+        "vertexCount": 374,
+        "indexStart": 381660,
+        "indexCount": 1770
+      },
+      {
+        "vertexStart": 78208,
+        "vertexCount": 235,
+        "indexStart": 383430,
+        "indexCount": 1044
+      },
+      {
+        "vertexStart": 78443,
+        "vertexCount": 303,
+        "indexStart": 384474,
+        "indexCount": 1242
+      },
+      {
+        "vertexStart": 78746,
+        "vertexCount": 184,
+        "indexStart": 385716,
+        "indexCount": 720
+      },
+      {
+        "vertexStart": 78930,
+        "vertexCount": 250,
+        "indexStart": 386436,
+        "indexCount": 1098
+      },
+      {
+        "vertexStart": 79180,
+        "vertexCount": 207,
+        "indexStart": 387534,
+        "indexCount": 894
+      },
+      {
+        "vertexStart": 79387,
+        "vertexCount": 324,
+        "indexStart": 388428,
+        "indexCount": 1410
+      },
+      {
+        "vertexStart": 79711,
+        "vertexCount": 240,
+        "indexStart": 389838,
+        "indexCount": 1056
+      },
+      {
+        "vertexStart": 79951,
+        "vertexCount": 265,
+        "indexStart": 390894,
+        "indexCount": 1170
+      },
+      {
+        "vertexStart": 80216,
+        "vertexCount": 274,
+        "indexStart": 392064,
+        "indexCount": 1230
+      },
+      {
+        "vertexStart": 80490,
+        "vertexCount": 161,
+        "indexStart": 393294,
+        "indexCount": 630
+      },
+      {
+        "vertexStart": 80651,
+        "vertexCount": 204,
+        "indexStart": 393924,
+        "indexCount": 882
+      },
+      {
+        "vertexStart": 80855,
+        "vertexCount": 183,
+        "indexStart": 394806,
+        "indexCount": 762
+      },
+      {
+        "vertexStart": 81038,
+        "vertexCount": 186,
+        "indexStart": 395568,
+        "indexCount": 726
+      },
+      {
+        "vertexStart": 81224,
+        "vertexCount": 223,
+        "indexStart": 396294,
+        "indexCount": 966
+      },
+      {
+        "vertexStart": 81447,
+        "vertexCount": 243,
+        "indexStart": 397260,
+        "indexCount": 1056
+      },
+      {
+        "vertexStart": 81690,
+        "vertexCount": 307,
+        "indexStart": 398316,
+        "indexCount": 1374
+      },
+      {
+        "vertexStart": 81997,
+        "vertexCount": 301,
+        "indexStart": 399690,
+        "indexCount": 1182
+      },
+      {
+        "vertexStart": 82298,
+        "vertexCount": 330,
+        "indexStart": 400872,
+        "indexCount": 1536
+      },
+      {
+        "vertexStart": 82628,
+        "vertexCount": 190,
+        "indexStart": 402408,
+        "indexCount": 678
+      },
+      {
+        "vertexStart": 82818,
+        "vertexCount": 196,
+        "indexStart": 403086,
+        "indexCount": 780
+      },
+      {
+        "vertexStart": 83014,
+        "vertexCount": 202,
+        "indexStart": 403866,
+        "indexCount": 858
+      },
+      {
+        "vertexStart": 83216,
+        "vertexCount": 270,
+        "indexStart": 404724,
+        "indexCount": 1236
+      },
+      {
+        "vertexStart": 83486,
+        "vertexCount": 362,
+        "indexStart": 405960,
+        "indexCount": 1692
+      },
+      {
+        "vertexStart": 83848,
+        "vertexCount": 183,
+        "indexStart": 407652,
+        "indexCount": 768
+      },
+      {
+        "vertexStart": 84031,
+        "vertexCount": 186,
+        "indexStart": 408420,
+        "indexCount": 780
+      },
+      {
+        "vertexStart": 84217,
+        "vertexCount": 217,
+        "indexStart": 409200,
+        "indexCount": 894
+      },
+      {
+        "vertexStart": 84434,
+        "vertexCount": 247,
+        "indexStart": 410094,
+        "indexCount": 1122
+      },
+      {
+        "vertexStart": 84681,
+        "vertexCount": 253,
+        "indexStart": 411216,
+        "indexCount": 1140
+      },
+      {
+        "vertexStart": 84934,
+        "vertexCount": 192,
+        "indexStart": 412356,
+        "indexCount": 780
+      },
+      {
+        "vertexStart": 85126,
+        "vertexCount": 233,
+        "indexStart": 413136,
+        "indexCount": 924
+      },
+      {
+        "vertexStart": 85359,
+        "vertexCount": 229,
+        "indexStart": 414060,
+        "indexCount": 990
+      },
+      {
+        "vertexStart": 85588,
+        "vertexCount": 277,
+        "indexStart": 415050,
+        "indexCount": 1182
+      },
+      {
+        "vertexStart": 85865,
+        "vertexCount": 178,
+        "indexStart": 416232,
+        "indexCount": 762
+      },
+      {
+        "vertexStart": 86043,
+        "vertexCount": 180,
+        "indexStart": 416994,
+        "indexCount": 732
+      },
+      {
+        "vertexStart": 86223,
+        "vertexCount": 276,
+        "indexStart": 417726,
+        "indexCount": 1182
+      },
+      {
+        "vertexStart": 86499,
+        "vertexCount": 297,
+        "indexStart": 418908,
+        "indexCount": 1266
+      },
+      {
+        "vertexStart": 86796,
+        "vertexCount": 311,
+        "indexStart": 420174,
+        "indexCount": 1380
+      },
+      {
+        "vertexStart": 87107,
+        "vertexCount": 232,
+        "indexStart": 421554,
+        "indexCount": 1020
+      },
+      {
+        "vertexStart": 87339,
+        "vertexCount": 214,
+        "indexStart": 422574,
+        "indexCount": 930
+      },
+      {
+        "vertexStart": 87553,
+        "vertexCount": 269,
+        "indexStart": 423504,
+        "indexCount": 1182
+      },
+      {
+        "vertexStart": 87822,
+        "vertexCount": 292,
+        "indexStart": 424686,
+        "indexCount": 1314
+      },
+      {
+        "vertexStart": 88114,
+        "vertexCount": 246,
+        "indexStart": 426000,
+        "indexCount": 1062
+      },
+      {
+        "vertexStart": 88360,
+        "vertexCount": 257,
+        "indexStart": 427062,
+        "indexCount": 1110
+      },
+      {
+        "vertexStart": 88617,
+        "vertexCount": 216,
+        "indexStart": 428172,
+        "indexCount": 888
+      },
+      {
+        "vertexStart": 88833,
+        "vertexCount": 309,
+        "indexStart": 429060,
+        "indexCount": 1410
+      },
+      {
+        "vertexStart": 89142,
+        "vertexCount": 256,
+        "indexStart": 430470,
+        "indexCount": 1074
+      },
+      {
+        "vertexStart": 89398,
+        "vertexCount": 298,
+        "indexStart": 431544,
+        "indexCount": 1236
+      },
+      {
+        "vertexStart": 89696,
+        "vertexCount": 189,
+        "indexStart": 432780,
+        "indexCount": 792
+      },
+      {
+        "vertexStart": 89885,
+        "vertexCount": 191,
+        "indexStart": 433572,
+        "indexCount": 828
+      },
+      {
+        "vertexStart": 90076,
+        "vertexCount": 206,
+        "indexStart": 434400,
+        "indexCount": 882
+      },
+      {
+        "vertexStart": 90282,
+        "vertexCount": 360,
+        "indexStart": 435282,
+        "indexCount": 1728
+      },
+      {
+        "vertexStart": 90642,
+        "vertexCount": 295,
+        "indexStart": 437010,
+        "indexCount": 1326
+      },
+      {
+        "vertexStart": 90937,
+        "vertexCount": 320,
+        "indexStart": 438336,
+        "indexCount": 1404
+      },
+      {
+        "vertexStart": 91257,
+        "vertexCount": 152,
+        "indexStart": 439740,
+        "indexCount": 600
+      },
+      {
+        "vertexStart": 91409,
+        "vertexCount": 190,
+        "indexStart": 440340,
+        "indexCount": 780
+      },
+      {
+        "vertexStart": 91599,
+        "vertexCount": 261,
+        "indexStart": 441120,
+        "indexCount": 1134
+      },
+      {
+        "vertexStart": 91860,
+        "vertexCount": 181,
+        "indexStart": 442254,
+        "indexCount": 690
+      },
+      {
+        "vertexStart": 92041,
+        "vertexCount": 270,
+        "indexStart": 442944,
+        "indexCount": 1068
+      },
+      {
+        "vertexStart": 92311,
+        "vertexCount": 199,
+        "indexStart": 444012,
+        "indexCount": 852
+      },
+      {
+        "vertexStart": 92510,
+        "vertexCount": 345,
+        "indexStart": 444864,
+        "indexCount": 1608
+      },
+      {
+        "vertexStart": 92855,
+        "vertexCount": 152,
+        "indexStart": 446472,
+        "indexCount": 588
+      },
+      {
+        "vertexStart": 93007,
+        "vertexCount": 392,
+        "indexStart": 447060,
+        "indexCount": 1746
+      },
+      {
+        "vertexStart": 93399,
+        "vertexCount": 192,
+        "indexStart": 448806,
+        "indexCount": 792
+      },
+      {
+        "vertexStart": 93591,
+        "vertexCount": 363,
+        "indexStart": 449598,
+        "indexCount": 1644
+      },
+      {
+        "vertexStart": 93954,
+        "vertexCount": 221,
+        "indexStart": 451242,
+        "indexCount": 972
+      },
+      {
+        "vertexStart": 94175,
+        "vertexCount": 218,
+        "indexStart": 452214,
+        "indexCount": 864
+      },
+      {
+        "vertexStart": 94393,
+        "vertexCount": 334,
+        "indexStart": 453078,
+        "indexCount": 1500
+      },
+      {
+        "vertexStart": 94727,
+        "vertexCount": 160,
+        "indexStart": 454578,
+        "indexCount": 624
+      },
+      {
+        "vertexStart": 94887,
+        "vertexCount": 251,
+        "indexStart": 455202,
+        "indexCount": 1122
+      },
+      {
+        "vertexStart": 95138,
+        "vertexCount": 271,
+        "indexStart": 456324,
+        "indexCount": 1230
+      },
+      {
+        "vertexStart": 95409,
+        "vertexCount": 336,
+        "indexStart": 457554,
+        "indexCount": 1578
+      },
+      {
+        "vertexStart": 95745,
+        "vertexCount": 208,
+        "indexStart": 459132,
+        "indexCount": 924
+      },
+      {
+        "vertexStart": 95953,
+        "vertexCount": 256,
+        "indexStart": 460056,
+        "indexCount": 1020
+      },
+      {
+        "vertexStart": 96209,
+        "vertexCount": 365,
+        "indexStart": 461076,
+        "indexCount": 1710
+      },
+      {
+        "vertexStart": 96574,
+        "vertexCount": 188,
+        "indexStart": 462786,
+        "indexCount": 714
+      },
+      {
+        "vertexStart": 96762,
+        "vertexCount": 243,
+        "indexStart": 463500,
+        "indexCount": 1098
+      },
+      {
+        "vertexStart": 97005,
+        "vertexCount": 192,
+        "indexStart": 464598,
+        "indexCount": 804
+      },
+      {
+        "vertexStart": 97197,
+        "vertexCount": 269,
+        "indexStart": 465402,
+        "indexCount": 1122
+      },
+      {
+        "vertexStart": 97466,
+        "vertexCount": 179,
+        "indexStart": 466524,
+        "indexCount": 756
+      },
+      {
+        "vertexStart": 97645,
+        "vertexCount": 250,
+        "indexStart": 467280,
+        "indexCount": 1116
+      },
+      {
+        "vertexStart": 97895,
+        "vertexCount": 182,
+        "indexStart": 468396,
+        "indexCount": 726
+      },
+      {
+        "vertexStart": 98077,
+        "vertexCount": 271,
+        "indexStart": 469122,
+        "indexCount": 1212
+      },
+      {
+        "vertexStart": 98348,
+        "vertexCount": 194,
+        "indexStart": 470334,
+        "indexCount": 834
+      },
+      {
+        "vertexStart": 98542,
+        "vertexCount": 285,
+        "indexStart": 471168,
+        "indexCount": 1254
+      },
+      {
+        "vertexStart": 98827,
+        "vertexCount": 175,
+        "indexStart": 472422,
+        "indexCount": 732
+      },
+      {
+        "vertexStart": 99002,
+        "vertexCount": 191,
+        "indexStart": 473154,
+        "indexCount": 828
+      },
+      {
+        "vertexStart": 99193,
+        "vertexCount": 239,
+        "indexStart": 473982,
+        "indexCount": 996
+      },
+      {
+        "vertexStart": 99432,
+        "vertexCount": 263,
+        "indexStart": 474978,
+        "indexCount": 1140
+      },
+      {
+        "vertexStart": 99695,
+        "vertexCount": 337,
+        "indexStart": 476118,
+        "indexCount": 1536
+      },
+      {
+        "vertexStart": 100032,
+        "vertexCount": 293,
+        "indexStart": 477654,
+        "indexCount": 1302
+      },
+      {
+        "vertexStart": 100325,
+        "vertexCount": 322,
+        "indexStart": 478956,
+        "indexCount": 1416
+      },
+      {
+        "vertexStart": 100647,
+        "vertexCount": 272,
+        "indexStart": 480372,
+        "indexCount": 1146
+      },
+      {
+        "vertexStart": 100919,
+        "vertexCount": 215,
+        "indexStart": 481518,
+        "indexCount": 888
+      },
+      {
+        "vertexStart": 101134,
+        "vertexCount": 358,
+        "indexStart": 482406,
+        "indexCount": 1698
+      },
+      {
+        "vertexStart": 101492,
+        "vertexCount": 228,
+        "indexStart": 484104,
+        "indexCount": 936
+      },
+      {
+        "vertexStart": 101720,
+        "vertexCount": 180,
+        "indexStart": 485040,
+        "indexCount": 744
+      },
+      {
+        "vertexStart": 101900,
+        "vertexCount": 271,
+        "indexStart": 485784,
+        "indexCount": 1164
+      },
+      {
+        "vertexStart": 102171,
+        "vertexCount": 278,
+        "indexStart": 486948,
+        "indexCount": 1242
+      },
+      {
+        "vertexStart": 102449,
+        "vertexCount": 252,
+        "indexStart": 488190,
+        "indexCount": 1146
+      },
+      {
+        "vertexStart": 102701,
+        "vertexCount": 228,
+        "indexStart": 489336,
+        "indexCount": 864
+      },
+      {
+        "vertexStart": 102929,
+        "vertexCount": 276,
+        "indexStart": 490200,
+        "indexCount": 1170
+      },
+      {
+        "vertexStart": 103205,
+        "vertexCount": 272,
+        "indexStart": 491370,
+        "indexCount": 1248
+      },
+      {
+        "vertexStart": 103477,
+        "vertexCount": 334,
+        "indexStart": 492618,
+        "indexCount": 1470
+      },
+      {
+        "vertexStart": 103811,
+        "vertexCount": 220,
+        "indexStart": 494088,
+        "indexCount": 918
+      },
+      {
+        "vertexStart": 104031,
+        "vertexCount": 180,
+        "indexStart": 495006,
+        "indexCount": 738
+      },
+      {
+        "vertexStart": 104211,
+        "vertexCount": 184,
+        "indexStart": 495744,
+        "indexCount": 726
+      },
+      {
+        "vertexStart": 104395,
+        "vertexCount": 265,
+        "indexStart": 496470,
+        "indexCount": 1164
+      },
+      {
+        "vertexStart": 104660,
+        "vertexCount": 211,
+        "indexStart": 497634,
+        "indexCount": 900
+      },
+      {
+        "vertexStart": 104871,
+        "vertexCount": 193,
+        "indexStart": 498534,
+        "indexCount": 846
+      },
+      {
+        "vertexStart": 105064,
+        "vertexCount": 244,
+        "indexStart": 499380,
+        "indexCount": 1044
+      },
+      {
+        "vertexStart": 105308,
+        "vertexCount": 198,
+        "indexStart": 500424,
+        "indexCount": 828
+      },
+      {
+        "vertexStart": 105506,
+        "vertexCount": 222,
+        "indexStart": 501252,
+        "indexCount": 978
+      },
+      {
+        "vertexStart": 105728,
+        "vertexCount": 380,
+        "indexStart": 502230,
+        "indexCount": 1728
+      },
+      {
+        "vertexStart": 106108,
+        "vertexCount": 198,
+        "indexStart": 503958,
+        "indexCount": 846
+      },
+      {
+        "vertexStart": 106306,
+        "vertexCount": 275,
+        "indexStart": 504804,
+        "indexCount": 1266
+      },
+      {
+        "vertexStart": 106581,
+        "vertexCount": 377,
+        "indexStart": 506070,
+        "indexCount": 1722
+      },
+      {
+        "vertexStart": 106958,
+        "vertexCount": 188,
+        "indexStart": 507792,
+        "indexCount": 726
+      },
+      {
+        "vertexStart": 107146,
+        "vertexCount": 187,
+        "indexStart": 508518,
+        "indexCount": 756
+      },
+      {
+        "vertexStart": 107333,
+        "vertexCount": 397,
+        "indexStart": 509274,
+        "indexCount": 1914
+      },
+      {
+        "vertexStart": 107730,
+        "vertexCount": 284,
+        "indexStart": 511188,
+        "indexCount": 1188
+      },
+      {
+        "vertexStart": 108014,
+        "vertexCount": 196,
+        "indexStart": 512376,
+        "indexCount": 828
+      },
+      {
+        "vertexStart": 108210,
+        "vertexCount": 250,
+        "indexStart": 513204,
+        "indexCount": 1074
+      },
+      {
+        "vertexStart": 108460,
+        "vertexCount": 301,
+        "indexStart": 514278,
+        "indexCount": 1164
+      },
+      {
+        "vertexStart": 108761,
+        "vertexCount": 202,
+        "indexStart": 515442,
+        "indexCount": 864
+      },
+      {
+        "vertexStart": 108963,
+        "vertexCount": 263,
+        "indexStart": 516306,
+        "indexCount": 1164
+      },
+      {
+        "vertexStart": 109226,
+        "vertexCount": 252,
+        "indexStart": 517470,
+        "indexCount": 1128
+      },
+      {
+        "vertexStart": 109478,
+        "vertexCount": 328,
+        "indexStart": 518598,
+        "indexCount": 1476
+      },
+      {
+        "vertexStart": 109806,
+        "vertexCount": 176,
+        "indexStart": 520074,
+        "indexCount": 684
+      },
+      {
+        "vertexStart": 109982,
+        "vertexCount": 270,
+        "indexStart": 520758,
+        "indexCount": 1230
+      }
+    ]
+  },
+  "snow": {
+    "name": "physical-snow",
+    "vertices": 88329,
+    "triangles": 124323,
+    "colliderVertices": 62734,
+    "colliderTriangles": 124323
+  },
+  "terrainWeathering": "Cliff-only smoothing and <=14cm noise; slopes normal.z >= .65 undeformed by modifier weight.",
+  "textureEncoding": {
+    "albedo": {
+      "size": 4096,
+      "colorSpace": "sRGB"
+    },
+    "indirect": {
+      "size": 2048,
+      "colorSpace": "sRGB, no display tone map"
+    },
+    "normal": {
+      "size": 2048,
+      "colorSpace": "data",
+      "axis": "Blender XYZ to Three XZ-Y"
+    },
+    "roughness": {
+      "size": 1024,
+      "colorSpace": "data"
+    },
+    "ao": {
+      "size": 1024,
+      "colorSpace": "data"
+    }
+  },
+  "source": "Megaurab09 Khumbu photograph (CC BY-SA 4.0) plus existing 2019 LiDAR skeleton; artistic fracture field, not recovered photogrammetry",
+  "artisticSculpture": {
+    "shelves": 14,
+    "talus": 218,
+    "concavePockets": 137
+  },
+  "runtimePassesUsed": [
+    "4K photo-derived albedo",
+    "2K denoised indirect light",
+    "sculpted geometric normals plus photo-driven surface gradient",
+    "slope-dependent roughness",
+    "realtime sun shadows and reflections"
+  ],
+  "bakedNormalAtlasUsed": false,
+  "normalAtlasReason": "Local direction inconsistencies in concave shelf UV layouts; geometric normals used instead."
+}

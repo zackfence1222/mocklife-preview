@@ -1,0 +1,15 @@
+{
+  "title": "Photo-depth ice face extracted from Khumbu Icefall",
+  "source": "https://commons.wikimedia.org/wiki/File:Looking_At_Mount_Pumori_From_Khumbu_Icefall.jpg",
+  "author": "Megaurab09",
+  "license": "CC BY-SA 4.0",
+  "method": "Manually traced photo region, MoGe-2 camera-space points, depth discontinuity clipping, UVs from the same original photograph.",
+  "geometry": "One observed side. Metric scale and hidden surfaces inferred; local shape evaluated as a visual asset.",
+  "faces": 62907,
+  "vertices": 32159,
+  "shapeMetersApprox": [
+    6.099009990692139,
+    3.4000000953674316,
+    10.299481391906738
+  ]
+}

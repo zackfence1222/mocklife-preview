@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>大本营 · 全景营地</title>
+    <script type="importmap">
+      { "imports": { "three": "../trail/vendor/three.module.js" } }
+    </script>
+    <link rel="stylesheet" href="../shared/journey-scene.css?v=play-release-1" />
+    <link rel="stylesheet" href="camp.css?v=play-release-1" />
+  </head>
+  <body>
+    <canvas id="scene" aria-label="珠峰大本营三维步行场景"></canvas>
+    <header>
+      <h1>大本营出发</h1>
+      <p id="objective" aria-live="polite">沿营地通道，走向冰川</p>
+    </header>
+    <div id="direction" aria-label="朝向">0°</div>
+    <div class="top-actions">
+      <select id="views" aria-label="观察位置"></select
+      ><button id="reset">复位</button><button id="about">素材</button>
+    </div>
+    <div id="loading" role="status">正在载入完整营地…</div>
+    <div id="stick" aria-label="移动摇杆"><div></div></div>
+    <div class="bottom">
+      <button id="guide" disabled>沿路线行进</button>
+      <p>拖动环视 · 摇杆 / WASD / 方向键行走</p>
+    </div>
+    <dialog id="credits">
+      <button id="close">关闭</button>
+      <h2>营地与素材</h2>
+      <p id="stats"></p>
+      <p>
+        远山、天空和太阳来自用户提供的 basecamp2
+        全景视频及此前的局部清理图。本版将完整远景合成一张 8K
+        全景贴图，使用泊松融合平滑拼接色差；没有裁切山体轮廓。远景为摄影背景，不代表可近距离探索的实测山体。
+      </p>
+      <p>
+        近处地表、碎石、29
+        顶帐篷、经幡和物资为三维场景。地形与营地摆位经过推断和创作，并非测绘复原。帐篷复用此前已下载的生成模型，额外的黑色底布已移除。
+      </p>
+      <p>
+        石块细节来自
+        <a href="https://polyhaven.com/a/rock_face_03"
+          >Poly Haven rock_face_03 · CC0</a
+        >。<a href="assets/v05/asset-sources.json">本地资产来源</a>。本轮未调用
+        Meshy，未上传素材。
+      </p>
+      <button id="shot" disabled>保存当前画面</button>
+    </dialog>
+    <script type="module" src="camp.js?v=play-release-1"></script>
+  </body>
+</html>

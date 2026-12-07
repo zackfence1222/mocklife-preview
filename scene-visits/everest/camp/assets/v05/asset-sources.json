@@ -1,0 +1,180 @@
+{
+  "localOnly": false,
+  "sourceScene": "AssetsSource/Basecamp/output/complete-v04/Basecamp_Complete_v04.blend",
+  "panorama": {
+    "source": "User-supplied basecamp2.mkv, frame near 38s",
+    "derivedAssets": "cleaned panoramic images and inferred relative-depth shell",
+    "license": "User-supplied source; no redistribution license inferred",
+    "promptRecord": "AssetsSource/Basecamp/panorama-clean-prompts.json"
+  },
+  "tents": {
+    "source": "Previously generated and downloaded Meshy mother assets packed in v04 scene; no new API calls",
+    "promptRecord": "AssetsSource/Basecamp/tent-prompts.json",
+    "license": "Existing asset/account terms apply; no new license granted by export"
+  },
+  "ground": {
+    "promptRecord": "AssetsSource/Basecamp/ground-patch-prompts.json",
+    "method": {
+      "model": "depth-anything/Depth-Anything-V2-Small-hf",
+      "device": "mps",
+      "network": false,
+      "surfaces": [
+        {
+          "name": "rubble",
+          "source": "references/basecamp2/rubble-reference.png",
+          "colorSize": [
+            1536,
+            1536
+          ],
+          "heightRangeMeters": [
+            -0.045000000000000005,
+            0.19857966977977062
+          ],
+          "method": "Local relative inverse-depth; conservative common color/depth rectification; robust plane removal; artist-calibrated 18cm relief span."
+        },
+        {
+          "name": "icebed",
+          "source": "references/basecamp2/icebed-reference.png",
+          "colorSize": [
+            1536,
+            1536
+          ],
+          "heightRangeMeters": [
+            -0.045000000000000005,
+            0.14633866150367555
+          ],
+          "method": "Local relative inverse-depth; conservative common color/depth rectification; robust plane removal; artist-calibrated 18cm relief span."
+        }
+      ],
+      "limits": "Generated reference and monocular relative depth are appearance/shape priors. Height calibration, hidden surfaces and material response are authored."
+    }
+  },
+  "pbrSourceMetadata": {
+    "date": "2026-11-17",
+    "localOnly": true,
+    "files": [
+      {
+        "asset": "gravel_floor_02",
+        "channel": "Diffuse",
+        "file": "gravel_floor_02_Diffuse.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/gravel_floor_02/gravel_floor_02_diff_4k.jpg",
+        "md5": "bbe0e57e29eae935ec6e4de6954510da",
+        "sha256": "652282ef3b556ad8b3fb25136f10f423fdd9ed72308b4e64b5baf1d58910e5f8",
+        "license": "CC0",
+        "physicalWidthMeters": 2
+      },
+      {
+        "asset": "gravel_floor_02",
+        "channel": "nor_gl",
+        "file": "gravel_floor_02_nor_gl.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/gravel_floor_02/gravel_floor_02_nor_gl_4k.jpg",
+        "md5": "4e683b7ddd1429eec9edb00d7b7d9059",
+        "sha256": "5dd286156fab22216d0e0be321275271feeaaccfab74a9a8f8c69020be4cc1b6",
+        "license": "CC0",
+        "physicalWidthMeters": 2
+      },
+      {
+        "asset": "gravel_floor_02",
+        "channel": "Rough",
+        "file": "gravel_floor_02_Rough.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/gravel_floor_02/gravel_floor_02_rough_4k.jpg",
+        "md5": "2d0b20f78b5d5766e02e95ee468eb7ad",
+        "sha256": "4e1ca3ea509c7772318da6194e0b6bf1006a8b6c4b5b6a797508cdfcb52d70a6",
+        "license": "CC0",
+        "physicalWidthMeters": 2
+      },
+      {
+        "asset": "gravel_floor_02",
+        "channel": "Displacement",
+        "file": "gravel_floor_02_Displacement.png",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/gravel_floor_02/gravel_floor_02_disp_4k.png",
+        "md5": "5cd5a24da8a0d868f04b2f8d9529c087",
+        "sha256": "1e98b32b8655b3883af849f6f4d7bc29a66aa5e5da15311898fac7af0078c5c1",
+        "license": "CC0",
+        "physicalWidthMeters": 2
+      },
+      {
+        "asset": "gravel_floor_02",
+        "channel": "AO",
+        "file": "gravel_floor_02_AO.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/gravel_floor_02/gravel_floor_02_ao_4k.jpg",
+        "md5": "44f6c0fe114c30e96d026917e0eb6be1",
+        "sha256": "5cbf7984cb31d551a14833e4185b4e80ae5c24f0e90948c6e8e890278ce5533f",
+        "license": "CC0",
+        "physicalWidthMeters": 2
+      },
+      {
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/8k/gravel_floor_02/gravel_floor_02_diff_8k.jpg",
+        "md5": "7be1aa71ecfc68360f9b691dc6e8a6ad",
+        "license": "CC0",
+        "asset": "gravel_floor_02",
+        "physicalWidthMeters": 2,
+        "file": "gravel_floor_02_Diffuse_8k.jpg",
+        "channel": "Diffuse",
+        "resolution": 8192
+      },
+      {
+        "asset": "rock_face_03",
+        "channel": "Diffuse",
+        "file": "rock_face_03_Diffuse.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/rock_face_03/rock_face_03_diff_4k.jpg",
+        "md5": "50105980b509029b9040f43b1f6ddc71",
+        "sha256": "83148536c125cee3a2e2fc1368c8851ad4c87aef8b8bb35c5129d82d223effb3",
+        "license": "CC0"
+      },
+      {
+        "asset": "rock_face_03",
+        "channel": "nor_gl",
+        "file": "rock_face_03_nor_gl.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/rock_face_03/rock_face_03_nor_gl_4k.jpg",
+        "md5": "2408a373765c41a7a3762933ea67f5b0",
+        "sha256": "b479761c4d48511f3c0bb8a27d948082c6d88ab584e38ff3791ca395d27a16ea",
+        "license": "CC0"
+      },
+      {
+        "asset": "rock_face_03",
+        "channel": "Rough",
+        "file": "rock_face_03_Rough.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/rock_face_03/rock_face_03_rough_4k.jpg",
+        "md5": "d3c9ecf45bb2fb122272b8015eb3e74d",
+        "sha256": "b6bf6baf88d605e6d4532a844c85b39eaf7141d57ec0e2b55ad0991b3200546c",
+        "license": "CC0"
+      },
+      {
+        "asset": "rock_face_03",
+        "channel": "Displacement",
+        "file": "rock_face_03_Displacement.png",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/rock_face_03/rock_face_03_disp_4k.png",
+        "md5": "95aee779596494f8cf578575530314ed",
+        "sha256": "123d5c5e087f99365f7fe7508937917294dedede244236f6c2b0f05675e2cc6e",
+        "license": "CC0"
+      },
+      {
+        "asset": "rock_face_03",
+        "channel": "AO",
+        "file": "rock_face_03_AO.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/rock_face_03/rock_face_03_ao_4k.jpg",
+        "md5": "5b3bc23ab01c82d638d5b2b3d044af7b",
+        "sha256": "d94f5490a21faa8a92d1b1ba97904c0e017a1842c0180d2138b2efebab55d1f9",
+        "license": "CC0"
+      }
+    ],
+    "pages": [
+      "https://polyhaven.com/a/gravel_floor_02",
+      "https://polyhaven.com/a/rock_face_03"
+    ],
+    "scope": "Generic CC0 scan materials, artistically recolored for the local terrain study; not a Khumbu surface survey."
+  },
+  "exportNotes": "Runtime color textures are WebP encoded; tent textures are resized to 4K color / 2K normal and ORM. Source imagery and editable Blender projects remain local.",
+  "v05GroundsheetEdit": "Removed 29 authored Groundsheet planes only; original v04 and tent GLBs retained.",
+  "finalFarField": {
+    "method": "Weighted-source-gradient Poisson fusion in periodic longitude; original five source images. Mountain and sky retained together, no alpha cutout.",
+    "atlas": "materials/far-poisson-v9.webp",
+    "dimensions": [
+      8192,
+      4096
+    ],
+    "renderer": "Shared directional panorama lookup for far shell and sky; foreground remains 3D."
+  },
+  "distributionScope": "Final web runtime committed by explicit user request. Original videos, Blender projects, model weights and retired experiments are excluded."
+}

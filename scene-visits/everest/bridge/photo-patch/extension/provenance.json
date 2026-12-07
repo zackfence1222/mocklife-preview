@@ -1,0 +1,25 @@
+{
+  "vertices": 212521,
+  "triangles": 423200,
+  "bounds": [
+    -151,
+    151
+  ],
+  "role": "Authored transition surface with a distant 2019 LiDAR height context. Front source mesh, original photo and traversal are separate.",
+  "orientation": "2026 DJI Gimbal Yaw +45.8\u00b0; context-only visual placement. Single-photo metric fit is ambiguous.",
+  "source": "https://doi.org/10.5061/dryad.73n5tb2vx",
+  "license": "Photo variants CC BY-SA 4.0 (Megaurab09); LiDAR CC0 (Alexander Tait / NatGeo and Rolex).",
+  "photoSources": {
+    "snow": "https://commons.wikimedia.org/wiki/File:Two_Mountaineers_Navigating_Giant_Dangerous_Khumbu_Icefall.jpg",
+    "ice": "https://commons.wikimedia.org/wiki/File:Looking_At_Mount_Pumori_From_Khumbu_Icefall.jpg",
+    "modifications": "Selected crops, normalized low frequency illumination, seamless color tiles, rotated and blended in shader."
+  },
+  "rearReliefRevision": {
+    "geometry": "Reduced stair-step sampling artifacts in the rear height field, added local authored fractures and a cavity mask. The visible photo footprint and near-ladder gameplay are outside this change.",
+    "verticesChanged": 75769,
+    "maxNearLadderDeltaMeters": 0.0,
+    "rearSampleHighFrequencyRmsOld": 0.10761600933103276,
+    "rearSampleHighFrequencyRmsNew": 0.08671957638174903,
+    "rearMeasured": false
+  }
+}

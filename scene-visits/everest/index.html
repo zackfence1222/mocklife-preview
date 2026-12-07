@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>珠峰关卡</title>
+<style>
+:root{color-scheme:dark;--ink:#f1f6f7;--muted:#b2c6d0;--rule:#ffffff2c;--accent:#c0e5e6}
+*{box-sizing:border-box}body{margin:0;background:#0d1e27;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{width:min(960px,100%);margin:auto;padding:28px 20px 36px}h1{font-size:34px;margin:0 0 20px;font-weight:700;letter-spacing:.04em}
+.levels{display:grid;gap:16px}.level{display:block;overflow:hidden;border-radius:17px;border:1px solid var(--rule);background:#132c39;color:inherit;text-decoration:none}
+.level:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.level img{display:block;width:100%;height:clamp(130px,23vh,240px);object-fit:cover;object-position:center 49%}
+.level-copy{padding:15px 16px 16px}.line{display:flex;gap:10px;align-items:baseline;justify-content:space-between}.line h2{margin:0;font-size:21px;letter-spacing:.03em}.line span{font-size:13px;color:var(--accent)}p{margin:8px 0 0;color:var(--muted);line-height:1.55;font-size:13px}
+@media(min-width:660px){main{padding:45px 34px}.levels{grid-template-columns:repeat(3,1fr)}.level img{height:245px}}
+.journey-entry{display:flex;justify-content:space-between;margin:0 0 16px;padding:12px 16px;border-radius:10px;background:#d6e9f4;color:#112b3b;font-weight:650;text-decoration:none}
+</style>
+</head>
+<body><main>
+<h1>珠峰关卡</h1>
+<a class="journey-entry" href="journey/index.html">开始完整珠峰远征 <span aria-hidden="true">↗</span></a>
+<div class="levels">
+<a class="level" href="camp/index.html" id="level-base-camp">
+<img src="images/camp.jpg" alt="">
+<div class="level-copy"><div class="line"><h2>大本营出发</h2><span>进入 ▸</span></div><p>完整营地 · 29 顶帐篷 · 全景远山与自由行走</p></div>
+</a>
+<a class="level" href="trail/index.html" id="level-ice-towers">
+<img src="images/trail.jpg" alt="">
+<div class="level-copy"><div class="line"><h2>冰塔绕行</h2><span>进入 ▸</span></div><p>50 × 50 米 · 沿三处路标走到高处</p></div>
+</a>
+<a class="level" href="bridge/index.html?challenge=1" id="level-crevasse">
+<img src="images/bridge.jpg" alt="">
+<div class="level-copy"><div class="line"><h2>越过冰缝</h2><span>进入 ▸</span></div><p>实拍冰缝 · 360° 环视 · 踏过梯桥</p></div>
+</a>
+<a class="level" href="summit/index.html" id="level-summit">
+<img src="images/summit.jpg" alt="珠峰峰顶的雪脊与岩壁">
+<div class="level-copy"><div class="line"><h2>珠峰登顶</h2><span>进入 ▸</span></div><p>与登山者站上雪脊 · 环看群山 · 十一种光照</p></div>
+</a>
+</div>
+</main></body></html>

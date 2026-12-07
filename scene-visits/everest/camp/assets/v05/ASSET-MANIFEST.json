@@ -1,0 +1,289 @@
+{
+  "format": 1,
+  "runtimeBytes": 88059874,
+  "runtimeFiles": [
+    {
+      "path": "dome.glb",
+      "bytes": 11684444,
+      "sha256": "05f24aef9656b3a61b84395bc4df197d29318b8f01c7588d14fbfee278290599"
+    },
+    {
+      "path": "ground-height-grid.bin.gz",
+      "bytes": 5644082,
+      "sha256": "f0fd358bbe1a946e91c13afd2d0b5e9f0fa420e47f0a32249c2d12d89212095e"
+    },
+    {
+      "path": "materials/far-poisson-v9.webp",
+      "bytes": 6879804,
+      "sha256": "c1282bde0fae7d918bf547ad9aea008b1718e0e9ec39b55363f25e8ed21eefc2"
+    },
+    {
+      "path": "materials/fusion.png",
+      "bytes": 181,
+      "sha256": "72f7d687d23701e1f9365a917f3b6bae26ecf55130e30d14ea0cbcc9a03ef548"
+    },
+    {
+      "path": "materials/icebed-height.u16.gz",
+      "bytes": 4158593,
+      "sha256": "779ae85e16ab16703445aa7c26a3425ae21b27ae50a1cb141afb29917ee829db"
+    },
+    {
+      "path": "materials/icebed.webp",
+      "bytes": 1074458,
+      "sha256": "e43c7914eb5143bd8f7d1ff592eaeaa04e1d7d4ee53593cbb801d4368f05c02e"
+    },
+    {
+      "path": "materials/rock.webp",
+      "bytes": 1862554,
+      "sha256": "591715d2b0bcba3093f5c03f248f5cf2087db1b95b0cf03a9f822a489b1b1dc1"
+    },
+    {
+      "path": "materials/rubble-height.u16.gz",
+      "bytes": 4282404,
+      "sha256": "2d53e2d8f0f8c5248a3fd50bd40780a4a2a468777fce68b42ce20e86a9ba0473"
+    },
+    {
+      "path": "materials/rubble.webp",
+      "bytes": 1084978,
+      "sha256": "d5253b757e36f06eed5aef6a2355e6beccad7ef5a3d91550eff79a13b9c926ce"
+    },
+    {
+      "path": "mess.glb",
+      "bytes": 10262780,
+      "sha256": "b2c18ee516a7c4742eab4c29a01bd7c3d1bb8b525499f7f2d5348326c91e6fcc"
+    },
+    {
+      "path": "props.glb",
+      "bytes": 830840,
+      "sha256": "0059815485c6f6b38d88b8feb0cc79bafd9566c3d6ba83821ef6d3f9c23ca5b5"
+    },
+    {
+      "path": "rock-00.bin.gz",
+      "bytes": 15026,
+      "sha256": "38c3e62b98ee4eb6777de27f9f213769d56acf0a18f930606ff06386f8f7a84a"
+    },
+    {
+      "path": "rock-01.bin.gz",
+      "bytes": 12561,
+      "sha256": "88c553e2d36e3dfdd338e93d9dce77995e678fbc3e470178a5a229cfbdcdedc7"
+    },
+    {
+      "path": "rock-02.bin.gz",
+      "bytes": 13147,
+      "sha256": "4c0be7e921b98c4480c7d24eb91b592b69ad111d3d3f6ac4d95052d57bb41c4c"
+    },
+    {
+      "path": "rock-03.bin.gz",
+      "bytes": 13154,
+      "sha256": "9ef28befffd7ee21968c4f86b25189833860ac8c4c9818c985fb318ded8d1168"
+    },
+    {
+      "path": "rock-04.bin.gz",
+      "bytes": 13783,
+      "sha256": "d76712ffbf81de130ec0eff1e57fe3562127e36f4d3cba550a920f63c4604957"
+    },
+    {
+      "path": "rock-05.bin.gz",
+      "bytes": 13207,
+      "sha256": "6b8bbba4b5b4104ce387861cb1704c113f6c4a2e518dd79699e6f7d606d737ab"
+    },
+    {
+      "path": "rock-06.bin.gz",
+      "bytes": 14459,
+      "sha256": "1f90b9e233fd25b1bd48f65aed055c8af85065ce2e92f0f024b2c005a6fcaf40"
+    },
+    {
+      "path": "rock-07.bin.gz",
+      "bytes": 12460,
+      "sha256": "ac08270532e70d43cecd6f8134805dd91ec5ce9449f107ea47d50449a789106b"
+    },
+    {
+      "path": "rock-08.bin.gz",
+      "bytes": 13145,
+      "sha256": "d88be2116c9fc8be5ddddd3807af90ce229b6bcddc5fb981594355fc8c76ecb5"
+    },
+    {
+      "path": "rock-09.bin.gz",
+      "bytes": 12513,
+      "sha256": "2c39d90724fbfccea580677947c2929cb5323d120cb70f268277ae1591b21b51"
+    },
+    {
+      "path": "rock-10.bin.gz",
+      "bytes": 12539,
+      "sha256": "d8e464e875e1bdf5040112da7fdc45e09b259caafa69da0de806423224600814"
+    },
+    {
+      "path": "rock-11.bin.gz",
+      "bytes": 12497,
+      "sha256": "9b186c474abe316efc108769d8657272d66b2bd84a083d212e8ec23a19292b63"
+    },
+    {
+      "path": "rock-12.bin.gz",
+      "bytes": 14427,
+      "sha256": "293617f24e4dc569738081337897025d91c5260c3c934074a1fd89cacae6cccd"
+    },
+    {
+      "path": "rock-13.bin.gz",
+      "bytes": 13249,
+      "sha256": "9500ecc7d4457a58483311ce2ea868a4fd55016b18780dddb6d37553479fd448"
+    },
+    {
+      "path": "rock-14.bin.gz",
+      "bytes": 12529,
+      "sha256": "46a80bb189761f104e85b909285083100cdd966d0e817e7632c1d20a02b101b9"
+    },
+    {
+      "path": "rock-15.bin.gz",
+      "bytes": 13163,
+      "sha256": "86cac4cdbb14488c628441991c558a320d3c24d376eeddc156048916b8f94490"
+    },
+    {
+      "path": "rock-16.bin.gz",
+      "bytes": 12527,
+      "sha256": "da2012584b6670ac37228cc67af7b4d240441c5df09a2fe8849bb9cd23d2cdb6"
+    },
+    {
+      "path": "rock-17.bin.gz",
+      "bytes": 16322,
+      "sha256": "feea6636b559a331266f4e4dee4a863ddf60f065e04ec9464016c069f8c9b05f"
+    },
+    {
+      "path": "rock-18.bin.gz",
+      "bytes": 13796,
+      "sha256": "b7b41eff95fa068631f418dc503ae4b7e548655ce3ac252dad89908ff73c4af1"
+    },
+    {
+      "path": "rock-19.bin.gz",
+      "bytes": 13757,
+      "sha256": "0773af1afd8a0d6d49125a8c652125cd2129dcc2807a0053b77282042f385a65"
+    },
+    {
+      "path": "rock-20.bin.gz",
+      "bytes": 12476,
+      "sha256": "fc3afaccdab69dbc1d5c9b1e849058c8a1a94e3c685ee44a52006f146aff4b89"
+    },
+    {
+      "path": "rock-21.bin.gz",
+      "bytes": 11890,
+      "sha256": "db581f9197e115a66ed3ae88046cd689ba040042f667febd86f19b6efca664e7"
+    },
+    {
+      "path": "rock-22.bin.gz",
+      "bytes": 13181,
+      "sha256": "19242cb96dcd2a98ee9a1cb4e737ea73308d4fd7b652bb365d895ea211f7ba2d"
+    },
+    {
+      "path": "rock-23.bin.gz",
+      "bytes": 12542,
+      "sha256": "f90cd4eea000a311d90c236e11c261628436005976d919096bbd51d3ed9a48fa"
+    },
+    {
+      "path": "scene.json",
+      "bytes": 2215476,
+      "sha256": "da1479eaea4253b5bcbf3924b3a108850cb865469245b949d2eb0e0217f6ed7d"
+    },
+    {
+      "path": "terrain-core-0-0.bin.gz",
+      "bytes": 1961816,
+      "sha256": "3391e50a519c4235b26b45230064e569edb507012ece5d2801120a2dbff13d20"
+    },
+    {
+      "path": "terrain-core-0-1.bin.gz",
+      "bytes": 1939862,
+      "sha256": "7a2689b9c6860bedf37b721504ba3ea1713dd037a144a02163cd488db43bfdce"
+    },
+    {
+      "path": "terrain-core-0-2.bin.gz",
+      "bytes": 2002486,
+      "sha256": "1006f066b83053f4a8fde925dfd3e580df24686c4b0b7310705972f6f63f47e0"
+    },
+    {
+      "path": "terrain-core-0-3.bin.gz",
+      "bytes": 1973911,
+      "sha256": "f002b85e9e70977730cd5e2847ab307f881215cf68343d9af5cb261d16b3466d"
+    },
+    {
+      "path": "terrain-core-1-0.bin.gz",
+      "bytes": 1946744,
+      "sha256": "6199422c58efa40e5273331a3e2ea618a8813dc9d6ca3df743010c82992f66c8"
+    },
+    {
+      "path": "terrain-core-1-1.bin.gz",
+      "bytes": 1960537,
+      "sha256": "8fe5a7d47ffd7648535068694da06c84fb725438d2bbc3e62a150329d429be6b"
+    },
+    {
+      "path": "terrain-core-1-2.bin.gz",
+      "bytes": 1867117,
+      "sha256": "98a41e3f59b983304df40eceed37b7b0369daf23032b577f0068798fa9347e8a"
+    },
+    {
+      "path": "terrain-core-1-3.bin.gz",
+      "bytes": 1943605,
+      "sha256": "30cfaf55add6b2a2ead7235e125decfe87a556d99955d95e682adbbac6be7be1"
+    },
+    {
+      "path": "terrain-core-2-0.bin.gz",
+      "bytes": 1956164,
+      "sha256": "3581bf9bb6585a30a17f366e92b656d745e6dc7aff3f4237fe559444ad58ea8e"
+    },
+    {
+      "path": "terrain-core-2-1.bin.gz",
+      "bytes": 1968523,
+      "sha256": "e7ffc7466120bb0e629c4a690123fe6b2e61c83183b66222caf0b5b19a5221fb"
+    },
+    {
+      "path": "terrain-core-2-2.bin.gz",
+      "bytes": 1898443,
+      "sha256": "e0281a889b75ef070b8800054859b4a2b7becb03d6046b615dbf6a066c5c09f2"
+    },
+    {
+      "path": "terrain-core-2-3.bin.gz",
+      "bytes": 1956002,
+      "sha256": "7efe342822cbf05528eea1f6ce71bc097960a6d98aa067383659174b3da0fce3"
+    },
+    {
+      "path": "terrain-core-3-0.bin.gz",
+      "bytes": 1964344,
+      "sha256": "e412e152d22f8bf5e52497a10dca5c79cb0e5921566cfe3f9a5669474057f6e1"
+    },
+    {
+      "path": "terrain-core-3-1.bin.gz",
+      "bytes": 1957620,
+      "sha256": "f3cee595c321a1a9b23539886ccb20738c635e2e3631904cd451f5e656a58b28"
+    },
+    {
+      "path": "terrain-core-3-2.bin.gz",
+      "bytes": 1977158,
+      "sha256": "b1ac4c0dd2a15af489894c5de28e0e44f12a302aaac1af5a637081abf7944a1c"
+    },
+    {
+      "path": "terrain-core-3-3.bin.gz",
+      "bytes": 1906648,
+      "sha256": "d78a9e21eba17642e70c2b7b8ff5283ca037f0ec6f4ba2a45e4be6af53fc179c"
+    },
+    {
+      "path": "terrain-far.bin.gz",
+      "bytes": 1627649,
+      "sha256": "719a55993f71318dbbb32eca9288ec2796c64ff4e5d8c97097815d1fd0d01284"
+    },
+    {
+      "path": "terrain-remote.bin.gz",
+      "bytes": 257216,
+      "sha256": "bc6e0b6de9c6cdca344b9226722e74e4bcd34a4326bb435d094f3dfeeb897cee"
+    },
+    {
+      "path": "terrain-sky.bin.gz",
+      "bytes": 1047430,
+      "sha256": "6f057bd42b97560c1397254f253cd3e0bc6b73afaee8c61c375e8799813b4ebe"
+    },
+    {
+      "path": "terrain-surrounding.bin.gz",
+      "bytes": 3647655,
+      "sha256": "71c76ff4a25dcf33abb5773456cbb02f332e8c342358d0b3ebc67507d5c169cf"
+    }
+  ],
+  "scope": "Final web runtime only; no original video, Blender project, model checkpoint or retired experiment.",
+  "provenance": "asset-sources.json",
+  "verification": "asset-validation.json"
+}

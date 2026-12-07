@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>珠峰峰顶 · 三维场景</title>
+    <link rel="stylesheet" href="../shared/journey-scene.css?v=play-release-1" />
+    <script type="importmap">
+      { "imports": { "three": "../trail/vendor/three.module.js" } }
+    </script>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #273e58;
+        color: #fff;
+        font:
+          14px/1.5 system-ui,
+          sans-serif;
+      }
+      canvas {
+        display: block;
+        width: 100vw;
+        height: 100dvh;
+        touch-action: none;
+        outline: none;
+        cursor: grab;
+      }
+      canvas:active {
+        cursor: grabbing;
+      }
+      .panel {
+        position: fixed;
+        left: max(16px, env(safe-area-inset-left));
+        top: 18px;
+        padding: 14px 18px;
+        border: 1px solid #ffffff36;
+        border-radius: 12px;
+        background: #102439df;
+        max-width: calc(100vw - 32px);
+      }
+      small {
+        letter-spacing: 0.12em;
+        color: #c8ddeb;
+      }
+      h1 {
+        font-size: 22px;
+        margin: 1px 0 4px;
+      }
+      .panel p {
+        margin: 0;
+        font-size: 12px;
+        color: #d4e2eb;
+      }
+      details {
+        margin-top: 8px;
+      }
+      summary {
+        cursor: pointer;
+        color: #c3e0f2;
+      }
+      .row {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        flex-wrap: wrap;
+        margin-top: 8px;
+      }
+      button,
+      select,
+      a {
+        font: inherit;
+        color: inherit;
+      }
+      button,
+      select {
+        background: #203b50;
+        border: 1px solid #ffffff50;
+        border-radius: 6px;
+        padding: 4px 8px;
+        cursor: pointer;
+      }
+      a {
+        color: #cae3f2;
+      }
+      .views {
+        position: fixed;
+        bottom: max(16px, env(safe-area-inset-bottom));
+        left: 50%;
+        transform: translateX(-50%);
+        background: #102439db;
+        border: 1px solid #ffffff42;
+        padding: 5px;
+        border-radius: 10px;
+        display: flex;
+        gap: 3px;
+        white-space: nowrap;
+      }
+      .views button {
+        border: 0;
+        background: transparent;
+        padding: 6px 12px;
+      }
+      .views button[aria-pressed="true"] {
+        background: #e0edf2;
+        color: #193446;
+      }
+      .message {
+        position: fixed;
+        inset: 45% 10% auto;
+        text-align: center;
+        pointer-events: none;
+        text-shadow: 0 1px 4px #000;
+      }
+      .message:empty {
+        display: none;
+      }
+      @media (max-height: 460px) {
+        .panel {
+          top: 6px;
+          padding: 5px 10px;
+        }
+        .panel p,
+        .panel small {
+          display: none;
+        }
+      }
+      @media (max-width: 540px) {
+        .panel {
+          top: 10px;
+          padding: 9px 13px;
+        }
+        .views button {
+          padding: 6px 9px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <canvas
+      id="view"
+      tabindex="0"
+      aria-label="可旋转的珠峰模型，方向键旋转，加减键缩放"
+    ></canvas>
+    <header class="panel" data-preview>
+      <small>EVEREST · 8,848.86 M</small>
+      <h1>珠峰峰顶</h1>
+      <button type="button" id="pluck" disabled>提绳后松手</button>
+      <label
+        >远景
+        <select id="photo">
+          <option value="video">360° 峰顶环景</option>
+          <option value="banner">峰顶摄影 · Tim Mosedale</option>
+          <option value="dem">三维地形</option>
+        </select></label
+      >
+      <p>拖动环绕 · 滚轮或双指缩放</p>
+      <details>
+        <summary>光照与图层</summary>
+        <p id="human-scale"></p>
+        <div class="row">
+          <label
+            >光照
+            <select id="lighting">
+              <option value="day">日光</option>
+              <option value="dawn">日出</option>
+              <option value="reverse">反向侧光</option>
+              <option value="noon">正午直射</option>
+              <option value="overcast">阴天漫射</option>
+              <option value="dusk">傍晚暖光</option>
+              <option value="blue">蓝调暮光</option>
+              <option value="alpenglow">雪峰霞照</option>
+              <option value="veil">薄云透日</option>
+              <option value="clearing">风雪初晴</option>
+              <option value="twilight">紫调破晓</option>
+            </select></label
+          >
+          <button type="button" id="face-sun">朝向太阳</button>
+        </div>
+        <div class="row">
+          <label
+            ><input
+              type="checkbox"
+              data-layer="Summit_Crown"
+              checked
+            />峰顶</label
+          ><label
+            ><input
+              type="checkbox"
+              data-layer="Everest_Massif"
+              checked
+            />山体</label
+          ><label
+            ><input
+              type="checkbox"
+              data-layer="Regional_Terrain"
+              checked
+            />群山</label
+          ><label><input type="checkbox" id="clouds" checked />云海</label>
+          <label><input type="checkbox" id="sky" checked />天空</label>
+        </div>
+        <div class="row">
+          <a href="everest-summit.glb" download>下载模型</a> ·
+          <a href="../index.html">返回场景列表</a>
+        </div>
+      </details>
+    </header>
+    <div role="status" class="message" id="status">正在加载峰顶地形…</div>
+    <button
+      type="button"
+      id="snapshot"
+      data-preview
+      style="position: fixed; right: 12px; top: 48px; font-size: 12px"
+    >
+      保存画面
+    </button>
+    <style>
+      #caption {
+        position: fixed;
+        bottom: 65px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 12px;
+        background: #13283cc9;
+        border-radius: 20px;
+        padding: 4px 12px;
+        white-space: nowrap;
+      }
+      #caption:empty {
+        display: none;
+      }
+      #crown-controls {
+        justify-items: start;
+        left: max(16px, env(safe-area-inset-left));
+      }
+      #crown-progress {
+        font-size: 12px;
+      }
+      .views {
+        max-width: 98vw;
+        overflow-x: auto;
+      }
+      .views button {
+        padding-inline: clamp(4px, 1vw, 12px);
+      }
+      #refs {
+        font-size: 12px;
+        position: fixed;
+        right: 12px;
+        top: 14px;
+        color: #e9f3fa;
+        background: #152a3bc9;
+        border-radius: 5px;
+        padding: 3px 8px;
+      }
+    </style>
+    <a id="refs" href="sources.html" data-preview>场景依据</a>
+    <div id="caption"></div>
+    <div id="crown-controls" hidden>
+      <div id="crown-stick" aria-label="峰顶移动摇杆"><span></span></div>
+      <div id="crown-progress" role="status"></div>
+      <div class="crown-pulls">
+        <button type="button" data-rope-hand="Left" hidden>左手 A / ←</button>
+        <button type="button" data-rope-hand="Right" hidden>右手 D / →</button>
+      </div>
+    </div>
+    <nav class="views" aria-label="观察视角">
+      <button data-view="follow" aria-pressed="false" hidden>跟随登山者</button>
+      <button data-view="ridge" aria-pressed="true" data-preview>沿脊航拍</button
+      ><button data-view="eye" aria-pressed="false">站上峰顶</button
+      ><button data-view="route" aria-pressed="false" data-preview>登顶路线</button
+      ><button data-view="massif" aria-pressed="false" data-preview>双峰远眺</button
+      ><button data-view="detail" aria-pressed="false" data-preview>雪冠近看</button
+      ><button data-view="anchor" aria-pressed="false" data-preview>绳端固定点</button>
+    </nav>
+    <script type="module" src="./summit.js?v=crown-snow-1"></script>
+  </body>
+</html>

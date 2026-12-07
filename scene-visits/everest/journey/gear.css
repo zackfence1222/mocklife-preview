@@ -1,0 +1,70 @@
+/* The actual camp camera occupies the top (left on wide screens). */
+body.fitting { --outfit-space: calc(239px + env(safe-area-inset-bottom)); }
+body.fitting .top { display: none; }
+body.fitting #views { bottom: var(--outfit-space); height: auto; }
+
+#gear.wardrobe {
+  --accent: #edcf94;
+  position: absolute;
+  inset: auto 0 0;
+  width: 100%;
+  height: var(--outfit-space);
+  padding: 0 max(14px, env(safe-area-inset-right)) env(safe-area-inset-bottom) max(14px, env(safe-area-inset-left));
+  display: flex;
+  flex-direction: column;
+  color: #f3f1e8;
+  background: #11212a;
+  border: 0;
+  border-top: 1px solid #bccac244;
+  border-radius: 0;
+  overflow: visible;
+}
+.wardrobe-header, .wardrobe-footer { display: flex; align-items: center; gap: 8px; }
+.wardrobe-header { min-height: 44px; }
+.wardrobe h2 { margin: 0 auto 0 0; font: 500 19px/1.15 ui-serif, "Songti SC", serif; }
+.wardrobe button, .wardrobe summary {
+  box-sizing: border-box; color: inherit; font: inherit; background: none; border: 0;
+  padding: 0; min-height: 44px; cursor: pointer; -webkit-tap-highlight-color: transparent;
+}
+.wardrobe button:focus-visible, .wardrobe summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.wardrobe-header button { width: 44px; font-size: 24px; font-weight: 300; }
+.wardrobe-sets summary { min-width: 51px; display: flex; align-items: center; justify-content: center; gap: 5px; font-size: 13px; }
+.wardrobe-sets summary::-webkit-details-marker { display: none; }
+.wardrobe-presets {
+  position: absolute; bottom: calc(100% + 4px); left: 10px; right: 10px; z-index: 1;
+  display: flex; gap: 3px; padding: 6px; background: #10232af5; border-radius: 12px;
+}
+.wardrobe-presets button { flex: 1; display: grid; justify-items: center; border-radius: 7px; padding: 3px; font-size: 12px; }
+.wardrobe-presets svg { width: 60px; height: 46px; }
+.wardrobe-presets [aria-pressed=true] { box-shadow: inset 0 0 0 1px var(--accent); }
+.wardrobe-slots { display: grid; grid-template-columns: repeat(5, 1fr); border-bottom: 1px solid #b0c0c236; }
+.wardrobe-slots button { display: flex; align-items: center; justify-content: center; gap: 3px; color: #b7c7c8; font-size: 12px; line-height: 1.2; border-radius: 0; }
+.wardrobe-slots svg { width: 22px; height: 24px; }
+.wardrobe-slots [aria-pressed=true] { color: var(--accent); box-shadow: inset 0 -2px var(--accent); }
+.wardrobe-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; padding: 6px 0 2px; }
+.wardrobe .wardrobe-item { position: relative; display: grid; justify-items: center; align-content: start; border: 1px solid transparent; border-radius: 7px; background: #ffffff06; padding: 2px 0 4px; min-height: 66px; font-size: 12px; }
+.wardrobe-item svg { width: 43px; height: 41px; }
+.wardrobe-item[aria-pressed=true] { border-color: #edcf9490; color: var(--accent); background: #dfc09412; }
+.wardrobe-item[aria-pressed=true]::after { content: '✓'; position: absolute; right: 6px; top: 2px; font-size: 12px; }
+.wardrobe-item[aria-disabled=true] { opacity: .6; }
+.wardrobe-message { margin: 2px 0; font: 12px/1.3 system-ui; color: #f3ce98; }
+.wardrobe-message:empty { display: none; }
+.wardrobe-footer { justify-content: space-between; margin-top: auto; min-height: 55px; border-top: 1px solid #b0c0c228; }
+.wardrobe-stats { display: grid; gap: 2px; font-size: 12px; line-height: 1.28; font-variant-numeric: tabular-nums; }
+.wardrobe-stats strong { font-size: 13px; font-weight: 600; }
+.wardrobe-stats span { color: #bcc9c5; }
+.wardrobe-footer button { padding: 0 16px; border-radius: 22px; color: #172429; background: var(--accent); font-size: 14px; font-weight: 650; }
+@media (min-width: 700px) and (min-aspect-ratio: 1/1) {
+  body.fitting #views { bottom: 0; right: 360px; width: auto; }
+  #gear.wardrobe { inset: 0 0 0 auto; width: 360px; height: 100%; padding: min(13vh, 85px) 18px max(22px, env(safe-area-inset-bottom)); border-top: 0; border-left: 1px solid #bccac244; }
+  .wardrobe-sets { position: static; }
+  .wardrobe-presets { bottom: auto; top: calc(min(13vh, 85px) + 42px); }
+  .wardrobe-options { margin-top: 14px; }
+  .wardrobe .wardrobe-item { min-height: 86px; }
+  .wardrobe-item svg { width: 60px; height: 56px; }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  body.fitting #views { bottom: 0; right: 290px; width: auto; }
+  #gear.wardrobe { inset: 0 0 0 auto; width: 290px; height: 100%; }
+  .wardrobe-presets { bottom: auto; top: 42px; }
+}

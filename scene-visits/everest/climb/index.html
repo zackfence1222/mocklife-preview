@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>昆布冰壁 · 攀冰</title>
+  <link rel="stylesheet" href="./style.css?v=apron-powder-7">
+  <link rel="stylesheet" href="./grip-timing.css">
+  <script type="importmap">{"imports":{"three":"../trail/vendor/three.module.js","three/addons/":"../trail/vendor/"}}</script>
+</head>
+<body>
+  <canvas id="scene" tabindex="-1" aria-label="可操作的三维冰壁"></canvas>
+  <div id="loading" role="status">正在准备冰壁与登山者…</div>
+  <main id="hud" hidden>
+    <header><span>昆布冰瀑 · 冰壁线路</span><button id="restart" type="button">重新攀登</button></header>
+    <section class="readout">
+      <strong id="height" aria-label="本段已攀高度">↑ 0.0 m</strong><span id="stage">第 1 段 / 共 3 段</span>
+      <div class="track"><i id="progress"></i></div><small id="resources"></small>
+    </section>
+    <section id="interaction">
+      <div id="pad" tabindex="0" role="group" aria-label="看准时机，按亮起的 A 或 D 获取下一个抓点">
+        <strong id="cue">准备抓点</strong>
+        <span id="hint">白针进入中央色带时，按亮起的方向。</span>
+        <div id="grip-timing" role="img" aria-label="抓点时机条。白针从左向右，中央色带为命中区。">
+          <div class="grip-track"><span class="grip-window"></span><i class="grip-pointer"></i></div>
+        </div>
+        <div class="directions">
+          <button type="button" data-direction="-1" aria-label="A 左手向左上抓点"><b>A</b><small>↖ 左镐</small></button>
+          <button type="button" data-direction="1" aria-label="D 右手向右上抓点"><b>D</b><small>右镐 ↗</small></button>
+        </div>
+        <p id="feedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+    <footer><span>拖动空白处转动视角</span><a href="./sources.html" target="_blank" rel="noopener">来源</a></footer>
+  </main>
+  <script type="module" src="./climb.js?v=grip-timing-1"></script>
+</body>
+</html>

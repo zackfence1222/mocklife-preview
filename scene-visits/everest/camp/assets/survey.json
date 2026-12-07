@@ -1,0 +1,146 @@
+{
+  "utm45nOrigin": [
+    486180.7,
+    3098010.13,
+    5283.69287109375
+  ],
+  "pointCount": 225261,
+  "inputs": [
+    {
+      "name": "NatGeo_Everest_WGS84_UTM45N_190528_M1_040450.laz",
+      "croppedPoints": 160144
+    },
+    {
+      "name": "NatGeo_Everest_WGS84_UTM45N_190528_M2_065151.laz",
+      "croppedPoints": 65117
+    }
+  ],
+  "sizeM": 112.0,
+  "grid": 225,
+  "coverageWithin1p5m": 0.8752987654320987,
+  "nearbyMeasurements": 0,
+  "heightRange": [
+    -9.013671875,
+    7.47705078125
+  ],
+  "closestDistanceQuantiles": [
+    0.3789854198987079,
+    0.7774811881022969,
+    4.244709080430498,
+    11.712002829501586
+  ],
+  "coreCenter": [
+    -24.5,
+    -37.5
+  ],
+  "playRadius": 15,
+  "coreCoverageWithin1p2m": 0.9887963228957196,
+  "gridDatum": -1.363411784172058,
+  "groundOriginMeters": 5282.329459309578,
+  "background": {
+    "grid": 141,
+    "size": 350,
+    "omitInside": 52.0,
+    "tileData": "Copernicus DEM GLO-30 / Sentinel-2 in existing MockLife Everest terrain bottom layer",
+    "mesh": {
+      "vertices": 266225,
+      "triangles": 530150,
+      "explicitGridInnerHoleM": 108
+    },
+    "surveyExtension": {
+      "mesh": {
+        "vertices": 266225,
+        "triangles": 530150,
+        "explicitGridInnerHoleM": 108
+      },
+      "input": {
+        "boundsXZ": [
+          -360.0,
+          680.0,
+          -490.0,
+          410.0
+        ],
+        "points": 2590916,
+        "sourcePoints": {
+          "NatGeo_Everest_WGS84_UTM45N_190528_M1_040450.laz": 1144841,
+          "NatGeo_Everest_WGS84_UTM45N_190528_M1_041715.laz": 288764,
+          "NatGeo_Everest_WGS84_UTM45N_190528_M1_042010.laz": 28078,
+          "NatGeo_Everest_WGS84_UTM45N_190528_M1_043552.laz": 10127,
+          "NatGeo_Everest_WGS84_UTM45N_190528_M2_063623.laz": 8876,
+          "NatGeo_Everest_WGS84_UTM45N_190528_M2_065151.laz": 1110230
+        },
+        "coverage": [
+          {
+            "bounds": [
+              0,
+              180,
+              -120,
+              30
+            ],
+            "fractionWithinTwoMeters": 0.964
+          },
+          {
+            "bounds": [
+              56,
+              210,
+              -160,
+              20
+            ],
+            "fractionWithinTwoMeters": 0.986
+          },
+          {
+            "bounds": [
+              210,
+              430,
+              -210,
+              15
+            ],
+            "fractionWithinTwoMeters": 1.0
+          },
+          {
+            "bounds": [
+              -210,
+              -56,
+              -170,
+              80
+            ],
+            "fractionWithinTwoMeters": 0.983
+          },
+          {
+            "bounds": [
+              -120,
+              120,
+              -340,
+              -56
+            ],
+            "fractionWithinTwoMeters": 0.982
+          },
+          {
+            "bounds": [
+              -180,
+              200,
+              56,
+              240
+            ],
+            "fractionWithinTwoMeters": 0.897
+          }
+        ]
+      },
+      "primaryGridMeters": [
+        1.8,
+        3.1
+      ],
+      "surroundingGrid": {
+        "basis": "2019 LiDAR + Copernicus before later Pl\u00e9iades tests",
+        "alignOffsetMeters": -30.52,
+        "overlapP90Meters": 2.58
+      },
+      "forwardMeanSurveyWeight": 0.969,
+      "forwardHeightDeltaP50P95Meters": [
+        0.96,
+        5.66
+      ],
+      "method": "Weighted local returns, with density-limited blending to the existing terrain. The walkable 0.5 m mesh, collision surface and route are preserved."
+    }
+  }
+}
